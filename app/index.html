@@ -178,6 +178,8 @@ tr[hidden]{display:none!important}
 .subtabs{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:12px;margin:4px 0 18px}
 .subtabs button{font:inherit;font-weight:600;border:0;background:none;color:var(--mute);padding:9px 18px;border-radius:9px;min-height:44px;cursor:pointer}
 .subtabs button[aria-selected=true]{background:var(--band);color:#fff}
+.subtabs button[aria-selected=false]{background:none;color:var(--mute)}
+.subtabs button[aria-selected=false]:hover{color:var(--ink)}
 .panel h3{font-size:26px;margin-bottom:4px}
 .panel .note{color:var(--mute);font-size:15px;margin:0 0 14px}
 .figs{display:flex;flex-wrap:wrap;gap:12px 34px;margin:6px 0 18px}
@@ -351,8 +353,10 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 <section class="band" id="simulations" hidden><div class="wrap">
   <h2>Simulations</h2>
   <p class="lede" id="simLede"></p>
-  <h3>Tournaments</h3><div class="simlist" id="simTours"></div>
-  <h3>League and division titles</h3><div id="simTitles"></div>
+  <div class="subtabs" role="tablist" aria-label="Simulations"><button role="tab" aria-selected="true" data-st="now">Upcoming and ongoing</button><button role="tab" aria-selected="false" data-st="done">Completed tournaments</button></div>
+  <div data-stp="now"><h3>Tournaments</h3><div class="simlist" id="simTours"></div>
+  <h3>League and division titles</h3><div id="simTitles"></div></div>
+  <div data-stp="done" hidden><p class="note" id="simDoneNote"></p><div class="simlist" id="simDone"></div></div>
 </div></section>
 <section class="band" id="sim" hidden><div class="wrap" id="simbody"></div></section>
 <section class="band" id="about" hidden><div class="wrap">
@@ -1340,9 +1344,16 @@ function renderSims() {
   const lastDay = t => t.end || (t.games || []).reduce((m, g) => g.date > m ? g.date : m, "0000");
   const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
   const live = t => firstDay(t) <= today && today <= lastDay(t);
-  const all = [...S.tournaments.map(t => ({t, sim: true})), ...(S.pending || []).map(t => ({t, sim: false}))]
+  const all = [...S.tournaments.map(t => ({t, sim: true})), ...(S.pending || []).map(t => ({t, sim: false}))].filter(({t}) => lastDay(t) >= today)
     .sort((a, b) => (live(b.t) - live(a.t)) || firstDay(a.t).localeCompare(firstDay(b.t)) || (a.t.short || "").localeCompare(b.t.short || ""));
   $("simTours").innerHTML = all.map(({t, sim}) => `<a href="#sim-${t.slug}"${live(t) ? ' class="live"' : ""}><b>${esc(t.short || t.name)}</b><span>${esc(t.dates)} · at ${esc(t.host)} · ${sim ? `favorite: ${esc(t.teams[0].team)} ${p1(t.teams[0].champ)}` : `${t.field.length} teams · <i>not simulated yet</i>`}</span></a>`).join("");
+  // completed: this season's earlier tournaments, plus listed ones whose last day has passed
+  const doneListed = [...S.tournaments, ...(S.pending || [])].filter(t => lastDay(t) < today);
+  const done = [...(S.completed || []).map(t => ({slug: t.slug, name: t.name, start: t.start, end: t.end, host: t.host, n: t.games.length,
+      best: Object.entries(t.records)[0]})), ...doneListed.map(t => ({slug: t.slug, name: t.short || t.name, start: firstDay(t), end: lastDay(t), host: t.host, n: t.games.length}))]
+    .sort((a, b) => b.end.localeCompare(a.end) || a.name.localeCompare(b.name));
+  $("simDoneNote").textContent = `${done.length} tournament${done.length === 1 ? "" : "s"} finished so far this season, newest first. Each page shows every boys varsity result A Baseline View posted, with what the model gave each team beforehand.`;
+  $("simDone").innerHTML = done.map(t => `<a href="#sim-${t.slug}"><b>${esc(t.name)}</b><span>${short(t.start)}${t.end !== t.start ? `–${short(t.end)}` : ""} · ${t.host ? `at ${esc(t.host)} · ` : ""}${t.n} game${t.n === 1 ? "" : "s"}${t.best ? ` · best record: ${esc(t.best[0])} ${t.best[1][0]}-${t.best[1][1]}` : ""}</span></a>`).join("");
   const by = new Map(); for (const t of S.titles) { if (!by.has(t.conf)) by.set(t.conf, []); by.get(t.conf).push(t); }
   $("simTitles").innerHTML = [...by].map(([c, ts]) => `<h4 style="margin:14px 0 0">${esc(confName(c))}</h4><div class="simlist" style="margin-top:8px">${ts.map(t => `<a href="#sim-${t.slug}"><b>${esc(t.div ? (c === "SIRR" ? `${t.div} Division` : t.div) : "League title")}</b><span>Favorite: ${esc(t.teams[0].team)} ${p1(t.teams[0].title)} · ${t.games_left.length} league game${t.games_left.length === 1 ? "" : "s"} left on the schedule</span></a>`).join("")}</div>`).join("");
 }
@@ -1426,6 +1437,28 @@ function renderSimPage(slug) {
     body.innerHTML = `${back}<h2>${esc(titleName(ti))} title</h2><p class="lede">${rule}${ti.conf === "SIRR" ? "" : " The remaining league schedule comes from the teams' schedules on A Baseline View, so a missing game would change these odds."}</p>
       <div class="panel" style="margin-top:14px"><h3>Title chances</h3>${how}${table}<p class="note" style="margin-top:8px">In ${p1(ti.shared_any)} of runs the title is shared. "Projected overall" is the average full-season record across every game on the schedule we track.</p></div>
       <div class="panel" style="margin-top:18px"><h3>${ti.games_left.length} ${ti.by_div ? "division" : "league"} game${ti.games_left.length === 1 ? "" : "s"} left</h3>${left ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Game</th><th class="n">Forecast</th></tr></thead><tbody>${left}</tbody></table></div>` : `<p class="note">None left on the schedule.</p>`}</div>`;
+    return;
+  }
+  const td = S?.completed?.find(t => t.slug === slug);
+  if (td) {
+    const hist = g => { const id = PAIRID.get(pair2(g.date, g.a, g.b)); const x = PREALL.find(x => pair2(x.g.date, x.g.home, x.g.away) === pair2(g.date, g.a, g.b)); return {id, x}; };
+    let right = 0, graded = 0, bs = 0;
+    const cards = td.games.map(g => {
+      const {id, x} = hist(g), aw = g.as > g.bs, w = aw ? g.a : g.b;
+      const pa = x ? (x.g.home === g.a ? x.p : 1 - x.p) : null, favA = pa != null && pa >= 0.5, upset = pa != null && favA !== aw;
+      if (pa != null && !x.cold) { graded++; if (!upset) right++; bs += (pa - (aw ? 1 : 0)) ** 2; }
+      const row = (t, sc, p) => `<div class="r"><span><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}${g.host === t ? ` <span style="color:var(--mute);font-size:13px">(home)</span>` : ""}</span><span class="n"><b style="color:var(--ink)">${sc}</b>${t === w ? " W" : ""}</span></div>`;
+      return `<div class="bg"><div class="meta"><span>${g.host ? "Host game" : "Neutral site"}</span><span>${short(g.date)} · final</span></div>${row(g.a, g.as)}${row(g.b, g.bs)}
+        ${pa != null ? `<div class="note" style="margin:6px 0 0">Before: ${esc(favA ? g.a : g.b)} ${pct(Math.max(pa, 1 - pa))}${upset ? ` · <span class="up">upset</span>` : ""}${x.cold ? " · not graded (a team's first game)" : ""}</div>` : ""}
+        ${id ? `<div style="margin-top:6px"><a href="#${id}" style="font-size:13px">Game page →</a></div>` : ""}</div>`;
+    });
+    const days = [...new Set(td.games.map(g => g.date))];
+    const recs = Object.entries(td.records);
+    body.innerHTML = `${back}<h2>${esc(td.name)}</h2><p class="lede">${fmt(td.start)}${td.end !== td.start ? ` to ${fmt(td.end)}` : ""}${td.host ? ` · hosted by ${teamBtn(td.host)}` : ""} · finished.</p>
+      <div class="figs" style="margin-top:12px"><div><b>${td.games.length}</b><span>games with results</span></div>${graded ? `<div><b>${right}-${graded - right}</b><span>favorites' record (backtest)</span></div><div><b>${(bs / graded).toFixed(3)}</b><span>Brier score</span></div>` : ""}</div>
+      <div class="panel" style="margin-top:16px"><h3>Records in this tournament</h3><p class="note">From the results A Baseline View posted; placement games count like any other game. The model's chances here are backtest forecasts, made only from games played before each one.</p>
+      <div class="scroll"><table><thead><tr><th>Team</th><th class="n">Tournament record</th><th class="n">Rating now</th></tr></thead><tbody>${recs.map(([t, [w, l]]) => `<tr><td><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}</td><td class="n">${w}-${l}</td><td class="n">${t in R ? Math.round(rating(t)) : ""}</td></tr>`).join("")}</tbody></table></div></div>
+      <div class="panel" style="margin-top:18px"><h3>Every result</h3><div class="bracket">${days.map(d => `<div><h4>${fmt(d)}</h4>${td.games.map((g, i) => g.date === d ? cards[i] : "").join("")}</div>`).join("")}</div></div>`;
     return;
   }
   if (tp) {
@@ -1555,6 +1588,10 @@ async function start() {
   renderRatings(rec); renderGames(); renderStandings(rec); renderRecord(); renderConvergence(); renderBold();
   $("tSel").value = Object.keys(SIRR).sort((a, b) => rating(b) - rating(a))[0];
   renderTeam(); renderTeams(); renderSims();
+  for (const btn of document.querySelectorAll("[data-st]")) btn.addEventListener("click", () => {
+    for (const x of document.querySelectorAll("[data-st]")) x.setAttribute("aria-selected", String(x === btn));
+    for (const p of document.querySelectorAll("[data-stp]")) p.hidden = p.dataset.stp !== btn.dataset.st;
+  });
   $("issues").innerHTML = D.issues.map(s => `<li>${esc(s)}</li>`).join("");
   $("fTeam").addEventListener("change", renderGames);
   $("fScope").addEventListener("change", () => { NLIMIT = 18; renderGames(); });
