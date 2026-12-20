@@ -211,6 +211,9 @@ tr[hidden]{display:none!important}
       <div id="recBody">
       <div class="figs" id="figs"></div>
       <div class="brier" id="brier"></div>
+      <h3 style="font-size:20px;margin-top:18px">Against simple rules</h3>
+      <p class="note" style="margin:2px 0 6px">The same games, picked by rules anyone could follow. "Skill" is how much of the coin flip's Brier score each method removes. Rules that only pick a winner have no Brier score.</p>
+      <div id="base"></div>
       <h3 style="font-size:20px;margin-top:6px">Did 70% mean 70%?</h3>
       <p class="note" style="margin:2px 0 4px">Each dot is a group of games. Dots on the dashed line mean the stated chances came true as often as promised; dot size shows how many games. The shaded bar is the normal wobble: where 95% of groups would land by chance alone if the model's chances were exactly right. A dot outside its bar is a miss worth noticing.</p>
       <svg id="calib" role="img" aria-label="Predicted chance against how often the favorite won"></svg>
@@ -374,9 +377,10 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 <section class="band" id="simulations" hidden><div class="wrap">
   <h2>Simulations</h2>
   <p class="lede" id="simLede"></p>
-  <div class="subtabs" role="tablist" aria-label="Simulations"><button role="tab" aria-selected="true" data-st="now">Upcoming and ongoing</button><button role="tab" aria-selected="false" data-st="done">Completed tournaments</button></div>
+  <div class="subtabs" role="tablist" aria-label="Simulations"><button role="tab" aria-selected="true" data-st="now">Upcoming and ongoing</button><button role="tab" aria-selected="false" data-st="done">Completed tournaments</button><button role="tab" aria-selected="false" data-st="test">Track record</button></div>
   <div data-stp="now"><h3>Tournaments</h3><div class="simlist" id="simTours"></div>
   <h3>League and division titles</h3><div id="simTitles"></div></div>
+  <div data-stp="test" hidden id="simTest"></div>
   <div data-stp="done" hidden><p class="note" id="simDoneNote"></p><div class="simlist" id="simDone"></div></div>
 </div></section>
 <section class="band" id="sim" hidden><div class="wrap" id="simbody"></div></section>
@@ -832,6 +836,47 @@ function renderTeam() {
 }
 
 
+// records before each game, by season (same-day games don't count toward each other)
+const REC_BEFORE = new Map();
+function recordsBefore(season) {
+  if (REC_BEFORE.has(season)) return REC_BEFORE.get(season);
+  const key = {[CUR]: "games", "2025-26": "prev_games", "2024-25": "prev2_games", "2022-23": "prev3_games"}[season];
+  const gs = [...(D[key] || [])].sort((a, b) => a.date < b.date ? -1 : 1), rec = {}, out = new Map();
+  let i = 0;
+  while (i < gs.length) {
+    let j = i; while (j < gs.length && gs[j].date === gs[i].date) j++;
+    for (let k = i; k < j; k++) { const g = gs[k], r = t => rec[t] || [0, 0]; out.set(pair2(g.date, g.home, g.away), {[g.home]: [...r(g.home)], [g.away]: [...r(g.away)]}); }
+    for (let k = i; k < j; k++) { const g = gs[k], w = g.hs > g.as ? g.home : g.away, l = w === g.home ? g.away : g.home;
+      (rec[w] = rec[w] || [0, 0])[0]++; (rec[l] = rec[l] || [0, 0])[1]++; }
+    i = j;
+  }
+  REC_BEFORE.set(season, out); return out;
+}
+function baselineTable(ev, brier, right) {
+  const n = ev.length; let hiR = 0, betRec = 0, recN = 0, l5b = 0, l5r = 0, homeW = 0, homeN = 0;
+  for (const x of ev) {
+    const g = x.g, hw = x.res === 1, rb = recordsBefore(x.season).get(pair2(g.date, g.home, g.away)) || {};
+    const raw = 400 * Math.log10(x.p / (1 - x.p)) - (g.site === "home" ? P.HCA : 0);   // rating gap without home court
+    if ((raw >= 0) === hw) hiR++;
+    const [hW, hL] = rb[g.home] || [0, 0], [aW, aL] = rb[g.away] || [0, 0];
+    const hp = (hW + 1) / (hW + hL + 2), ap = (aW + 1) / (aW + aL + 2);
+    const pickHome = hW / Math.max(1, hW + hL) === aW / Math.max(1, aW + aL) ? g.site !== "neutral" || raw >= 0 : hW / Math.max(1, hW + hL) > aW / Math.max(1, aW + aL);
+    if (pickHome === hw) betRec++;
+    const p5 = (hp - hp * ap) / (hp + ap - 2 * hp * ap); l5b += (p5 - x.res) ** 2; if ((p5 >= 0.5) === hw) l5r++;
+    if (g.site === "home") { homeN++; if (hw) homeW++; }
+  }
+  const sk = b => `${Math.round((1 - b / 0.25) * 100)}%`, pc = (k, m) => `${k}-${m - k} <span style="color:var(--mute)">(${Math.round(k / m * 100)}%)</span>`;
+  const rows = [
+    ["This model", pc(right, n), brier.toFixed(3), sk(brier), true],
+    ["Higher rating, ignoring home court", pc(hiR, n), "", "", false],
+    ["Better record so far", pc(betRec, n), "", "", false],
+    ["Odds from records (log5)", pc(l5r, n), (l5b / n).toFixed(3), sk(l5b / n), false],
+    ...(homeN ? [[`Always the home team (${homeN} games with a known home team)`, pc(homeW, homeN), "", "", false]] : []),
+    ["Coin flip", "50%", "0.250", "0%", false],
+  ];
+  return `<div class="scroll"><table><thead><tr><th>Method</th><th class="n">Picks right</th><th class="n">Brier</th><th class="n">Skill</th></tr></thead><tbody>${rows.map(([m, a, b, k, me]) => `<tr${me ? ' style="font-weight:700"' : ""}><td>${esc(m)}</td><td class="n">${a}</td><td class="n">${b}</td><td class="n">${k}</td></tr>`).join("")}</tbody></table></div>
+  <p class="note" style="margin-top:6px">"Better record" ties go to the home team. Log5 turns two records into a win chance (each padded by one win and one loss, so 0-0 counts as .500); it ignores home court and margins.</p>`;
+}
 function brierBars(me) {
   const rows = [["Coin flip", 0.25, ""], ["This model", me, "me"]];
   return rows.map(([n, v, c]) => `<div class="r ${c}"><span>${n}</span><div class="t"><i style="width:${v / 0.25 * 100}%"></i></div><span>${v.toFixed(3)}</span></div>`).join("")
@@ -851,7 +896,7 @@ let REC_TAB = "current", LIVE_EV = [], LATE = 0;
 const recEv = () => REC_TAB === "current" ? LIVE_EV : btGames(btSeason());
 function setRecTab(t) {
   REC_TAB = t;
-  for (const b of document.querySelectorAll(".subtabs button")) b.setAttribute("aria-selected", String(b.dataset.rt === t));
+  for (const b of document.querySelectorAll("[data-rt]")) b.setAttribute("aria-selected", String(b.dataset.rt === t));
   $("btPick").hidden = t !== "backtest";
   $("liveMore").hidden = t !== "current";
   $("recTitle").textContent = t === "current" ? "Current forecasts" : "Backtest";
@@ -950,6 +995,7 @@ function renderBacktest() {
     [`${Math.round(right / ev.length * 100)}%`, "favorites actually won"],
   ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
   $("brier").innerHTML = brierBars(brier);
+  $("base").innerHTML = baselineTable(ev, brier, right);
   CAL = [[0.5, 0.6], [0.6, 0.7], [0.7, 0.8], [0.8, 0.9], [0.9, 1.01]].map(([lo, hi]) => {
     const xs = fav.filter(x => x.p >= lo && x.p < hi);
     return xs.length ? {lo, hi, said: xs.reduce((s, x) => s + x.p, 0) / xs.length, won: xs.reduce((s, x) => s + x.w, 0) / xs.length, n: xs.length, up: xs.filter(x => !x.w).length, sd: Math.sqrt(xs.reduce((s, x) => s + x.p * (1 - x.p), 0)) / xs.length} : null;
@@ -1423,6 +1469,7 @@ function renderSims() {
     .sort((a, b) => b.end.localeCompare(a.end) || a.name.localeCompare(b.name));
   $("simDoneNote").textContent = `${done.length} tournament${done.length === 1 ? "" : "s"} finished so far this season, newest first. Each page shows every boys varsity result A Baseline View posted, with what the model gave each team beforehand.`;
   $("simDone").innerHTML = done.map(t => `<a href="#sim-${t.slug}"><b>${esc(t.name)}</b><span>${short(t.start)}${t.end !== t.start ? `–${short(t.end)}` : ""} · ${t.host ? `at ${esc(t.host)} · ` : ""}${t.n} game${t.n === 1 ? "" : "s"}${t.best ? ` · best record: ${esc(t.best[0])} ${t.best[1][0]}-${t.best[1][1]}` : ""}</span></a>`).join("");
+  renderSimTest();
   const by = new Map(); for (const t of S.titles) { if (!by.has(t.conf)) by.set(t.conf, []); by.get(t.conf).push(t); }
   $("simTitles").innerHTML = [...by].map(([c, ts]) => `<h4 style="margin:14px 0 0">${esc(confName(c))}</h4><div class="simlist" style="margin-top:8px">${ts.map(t => `<a href="#sim-${t.slug}"><b>${esc(t.div ? (c === "SIRR" ? `${t.div} Division` : t.div) : "League title")}</b><span>Favorite: ${esc(t.teams[0].team)} ${p1(t.teams[0].title)} · ${t.games_left.length} league game${t.games_left.length === 1 ? "" : "s"} left on the schedule</span></a>`).join("")}</div>`).join("");
 }
@@ -1479,6 +1526,39 @@ function pendingGamesPanel(t) {
   return `<div class="panel" style="margin-top:18px"><h3>Every game</h3><p class="note">Each team's chance to win, from the newest forecast saved before the game. Played games show the final score.</p>
     <div class="bracket">${days.map(d => `<div><h4>${fmt(d)}</h4>${t.games.filter(g => g.date === d).map(card).join("")}</div>`).join("")}</div></div>
     <p class="note" style="margin-top:14px">Schedule from <a href="${esc(t.source)}" target="_blank" rel="noopener">A Baseline View's tournament page</a>.</p>`;
+}
+// how well the simulations did in past seasons, plus the forward log for this season
+function renderSimTest() {
+  const T = D.simtest, el = $("simTest"); if (!T) { el.innerHTML = `<p class="note">No simulation backtest has been run yet.</p>`; return; }
+  const tt = T.titles, w = T.wins, nr = tt.races.length;
+  const bar = (name, v, me) => `<div class="r${me ? " me" : ""}"><span>${name}</span><div class="t"><i style="width:${Math.min(100, v / 0.13 * 100)}%"></i></div><span>${v.toFixed(3)}</span></div>`;
+  const cuts = [...new Set(tt.races.map(r => `${r.season}|${r.cut}`))];
+  const box = (k, n, exp, lbl, sub) => { const sh = k / n, sdv = Math.sqrt(exp * (1 - exp) / n), far = Math.abs(sh - exp) > 1.96 * sdv;
+    return `<div><b class="${far ? "off" : ""}">${pct(sh)}</b><div class="lbl">${lbl}</div><small>${k} of ${n} · expected ${Math.round(exp * 100)}%</small><small>${sub}</small></div>`; };
+  const logN = (D.sims?.log_runs || []).length;
+  el.innerHTML = `<p class="lede" style="margin-top:6px">A Brier score on one title race says little, so the simulations are tested the way they'd be used: stop the clock partway through a past season, rebuild the ratings from only the games played by then, play out the rest ${T.n.toLocaleString()} times, and check the odds against what really happened. The rest of the schedule is the games that were actually played, and leagues use this season's membership.</p>
+    <div class="rec" style="margin-top:12px">
+      <div class="panel"><h3>League and division titles</h3>
+        <p class="note">${nr} title races from 2022-23 and 2025-26 (the seasons whose regular seasons are complete in the data), each simulated from Dec. 20, Jan. 10 and Jan. 31 (${cuts.length} starting points in all). Shared titles count as a win for each co-champion.</p>
+        <div class="figs"><div><b>${tt.fav_won} of ${nr}</b><span>races won (or shared) by the simulation's favorite</span></div></div>
+        <h3 style="font-size:20px;margin-top:14px">Brier score, title chances</h3>
+        <div class="brier">${bar("Everyone equal", tt.brier.equal)}${bar("Current leader wins", tt.brier.leader)}${bar("Simulations", tt.brier.model, true)}</div>
+        <p class="note" style="margin-top:4px">Each team's title is scored as its own yes-or-no; lower is better. "Current leader wins" gives the team(s) with the best league record at that date the whole chance.</p>
+        <h3 style="font-size:20px;margin-top:14px">Did 30% mean 30%?</h3>
+        <div class="scroll"><table><thead><tr><th>Title chance given</th><th class="n">Teams</th><th class="n">Average given</th><th class="n">Actually won</th></tr></thead><tbody>${tt.bins.map(b => `<tr><td>${Math.round(b.lo * 100)}–${b.hi > 1 ? 100 : Math.round(b.hi * 100)}%</td><td class="n">${b.n}</td><td class="n">${pct(b.said)}</td><td class="n"><b>${pct(b.won)}</b></td></tr>`).join("")}</tbody></table></div>
+        <details style="margin-top:12px"><summary style="cursor:pointer">Every race</summary><div class="scroll"><table class="stack"><thead><tr><th>Season</th><th>Simulated from</th><th>Race</th><th>Favorite</th><th>Champion</th></tr></thead><tbody>${tt.races.map(r => { const [fav, fp] = Object.entries(r.probs)[0], hit = r.champs.includes(fav);
+          return `<tr><td>${esc(r.season)}</td><td>${short(r.cut)}</td><td>${esc(r.race)}</td><td>${esc(fav)} ${p1(fp)}</td><td>${r.champs.map(c => `${esc(c)} (${p1(r.probs[c] || 0)})`).join(", ")} ${hit ? `<span class="done-ck">✓</span>` : ""}</td></tr>`; }).join("")}</tbody></table></div></details>
+      </div>
+      <div class="panel"><h3>Win totals</h3>
+        <p class="note">For each team at each date, the simulated number of wins in its remaining games against how many it really won: ${w.n.toLocaleString()} team-dates from 2022-23, 2024-25 and 2025-26.</p>
+        <div class="figs"><div><b>${w.mae.toFixed(1)}</b><span>average miss, in wins</span></div>${Object.entries(w.by_season).map(([s0, v]) => `<div><b>${v.mae.toFixed(1)}</b><span>${s0} (${v.n})</span></div>`).join("")}</div>
+        <h3 style="font-size:20px;margin-top:14px">Did the middle 50% hold?</h3>
+        <p class="note" style="margin:2px 0 6px">Where each team's real win total fell in its simulated spread. If the spreads are right, about 25% land below the middle 50%, 50% inside and 25% above. A red number is further off than chance would usually explain.</p>
+        <div class="r50s">${box(w.below, w.n, 0.25, "Below the 50% range", "Won fewer than expected")}${box(w.inside, w.n, 0.5, "In the 50% range", "Landed in the middle band")}${box(w.above, w.n, 0.25, "Above the 50% range", "Won more than expected")}</div>
+        <h3 style="font-size:20px;margin-top:18px">This season, live</h3>
+        <p class="note">Every update saves that day's title and tournament odds (${logN} saved so far, starting ${logN ? fmt(D.sims.log_runs[0]) : "soon"}). Once the races and tournaments finish, they'll be graded here the same way, with no hindsight.</p>
+      </div>
+    </div>`;
 }
 function simGameLink(date, a, b) { const id = PAIRID.get(pair2(date, a, b)); return id ? `<a href="#${id}" style="font-size:13px">Game page →</a>` : ""; }
 // ---------- pick'em bracket: choose winners, see the chance they all happen and how everyone's odds change ----------
@@ -1793,7 +1873,7 @@ async function start() {
   $("rScope").addEventListener("change", renderRtab);
   $("stConf").addEventListener("change", () => renderStandings(rec));
   $("btSeason").addEventListener("change", () => { renderBacktest(); renderScores(); });
-  for (const b of document.querySelectorAll(".subtabs button")) b.addEventListener("click", () => { setRecTab(b.dataset.rt); if (!$("record").hidden) { drawCalib(); drawLead(); } });
+  for (const b of document.querySelectorAll("[data-rt]")) b.addEventListener("click", () => { setRecTab(b.dataset.rt); if (!$("record").hidden) { drawCalib(); drawLead(); } });
   $("rFind").addEventListener("input", renderRtab);
   for (const id of ["hSeason", "hScope", "hView"]) $(id).addEventListener("change", () => { HLIMIT = 100; renderHistory(); });
   $("hTeam").addEventListener("input", () => { HLIMIT = 100; renderHistory(); });

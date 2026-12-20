@@ -325,6 +325,14 @@ def main():
         out["titles"].append({"slug": slug, "conf": u["conf"], "div": u["div"], "by_div": u["by_div"], "teams": rows,
                               "games_left": games_left, "shared_any": round(float((nt > 1).mean()), 4)})
     out["completed"] = completed_tournaments(canon)
+    # forward test: keep every run's title and tournament odds so they can be graded once the season plays out
+    log_path = os.path.join(ROOT, "sim_log.json")
+    log = json.load(open(log_path)) if os.path.exists(log_path) else []
+    entry = {"run": out["run"], "titles": {t["slug"]: {r["team"]: r["title"] for r in t["teams"] if r["title"] > 0} for t in out["titles"]},
+             "tournaments": {t["slug"]: {r["team"]: (r.get("best") if t.get("kind") == "rr" else r.get("champ")) for r in t["teams"]} for t in out["tournaments"]}}
+    log = [e for e in log if e["run"] != out["run"]] + [entry]   # one entry per results date; a rerun replaces it
+    json.dump(log, open(log_path, "w"), separators=(",", ":"))
+    out["log_runs"] = [e["run"] for e in log]
     data["sims"] = out
     json.dump(data, open(os.path.join(ROOT, "app", "data.json"), "w"), separators=(",", ":"))
     for t in out["tournaments"]:
