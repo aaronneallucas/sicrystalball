@@ -15,7 +15,7 @@ Scores and schedules come from [A Baseline View](https://abaselineview.com).
    - `elo.py` – replays every season and saves a new forecast version for every unplayed game
      into `forecast_log.json` (older versions are never changed)
    - `sims.py` – plays out the rest of the season 10,000 times for titles and simulated tournaments
-   It commits the results and redeploys the site in `app/` to GitHub Pages.
+   It commits the results; GitHub Pages serves the site from the main branch, so that commit updates the live site at https://aaronneallucas.github.io/sicrystalball/.
 
 ## Honest grading
 

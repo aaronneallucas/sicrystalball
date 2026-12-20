@@ -2,7 +2,7 @@ name: Rebuild forecasts and simulations
 
 # Runs when new scores, schedules or tournament brackets are pushed (or by hand from the Actions tab).
 # Rebuilds data.json, saves a new forecast version for every unplayed game, reruns the simulations,
-# commits the results, and redeploys the site to GitHub Pages.
+# and commits the results. GitHub Pages serves the site from the main branch, so the commit redeploys it.
 on:
   push:
     branches: [main]
@@ -21,8 +21,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: update
@@ -49,16 +47,3 @@ jobs:
           git add app/data.json app/csv forecast_log.json
           git diff --cached --quiet || git commit -m "Rebuild forecasts and simulations [skip ci]"
           git push
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: app
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
