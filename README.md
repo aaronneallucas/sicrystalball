@@ -19,8 +19,11 @@ Scores and schedules come from [A Baseline View](https://abaselineview.com).
 
 ## Honest grading
 
-A forecast is graded live only if it was saved before the game's date. Forecasts first saved on
-game day (which could be after tip-off) count only in the backtest.
+A forecast is graded live only if it was saved before tip-off: built from earlier results, and saved
+before game day or before noon on game day (each new version records the time it was saved).
+Forecasts logged after a game had started are flagged `"late": true` in `forecast_log.json` and count
+only in the backtest. Ten Dec. 19 shootout and tournament games, plus two daytime Kaskaskia games,
+carry that flag.
 
 ## Run it yourself
 

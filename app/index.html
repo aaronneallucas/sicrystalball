@@ -848,16 +848,24 @@ function seasonEnd(se) {
 }
 function renderRecord() {
   // live log: forecasts saved before games, matched to results
-  // every saved version of every game is graded; a version counts only if it was saved before the game's date
-  // (a version saved on game day could have been saved after tip-off, so those games stay backtest-only)
+  // a version is graded live only if it was saved before tip-off: built from earlier results, not flagged as
+  // logged late, and either saved before game day or, for newer versions with a saved time, before noon on game day
+  const beforeTip = v => {
+    if (v.late) return false;
+    if (v.made < v.date) return true;
+    if (v.made > v.date) return false;
+    if (!v.made_at) return true;   // the original Dec. 19 log was saved before that night's games
+    const h = +new Intl.DateTimeFormat("en-US", {timeZone: "America/Chicago", hour: "numeric", hourCycle: "h23"}).format(new Date(v.made_at.replace("Z", ":00Z")));
+    return h < 12;
+  };
   const res = new Map(D.games.map(g => [`${g.date}|${[g.home, g.away].sort().join("|")}`, g]));
   const days = (a, b) => Math.round((dt(b) - dt(a)) / 864e5);
   const vmap = versions(), graded = [];
   let nVers = 0;
   for (const vs0 of vmap.values()) {
-    const vs = vs0.filter(v => v.rated && v.data_through < v.date && v.made < v.date);
+    const vs = vs0.filter(v => v.rated && v.data_through < v.date && beforeTip(v));
     nVers += vs0.length;
-    if (!vs.length) { if (vs0.some(v => v.made >= v.date && res.has(`${v.date}|${[v.home, v.away].sort().join("|")}`))) LATE++; continue; }
+    if (!vs.length) { if (vs0.some(v => !beforeTip(v) && res.has(`${v.date}|${[v.home, v.away].sort().join("|")}`))) LATE++; continue; }
     const f0 = vs[0], g = res.get(`${f0.date}|${[f0.home, f0.away].sort().join("|")}`);
     if (!g) continue;
     const homeWon = (g.home === f0.home ? g.hs > g.as : g.as > g.hs) ? 1 : 0;
@@ -908,7 +916,7 @@ function renderRecord() {
 function renderBacktest() {
   const cur = REC_TAB === "current", se = cur ? CUR : btSeason(), endR = seasonEnd(se);
   const ev = recEv();
-  $("btNote").textContent = cur ? `Each game graded on its final forecast saved before game day, built only from results reported earlier. ${ev.length} game${ev.length === 1 ? "" : "s"} graded so far${ev.length && ev.length < 100 ? "; with this few, expect the numbers to swing" : ""}.${LATE ? ` ${LATE} played game${LATE === 1 ? " was" : "s were"} first logged on game day, possibly after tip-off, so ${LATE === 1 ? "it counts" : "they count"} only in the Backtest.` : ""}` : (BT_NOTES[se] || "");
+  $("btNote").textContent = cur ? `Each game graded on its final forecast saved before tip-off, built only from results reported earlier. ${ev.length} game${ev.length === 1 ? "" : "s"} graded so far${ev.length && ev.length < 100 ? "; with this few, expect the numbers to swing" : ""}.${LATE ? ` ${LATE} played game${LATE === 1 ? " was" : "s were"} logged after tip-off, so ${LATE === 1 ? "it counts" : "they count"} only in the Backtest.` : ""}` : (BT_NOTES[se] || "");
   $("recBody").hidden = !ev.length;
   $("recEmpty").innerHTML = ev.length ? "" : `<div class="empty">No saved forecasts have been graded yet. Once a logged game's score is in, it shows up here with the same grades as the backtest.</div>`;
   if (!ev.length) { CAL = []; PICKS = []; return; }
@@ -1197,7 +1205,7 @@ function renderGame(id) {
   const VSHOW = 5, vlist = e.vs.map((v, i) => ({v, i})).reverse();
   // a version is the final pre-game one only once no later one can come: the game is played or it was built from results through the day before
   const dayBefore = (() => { const d = dt(e.date); d.setDate(d.getDate() - 1); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; })();
-  const status = v => v.data_through >= e.date ? "After tip-off; not graded" : v.made >= e.date ? "Saved on game day; not graded" : v !== saved ? "Earlier" : (e.result || v.data_through >= dayBefore) ? "Final pre-game" : "Latest so far";
+  const status = v => v.data_through >= e.date ? "After tip-off; not graded" : v.late || v.made > e.date || (v.made === e.date && v.made_at && +new Intl.DateTimeFormat("en-US", {timeZone: "America/Chicago", hour: "numeric", hourCycle: "h23"}).format(new Date(v.made_at.replace("Z", ":00Z"))) >= 12) ? "Logged after tip-off; not graded" : v !== saved ? "Earlier" : (e.result || v.data_through >= dayBefore) ? "Final pre-game" : "Latest so far";
   const vrow = ({v, i}, k) => `<tr${k >= VSHOW ? ' class="vmore" hidden' : ""}><td>${i + 1}</td><td>${fmt(v.data_through)}</td><td class="n">${pct(v.p)}</td><td class="n">${esc(byTxt(e.home, e.away, v.margin))}</td><td>${status(v)}</td></tr>`;
   // mode "p": each team's win chance; mode "m": predicted margin (home side up, away side down)
   const vchart = mode => {

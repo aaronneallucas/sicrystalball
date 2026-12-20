@@ -67,7 +67,8 @@
   "p": 0.8242,
   "margin": 16.7,
   "hs_pred": 63,
-  "as_pred": 47
+  "as_pred": 47,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -137,7 +138,8 @@
   "p": 0.9593,
   "margin": 34.1,
   "hs_pred": 72,
-  "as_pred": 38
+  "as_pred": 38,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -235,7 +237,8 @@
   "p": 0.4824,
   "margin": -0.8,
   "hs_pred": 55,
-  "as_pred": 56
+  "as_pred": 56,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -249,7 +252,8 @@
   "p": 0.7242,
   "margin": 10.4,
   "hs_pred": 61,
-  "as_pred": 51
+  "as_pred": 51,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -263,7 +267,8 @@
   "p": 0.8108,
   "margin": 15.7,
   "hs_pred": 64,
-  "as_pred": 48
+  "as_pred": 48,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -277,7 +282,8 @@
   "p": 0.1987,
   "margin": -15.1,
   "hs_pred": 51,
-  "as_pred": 67
+  "as_pred": 67,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -291,7 +297,8 @@
   "p": 0.7516,
   "margin": 12.0,
   "hs_pred": 62,
-  "as_pred": 50
+  "as_pred": 50,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -305,7 +312,8 @@
   "p": 0.9424,
   "margin": 30.2,
   "hs_pred": 69,
-  "as_pred": 39
+  "as_pred": 39,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -319,7 +327,8 @@
   "p": 0.5026,
   "margin": 0.1,
   "hs_pred": 53,
-  "as_pred": 53
+  "as_pred": 53,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -333,7 +342,8 @@
   "p": 0.9243,
   "margin": 27.0,
   "hs_pred": 67,
-  "as_pred": 40
+  "as_pred": 40,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -347,7 +357,8 @@
   "p": 0.9438,
   "margin": 30.5,
   "hs_pred": 68,
-  "as_pred": 37
+  "as_pred": 37,
+  "late": true
  },
  {
   "made": "2026-12-19",
@@ -361,7 +372,8 @@
   "p": 0.9826,
   "margin": 43.5,
   "hs_pred": 77,
-  "as_pred": 33
+  "as_pred": 33,
+  "late": true
  },
  {
   "made": "2026-12-19",
