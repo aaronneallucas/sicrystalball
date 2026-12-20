@@ -1346,7 +1346,7 @@ function renderSims() {
   const live = t => firstDay(t) <= today && today <= lastDay(t);
   const all = [...S.tournaments.map(t => ({t, sim: true})), ...(S.pending || []).map(t => ({t, sim: false}))].filter(({t}) => lastDay(t) >= today)
     .sort((a, b) => (live(b.t) - live(a.t)) || firstDay(a.t).localeCompare(firstDay(b.t)) || (a.t.short || "").localeCompare(b.t.short || ""));
-  $("simTours").innerHTML = all.map(({t, sim}) => `<a href="#sim-${t.slug}"${live(t) ? ' class="live"' : ""}><b>${esc(t.short || t.name)}</b><span>${esc(t.dates)} · at ${esc(t.host)} · ${sim ? `favorite: ${esc(t.teams[0].team)} ${p1(t.teams[0].champ)}` : `${t.field.length} teams · <i>not simulated yet</i>`}</span></a>`).join("");
+  $("simTours").innerHTML = all.map(({t, sim}) => `<a href="#sim-${t.slug}"${live(t) ? ' class="live"' : ""}><b>${esc(t.short || t.name)}</b><span>${esc(t.dates)} · at ${esc(t.host)} · ${sim ? (t.kind === "rr" ? (t.games[0]?.round === "Pool play" ? (u => `likeliest unbeaten: ${esc(u.team)} ${p1(u.unbeaten)}`)([...t.teams].sort((a, b) => b.unbeaten - a.unbeaten)[0]) : `best record: ${esc(t.teams[0].team)} ${p1(t.teams[0].best)}`) : `favorite: ${esc(t.teams[0].team)} ${p1(t.teams[0].champ)}`) : `${t.field.length} teams · <i>not simulated yet</i>`}</span></a>`).join("");
   // completed: this season's earlier tournaments, plus listed ones whose last day has passed
   const doneListed = [...S.tournaments, ...(S.pending || [])].filter(t => lastDay(t) < today);
   const done = [...(S.completed || []).map(t => ({slug: t.slug, name: t.name, start: t.start, end: t.end, host: t.host, n: t.games.length,
@@ -1383,7 +1383,7 @@ function bracketHTML(t, simulated) {
       const cand = f => { const gf = byId.get(f); if (!simulated || !gf?.reach) return slot(ri === 0 ? `Winner of Game ${esc(f.slice(1))}` : "To be decided", "", " tbd");
         return Object.entries(gf.reach).filter(([, v]) => v.win > 0).sort((x, y) => y[1].win - x[1].win).slice(0, 2)
           .map(([tm, v], k) => slot(`${k ? "" : ""}<i class="sw" style="background:${col(tm)}"></i>${teamBtn(tm)}`, p1(v.win), k ? " tbd" : "")).join(""); };
-      ms.push(`<div class="bkm">${g2 ? `<div class="meta">Game ${esc(g2.id.slice(1))}${g2.time ? ` · ${esc(g2.time)}` : ""}</div>` : ""}${cand(fa)}${cand(fb)}</div>`);
+      ms.push(`<div class="bkm">${g2 && /^G\d+$/.test(g2.id) ? `<div class="meta">Game ${esc(g2.id.slice(1))}${g2.time ? ` · ${esc(g2.time)}` : ""}</div>` : ""}${cand(fa)}${cand(fb)}</div>`);
     }
     cols.push({h: `${esc(rd.name)}${rd.date ? ` · ${short(rd.date)}` : ""}`, ms});
     feeders = (rd.games && rd.games.length === n) ? rd.games : Array.from({length: n}, (_, i) => `R${ri}_${i}`);
@@ -1393,8 +1393,23 @@ function bracketHTML(t, simulated) {
   const champ = simulated && last?.reach ? Object.entries(last.reach).filter(([, v]) => v.win > 0).sort((x, y) => y[1].win - x[1].win).slice(0, 4)
     .map(([tm, v]) => slot(`<i class="sw" style="background:${col(tm)}"></i>${teamBtn(tm)}`, `<b style="color:var(--ink)">${p1(v.win)}</b>`)).join("") : slot("Champion", "", " tbd");
   cols.push({h: "Champion", ms: [`<div class="bkm">${champ}</div>`]});
-  return `<div class="panel" style="margin-top:18px"><h3>Bracket</h3><p class="note">${simulated ? "First-round boxes show each team's chance to win that game. Later boxes show the two teams most likely to fill each spot, with the chance they get there; the champion box shows the likeliest winners." : "First-round boxes show each team's chance to win. Later rounds fill in as results come in."} Placement games for the other spots are listed below.${B.note ? " " + esc(B.note) : ""}</p>
+  return `<div class="panel" style="margin-top:18px"><h3>Bracket</h3><p class="note">${simulated ? "First-round boxes show each team's chance to win that game. Later boxes show the two teams most likely to fill each spot, with the chance they get there; the champion box shows the likeliest winners." : "First-round boxes show each team's chance to win. Later rounds fill in as results come in."}${t.main_only ? " Placement games for the other spots aren't simulated yet." : " Placement games for the other spots are listed below."}${B.note ? " " + esc(B.note) : ""}</p>
     <div class="bk">${cols.map((c, i) => `<h5 style="grid-column:${i + 1};grid-row:1">${c.h}</h5><div class="bkcol" style="grid-column:${i + 1}">${c.ms.join("")}</div>`).join("")}</div></div>`;
+}
+function pendingGamesPanel(t) {
+  const res = g => D.games.find(x => pair2(x.date, x.home, x.away) === pair2(g.date, g.a, g.b));
+  const card = g => {
+    const r = res(g), id = PAIRID.get(pair2(g.date, g.a, g.b)), e = id && GAMES.get(id);
+    const pre = e ? e.vs.filter(v => v.data_through < e.date) : [], v = pre.length ? pre[pre.length - 1] : e && e.vs[e.vs.length - 1];
+    const atHome = [g.a, g.b].includes(g.host) ? g.host : null;
+    const rows = [g.a, g.b].map(tm => { const sc = r ? (tm === r.home ? r.hs : r.as) : null, won = r && sc === Math.max(r.hs, r.as);
+      return `<div class="r"><span><i class="sw" style="background:${col(tm)}"></i>${teamBtn(tm)}${atHome === tm ? ` <span style="color:var(--mute);font-size:13px">(home)</span>` : ""}</span><span class="n">${r ? `<b style="color:var(--ink)">${sc}</b>${won ? " W" : ""}` : v ? `<b style="color:var(--ink)">${pct(tm === e.home ? v.p : 1 - v.p)}</b>` : ""}</span></div>`; }).join("");
+    return `<div class="bg"><div class="meta"><span>${esc(g.round)}</span><span>${short(g.date)}${r ? " · final" : ""}</span></div>${rows}${id ? `<div style="margin-top:6px"><a href="#${id}" style="font-size:13px">Game page →</a></div>` : ""}</div>`;
+  };
+  const days = [...new Set(t.games.map(g => g.date))].sort();
+  return `<div class="panel" style="margin-top:18px"><h3>Every game</h3><p class="note">Each team's chance to win, from the newest forecast saved before the game. Played games show the final score.</p>
+    <div class="bracket">${days.map(d => `<div><h4>${fmt(d)}</h4>${t.games.filter(g => g.date === d).map(card).join("")}</div>`).join("")}</div></div>
+    <p class="note" style="margin-top:14px">Schedule from <a href="${esc(t.source)}" target="_blank" rel="noopener">A Baseline View's tournament page</a>.</p>`;
 }
 function simGameLink(date, a, b) { const id = PAIRID.get(pair2(date, a, b)); return id ? `<a href="#${id}" style="font-size:13px">Game page →</a>` : ""; }
 function renderSimPage(slug) {
@@ -1402,10 +1417,29 @@ function renderSimPage(slug) {
   const tr = S?.tournaments.find(t => t.slug === slug), ti = S?.titles.find(t => t.slug === slug), tp = S?.pending?.find(t => t.slug === slug);
   const back = `<a class="back" href="#simulations">← Simulations</a>`;
   const how = `<p class="note">Simulated ${S ? S.n.toLocaleString() : ""} times with results through ${S ? fmt(S.run) : ""}. Percentages are shares of those runs. ${tr ? "Each place column adds up to 100%." : "Title chances can add up to more than 100%, because a shared title counts for every team in the tie."} Click a team for its page.</p>`;
+  const glab = (t0, id) => { const g = t0.games.find(x => x.id === id); return /^G\d+$/.test(id) ? `Game ${id.slice(1)}` : g ? `${g.round.replace(/s$/, "")} ${id.replace(/^\D+/, "")}` : id; };
+  if (tr && tr.kind === "rr") {
+    const maxG = Math.max(...tr.teams.map(r => r.games)), pool = tr.games[0]?.round === "Pool play";
+    const rowsRR = pool ? [...tr.teams].sort((a, b) => b.unbeaten - a.unbeaten || b.proj_w - a.proj_w) : tr.teams;
+    const table = `<div class="scroll"><table class="heat"><thead><tr><th>Team</th>${pool ? `<th class="n">Goes unbeaten</th>` : `<th class="n">Best record (incl. ties)</th><th class="n">Best outright</th><th class="n">Goes unbeaten</th>`}<th class="n">Record so far</th><th class="n">Projected wins</th>${Array.from({length: maxG + 1}, (_, k) => `<th class="n">${k} win${k === 1 ? "" : "s"}</th>`).join("")}</tr></thead><tbody>${rowsRR.map(r => `<tr><td><i class="sw" style="background:${col(r.team)}"></i>${teamBtn(r.team)}</td>${pool ? `<td class="h" style="${shade(r.unbeaten)}"><b>${p1(r.unbeaten)}</b></td>` : `<td class="h" style="${shade(r.best)}"><b>${p1(r.best)}</b></td><td class="n">${p1(r.outright)}</td><td class="n">${p1(r.unbeaten)}</td>`}<td class="n">${r.now[0]}-${r.now[1]}</td><td class="n">${r.proj_w.toFixed(1)} of ${r.games}</td>${Array.from({length: maxG + 1}, (_, k) => { const x = r.wins[k]; return x == null ? `<td></td>` : `<td class="h" style="${shade(x)}">${x ? p1(x) : ""}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
+    body.innerHTML = `${back}<h2>${esc(tr.name)}</h2><p class="lede">${esc(tr.dates)} · at ${teamBtn(tr.host)} · ${esc(tr.format)} ${esc(tr.host)} plays at home; other games are neutral.</p>
+      <div class="panel" style="margin-top:14px"><h3>${pool ? "Pool-play records" : "Who finishes with the best record"}</h3><p class="note">Simulated ${S.n.toLocaleString()} times with results through ${fmt(S.run)}; games already played count as they finished. ${pool ? "Only the pool games are posted, so this shows each team's record in its posted games rather than a title chance; the bracket that follows pool play isn't posted yet. " : `"Best record" counts ties, so those chances can add up to more than 100%; ties happen in ${p1(tr.shared)} of runs. `}The win columns show how many of its ${pool ? "posted " : ""}games each team wins.</p>${table}</div>
+      ${pendingGamesPanel(tr)}`;
+    return;
+  }
+  if (tr && tr.main_only) {
+    const cols2 = tr.rounds.map((nm, i) => i === tr.rounds.length - 1 ? "Champion" : `Wins ${nm.toLowerCase().replace(/s$/, "")}`);
+    const table = `<div class="scroll"><table class="heat"><thead><tr><th>Team</th>${cols2.map(c => `<th class="n">${c}</th>`).join("")}</tr></thead><tbody>${tr.teams.map(r => `<tr><td><i class="sw" style="background:${col(r.team)}"></i>${teamBtn(r.team)}</td>${r.round_wins.map((x, i) => i === r.round_wins.length - 1 ? `<td class="h" style="${shade(x)}"><b>${p1(x)}</b></td>` : `<td class="n">${p1(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    body.innerHTML = `${back}<h2>${esc(tr.name)}</h2><p class="lede">${esc(tr.dates)} · at ${esc(tr.host)}. ${esc(tr.format)}</p>
+      <div class="panel" style="margin-top:14px"><h3>Chance to win each round</h3><p class="note">Simulated ${S.n.toLocaleString()} times with results through ${fmt(S.run)}, through the main bracket only; placement games for the other spots aren't simulated yet. The host plays at home${tr.slug.startsWith("effingham") ? " in its own gym in the first round; later rounds are treated as neutral because the gym isn't known yet" : ""}; other games are neutral.${tr.bracket?.note ? " " + esc(tr.bracket.note) : ""}</p>${table}</div>
+      ${bracketHTML(tr, true)}
+      <p class="note" style="margin-top:14px">Schedule from <a href="${esc(tr.source)}" target="_blank" rel="noopener">A Baseline View's tournament page</a>.</p>`;
+    return;
+  }
   if (tr) {
     const n = tr.teams.length, places = ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th"].slice(0, n);
     const table = `<div class="scroll"><table class="heat"><thead><tr><th>Team</th><th class="n">Champion</th><th class="n">Reaches final</th><th class="n">Wins first game</th><th class="n">Avg. finish</th>${places.map(p => `<th class="n">${p}</th>`).join("")}</tr></thead><tbody>${tr.teams.map(r => `<tr><td><i class="sw" style="background:${col(r.team)}"></i>${teamBtn(r.team)}</td><td class="n"><b>${p1(r.champ)}</b></td><td class="n">${p1(r.final)}</td><td class="n">${p1(r.semi)}</td><td class="n">${r.avg_place.toFixed(1)}</td>${r.place.map(x => `<td class="h" style="${shade(x)}">${x ? p1(x) : ""}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
-    const desc = s => s.startsWith("W:") ? `Winner of ${s.slice(2).replace("G", "Game ")}` : s.startsWith("L:") ? `Loser of ${s.slice(2).replace("G", "Game ")}` : s;
+    const desc = s => s.startsWith("W:") ? `Winner of ${glab(tr, s.slice(2))}` : s.startsWith("L:") ? `Loser of ${glab(tr, s.slice(2))}` : s;
     const days = [...new Set(tr.games.map(g => g.date))];
     const gcard = g => {
       const fixed = !g.a.includes(":");

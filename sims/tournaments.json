@@ -133,7 +133,8 @@
      ]
     }
    ]
-  }
+  },
+  "kind": "bracket"
  },
  {
   "slug": "dongola-christmas",
@@ -143,7 +144,7 @@
   "dates": "Dec. 19, 21 and 22, 2026",
   "source": "https://abaselineview.com/abvtourdongola.html",
   "format": "Four-team round robin: everyone plays everyone once; best record wins.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-19",
@@ -193,7 +194,8 @@
     "id": "G6",
     "round": "Round robin"
    }
-  ]
+  ],
+  "kind": "rr"
  },
  {
   "slug": "mater-dei-holiday",
@@ -203,7 +205,7 @@
   "dates": "Dec. 26 and 28, 2026 (pool play)",
   "source": "https://abaselineview.com/abvtourmaterdei.html",
   "format": "Pool play. Only the pool games are posted so far.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-26",
@@ -301,7 +303,8 @@
     "id": "G12",
     "round": "Pool play"
    }
-  ]
+  ],
+  "kind": "rr"
  },
  {
   "slug": "dieterich-holiday",
@@ -311,7 +314,7 @@
   "dates": "Dec. 26 and 28, 2026 (pool play)",
   "source": "https://abaselineview.com/abvtourdieterich.html",
   "format": "Pool play. Only the pool games are posted so far.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-26",
@@ -409,7 +412,8 @@
     "id": "G12",
     "round": "Pool play"
    }
-  ]
+  ],
+  "kind": "rr"
  },
  {
   "slug": "kansas-tri-county",
@@ -419,7 +423,7 @@
   "dates": "Dec. 28 and 29, 2026 (pool play)",
   "source": "https://abaselineview.com/abvtourkansas.html",
   "format": "Pool play. Only the pool games are posted so far.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-28",
@@ -517,7 +521,8 @@
     "id": "G12",
     "round": "Pool play"
    }
-  ]
+  ],
+  "kind": "rr"
  },
  {
   "slug": "monticello-hoopla",
@@ -527,7 +532,7 @@
   "dates": "Dec. 26 and 28, 2026 (pool play)",
   "source": "https://abaselineview.com/abvtourmonticello.html",
   "format": "Pool play. Only the pool games are posted so far.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-26",
@@ -625,7 +630,8 @@
     "id": "G12",
     "round": "Pool play"
    }
-  ]
+  ],
+  "kind": "rr"
  },
  {
   "slug": "vandalia-holiday",
@@ -635,7 +641,7 @@
   "dates": "Dec. 26, 28 and 29, 2026 (pool play)",
   "source": "https://abaselineview.com/abvtourvandalia.html",
   "format": "Pool play. Only the pool games are posted so far.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-26",
@@ -797,7 +803,8 @@
     "id": "G20",
     "round": "Pool play"
    }
-  ]
+  ],
+  "kind": "rr"
  },
  {
   "slug": "piasa-southwestern-christmas",
@@ -807,7 +814,7 @@
   "dates": "Dec. 28 and 29, 2026",
   "source": "https://abaselineview.com/abvtoursouthwestern.html",
   "format": "Four-team round robin: everyone plays everyone once; best record wins.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-28",
@@ -857,7 +864,8 @@
     "id": "G6",
     "round": "Round robin"
    }
-  ]
+  ],
+  "kind": "rr"
  },
  {
   "slug": "eldorado-holiday",
@@ -867,7 +875,7 @@
   "dates": "Dec. 26, 28 and 29, 2026",
   "source": "https://abaselineview.com/abvtoureldorado.html",
   "format": "Sixteen-team bracket with placement games. First round Dec. 26, quarterfinals Dec. 28, semifinals and finals Dec. 29.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-26",
@@ -932,6 +940,56 @@
     "host": "Eldorado",
     "id": "G8",
     "round": "First round"
+   },
+   {
+    "id": "Q1",
+    "round": "Quarterfinals",
+    "date": "2026-12-28",
+    "a": "W:G1",
+    "b": "W:G2"
+   },
+   {
+    "id": "Q2",
+    "round": "Quarterfinals",
+    "date": "2026-12-28",
+    "a": "W:G3",
+    "b": "W:G4"
+   },
+   {
+    "id": "Q3",
+    "round": "Quarterfinals",
+    "date": "2026-12-28",
+    "a": "W:G5",
+    "b": "W:G6"
+   },
+   {
+    "id": "Q4",
+    "round": "Quarterfinals",
+    "date": "2026-12-28",
+    "a": "W:G7",
+    "b": "W:G8"
+   },
+   {
+    "id": "S1",
+    "round": "Semifinals",
+    "date": "2026-12-29",
+    "a": "W:Q1",
+    "b": "W:Q2"
+   },
+   {
+    "id": "S2",
+    "round": "Semifinals",
+    "date": "2026-12-29",
+    "a": "W:Q3",
+    "b": "W:Q4"
+   },
+   {
+    "id": "C1",
+    "round": "Championship",
+    "date": "2026-12-29",
+    "a": "W:S1",
+    "b": "W:S2",
+    "place": 1
    }
   ],
   "bracket": {
@@ -948,18 +1006,33 @@
    "rounds": [
     {
      "name": "Quarterfinals",
-     "date": "2026-12-28"
+     "date": "2026-12-28",
+     "games": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ]
     },
     {
      "name": "Semifinals",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "games": [
+      "S1",
+      "S2"
+     ]
     },
     {
      "name": "Championship",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "games": [
+      "C1"
+     ]
     }
    ]
-  }
+  },
+  "kind": "bracket",
+  "main_only": true
  },
  {
   "slug": "sesser-valier-holiday",
@@ -969,7 +1042,7 @@
   "dates": "Starts Dec. 26, 2026",
   "source": "https://abaselineview.com/abvtoursesservalier.html",
   "format": "Eight-team bracket. Only the first round is set; later games depend on results.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-26",
@@ -1002,6 +1075,31 @@
     "host": "Sesser-Valier",
     "id": "G4",
     "round": "First round"
+   },
+   {
+    "id": "S1",
+    "round": "Semifinals",
+    "date": "2026-12-27",
+    "a": "W:G1",
+    "b": "W:G2",
+    "date_guess": true
+   },
+   {
+    "id": "S2",
+    "round": "Semifinals",
+    "date": "2026-12-27",
+    "a": "W:G3",
+    "b": "W:G4",
+    "date_guess": true
+   },
+   {
+    "id": "C1",
+    "round": "Championship",
+    "date": "2026-12-28",
+    "a": "W:S1",
+    "b": "W:S2",
+    "place": 1,
+    "date_guess": true
    }
   ],
   "bracket": {
@@ -1013,14 +1111,23 @@
    ],
    "rounds": [
     {
-     "name": "Semifinals"
+     "name": "Semifinals",
+     "games": [
+      "S1",
+      "S2"
+     ]
     },
     {
-     "name": "Championship"
+     "name": "Championship",
+     "games": [
+      "C1"
+     ]
     }
    ],
    "note": "Later pairings assume first-round winners meet in the order the games are listed on A Baseline View."
-  }
+  },
+  "kind": "bracket",
+  "main_only": true
  },
  {
   "slug": "carlinville-holiday",
@@ -1030,7 +1137,7 @@
   "dates": "Starts Dec. 28, 2026",
   "source": "https://abaselineview.com/abvtourcarlinville.html",
   "format": "Eight-team bracket. Only the first round is set; later games depend on results.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-28",
@@ -1063,6 +1170,31 @@
     "host": "Carlinville",
     "id": "G4",
     "round": "First round"
+   },
+   {
+    "id": "S1",
+    "round": "Semifinals",
+    "date": "2026-12-29",
+    "a": "W:G1",
+    "b": "W:G2",
+    "date_guess": true
+   },
+   {
+    "id": "S2",
+    "round": "Semifinals",
+    "date": "2026-12-29",
+    "a": "W:G3",
+    "b": "W:G4",
+    "date_guess": true
+   },
+   {
+    "id": "C1",
+    "round": "Championship",
+    "date": "2026-12-30",
+    "a": "W:S1",
+    "b": "W:S2",
+    "place": 1,
+    "date_guess": true
    }
   ],
   "bracket": {
@@ -1074,14 +1206,23 @@
    ],
    "rounds": [
     {
-     "name": "Semifinals"
+     "name": "Semifinals",
+     "games": [
+      "S1",
+      "S2"
+     ]
     },
     {
-     "name": "Championship"
+     "name": "Championship",
+     "games": [
+      "C1"
+     ]
     }
    ],
    "note": "Later pairings assume first-round winners meet in the order the games are listed on A Baseline View."
-  }
+  },
+  "kind": "bracket",
+  "main_only": true
  },
  {
   "slug": "wayne-city-holiday",
@@ -1152,7 +1293,7 @@
   "dates": "Dec. 28–30, 2026",
   "source": "https://abaselineview.com/abvtourpinckneyville.html",
   "format": "Sixteen-team bracket that plays out every place, in Thomas Gym and the auxiliary gym. First round Dec. 28, quarterfinals and semifinals Dec. 29, finals Dec. 30.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-28",
@@ -1217,6 +1358,56 @@
     "host": "Pinckneyville",
     "id": "G8",
     "round": "First round"
+   },
+   {
+    "id": "Q1",
+    "round": "Quarterfinals",
+    "date": "2026-12-29",
+    "a": "W:G5",
+    "b": "W:G2"
+   },
+   {
+    "id": "Q2",
+    "round": "Quarterfinals",
+    "date": "2026-12-29",
+    "a": "W:G3",
+    "b": "W:G4"
+   },
+   {
+    "id": "Q3",
+    "round": "Quarterfinals",
+    "date": "2026-12-29",
+    "a": "W:G1",
+    "b": "W:G6"
+   },
+   {
+    "id": "Q4",
+    "round": "Quarterfinals",
+    "date": "2026-12-29",
+    "a": "W:G7",
+    "b": "W:G8"
+   },
+   {
+    "id": "S1",
+    "round": "Semifinals",
+    "date": "2026-12-29",
+    "a": "W:Q1",
+    "b": "W:Q2"
+   },
+   {
+    "id": "S2",
+    "round": "Semifinals",
+    "date": "2026-12-29",
+    "a": "W:Q3",
+    "b": "W:Q4"
+   },
+   {
+    "id": "C1",
+    "round": "Championship",
+    "date": "2026-12-30",
+    "a": "W:S1",
+    "b": "W:S2",
+    "place": 1
    }
   ],
   "bracket": {
@@ -1233,18 +1424,33 @@
    "rounds": [
     {
      "name": "Quarterfinals",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "games": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ]
     },
     {
      "name": "Semifinals",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "games": [
+      "S1",
+      "S2"
+     ]
     },
     {
      "name": "Championship",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "games": [
+      "C1"
+     ]
     }
    ]
-  }
+  },
+  "kind": "bracket",
+  "main_only": true
  },
  {
   "slug": "effingham-teutopolis-christmas",
@@ -1254,7 +1460,7 @@
   "dates": "Dec. 28–30, 2026",
   "source": "https://abaselineview.com/abvtoureffinghamteutopolis.html",
   "format": "Sixteen-team bracket that plays out every place, split between Effingham and Teutopolis. First round Dec. 28, quarterfinals and semifinals Dec. 29, finals Dec. 30.",
-  "simulate": false,
+  "simulate": true,
   "games": [
    {
     "date": "2026-12-28",
@@ -1319,6 +1525,56 @@
     "host": "Effingham",
     "id": "G8",
     "round": "First round"
+   },
+   {
+    "id": "Q1",
+    "round": "Quarterfinals",
+    "date": "2026-12-29",
+    "a": "W:G1",
+    "b": "W:G3"
+   },
+   {
+    "id": "Q2",
+    "round": "Quarterfinals",
+    "date": "2026-12-29",
+    "a": "W:G5",
+    "b": "W:G7"
+   },
+   {
+    "id": "Q3",
+    "round": "Quarterfinals",
+    "date": "2026-12-29",
+    "a": "W:G2",
+    "b": "W:G4"
+   },
+   {
+    "id": "Q4",
+    "round": "Quarterfinals",
+    "date": "2026-12-29",
+    "a": "W:G6",
+    "b": "W:G8"
+   },
+   {
+    "id": "S1",
+    "round": "Semifinals",
+    "date": "2026-12-29",
+    "a": "W:Q1",
+    "b": "W:Q2"
+   },
+   {
+    "id": "S2",
+    "round": "Semifinals",
+    "date": "2026-12-29",
+    "a": "W:Q3",
+    "b": "W:Q4"
+   },
+   {
+    "id": "C1",
+    "round": "Championship",
+    "date": "2026-12-30",
+    "a": "W:S1",
+    "b": "W:S2",
+    "place": 1
    }
   ],
   "bracket": {
@@ -1335,17 +1591,32 @@
    "rounds": [
     {
      "name": "Quarterfinals",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "games": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ]
     },
     {
      "name": "Semifinals",
-     "date": "2026-12-29"
+     "date": "2026-12-29",
+     "games": [
+      "S1",
+      "S2"
+     ]
     },
     {
      "name": "Championship",
-     "date": "2026-12-30"
+     "date": "2026-12-30",
+     "games": [
+      "C1"
+     ]
     }
    ]
-  }
+  },
+  "kind": "bracket",
+  "main_only": true
  }
 ]
