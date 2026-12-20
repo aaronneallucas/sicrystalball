@@ -500,6 +500,18 @@ function forecast(home, away, site) {
 
 // "Massac County by 14" from the home team's point of view (m > 0: home ahead)
 const byTxt = (home, away, m) => Math.abs(m) < 0.5 ? "even" : `${m > 0 ? home : away} by ${Math.round(Math.abs(m))}`;
+// which tournament a game belongs to: listed, simulated and finished tournaments, keyed like pair2()
+let TOURN = null;
+function tourOf(date, a, b) {
+  if (!TOURN) {
+    TOURN = new Map();
+    const S = D.sims || {};
+    for (const t of [...(S.tournaments || []), ...(S.pending || [])]) for (const g of t.games || []) if (!g.a.includes(":")) TOURN.set(pair2(g.date, g.a, g.b), {slug: t.slug, name: t.short || t.name, full: t.name, round: g.round});
+    for (const t of S.completed || []) for (const g of t.games) TOURN.set(pair2(g.date, g.a, g.b), {slug: t.slug, name: t.name, full: t.name, round: ""});
+  }
+  return TOURN.get(pair2(date, a, b));
+}
+const tourLink = (tg, cls = "") => `<a href="#sim-${tg.slug}"${cls}>${esc(tg.name)}</a>`;
 function card(s, f, opts = {}) {
   const [ca, ch] = pair(s.away, s.home), pa = 1 - f.p, favHome = f.p >= 0.5;
   const fav = favHome ? s.home : s.away, m = Math.abs(f.margin);
@@ -508,7 +520,7 @@ function card(s, f, opts = {}) {
     : (lg ? `${lg.c}${lg.d && confOf(s.away).some(b => b.c === lg.c && b.d === lg.d) ? " " + lg.d : ""}` : "Non-conference") + (s.neutral ? " · neutral" : "");
   const at = opts.neutral || s.neutral ? "vs" : "@";
   return `<div class="g">
-    ${opts.noMeta ? "" : `<div class="meta"><span>${fmt(s.date)}</span><span class="${s.conf ? "c" : ""}">${kind}</span></div>`}
+    ${opts.noMeta ? "" : (tg => `<div class="meta"><span>${fmt(s.date)}</span><span class="${s.conf ? "c" : ""}">${tg ? `${tourLink(tg)}${tg.round ? ` · ${esc(tg.round)}` : ""}` : kind}</span></div>`)(s.date && tourOf(s.date, s.home, s.away))}
     <div class="trow${favHome ? "" : " fav"}"><span><i class="sw" style="background:${ca}"></i>${esc(s.away)}</span><span class="sc">${pct(pa)}</span></div>
     <div class="trow${favHome ? " fav" : ""}"><span><i class="sw" style="background:${ch}"></i>${at} ${esc(s.home)}</span><span class="sc">${pct(f.p)}</span></div>
     <div class="pbar" aria-hidden="true"><i style="width:${pa * 100}%;background:${ca}"></i><i style="width:${f.p * 100}%;background:${ch}"></i></div>
@@ -1239,7 +1251,7 @@ function renderGame(id) {
   };
   body.innerHTML = `<a class="back" href="${!r ? "#next" : e.season && e.season !== CUR ? "#history" : "#record"}">← ${!r ? "Next games" : e.season && e.season !== CUR ? "History" : "Model record"}</a>
     <h2>${teamBtn(e.away)} ${neutralish ? "vs." : "at"} ${teamBtn(e.home)}</h2>
-    <p class="lede">${fmt(e.date)} · ${kind} · ${esc(sideNote)}</p>
+    <p class="lede">${fmt(e.date)} · ${kind} · ${esc(sideNote)}${(tg => tg ? ` · Part of the <a href="#sim-${tg.slug}">${esc(tg.full)}</a>${tg.round ? ` (${esc(tg.round.toLowerCase())})` : ""}` : "")(tourOf(e.date, e.home, e.away))}</p>
     ${verdict}
     <div class="gp-top" style="margin-top:16px">
       <div><h3 style="font-size:20px;margin-bottom:8px">Pre-game prediction</h3>${card(e, f, {noMeta: true, link: false, neutral: neutralish, extra: ""})}<p class="note" style="margin-top:8px">${esc(src)}</p></div>
@@ -1288,7 +1300,7 @@ function histCard(x) {
   const tipTxt = tipText(`${winner} won by ${real}`, `Before the game: ${fav} ${pct(Math.max(pTop, pBot))}, predicted ${fav} by ${m < 1 ? "less than 1" : Math.round(m)}.`,
     upset ? "An upset." : `Margin off by ${Math.round(Math.abs((tw ? 1 : -1) * real - mTop))} points.`, x.cold ? "One team had no earlier games, so this wasn't graded." : "");
   return `<div class="g">
-    <div class="meta"><span>${fmt(g.date)}, ${g.date.slice(0, 4)}</span><span class="${SIRR[g.home] && SIRR[g.away] ? "c" : ""}">${esc(kind.replace(/^ · /, "").replace(/^\w/, c => c.toUpperCase()))}</span></div>
+    <div class="meta"><span>${fmt(g.date)}, ${g.date.slice(0, 4)}</span><span class="${SIRR[g.home] && SIRR[g.away] ? "c" : ""}">${(tg => tg ? tourLink(tg) : esc(kind.replace(/^ · /, "").replace(/^\w/, c => c.toUpperCase())))(tourOf(g.date, g.home, g.away))}</span></div>
     <div class="trow${tw ? " won" : ""}"><span><i class="sw" style="background:${ct}"></i>${teamBtn(top)}</span><span class="sc">${ts}</span></div>
     <div class="trow${tw ? "" : " won"}"><span><i class="sw" style="background:${cb}"></i>${known ? "@" : "vs"} ${teamBtn(bot)}</span><span class="sc">${bs}</span></div>
     <div class="pbar" aria-hidden="true" data-tip="${esc(tipTxt)}"><i style="width:${pTop * 100}%;background:${ct}"></i><i style="width:${pBot * 100}%;background:${cb}"></i></div>
