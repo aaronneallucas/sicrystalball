@@ -1,0 +1,119 @@
+[
+ {
+  "team": "Carmi-White County",
+  "conference": "Black Diamond",
+  "division": "East",
+  "colors": [
+   "#650000",
+   "#fdfdfd"
+  ]
+ },
+ {
+  "team": "Edwards County",
+  "conference": "Black Diamond",
+  "division": "East",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Eldorado",
+  "conference": "Black Diamond",
+  "division": "East",
+  "colors": [
+   "#650065",
+   "#fdcb35"
+  ]
+ },
+ {
+  "team": "Fairfield",
+  "conference": "Black Diamond",
+  "division": "East",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Flora",
+  "conference": "Black Diamond",
+  "division": "East",
+  "colors": [
+   "#fe3300",
+   "#fcfdfd"
+  ]
+ },
+ {
+  "team": "Hamilton County",
+  "conference": "Black Diamond",
+  "division": "East",
+  "colors": [
+   "#006500",
+   "#fdfdfc"
+  ]
+ },
+ {
+  "team": "Christopher",
+  "conference": "Black Diamond",
+  "division": "West",
+  "colors": [
+   "#000097",
+   "#fc3302"
+  ]
+ },
+ {
+  "team": "Goreville",
+  "conference": "Black Diamond",
+  "division": "West",
+  "colors": [
+   "#000000",
+   "#fdfd02"
+  ]
+ },
+ {
+  "team": "Johnston City",
+  "conference": "Black Diamond",
+  "division": "West",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Sesser-Valier",
+  "conference": "Black Diamond",
+  "division": "West",
+  "colors": [
+   "#650000",
+   "#fdfdfc"
+  ]
+ },
+ {
+  "team": "Trico",
+  "conference": "Black Diamond",
+  "division": "West",
+  "colors": [
+   "#000097",
+   "#fccb02"
+  ]
+ },
+ {
+  "team": "Vienna",
+  "conference": "Black Diamond",
+  "division": "West",
+  "colors": [
+   "#000097",
+   "#fc3302"
+  ]
+ },
+ {
+  "team": "Zeigler-Royalton",
+  "conference": "Black Diamond",
+  "division": "West",
+  "colors": [
+   "#000032",
+   "#fdfdfc"
+  ]
+ }
+]

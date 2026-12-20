@@ -1,0 +1,50 @@
+[
+ {
+  "team": "Alton Marquette",
+  "conference": "Gateway Metro",
+  "colors": [
+   "#010065",
+   "#fdfdfc"
+  ]
+ },
+ {
+  "team": "Belleville Althoff",
+  "conference": "Gateway Metro",
+  "colors": [
+   "#010065",
+   "#cbc505"
+  ]
+ },
+ {
+  "team": "Centralia Christ Our Rock Lutheran",
+  "conference": "Gateway Metro",
+  "colors": [
+   "#000032",
+   "#fcfcfc"
+  ]
+ },
+ {
+  "team": "Edwardsville Metro-East Lutheran",
+  "conference": "Gateway Metro",
+  "colors": [
+   "#013300",
+   "#fcca02"
+  ]
+ },
+ {
+  "team": "Glen Carbon Father McGivney",
+  "conference": "Gateway Metro",
+  "colors": [
+   "#000032",
+   "#caca66"
+  ]
+ },
+ {
+  "team": "Maryville Christian",
+  "conference": "Gateway Metro",
+  "colors": [
+   "#000032",
+   "#cacb66"
+  ]
+ }
+]

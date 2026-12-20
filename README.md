@@ -1,0 +1,31 @@
+# Aaron's Crystal Ball
+
+Southern Illinois boys basketball forecasts: an Elo model with frozen settings (Dec. 19, 2026),
+a versioned forecast log, backtests, and season simulations for league titles and holiday tournaments.
+
+Scores and schedules come from [A Baseline View](https://abaselineview.com).
+
+## How an update works
+
+1. Add new scores as a text file in `scores/` (one game per line, `Winner 60, Loser 50`; `A @ B`
+   lines mark home teams; `## neutral` … `## end` blocks mark shootouts and tournament sites).
+2. Add new tournament games to `schedules_other/shootouts.txt` and brackets to `sims/tournaments.json`.
+3. Push. The **Rebuild forecasts and simulations** workflow then runs:
+   - `build_data.py` – parses scores and schedules into `app/data.json`
+   - `elo.py` – replays every season and saves a new forecast version for every unplayed game
+     into `forecast_log.json` (older versions are never changed)
+   - `sims.py` – plays out the rest of the season 10,000 times for titles and simulated tournaments
+   It commits the results and redeploys the site in `app/` to GitHub Pages.
+
+## Honest grading
+
+A forecast is graded live only if it was saved before the game's date. Forecasts first saved on
+game day (which could be after tip-off) count only in the backtest.
+
+## Run it yourself
+
+```
+pip install numpy
+python build_data.py && python elo.py && python sims.py
+cd app && python -m http.server
+```

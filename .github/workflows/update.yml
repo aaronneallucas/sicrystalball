@@ -1,0 +1,64 @@
+name: Rebuild forecasts and simulations
+
+# Runs when new scores, schedules or tournament brackets are pushed (or by hand from the Actions tab).
+# Rebuilds data.json, saves a new forecast version for every unplayed game, reruns the simulations,
+# commits the results, and redeploys the site to GitHub Pages.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scores/**"
+      - "scores_prev*/**"
+      - "schedules_other/**"
+      - "schedules_raw.txt"
+      - "conf/**"
+      - "sims/**"
+      - "build_data.py"
+      - "elo.py"
+      - "sims.py"
+      - "app/index.html"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - name: Rebuild data, forecasts and simulations
+        run: |
+          python build_data.py
+          python elo.py
+          python sims.py
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add app/data.json app/csv forecast_log.json
+          git diff --cached --quiet || git commit -m "Rebuild forecasts and simulations [skip ci]"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

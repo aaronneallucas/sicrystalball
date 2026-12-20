@@ -1,0 +1,66 @@
+[
+ {
+  "team": "Cisne",
+  "conference": "Midland Trail",
+  "colors": [
+   "#000097",
+   "#fc3301"
+  ]
+ },
+ {
+  "team": "Grayville",
+  "conference": "Midland Trail",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Red Hill",
+  "conference": "Midland Trail",
+  "colors": [
+   "#fd0000",
+   "#fcfdfd"
+  ]
+ },
+ {
+  "team": "Sandoval",
+  "conference": "Midland Trail",
+  "colors": [
+   "#980100",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Waltonville",
+  "conference": "Midland Trail",
+  "colors": [
+   "#fd0000",
+   "#fcfdfd"
+  ]
+ },
+ {
+  "team": "Wayne City",
+  "conference": "Midland Trail",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Webber Township",
+  "conference": "Midland Trail",
+  "colors": [
+   "#010066",
+   "#fdcb02"
+  ]
+ },
+ {
+  "team": "Woodlawn",
+  "conference": "Midland Trail",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ }
+]

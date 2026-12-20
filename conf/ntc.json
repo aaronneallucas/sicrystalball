@@ -1,0 +1,66 @@
+[
+ {
+  "team": "Altamont",
+  "conference": "National Trail",
+  "colors": [
+   "#fe3300",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Cumberland",
+  "conference": "National Trail",
+  "colors": [
+   "#99caea",
+   "#fcbb14"
+  ]
+ },
+ {
+  "team": "Dieterich",
+  "conference": "National Trail",
+  "colors": [
+   "#650000",
+   "#fdfdfc"
+  ]
+ },
+ {
+  "team": "Effingham St. Anthony",
+  "conference": "National Trail",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Neoga",
+  "conference": "National Trail",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "North Clay",
+  "conference": "National Trail",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "South Central",
+  "conference": "National Trail",
+  "colors": [
+   "#000032",
+   "#cacbca"
+  ]
+ },
+ {
+  "team": "Windsor/Stewardson-Strasburg",
+  "conference": "National Trail",
+  "colors": [
+   "#000032",
+   "#029802"
+  ]
+ }
+]

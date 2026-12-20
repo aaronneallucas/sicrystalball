@@ -1,0 +1,50 @@
+[
+ {
+  "team": "CHBC",
+  "conference": "Egyptian Illini",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Martinsville",
+  "conference": "Egyptian Illini",
+  "colors": [
+   "#0000cb",
+   "#fdfdfc"
+  ]
+ },
+ {
+  "team": "Mulberry Grove",
+  "conference": "Egyptian Illini",
+  "colors": [
+   "#010065",
+   "#fb0102"
+  ]
+ },
+ {
+  "team": "Patoka/Odin",
+  "conference": "Egyptian Illini",
+  "colors": [
+   "#006500",
+   "#fdcb01"
+  ]
+ },
+ {
+  "team": "Ramsey",
+  "conference": "Egyptian Illini",
+  "colors": [
+   "#fe3300",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "St. Elmo/Brownstown",
+  "conference": "Egyptian Illini",
+  "colors": [
+   "#0098fe",
+   "#fcfdfc"
+  ]
+ }
+]

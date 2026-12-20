@@ -1,0 +1,229 @@
+"""Season simulations: league/division titles and bracket tournaments.
+
+Run after elo.py:  python3 sims.py
+Plays the rest of the schedule N times with the frozen model. Ratings move inside each simulated
+season ("hot" simulation), so a team that wins its early simulated games is stronger later in that
+same run, which keeps the spread of outcomes honest. Results go into app/data.json under "sims".
+"""
+import json, math, os
+import numpy as np
+import elo
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+N = 10000
+P = elo.P
+SD_FLOOR, SD_CAP, SD_EVEN = 8.0, 25.0, 14.0   # margin spread around the predicted margin
+rng = np.random.default_rng(20261220)
+
+def pair(d, a, b): return (d,) + tuple(sorted((a, b)))
+
+def main():
+    data = json.load(open(os.path.join(ROOT, "app", "data.json")))
+    R0, ppe = elo.run(data); G0 = elo.run.G
+    # build_data.py runs its whole build on import, so load only its name table and canon()
+    src = open(os.path.join(ROOT, "build_data.py")).read()
+    ns = {"__file__": os.path.join(ROOT, "build_data.py")}; exec(src[:src.index("def sched_date")], ns); canon = ns["canon"]
+    all_tours = json.load(open(os.path.join(ROOT, "sims", "tournaments.json")))
+    for tr in all_tours:
+        for g in tr["games"]:
+            for k in ("a", "b"):
+                if ":" not in g[k]: g[k] = canon(g[k])
+    tours = [t for t in all_tours if t.get("simulate", True)]   # the rest are listed, not simulated yet
+    teams = sorted(set(R0) | {t for tr in tours for g in tr["games"] for t in (g["a"], g["b"]) if ":" not in t})
+    ix = {t: i for i, t in enumerate(teams)}
+    R = np.tile(np.array([R0.get(t, 1500.0) for t in teams])[:, None], (1, N))
+    G = np.tile(np.array([float(G0.get(t, 0)) for t in teams])[:, None], (1, N))
+
+    # games still to play: the newest forecast of every logged game without a result
+    have = {pair(g["date"], g["home"], g["away"]) for g in data["games"]}
+    latest = {}
+    for f in data["forecasts"]:
+        k = pair(f["date"], f["home"], f["away"])
+        if k in have: continue
+        if k not in latest or f["data_through"] > latest[k]["data_through"]: latest[k] = f
+    tour_first = {pair(g["date"], g["a"], g["b"]) for tr in tours for g in tr["games"] if ":" not in g["a"]}
+    remaining = sorted((f for k, f in latest.items() if k not in tour_first), key=lambda f: f["date"])
+
+    # inverse of the normal curve, vectorized: turns a win chance into how many spreads the predicted margin is from even
+    def inv_norm(p):
+        # Acklam's rational approximation
+        a = [-3.969683028665376e+01, 2.209460984245205e+02, -2.759285104469687e+02, 1.383577518672690e+02, -3.066479806614716e+01, 2.506628277459239e+00]
+        b = [-5.447609879822406e+01, 1.615858368580409e+02, -1.556989798598866e+02, 6.680131188771972e+01, -1.328068155288572e+01]
+        c = [-7.784894002430293e-03, -3.223964580411365e-01, -2.400758277161838e+00, -2.549732539343734e+00, 4.374664141464968e+00, 2.938163982698783e+00]
+        dd = [7.784695709041462e-03, 3.224671290700398e-01, 2.445134137142996e+00, 3.754408661907416e+00]
+        p = np.clip(p, 1e-6, 1 - 1e-6); out = np.empty_like(p)
+        lo, hi = p < 0.02425, p > 1 - 0.02425; mid = ~(lo | hi)
+        q = np.sqrt(-2 * np.log(p[lo])); out[lo] = (((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) / ((((dd[0]*q+dd[1])*q+dd[2])*q+dd[3])*q+1)
+        q = np.sqrt(-2 * np.log(1 - p[hi])); out[hi] = -(((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) / ((((dd[0]*q+dd[1])*q+dd[2])*q+dd[3])*q+1)
+        q = p[mid] - 0.5; r = q * q
+        out[mid] = (((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5])*q / (((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1)
+        return out
+
+    def play_fast(h, a, neutral):
+        cols = np.arange(N)
+        rh, ra = R[h, cols], R[a, cols]
+        gap = rh + (0.0 if neutral else P["HCA"]) - ra
+        p = 1 / (1 + 10 ** (-gap / 400))
+        m = gap * ppe
+        z = inv_norm(p)
+        sd = np.where(np.abs(z) > 0.05, np.clip(np.abs(m) / np.maximum(np.abs(z), 1e-9), SD_FLOOR, SD_CAP), SD_EVEN)
+        d = m + sd * rng.standard_normal(N)
+        won = d > 0
+        mov = np.maximum(1.0, np.abs(np.round(d)))
+        wgap = np.where(won, gap, -gap)
+        k = P["K1"] + (P["K0"] - P["K1"]) * np.exp(-((G[h, cols] + G[a, cols]) / 2) / P["tau"])
+        delta = k * ((mov + 3) ** 0.8) / (7.5 + 0.006 * wgap) * (won.astype(float) - p)
+        R[h, cols] += delta; R[a, cols] -= delta
+        G[h, cols] += 1; G[a, cols] += 1
+        return won
+
+    # ---- league membership and current records (same rules as the Standings tab) ----
+    units = []   # one per title: a division where divisions are named, else the whole league
+    for c in data["conferences"]:
+        if c["name"] == "Independents": continue
+        mem = {t: dv["name"] for dv in c["divisions"] for t in dv["teams"]}
+        named = any(dv["name"] for dv in c["divisions"])
+        for dv in c["divisions"]:
+            units.append({"conf": c["name"], "div": dv["name"] if named else "", "teams": dv["teams"], "mem": mem, "by_div": named})
+    for u in units:
+        u["w"] = {t: 0 for t in u["teams"]}; u["l"] = {t: 0 for t in u["teams"]}
+        for g in data["games"]:
+            if g["site"] == "neutral": continue
+            h, a = g["home"], g["away"]
+            if h in u["mem"] and a in u["mem"] and (h in u["w"] or a in u["w"]):
+                if u["by_div"] and u["mem"][h] != u["mem"][a]: continue
+                for t, won in ((h, g["hs"] > g["as"]), (a, g["as"] > g["hs"])):
+                    if t in u["w"]: (u["w"] if won else u["l"])[t] += 1
+        u["sw"] = {t: np.full(N, u["w"][t], dtype=np.int32) for t in u["teams"]}
+        u["sl"] = {t: np.full(N, u["l"][t], dtype=np.int32) for t in u["teams"]}
+        u["left"] = []
+    overall_w = {t: np.zeros(N, dtype=np.int32) for t in teams}
+    overall_l = {t: np.zeros(N, dtype=np.int32) for t in teams}
+
+    def counts_for(u, h, a, neutral):
+        if neutral or h not in u["mem"] or a not in u["mem"]: return False
+        if u["by_div"] and u["mem"][h] != u["mem"][a]: return False
+        return h in u["w"] or a in u["w"]
+
+    # ---- events in date order: scheduled games, then each tournament game on its date ----
+    events = [(f["date"], 0, "game", f) for f in remaining]
+    for tr in tours:
+        for i, g in enumerate(tr["games"]): events.append((g["date"], 1 + i, "tour", (tr, g)))
+    events.sort(key=lambda e: (e[0], e[1]))
+    tstate = {tr["slug"]: {"W": {}, "L": {}, "place": {}} for tr in tours}
+
+    for date, _, kind, obj in events:
+        if kind == "game":
+            f = obj; h, a = f["home"], f["away"]
+            if h not in ix or a not in ix: continue
+            won = play_fast(ix[h], ix[a], f.get("neutral", False))
+            overall_w[h] += won; overall_l[h] += ~won; overall_w[a] += ~won; overall_l[a] += won
+            for u in units:
+                if counts_for(u, h, a, f.get("neutral", False)):
+                    u["left"].append(f)
+                    for t, w in ((h, won), (a, ~won)):
+                        if t in u["sw"]: u["sw"][t] += w; u["sl"][t] += ~w
+        else:
+            tr, g = obj; st = tstate[tr["slug"]]
+            def side(s):
+                if s.startswith("W:"): return st["W"][s[2:]]
+                if s.startswith("L:"): return st["L"][s[2:]]
+                return np.full(N, ix[s])
+            A, B = side(g["a"]), side(g["b"])
+            host = ix.get(tr.get("host"))
+            # the host plays at home; every other game is neutral. Play row-wise with gathered ratings.
+            cols = np.arange(N)
+            hcol = np.where(B == host, B, A); acol = np.where(B == host, A, B)   # put the host on the home side
+            neutral = ~((hcol == host) | (acol == host))
+            rh, ra = R[hcol, cols], R[acol, cols]
+            gap = rh + np.where(neutral, 0.0, P["HCA"]) - ra
+            p = 1 / (1 + 10 ** (-gap / 400)); m = gap * ppe; z = inv_norm(p)
+            sd = np.where(np.abs(z) > 0.05, np.clip(np.abs(m) / np.maximum(np.abs(z), 1e-9), SD_FLOOR, SD_CAP), SD_EVEN)
+            d = m + sd * rng.standard_normal(N); won = d > 0
+            mov = np.maximum(1.0, np.abs(np.round(d))); wgap = np.where(won, gap, -gap)
+            k = P["K1"] + (P["K0"] - P["K1"]) * np.exp(-((G[hcol, cols] + G[acol, cols]) / 2) / P["tau"])
+            delta = k * ((mov + 3) ** 0.8) / (7.5 + 0.006 * wgap) * (won.astype(float) - p)
+            np.add.at(R, (hcol, cols), delta); np.add.at(R, (acol, cols), -delta)
+            np.add.at(G, (hcol, cols), 1); np.add.at(G, (acol, cols), 1)
+            W = np.where(won, hcol, acol); L = np.where(won, acol, hcol)
+            st["W"][g["id"]], st["L"][g["id"]] = W, L
+            st.setdefault("pairs", {})[g["id"]] = (A, B, np.where(won == (hcol == A), A, B))
+            if "place" in g: st["place"][g["place"]] = W; st["place"][g["place"] + 1] = L
+
+    out = {"run": data["updated"], "n": N, "tournaments": [], "titles": [], "pending": []}
+    for tr in all_tours:
+        if tr.get("simulate", True): continue
+        field = sorted({t for g in tr["games"] for t in (g["a"], g["b"])})
+        out["pending"].append({k: v for k, v in tr.items() if k != "simulate"} | {"field": field})
+    # ---- tournaments ----
+    for tr in tours:
+        st = tstate[tr["slug"]]
+        field = [t for g in tr["games"] for t in (g["a"], g["b"]) if ":" not in t]
+        rows = []
+        for t in field:
+            pl = [float(np.mean(st["place"][k] == ix[t])) for k in range(1, len(field) + 1)]
+            rows.append({"team": t, "place": [round(x, 4) for x in pl],
+                         "avg_place": round(sum((k + 1) * x for k, x in enumerate(pl)), 2)})
+        # chance to reach each later game and how each game's matchup could look
+        games = []
+        for g in tr["games"]:
+            A, B, Wn = st["pairs"][g["id"]]
+            reach = {}
+            for t in field:
+                i = ix[t]; r = float(np.mean((A == i) | (B == i)))
+                if r > 0: reach[t] = {"in": round(r, 4), "win": round(float(np.mean(Wn == i)), 4)}
+            # most common pairings
+            key = np.minimum(A, B) * 10000 + np.maximum(A, B)
+            u, c = np.unique(key, return_counts=True)
+            top = sorted(zip(c, u), reverse=True)[:6]
+            mus = []
+            for cnt, kk in top:
+                x, y = teams[kk // 10000], teams[kk % 10000]
+                sel = key == kk
+                mus.append({"a": x, "b": y, "share": round(cnt / N, 4), "a_wins": round(float(np.mean(Wn[sel] == ix[x])), 4)})
+            games.append({**g, "reach": reach, "matchups": mus})
+        for r in rows:
+            r["final"] = round(r["place"][0] + r["place"][1], 4)
+            r["semi"] = round(sum(r["place"][:4]), 4)
+            r["champ"] = r["place"][0]
+        rows.sort(key=lambda r: (-r["champ"], r["avg_place"]))
+        out["tournaments"].append({k: v for k, v in tr.items() if k != "games"} | {"teams": rows, "games": games})
+    # ---- titles ----
+    for u in units:
+        ts = u["teams"]
+        if not ts: continue
+        W = np.stack([u["sw"][t] for t in ts]); L = np.stack([u["sl"][t] for t in ts])
+        GP = W + L
+        pct = np.where(GP > 0, W / np.maximum(GP, 1), 0.0)
+        best = pct.max(axis=0)
+        top = np.isclose(pct, best[None, :])
+        nt = top.sum(axis=0)
+        left = {}
+        for f in u["left"]:
+            for t in (f["home"], f["away"]):
+                if t in u["w"]: left[t] = left.get(t, 0) + 1
+        rows = []
+        for i, t in enumerate(ts):
+            rows.append({"team": t, "w": u["w"][t], "l": u["l"][t], "left": left.get(t, 0),
+                         "proj_w": round(float(W[i].mean()), 2), "proj_l": round(float(L[i].mean()), 2),
+                         "title": round(float(top[i].mean()), 4), "outright": round(float((top[i] & (nt == 1)).mean()), 4),
+                         "season_w": round(float(overall_w[t].mean()), 1), "season_l": round(float(overall_l[t].mean()), 1)})
+        rows.sort(key=lambda r: (-r["title"], -r["proj_w"]))
+        seen = set(); games_left = []
+        for f in u["left"]:
+            k = pair(f["date"], f["home"], f["away"])
+            if k in seen: continue
+            seen.add(k); games_left.append({"date": f["date"], "home": f["home"], "away": f["away"]})
+        name = u["conf"] + (f" {u['div']}" if u["div"] else "")
+        slug = "title-" + "".join(ch.lower() if ch.isalnum() else "-" for ch in name).strip("-")
+        out["titles"].append({"slug": slug, "conf": u["conf"], "div": u["div"], "by_div": u["by_div"], "teams": rows,
+                              "games_left": games_left, "shared_any": round(float((nt > 1).mean()), 4)})
+    data["sims"] = out
+    json.dump(data, open(os.path.join(ROOT, "app", "data.json"), "w"), separators=(",", ":"))
+    for t in out["tournaments"]:
+        print(t["name"]); [print(f"  {r['team']:<20} champ {r['champ']:.1%}  final {r['final']:.1%}  avg place {r['avg_place']}") for r in t["teams"]]
+    for t in out["titles"][:3]:
+        print(t["conf"], t["div"], [(r["team"], r["title"]) for r in t["teams"][:3]], len(t["games_left"]), "games left")
+
+if __name__ == "__main__":
+    main()

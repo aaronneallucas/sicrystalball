@@ -1,0 +1,82 @@
+[
+ {
+  "team": "Carlinville",
+  "conference": "South Central",
+  "colors": [
+   "#cb0001",
+   "#fcfdfd"
+  ]
+ },
+ {
+  "team": "Gillespie",
+  "conference": "South Central",
+  "colors": [
+   "#fe3300",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Greenville",
+  "conference": "South Central",
+  "colors": [
+   "#010065",
+   "#fdfdfc"
+  ]
+ },
+ {
+  "team": "Hillsboro",
+  "conference": "South Central",
+  "colors": [
+   "#fe3300",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Litchfield",
+  "conference": "South Central",
+  "colors": [
+   "#650065",
+   "#fdfdfc"
+  ]
+ },
+ {
+  "team": "North Mac",
+  "conference": "South Central",
+  "colors": [
+   "#7aaed3",
+   "#010102"
+  ]
+ },
+ {
+  "team": "Pana",
+  "conference": "South Central",
+  "colors": [
+   "#010065",
+   "#fc3301"
+  ]
+ },
+ {
+  "team": "Piasa Southwestern",
+  "conference": "South Central",
+  "colors": [
+   "#006500",
+   "#fc9902"
+  ]
+ },
+ {
+  "team": "Staunton",
+  "conference": "South Central",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ },
+ {
+  "team": "Vandalia",
+  "conference": "South Central",
+  "colors": [
+   "#fd0000",
+   "#fcfdfc"
+  ]
+ }
+]

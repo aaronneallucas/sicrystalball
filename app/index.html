@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aaron's Crystal Ball</title>
+<meta name="claude:search" content="A forecast app for boys basketball in the Southern Illinois River-to-River Conference. An Elo model rates every team and gives a win probability, and predicted margin for each upcoming game, drawn in each school's colors. Tabs cover next games, standings, ratings, standings for every area conference, team pages, the model's record with a log of forecasts saved before each game, and a searchable history of every game across four seasons with CSV downloads.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141215);--ink:light-dark(#1b1a1f,#f1eee9);--mute:light-dark(#5e5a63,#a8a2ad);--line:light-dark(#e4e0dc,#2f2b31);--soft:light-dark(#f6f3ef,#1d1a1e);--band:light-dark(#ec5f12,#a8420b);--ok:light-dark(#1d7a46,#5fd193);--bad:light-dark(#b3261e,#ff8a80);--focus:light-dark(#1f4fd1,#7ea0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:6px}
+.band{padding-block:clamp(22px,3.5vw,44px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:68ch;margin:0 0 18px}
+.scroll{overflow-x:auto}
+button,select,input{font:inherit;font-size:16px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+table{width:100%;border-collapse:collapse}
+th{font-weight:600;color:var(--mute);font-size:14px;text-align:left;padding:6px 8px;border-bottom:2px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+:root{--edge:light-dark(rgba(0,0,0,.2),rgba(255,255,255,.5))}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px;box-shadow:inset 0 0 0 1px var(--edge)}
+.tm{font:inherit;background:none;border:0;padding:0;min-height:0;font-weight:600;text-align:left;cursor:pointer;color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#fff;padding-bottom:0}
+header h1{font-size:clamp(38px,6vw,60px);font-weight:800}
+header p{margin:8px 0 14px;font-size:17px;opacity:.95}
+.tabs{display:flex;gap:4px;overflow-x:auto;margin-top:6px}
+.tabs a{flex:none;color:#fff;text-decoration:none;font-weight:600;padding:10px 14px;border-radius:10px 10px 0 0;min-height:44px;display:flex;align-items:center}
+.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+</style>
+<header class="band"><div class="wrap">
+  <h1>Aaron's Crystal Ball</h1>
+  <p style="margin:2px 0 6px;font-weight:600;opacity:.85">Southern Illinois basketball forecasts</p>
+  <p id="sub">Boys basketball, 2026-27. Loading results…</p>
+  <nav class="tabs scroll" aria-label="Sections">
+    <a href="#next">Next games</a><a href="#standings">Standings</a><a href="#ratings">Ratings</a><a href="#teams">Teams</a><a href="#simulations">Simulations</a><a href="#record">Model record</a><a href="#history">History</a><a href="#about">How it works</a>
+  </nav>
+</div></header>
+
+<style>
+#games,.gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.g{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.g .meta{font-size:14px;color:var(--mute);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.g .meta .c{font-weight:600;color:var(--ink)}
+.trow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:baseline;font-weight:600;font-size:17px;padding:3px 0}
+.trow .sc{font-family:"Barlow Condensed",sans-serif;font-size:28px;line-height:1;font-variant-numeric:tabular-nums}
+.trow .pc{font-variant-numeric:tabular-nums;color:var(--mute);font-size:15px;min-width:3.3em;text-align:right}
+.trow .sc{color:var(--mute)}.trow.fav .sc{color:var(--ink)}
+.pbar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:8px 0;box-shadow:inset 0 0 0 1px var(--line)}
+.pbar{gap:2px}
+.pbar i{display:block;box-shadow:inset 0 0 0 1px var(--edge)}
+.pbar i:first-child{border-radius:7px 0 0 7px}.pbar i:last-child{border-radius:0 7px 7px 0}
+.g .pick{font-size:15px;color:var(--mute)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px;align-items:center}
+.filters label{font-size:15px;color:var(--mute)}
+</style>
+<section class="band" id="next"><div class="wrap">
+  <h2>Next games</h2>
+  <p class="lede">Each update saves a new version of every forecast before the game is played, so the model can be graded honestly afterward, on its last pre-game call and on every earlier one. Big numbers are each team's chance to win, also shown in the bar in school colors; below is the predicted margin.</p>
+  <div class="filters">
+    <label for="fTeam">Team</label>
+    <select id="fTeam"><option value="">All teams</option></select>
+    <label for="fScope">Show</label>
+    <select id="fScope"></select>
+  </div>
+  <details class="panel" id="waitBox" style="margin:0 0 18px" hidden><summary style="cursor:pointer;font-weight:600;font-size:18px" id="waitSum"></summary>
+    <p class="note" style="margin:8px 0 6px">Games we have a forecast for whose date has passed, but with no score in the data yet. A game leaves this list once its score is added. Postponed games stay here until they're rescheduled or dropped from the schedule.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Game</th><th>League</th><th class="n">Forecast</th></tr></thead><tbody id="waitRows"></tbody></table></div></details>
+  <p class="note" id="gCount"></p>
+  <div id="games"></div>
+  <button id="gMore" style="margin-top:12px" hidden>Show more</button>
+</div></section>
+
+<style>
+.divs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:28px}
+</style>
+<section class="band" id="standings" hidden><div class="wrap">
+  <h2>Standings</h2>
+  <p class="lede" id="stLede"></p>
+  <div class="filters"><label for="stConf">Conference</label><select id="stConf"></select></div>
+  <div class="divs" id="divs"></div>
+  <p class="note" id="stNote" style="margin-top:12px"></p>
+</div></section>
+
+<style>
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px}
+@media(max-width:860px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+#chart{width:100%;height:300px;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;margin:4px 0 12px;font-size:14px}
+.legend button{min-height:32px;padding:0 8px;border:0;background:none;color:var(--ink);font-size:14px;cursor:pointer;border-radius:6px}
+.legend button:hover,.legend button:focus-visible{background:var(--soft)}
+#tip{position:fixed;z-index:20;pointer-events:none;max-width:300px;background:var(--ink);color:var(--bg);padding:9px 11px;border-radius:9px;font-size:14px;line-height:1.4;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#tip b{display:block;margin-bottom:2px}
+[data-tip]{cursor:pointer}
+.dots i:hover,.dots i:focus-visible,.dots i.on{outline:2px solid var(--ink);outline-offset:1px}
+#pick{margin-top:10px}
+.surp td:first-child{white-space:nowrap;color:var(--mute)}
+#tName{font-size:30px;margin:8px 0 4px;display:flex;align-items:center;gap:10px}
+#tName i{width:26px;height:26px;border-radius:6px;display:inline-block}
+.res td:first-child{white-space:nowrap;color:var(--mute)}
+.w{color:var(--ok);font-weight:700}.l{color:var(--bad);font-weight:700}
+</style>
+<section class="band" id="ratings" hidden><div class="wrap">
+  <h2>Ratings</h2>
+  <p class="lede">Ratings start from last season's finish, pulled partway back to 1500, and move after every game. A 100-point edge is worth about <span id="ppe">–</span> points on the scoreboard.</p>
+  <div class="rgrid">
+    <div>
+      <div class="mu" style="margin-bottom:8px">
+        <div><label for="rScope">Teams</label><select id="rScope"></select></div>
+        <div style="flex:1;min-width:160px"><label for="rFind">Find a team</label><input id="rFind" type="search" placeholder="Type a school" autocomplete="off"></div>
+      </div>
+      <div class="scroll" style="max-height:760px;overflow-y:auto"><table id="rtab"><thead><tr><th>#</th><th>Team</th><th class="n">Rating</th><th class="n">This season</th><th class="n">Games, all seasons</th></tr></thead><tbody></tbody></table></div>
+      <p class="note" id="rNote" style="margin-top:6px"></p>
+    </div>
+    <div>
+      <div class="mu" style="margin-bottom:6px">
+        <div style="min-width:200px"><label for="tSel">Team</label><input id="tSel" list="teamList" autocomplete="off"><datalist id="teamList"></datalist></div>
+        <div><label for="tView">Chart</label><select id="tView"><option value="one">This season</option><option value="hist">All seasons</option><option value="all">All 12 SIRR teams</option></select></div>
+      </div>
+      <h3 id="tName"></h3>
+      <svg id="chart" role="img" aria-label="Rating over the season"></svg>
+      <div class="legend" id="legend"></div>
+      <div class="scroll"><table class="res stack" id="tres"><thead><tr><th>Date</th><th>Opponent</th><th>Result</th><th class="n">Chance before</th><th class="n">Rating change</th><th></th></tr></thead><tbody></tbody></table></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.mu{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:18px}
+.mu div{display:flex;flex-direction:column;gap:4px}
+.mu label{font-size:14px;color:var(--mute)}
+#muOut{max-width:560px}
+#muOut .g{padding:18px 20px}
+</style>
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.tgrid a{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
+.tgrid a:hover,.tgrid a:focus-visible{background:var(--soft)}
+.tgrid a span{margin-left:auto;color:var(--mute);font-weight:500;font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+.tgrid .sw{flex:none}
+.tconf{margin:26px 0 10px;font-size:24px}
+.thead{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:10px 0 6px}
+.thead i{width:44px;height:44px;border-radius:10px;display:block;flex:none}
+.thead h2{margin:0}
+#tpChart{width:100%;height:300px;display:block}
+</style>
+<section class="band" id="teams" hidden><div class="wrap">
+  <h2>Teams</h2>
+  <p class="lede">Every school in the data, grouped by conference. Each opens a team page with its schedule, results, rating chart and past seasons.</p>
+  <div class="filters"><label for="tpFind">Find a team</label><input id="tpFind" type="search" list="teamList" placeholder="Type a school" autocomplete="off" style="min-width:240px"></div>
+  <div id="tlist"></div>
+</div></section>
+
+<section class="band" id="team" hidden><div class="wrap" id="teambody"></div></section>
+
+<style>
+.rec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:860px){.rec{grid-template-columns:minmax(0,1fr)}}
+.panel{border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+tr[hidden]{display:none!important}
+.vcol{cursor:crosshair;outline:none}.vcol:hover+.vguide,.vcol:focus+.vguide{stroke-opacity:.35}
+.subtabs{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:12px;margin:4px 0 18px}
+.subtabs button{font:inherit;font-weight:600;border:0;background:none;color:var(--mute);padding:9px 18px;border-radius:9px;min-height:44px;cursor:pointer}
+.subtabs button[aria-selected=true]{background:var(--band);color:#fff}
+.panel h3{font-size:26px;margin-bottom:4px}
+.panel .note{color:var(--mute);font-size:15px;margin:0 0 14px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 34px;margin:6px 0 18px}
+.figs div b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:42px;line-height:1}
+.figs div span{color:var(--mute);font-size:14px}
+.brier{margin:4px 0 18px}
+.brier .r{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:15px;margin:5px 0}
+.brier .t{height:14px;background:var(--soft);border-radius:4px;overflow:hidden}
+.brier .t i{display:block;height:100%;background:var(--mute);border-radius:4px}
+.brier .r.me .t i{background:var(--band)}
+#calib{width:100%;height:320px;display:block}
+#conv{width:100%;height:260px;display:block}
+.dots{display:flex;flex-wrap:wrap;gap:3px;margin:8px 0 6px}
+.dots i{width:12px;height:12px;border-radius:3px;display:block}
+.key{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 16px}
+.key span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--c)}
+.empty{background:var(--soft);border-radius:10px;padding:16px;color:var(--mute)}
+</style>
+<section class="band" id="record" hidden><div class="wrap">
+  <h2>Model record</h2>
+  <p class="lede">Two report cards with the same grades. <b>Current</b> grades the forecasts saved before tip-off this season, with settings frozen on Dec. 19, 2026. <b>Backtest</b> replays a season with those same settings; they were tuned partly on these games, so it flatters the model a little.</p>
+  <div class="subtabs" role="tablist" aria-label="Report card"><button role="tab" id="rtCur" aria-selected="true" data-rt="current">Current</button><button role="tab" id="rtBt" aria-selected="false" data-rt="backtest">Backtest</button></div>
+  <div class="rec">
+    <div class="panel">
+      <h3 id="recTitle">Current forecasts</h3>
+      <div id="btPick" hidden><div class="mu" style="margin:4px 0 6px"><div><label for="btSeason">Season</label><select id="btSeason"><option value="2026-27">2026-27 (this season)</option><option value="2025-26">2025-26</option><option value="2024-25">2024-25</option><option value="2022-23">2022-23</option></select></div></div></div>
+      <p class="note" id="btNote"></p>
+      <div id="recEmpty"></div>
+      <div id="recBody">
+      <div class="figs" id="figs"></div>
+      <div class="brier" id="brier"></div>
+      <h3 style="font-size:20px;margin-top:6px">Did 70% mean 70%?</h3>
+      <p class="note" style="margin:2px 0 4px">Each dot is a group of games. Dots on the dashed line mean the stated chances came true as often as promised; dot size shows how many games. The shaded bar is the normal wobble: where 95% of groups would land by chance alone if the model's chances were exactly right. A dot outside its bar is a miss worth noticing.</p>
+      <svg id="calib" role="img" aria-label="Predicted chance against how often the favorite won"></svg>
+      <h3 style="font-size:20px;margin-top:10px">Every pick, in order</h3>
+      <div class="dots" id="dots" role="img" aria-label="Each backtest game as a square"></div>
+      <div class="key"><span style="--c:var(--ok)">Favorite won</span><span style="--c:var(--bad)">Upset</span><span>Darker = more confident</span><span style="--c:transparent">Hover or tap for the game; click to pin it</span></div>
+      <div id="pick"></div>
+      <h3 style="font-size:20px;margin-top:16px">Biggest surprises</h3>
+      <p class="note" style="margin:2px 0 6px">The ten upsets the model saw coming least.</p>
+      <div class="scroll" id="surp"></div>
+      <div id="hind" style="margin-top:18px"></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Predicted margins and scores</h3>
+      <p class="note" id="sNote"></p>
+      <div id="sBody">
+      <div class="figs" id="sfigs"></div>
+      <div class="brier" id="sbars"></div>
+      <h3 style="font-size:20px;margin-top:6px">How far off was the predicted margin?</h3>
+      <p class="note" style="margin:2px 0 6px">Actual margin minus predicted margin, from the favorite's side. Bars right of center: the favorite won by more than predicted (or lost by less).</p>
+      <div id="hist"></div>
+      </div>
+    </div>
+  </div>
+  <div class="panel" id="liveMore" style="margin-top:clamp(20px,4vw,40px)">
+    <h3>Every saved version</h3>
+    <p class="note" id="liveNote"></p>
+    <div id="live"></div>
+  </div>
+  <div class="rec" style="margin-top:clamp(20px,4vw,40px)">
+    <div class="panel">
+      <h3>How settled are the ratings?</h3>
+      <p class="note">Last season, played out in full: how far each week's ratings were from where teams finished, for the <span id="convN">–</span> teams with at least 10 games. It's a check on how much December ratings can still move, not a grade.</p>
+      <svg id="conv" role="img" aria-label="Average distance from end-of-season ratings, by week, last season"></svg>
+      <p class="note" id="convNote" style="margin-top:8px"></p>
+    </div>
+    <div class="panel">
+      <h3>Should the model be bolder or more careful?</h3>
+      <p class="note" style="margin:2px 0 6px">For each stage of the season, the multiplier on the rating gap that would have fit the results best. 1 means the stated chances were right. Below 1, the model was too confident; above 1, too cautious. Bars show the 95% range. This is a check, not a setting: forecasts don't use it.</p>
+      <svg id="bold" role="img" aria-label="Best-fitting confidence multiplier by games played, past seasons and this season"></svg>
+      <div class="key" id="boldKey"></div>
+      <p class="note" id="boldNote" style="margin-top:6px"></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#about ul{padding-left:1.2em;max-width:72ch}
+#about li{margin-bottom:6px}
+#issues{color:var(--mute);font-size:15px}
+footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style>
+<style>
+.gp-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start}
+@media(max-width:860px){.gp-top{grid-template-columns:minmax(0,1fr)}}
+.gp-top .g{padding:20px 22px}.gp-top .g .trow{font-size:20px}.gp-top .g .trow .sc{font-size:40px}
+.back{display:inline-block;margin-bottom:10px;color:var(--ink);font-weight:600}
+.ranges{display:grid;gap:10px}
+.rng{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.rng .t{position:relative;height:22px;background:var(--soft);border-radius:5px}
+.rng .t i{position:absolute;top:3px;bottom:3px;border-radius:4px;opacity:.85}
+.rng .t u{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--ink);border-radius:2px}
+.rng .t s{position:absolute;top:-5px;bottom:-5px;width:0;border-left:3px dashed var(--ok)}
+.rng.mg{display:block}.rng.mg .lab{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:24px}
+.rng.mg .lab b{font-family:"Barlow Condensed",sans-serif;font-size:26px}.rng.mg .lab small{color:var(--mute);font-size:15px}
+.rng.mg .scale{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
+.rng small{display:block;color:var(--mute);font-size:13px}
+.dist{display:grid;gap:2px;align-items:end;height:170px;margin-top:8px}
+.dist div{border-radius:3px 3px 0 0;min-height:2px}
+.dist div.act{outline:3px solid var(--ink);outline-offset:1px}
+.outs{display:flex;flex-wrap:wrap;gap:10px 30px;margin:14px 0 4px}
+.outs div b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:34px;line-height:1}
+.outs div span{font-size:14px;color:var(--mute)}
+.teams2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.vers td:first-child{white-space:nowrap}
+.verdict{border-radius:12px;padding:14px 16px;background:var(--soft);font-size:17px}
+</style>
+<section class="band" id="game" hidden><div class="wrap" id="gamebody"></div></section>
+
+<style>
+.hfil{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:14px}
+.hfil div{display:flex;flex-direction:column;gap:4px}.hfil label{font-size:14px;color:var(--mute)}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.dl button{font-weight:600}
+#htab td.sc{font-variant-numeric:tabular-nums;white-space:nowrap}
+.seasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:6px 0 16px}
+.seasons div{background:var(--soft);border-radius:10px;padding:10px 12px}
+.seasons b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:30px;line-height:1}
+.seasons span{font-size:14px;color:var(--mute)}
+.hcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.hcards .trow .sc{font-size:34px}
+.hcards .trow.won{font-weight:700}.hcards .trow.won .sc{color:var(--ink)}
+.hcards .trow:not(.won){font-weight:500;color:var(--mute)}
+.hcards .up{color:var(--bad);font-weight:700}
+</style>
+<section class="band" id="history" hidden><div class="wrap">
+  <h2>History</h2>
+  <p class="lede">Every game in the data, all seasons and all teams, with the final verified score. The bar shows each team's chance before the game; hover it for the predicted margin and how far off it was.</p>
+  <div class="seasons" id="hSeasons"></div>
+  <h3 style="font-size:22px;margin-bottom:4px">Download the data</h3>
+  <p class="note" style="margin:0 0 4px">CSV files, rebuilt with every update. When the site is unknown or neutral, home and away are left blank and the teams appear as team 1 and team 2.</p>
+  <div class="dl" id="dl"></div>
+  <div class="hfil">
+    <div><label for="hSeason">Season</label><select id="hSeason"><option value="">All seasons</option></select></div>
+    <div style="flex:1;min-width:180px"><label for="hTeam">Team</label><input id="hTeam" type="search" list="teamList" placeholder="Any team" autocomplete="off"></div>
+    <div><label for="hView">View</label><select id="hView"><option value="cards">Score cards</option><option value="table">Table</option></select></div>
+    <div><label for="hScope">Games</label><select id="hScope"></select></div>
+  </div>
+  <p class="note" id="hCount"></p>
+  <div id="hcards" class="hcards"></div>
+  <div class="scroll" id="htabWrap" hidden><table id="htab" class="stack"><thead><tr><th>Date</th><th>Game</th><th class="n">Final</th><th>Site</th><th class="n">Winner's chance before</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+  <button id="hMore" style="margin-top:12px">Show more</button>
+</div></section>
+
+<style>
+.simlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin:10px 0 26px}
+.simlist a{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);text-decoration:none;background:var(--bg)}
+.simlist a:hover,.simlist a:focus-visible{border-color:var(--ink)}
+.simlist b{display:block;font-size:17px;margin-bottom:4px}.simlist span{color:var(--mute);font-size:14px}
+.heat td.h{text-align:center;font-variant-numeric:tabular-nums;min-width:46px}
+.bk{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:4px 16px;overflow-x:auto;padding-bottom:6px}
+.bk h5{margin:0;font-size:14px;color:var(--mute);font-weight:600}
+.bkcol{display:flex;flex-direction:column;justify-content:space-around;grid-row:2}
+.bkm{border:1px solid var(--line);border-radius:10px;margin:6px 0;background:var(--bg)}
+.bkm .meta{font-size:12px;color:var(--mute);padding:5px 10px 0}
+.bks{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;font-size:14px;align-items:baseline}
+.bks+.bks{border-top:1px solid var(--line)}
+.bks .n{font-variant-numeric:tabular-nums;color:var(--mute);white-space:nowrap}
+.bks.tbd{color:var(--mute);font-size:13px}
+.simlist a.live{background:color-mix(in srgb, #2e9d57 14%, var(--bg));border-color:color-mix(in srgb, #2e9d57 45%, var(--line))}
+.simlist a.live b::after{content:"Under way";margin-left:8px;font-size:12px;font-weight:600;color:#1f7a42;vertical-align:2px}
+.bracket{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:10px}
+.bracket h4{margin:0 0 8px;font-size:16px}
+.bg{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:12px;background:var(--bg)}
+.bg .meta{font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:8px;margin-bottom:6px}
+.bg .r{display:flex;justify-content:space-between;gap:8px;padding:3px 0;font-size:15px}
+.bg .r .n{font-variant-numeric:tabular-nums;color:var(--mute)}
+</style>
+<section class="band" id="simulations" hidden><div class="wrap">
+  <h2>Simulations</h2>
+  <p class="lede" id="simLede"></p>
+  <h3>Tournaments</h3><div class="simlist" id="simTours"></div>
+  <h3>League and division titles</h3><div id="simTitles"></div>
+</div></section>
+<section class="band" id="sim" hidden><div class="wrap" id="simbody"></div></section>
+<section class="band" id="about" hidden><div class="wrap">
+  <h2>How it works</h2>
+  <ul>
+    <li>Scores come from A Baseline View's daily scoreboard images (abaselineview.com), transcribed into data, and home, away and tournament dates from its schedule pages: the River-to-River since the start, and since Dec. 19 the 11 other leagues and the independents on its standings page, from Dec. 19 on. A game both schools list on different days within 4 days counts once; when both list it as a home game (19 games), it's treated as neutral. Every team in those images is rated, not just conference teams.</li>
+    <li>IHSA ScoreZone pages are fan-reported and are not used for scores. In 44 games that appeared in both, 7 IHSA scores differed from A Baseline View's. IHSA only fills in home and away (and tournament sites) for A Baseline View's games where A Baseline View doesn't say. When the two disagree on a score, the disagreement is listed in the data notes.</li>
+    <li>The backtest on the Model record tab grades a game only when both teams had played at least one earlier game in the data. A school's first game is a coin flip at 1500 and tells you nothing about the model, and statewide pastes add many of those.</li>
+    <li>Elo model: win chance is 1 / (1 + 10^(−gap/400)), where the gap adds 60 points for the home team. After each game, ratings move by K × margin factor × (result − expected chance). Bigger wins move ratings more, with blowouts by heavy favorites damped.</li>
+    <li>Ratings carry over between seasons. The model starts with about 1,450 games from 2022-23 (Nov. 21 to the Mar. 6 super-sectionals, from an archived copy of A Baseline View's text scoreboard). There's no data for 2023-24, so ratings are pulled back toward 1500 twice across that gap (to 49% of their distance from 1500). Adding 2022-23 moved the Brier score on this season's games from 0.182 to 0.181, a change too small to be sure of. It then replays about 650 games from 2024-25 (Nov. 25 to Jan. 24, from an archived copy of A Baseline View's text scoreboard), carries them into about 1,200 games from 2025-26 (late November to Feb. 21; some dates and the playoffs are missing), then into this season. At each new season every team is pulled 30% of the way back to 1500 for roster turnover; teams new to the data start at 1500. Adding 2024-25 improved the Brier score on this season's games from 0.185 to 0.183 and on last season's first 300 games from 0.221 to 0.197.</li>
+    <li>K starts at 130 for a team's first games and eases toward 60. These settings were tuned by replaying both seasons, then frozen on Dec. 19, 2026. From then on they don't change, so the live log is a fair test. Each time new results come in, every upcoming game gets a new saved forecast; earlier versions are kept, and each is graded once the game is played.</li>
+    <li>Predicted margin: the rating gap times about <span id="ppe2">–</span> points per 100 rating points, learned from past results. This is what the app shows on cards, charts and hover text. In backtests it misses by 12 to 14 points on average, against 18 for guessing a tie.</li>
+    <li>Rough score (game pages only): each team's expected points are the average of its own scoring and its opponent's points allowed this season, each padded with two games of the area average (<span id="ppg">–</span> points) so teams with few games don't swing wildly. Both scores are then shifted so their gap matches the Elo margin. Team scores miss by about 9 points each, only about 10% better than just using each team's averages, so they're shown as a rough guide.</li>
+    <li>Other leagues and their divisions come from A Baseline View's standings page, and school colors from the banners on its schedule pages (the River-to-River colors were picked by hand). Teams outside those leagues show in grey.</li>
+    <li>Divisions follow who plays whom twice on the schedules. Mississippi: Anna-Jonesboro, Benton, Du Quoin, Nashville, Pinckneyville, West Frankfort. Ohio: Carterville, Harrisburg, Herrin, Massac County, Murphysboro, Salem.</li>
+    <li>Known gaps: holiday and early-season tournament games aren't in the scoreboard images. For most games between two non-conference teams the home team isn't known, so those count as neutral-site games.</li>
+  </ul>
+  <h3 style="font-size:22px;margin:18px 0 6px">Data notes</h3>
+  <ul id="issues"></ul>
+</div></section>
+<div id="tip" role="tooltip" hidden></div>
+<footer>Personal forecast app. Scores and schedules: A Baseline View (abaselineview.com).</footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const DOW = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const dt = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const fmt = s => { const d = dt(s); return `${DOW[d.getDay()]}, ${MON[d.getMonth()]} ${d.getDate()}`; };
+const short = s => { const d = dt(s); return `${MON[d.getMonth()]} ${d.getDate()}`; };
+const pct = p => p >= 0.995 ? ">99%" : p <= 0.005 ? "<1%" : Math.round(p*100) + "%";
+const winP = gap => 1 / (1 + 10 ** (-gap / 400));
+const byDate = (a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0;
+
+// school colors (from the ABV team pages): [main, second]
+const COLORS = {
+  "Anna-Jonesboro": ["#1f4fd1", "#ffffff"], "Benton": ["#7a1f2b", "#ffffff"], "Du Quoin": ["#c8102e", "#111111"],
+  "Nashville": ["#1d3e9c", "#c8102e"], "Pinckneyville": ["#6cace4", "#ffffff"], "West Frankfort": ["#c8102e", "#8a8d8f"],
+  "Carterville": ["#f26a21", "#1f3f8f"], "Harrisburg": ["#5b2c83", "#ffffff"], "Herrin": ["#f47b20", "#111111"],
+  "Massac County": ["#1c2f6e", "#c8102e"], "Murphysboro": ["#9e1b32", "#f2c75c"], "Salem": ["#00703c", "#c8102e"],
+};
+const GREY = ["#8f8a94", "#c9c4cc"];
+const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const far = (a, b) => { const [x, y] = [hex(a), hex(b)]; return Math.hypot(x[0]-y[0], x[1]-y[1], x[2]-y[2]) > 90; };
+const pale = c => { const [r, g, b] = hex(c); return 0.2126 * r + 0.7152 * g + 0.0722 * b > 200; };
+function pair(away, home) {
+  // away team keeps its main color unless it clashes with the home team's; then its second color, then grey
+  const h = (COLORS[home] || GREY)[0], A = COLORS[away] || GREY;
+  const options = [A[0], A[1], GREY[0], GREY[1], "#111111"].filter(c => !pale(c));
+  return [options.find(c => far(c, h)) || A[0], h];
+}
+const col = t => (COLORS[t] || GREY)[0];
+
+// settings frozen 2026-12-19 (same as elo.py, which writes the saved forecasts)
+const P = {K0:130, K1:60, tau:8, HCA:60, carry:0.7, carryGames:3};
+let D, R = {}, G = {}, HIST = {}, PRE = [], SIRR = {}, PPE = 0.06, PTS = {}, L = 54;
+
+// running stats for the walk-forward score backtest: only games already played feed each prediction
+const RUN = {sxy: 0, sxx: 0, pf: {}, pa: {}, n: {}, tot: 0, cnt: 0};
+function runScore(home, away, gap) {
+  const L0 = RUN.cnt ? RUN.tot / RUN.cnt : 54, ppe = RUN.sxx > 1e5 ? RUN.sxy / RUN.sxx : 0.06;
+  const s = t => [((RUN.pf[t] || 0) + 2 * L0) / ((RUN.n[t] || 0) + 2), ((RUN.pa[t] || 0) + 2 * L0) / ((RUN.n[t] || 0) + 2)];
+  const [hf, ha] = s(home), [af, aa] = s(away), total = (hf + aa) / 2 + (af + ha) / 2, m = gap * ppe;
+  return {hs: total / 2 + m / 2, as: total / 2 - m / 2, m, hn: (hf + aa) / 2, an: (af + ha) / 2};   // hn/an: team averages only, no ratings
+}
+let PREALL = [], HISTALL = {}, NS = {};   // NS: games each team has played so far in the season being replayed
+const CUR = "2026-27";
+function update(g, season) {
+  const gap = R[g.home] + (g.site === "home" ? P.HCA : 0) - R[g.away];
+  const p = winP(gap), res = g.hs > g.as ? 1 : 0, mov = Math.abs(g.hs - g.as);
+  {
+    const x = {g, p, gap, res, season, n: Math.min(NS[g.home] || 0, NS[g.away] || 0), cold: !G[g.home] || !G[g.away], sp: runScore(g.home, g.away, gap)};
+    PREALL.push(x);
+    if (season === CUR) PRE.push(x);
+    for (const [t, f, a] of [[g.home, g.hs, g.as], [g.away, g.as, g.hs]]) {
+      RUN.pf[t] = (RUN.pf[t] || 0) + f; RUN.pa[t] = (RUN.pa[t] || 0) + a; RUN.n[t] = (RUN.n[t] || 0) + 1;
+    }
+    RUN.tot += g.hs + g.as; RUN.cnt += 2;
+  }
+  RUN.sxy += gap * (g.hs - g.as); RUN.sxx += gap * gap;   // points-per-Elo learned from both seasons, after the prediction
+  const wgap = res ? gap : -gap;
+  const k = P.K1 + (P.K0 - P.K1) * Math.exp(-((G[g.home] + G[g.away]) / 2) / P.tau);
+  const delta = k * ((mov + 3) ** 0.8) / (7.5 + 0.006 * wgap) * (res - p);
+  R[g.home] += delta; R[g.away] -= delta; G[g.home]++; G[g.away]++;
+  return {p, delta};
+}
+let SNAP = [], PREVFINAL = {}, PREVG = {};
+function runElo() {
+  // [season, games, seasons since the one before]: 2023-24 is missing, so 2022-23 -> 2024-25 pulls back twice
+  const seasons = [["2022-23", D.prev3_games || [], 0], ["2024-25", D.prev2_games || [], 2], ["2025-26", D.prev_games || [], 1], [CUR, D.games, 1]];
+  seasons.forEach(([key, games, gapS], si) => {
+    if (si > 0) for (const t in R) {   // new season: pull every team 30% back to 1500 (twice across a missing season)
+      R[t] = 1500 + P.carry ** gapS * (R[t] - 1500); G[t] = P.carryGames;
+      HISTALL[t].push({season: key, date: null, r: R[t], carried: true});
+    }
+    Object.assign(RUN, {pf: {}, pa: {}, n: {}, tot: 0, cnt: 0});   // points stats restart each season
+    NS = {};
+    let nextSnap = null;
+    for (const g of [...games].sort(byDate)) {
+      if (key === "2025-26") {   // weekly snapshots last season, for the "how settled" check
+        if (nextSnap === null) nextSnap = g.date;
+        while (g.date >= nextSnap) {
+          SNAP.push({date: nextSnap, r: {...R}});
+          const d = dt(nextSnap); d.setDate(d.getDate() + 7);
+          nextSnap = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+        }
+      }
+      for (const t of [g.home, g.away]) if (!(t in R)) { R[t] = 1500; G[t] = 0; HISTALL[t] = [{season: key, date: null, r: 1500, first: true}]; }
+      const u = update(g, key);
+      NS[g.home] = (NS[g.home] || 0) + 1; NS[g.away] = (NS[g.away] || 0) + 1;
+      for (const [t, o, home] of [[g.home, g.away, true], [g.away, g.home, false]]) {
+        const my = home ? g.hs : g.as, th = home ? g.as : g.hs;
+        HISTALL[t].push({season: key, date: g.date, r: R[t], opp: o, home, site: g.site, my, th, ot: g.ot, pre: home ? u.p : 1 - u.p, delta: home ? u.delta : -u.delta});
+      }
+    }
+    if (key === "2025-26") { PREVFINAL = {...R}; PREVG = {...G}; }
+  });
+  // this season's view, starting from the carried-over (or first) rating
+  for (const t in HISTALL) {
+    const h = HISTALL[t], i = h.findIndex(x => x.season === CUR);
+    HIST[t] = i < 0 ? [] : h.slice(i);
+  }
+  let sxy = 0, sxx = 0;
+  for (const x of PRE) { sxy += x.gap * (x.g.hs - x.g.as); sxx += x.gap * x.gap; }
+  if (sxx) PPE = sxy / sxx;
+  const pf = {}, pa = {}, n = {};
+  for (const g of D.games) for (const [t, f, a] of [[g.home, g.hs, g.as], [g.away, g.as, g.hs]]) {
+    pf[t] = (pf[t] || 0) + f; pa[t] = (pa[t] || 0) + a; n[t] = (n[t] || 0) + 1;
+  }
+  L = Object.values(pf).reduce((s, x) => s + x, 0) / Object.values(n).reduce((s, x) => s + x, 0);
+  PTS = t => [((pf[t] || 0) + 2 * L) / ((n[t] || 0) + 2), ((pa[t] || 0) + 2 * L) / ((n[t] || 0) + 2)];
+}
+const rating = t => R[t] ?? 1500;
+function forecast(home, away, site) {
+  const gap = rating(home) + (site === "neutral" ? 0 : P.HCA) - rating(away), m = gap * PPE;
+  const [hf, ha] = PTS(home), [af, aa] = PTS(away), total = (hf + aa) / 2 + (af + ha) / 2;
+  return {p: winP(gap), margin: m, hs_pred: Math.round(total / 2 + m / 2), as_pred: Math.round(total / 2 - m / 2)};
+}
+
+// "Massac County by 14" from the home team's point of view (m > 0: home ahead)
+const byTxt = (home, away, m) => Math.abs(m) < 0.5 ? "even" : `${m > 0 ? home : away} by ${Math.round(Math.abs(m))}`;
+function card(s, f, opts = {}) {
+  const [ca, ch] = pair(s.away, s.home), pa = 1 - f.p, favHome = f.p >= 0.5;
+  const fav = favHome ? s.home : s.away, m = Math.abs(f.margin);
+  const lg = typeof confOf === "function" ? confOf(s.home).find(a => a.c !== "Independents" && a.c !== "SIRR" && confOf(s.away).some(b => b.c === a.c)) : null;
+  const kind = s.conf === undefined ? "" : s.conf ? (SIRR[s.home] === SIRR[s.away] ? `${SIRR[s.home]} division` : "Conference, cross-division")
+    : (lg ? `${lg.c}${lg.d && confOf(s.away).some(b => b.c === lg.c && b.d === lg.d) ? " " + lg.d : ""}` : "Non-conference") + (s.neutral ? " · neutral" : "");
+  const at = opts.neutral || s.neutral ? "vs" : "@";
+  return `<div class="g">
+    ${opts.noMeta ? "" : `<div class="meta"><span>${fmt(s.date)}</span><span class="${s.conf ? "c" : ""}">${kind}</span></div>`}
+    <div class="trow${favHome ? "" : " fav"}"><span><i class="sw" style="background:${ca}"></i>${esc(s.away)}</span><span class="sc">${pct(pa)}</span></div>
+    <div class="trow${favHome ? " fav" : ""}"><span><i class="sw" style="background:${ch}"></i>${at} ${esc(s.home)}</span><span class="sc">${pct(f.p)}</span></div>
+    <div class="pbar" aria-hidden="true"><i style="width:${pa * 100}%;background:${ca}"></i><i style="width:${f.p * 100}%;background:${ch}"></i></div>
+    <div class="pick">Predicted margin: ${esc(fav)} by ${m < 1 ? "less than 1" : Math.round(m)}${opts.extra || ""}</div>
+    ${opts.link === false || !s.date ? "" : `<a class="back" style="margin:8px 0 0" href="#${gid(s.date, s.away, s.home)}">Game details →</a>`}
+  </div>`;
+}
+
+// group every saved version by game; versions sorted oldest to newest
+const gkey = f => `${f.date}|${f.home}|${f.away}`;
+function versions() {
+  const m = new Map();
+  for (const f of D.forecasts || []) { if (!m.has(gkey(f))) m.set(gkey(f), []); m.get(gkey(f)).push(f); }
+  for (const v of m.values()) v.sort((a, b) => a.data_through < b.data_through ? -1 : 1);
+  return m;
+}
+function trail(vs) {
+  // how the home team's chance moved across saved versions
+  if (vs.length < 2) return "";
+  return `<br>${esc(vs[0].home)}'s chance by update: ${vs.map(v => pct(v.p)).join(" → ")}`;
+}
+// tracked games whose date has passed with no score yet
+function waitingGames() {
+  const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  const have = new Set(D.games.map(g => pair2(g.date, g.home, g.away)));
+  return [...versions().values()].map(vs => vs[vs.length - 1])
+    .filter(f => (f.date <= D.updated || f.date < today) && !have.has(pair2(f.date, f.home, f.away)));
+}
+function renderWaiting(team, scope) {
+  let xs = waitingGames();
+  if (team) xs = xs.filter(f => f.home === team || f.away === team); else xs = xs.filter(f => gameFits(scope, f.home, f.away, f.neutral));
+  xs.sort((a, b) => byDate(b, a) || a.home.localeCompare(b.home));
+  $("waitBox").hidden = !xs.length;
+  $("waitSum").textContent = `Waiting on ${xs.length} score${xs.length === 1 ? "" : "s"}`;
+  $("waitRows").innerHTML = xs.map(f => {
+    const fav = f.p >= 0.5 ? f.home : f.away, lg = confOf(f.home).some(x => inLeague(f.away, x.c) && x.c !== "Independents") && !f.neutral ? confName(confOf(f.home).find(x => inLeague(f.away, x.c)).c) : f.neutral ? "Neutral site" : "Non-league";
+    return `<tr><td>${short(f.date)}</td><td><a href="#${gid(f.date, f.away, f.home)}">${esc(f.away)} ${f.neutral ? "vs." : "@"} ${esc(f.home)}</a></td><td>${esc(lg)}</td><td class="n">${esc(fav)} ${pct(Math.max(f.p, 1 - f.p))}</td></tr>`;
+  }).join("");
+}
+function renderGames() {
+  const team = $("fTeam").value, scope = $("fScope").value;
+  renderWaiting(team, scope);
+  let list = [...versions().values()].filter(vs => vs[0].date > D.updated).map(vs => ({f: vs[vs.length - 1], vs}));
+  if (team) list = list.filter(({f}) => f.home === team || f.away === team);
+  if (!team) list = list.filter(({f}) => gameFits(scope, f.home, f.away, f.neutral));
+  const total = list.length;
+  list = list.sort((a, b) => byDate(a.f, b.f)).slice(0, team ? 40 : NLIMIT);
+  $("games").innerHTML = list.map(({f, vs}) => card(f, f, {extra: (f.rated ? "" : " · one team has no results yet") + ` · ${vs.length > 1 ? `version ${vs.length}` : "saved"} ${short(f.made)}${trail(vs)}`})).join("")
+    || `<p class="lede">No upcoming games on file for this choice.</p>`;
+  $("gCount").textContent = total ? `${total.toLocaleString()} upcoming game${total === 1 ? "" : "s"}${total > list.length ? `, showing the next ${list.length}` : ""}.` : "";
+  $("gMore").hidden = !!team || total <= list.length;
+}
+let NLIMIT = 18;
+
+function records() {
+  const rec = {};
+  for (const t in SIRR) rec[t] = {w:0, l:0, dw:0, dl:0, cw:0, cl:0};
+  for (const g of D.games) for (const [t, o, won] of [[g.home, g.away, g.hs > g.as], [g.away, g.home, g.as > g.hs]]) {
+    if (!rec[t]) continue;
+    won ? rec[t].w++ : rec[t].l++;
+    if (SIRR[o]) { won ? rec[t].cw++ : rec[t].cl++; if (SIRR[o] === SIRR[t]) won ? rec[t].dw++ : rec[t].dl++; }
+  }
+  return rec;
+}
+// conference membership from A Baseline View's standings page; a few schools sit in two leagues
+const CONF = {};   // team -> [{c, d}]
+const confOf = t => CONF[t] || [];
+// one set of scope choices shared by every picker: all first, then each league
+const confName = c => c === "SIRR" ? "River-to-River" : c === "Independents" ? "Independents and others" : c;
+const inLeague = (t, c) => confOf(t).some(x => x.c === c);
+const sameLeague = (a, b) => confOf(a).some(x => x.c !== "Independents" && inLeague(b, x.c));
+function gameScopeOpts(extra = "") {
+  const cs = (D.conferences || []).map(c => c.name);
+  return `<option value="all">All games we track</option><option value="league">League games, any league</option>${extra}`
+    + `<optgroup label="With a team from">${cs.map(c => `<option value="t:${esc(c)}">${esc(confName(c))}</option>`).join("")}</optgroup>`
+    + `<optgroup label="League games in">${cs.filter(c => c !== "Independents").map(c => `<option value="in:${esc(c)}">${esc(confName(c))}</option>`).join("")}</optgroup>`;
+}
+function teamScopeOpts(allLabel) {
+  return `<option value="all">${allLabel}</option>` + (D.conferences || []).map(c => `<option value="c:${esc(c.name)}">${esc(confName(c.name))}</option>`).join("");
+}
+// does a game (home, away) fit a game scope? neutral-site games aren't league games
+function gameFits(sc, home, away, neutral) {
+  if (sc === "all" || sc === "upset") return true;
+  if (sc === "league") return !neutral && sameLeague(home, away);
+  if (sc.startsWith("t:")) return inLeague(home, sc.slice(2)) || inLeague(away, sc.slice(2));
+  if (sc.startsWith("in:")) return !neutral && inLeague(home, sc.slice(3)) && inLeague(away, sc.slice(3));
+  return true;
+}
+const confLabel = t => confOf(t).map(x => x.c === "SIRR" ? `${x.d}` : x.d ? `${x.c} ${x.d}` : x.c).join(" · ");
+function leagueRec(conf) {
+  // this season, both teams listed in the conference, not at a neutral site (tournaments)
+  const mem = new Map(); for (const dv of conf.divisions) for (const t of dv.teams) mem.set(t, dv.name);
+  const r = {}; for (const t of mem.keys()) r[t] = {w:0, l:0, lw:0, ll:0, dw:0, dl:0};
+  for (const g of D.games) for (const [t, o, won] of [[g.home, g.away, g.hs > g.as], [g.away, g.home, g.as > g.hs]]) {
+    if (!r[t]) continue;
+    won ? r[t].w++ : r[t].l++;
+    if (mem.has(o) && g.site !== "neutral") { won ? r[t].lw++ : r[t].ll++; if (mem.get(o) === mem.get(t)) won ? r[t].dw++ : r[t].dl++; }
+  }
+  return r;
+}
+function renderStandings(rec) {
+  const pick = $("stConf").value || "all";
+  if (pick !== "SIRR" && pick !== "all") return renderOtherStandings(pick);
+  $("stLede").textContent = "Division record decides each division; cross-division games count toward the conference record only. Title odds are off until the model has a live record to check them against.";
+  $("stNote").textContent = "";
+  const left = t => D.schedule.filter(s => !s.played && SIRR[s.home] === SIRR[s.away] && (s.home === t || s.away === t)).length;
+  $("divs").innerHTML = Object.entries(D.divisions).map(([div, ts]) => {
+    const pctW = t => (rec[t].dw + 0.5) / (rec[t].dw + rec[t].dl + 1);
+    const rows = [...ts].sort((a, b) => pctW(b) - pctW(a) || rec[b].dw - rec[a].dw || rating(b) - rating(a)).map(t => `<tr>
+      <td><i class="sw" style="background:${col(t)}"></i><button class="tm" data-t="${esc(t)}">${esc(t)}</button></td>
+      <td class="n">${rec[t].dw}-${rec[t].dl}</td><td class="n">${rec[t].cw}-${rec[t].cl}</td><td class="n">${rec[t].w}-${rec[t].l}</td>
+      <td class="n">${left(t)}</td><td class="n">${Math.round(rating(t))}</td></tr>`).join("");
+    return `<div><h3 style="font-size:28px;margin-bottom:8px">${esc(div)} Division</h3><div class="scroll"><table class="stack">
+      <thead><tr><th>Team</th><th class="n">Division</th><th class="n">Conference</th><th class="n">Overall</th><th class="n">Division games left</th><th class="n">Rating</th></tr></thead>
+      <tbody>${rows}</tbody></table></div></div>`;
+  }).join("");
+  if (pick === "all") {   // every league: the River-to-River's division tables first, then the rest
+    $("divs").innerHTML = $("divs").innerHTML.replace(/<h3 style="font-size:28px;margin-bottom:8px">/g, '<h3 style="font-size:26px;margin-bottom:8px">River-to-River: ') + D.conferences.filter(c => c.name !== "SIRR").map(confTable).join("");
+    $("stLede").textContent = "Every league we track. River-to-River divisions are decided by division record; for the other leagues, league record counts every game between two members that wasn't at a tournament site, so it can include a non-league meeting.";
+    const two = Object.entries(CONF).filter(([, xs]) => xs.length > 1).map(([t, xs]) => `${t} (${xs.map(x => x.c).join(", ")})`);
+    $("stNote").textContent = two.length ? `Listed in two leagues on A Baseline View's standings page: ${two.join("; ")}.` : "";
+  }
+}
+function confTable(conf) {
+  const r = leagueRec(conf), multi = conf.divisions.length > 1;
+  const wp = (w, l) => (w + 0.5) / (w + l + 1);
+  return conf.divisions.map(dv => {
+    const key = t => multi ? [r[t].dw, r[t].dl] : [r[t].lw, r[t].ll];
+    const rows = [...dv.teams].sort((a, b) => wp(...key(b)) - wp(...key(a)) || key(b)[0] - key(a)[0] || rating(b) - rating(a)).map(t => `<tr>
+      <td><i class="sw" style="background:${col(t)}"></i><button class="tm" data-t="${esc(t)}">${esc(t)}</button></td>
+      ${multi ? `<td class="n">${r[t].dw}-${r[t].dl}</td>` : ""}<td class="n">${r[t].lw}-${r[t].ll}</td><td class="n">${r[t].w}-${r[t].l}</td>
+      <td class="n">${t in R ? Math.round(rating(t)) : "–"}</td></tr>`).join("");
+    const title = conf.name === "Independents" ? "Independents and others" : dv.name ? `${conf.name}: ${dv.name}` : conf.name;
+    return `<div><h3 style="font-size:26px;margin-bottom:8px">${esc(title)}</h3><div class="scroll"><table class="stack">
+      <thead><tr><th>Team</th>${multi ? `<th class="n">Division</th>` : ""}<th class="n">${conf.name === "Independents" ? "Vs. group" : "League"}</th><th class="n">Overall</th><th class="n">Rating</th></tr></thead>
+      <tbody>${rows}</tbody></table></div></div>`;
+  }).join("");
+}
+function renderOtherStandings(pick) {
+  const list = pick === "all" ? D.conferences.filter(c => c.name !== "SIRR") : D.conferences.filter(c => c.name === pick);
+  $("stLede").textContent = "Records this season from the games in the data. League record counts every game between two members that wasn't at a tournament site, so it can include a non-league meeting and miss games A Baseline View hasn't posted. Check A Baseline View's standings page before quoting one.";
+  $("divs").innerHTML = list.map(confTable).join("");
+  const two = Object.entries(CONF).filter(([, xs]) => xs.length > 1).map(([t, xs]) => `${t} (${xs.map(x => x.c).join(", ")})`);
+  $("stNote").textContent = two.length ? `Listed in two leagues on A Baseline View's standings page: ${two.join("; ")}.` : "";
+}
+
+function seasonRecord(t) {
+  let w = 0, l = 0;
+  for (const g of D.games) if (g.home === t || g.away === t) ((g.home === t) === (g.hs > g.as)) ? w++ : l++;
+  return [w, l];
+}
+function renderRtab() {
+  const scope = $("rScope").value, q = $("rFind").value.trim().toLowerCase();
+  const inConf = t => scope.startsWith("c:") && confOf(t).some(x => x.c === scope.slice(2));
+  let ts = (scope === "all" ? Object.keys(R) : [...new Set([...Object.keys(R), ...(scope === "c:SIRR" ? Object.keys(SIRR) : [])])].filter(inConf)).sort((a, b) => rating(b) - rating(a));
+  const rank = new Map(ts.map((t, i) => [t, i + 1]));
+  if (q) ts = ts.filter(t => t.toLowerCase().includes(q));
+  const shown = ts.slice(0, 400);
+  $("rtab").tBodies[0].innerHTML = shown.map(t => {
+    const [w, l] = seasonRecord(t), n = (HISTALL[t] || []).filter(h => h.date).length;
+    return `<tr><td>${rank.get(t)}</td><td><i class="sw" style="background:${col(t)}"></i><button class="tm" data-t="${esc(t)}">${esc(t)}</button>${confOf(t).length ? ` <span style="color:var(--mute);font-size:14px">${esc(scope === "c:SIRR" ? SIRR[t] : confLabel(t).replace(/^(Mississippi|Ohio)$/, "SIRR $1"))}</span>` : ""}</td><td class="n">${Math.round(rating(t))}</td><td class="n">${w + l ? `${w}-${l}` : "–"}</td><td class="n">${n}</td></tr>`;
+  }).join("") || `<tr><td colspan="5" style="color:var(--mute)">No team matches “${esc(q)}”.</td></tr>`;
+  $("rNote").textContent = scope === "all" ? `${Object.keys(R).length} teams have games in the data. Teams with few games have rough ratings; check the games column. Conference labels cover the leagues on A Baseline View's standings page.` : scope.startsWith("c:") ? "Rank is within this conference." : "";
+}
+function renderRatings(rec) {
+  const ts = Object.keys(SIRR).sort((a, b) => rating(b) - rating(a));
+  renderRtab();
+  $("ppe").textContent = (PPE * 100).toFixed(0);
+  if ($("ppe2")) $("ppe2").textContent = (PPE * 100).toFixed(0);
+  $("ppg").textContent = L.toFixed(0);
+  $("teamList").innerHTML = Object.keys(R).sort().map(t => `<option value="${esc(t)}"></option>`).join("");
+  const upT = new Set((D.forecasts || []).filter(f => f.date > D.updated).flatMap(f => [f.home, f.away]));
+  $("fTeam").innerHTML = `<option value="">All teams</option>` + [...upT].filter(t => t in R).sort().map(t => `<option>${esc(t)}</option>`).join("");
+}
+
+// ---------- tooltips: any element with data-tip="Title|line|line" ----------
+const tip = $("tip");
+const tipText = (...lines) => lines.filter(Boolean).join("|");
+function showTip(el, x, y) {
+  const [head, ...rest] = el.dataset.tip.split("|");
+  tip.replaceChildren();
+  const b = document.createElement("b"); b.textContent = head; tip.append(b);
+  for (const r of rest) { const d = document.createElement("div"); if (r.startsWith("*")) { d.textContent = r.slice(1); d.style.fontWeight = "700"; } else d.textContent = r; tip.append(d); }
+  tip.hidden = false;
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, x + 14)) + "px";
+  tip.style.top = (y + h + 22 > innerHeight ? y - h - 12 : y + 16) + "px";
+}
+for (const ev of ["pointermove", "pointerdown"]) document.addEventListener(ev, e => {
+  const el = e.target.closest?.("[data-tip]");
+  if (el) showTip(el, e.clientX, e.clientY); else if (ev === "pointermove" || !e.target.closest?.("#tip")) tip.hidden = true;
+});
+document.addEventListener("focusin", e => {
+  const el = e.target.closest?.("[data-tip]");
+  if (!el) return;
+  const r = el.getBoundingClientRect(); showTip(el, r.left + r.width / 2, r.bottom);
+});
+document.addEventListener("focusout", () => { tip.hidden = true; });
+addEventListener("scroll", () => { tip.hidden = true; }, {passive: true});
+
+function pointTip(t, h) {
+  if (!h.date) return h.first ? tipText(`${t}: first appears in ${h.season}`, "Teams new to the data start at 1500.")
+    : tipText(`${t}: start of ${h.season}, ${Math.round(h.r)}`, h.season === "2024-25" ? "2022-23 finish, pulled back toward 1500 twice (no 2023-24 data)." : "Previous season's finish, pulled 30% of the way back to 1500.");
+  const won = h.my > h.th, where = h.site === "home" ? (h.home ? "vs" : "at") : "vs";
+  const upset = won ? h.pre < 0.5 : h.pre >= 0.5;
+  const how = upset ? (won ? "an upset win" : "an upset loss") : (won ? "an expected win" : "an expected loss");
+  const d = Math.round(h.delta);
+  return tipText(`${t}, ${fmt(h.date)}`,
+    `${won ? "Beat" : "Lost to"} ${h.opp} ${h.my}-${h.th}${h.ot ? " (" + h.ot + ")" : ""}, ${where === "at" ? "on the road" : where === "vs" && h.site === "home" ? "at home" : "neutral or unknown site"}.`,
+    `Chance before the game: ${pct(h.pre)}, so this was ${how}.`,
+    `Rating ${d >= 0 ? "+" : "−"}${Math.abs(d)}, to ${Math.round(h.r)}.`);
+}
+
+function drawChart(o = {}) {
+  const svg = o.svg || $("chart"), mode = o.mode || $("tView").value, all = mode === "all", sel = o.team || $("tSel").value, leg = o.legend || $("legend");
+  if (mode === "hist") return drawHistChart(svg, sel, leg);
+  const teams = all ? Object.keys(SIRR).sort((a, b) => rating(b) - rating(a)) : [sel];
+  const W = svg.clientWidth || 600, H = 300, pad = {l: 44, r: 12, t: 12, b: 28};
+  const ser = teams.map(t => ({t, pts: HIST[t] || []})).filter(s => s.pts.length);
+  if (!ser.length) { svg.innerHTML = ""; return; }
+  const dates = ser.flatMap(s => s.pts.filter(p => p.date).map(p => dt(p.date).getTime()));
+  const d1 = Math.max(...dates), d0 = Math.min(...dates) - 4 * 864e5;   // season-start dot sits 4 days before the first game
+  const tx = p => p.date ? dt(p.date).getTime() : d0;
+  const vals = ser.flatMap(s => s.pts.map(p => p.r)).concat([1500]);
+  const lo = Math.floor((Math.min(...vals) - 20) / 50) * 50, hi = Math.ceil((Math.max(...vals) + 20) / 50) * 50;
+  const X = v => pad.l + (W - pad.l - pad.r) * (d1 > d0 ? (v - d0) / (d1 - d0) : 0.5);
+  const Y = r => pad.t + (H - pad.t - pad.b) * (1 - (r - lo) / (hi - lo));
+  let g = "";
+  for (let v = lo; v <= hi; v += 50) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="12" fill="var(--mute)">${v}</text>`;
+  g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(1500)}" y2="${Y(1500)}" stroke="var(--mute)" stroke-dasharray="4 4"/>`;
+  for (const s of ser) {
+    const c = col(s.t), path = s.pts.map((p, i) => `${i ? "L" : "M"}${X(tx(p)).toFixed(1)},${Y(p.r).toFixed(1)}`).join("");
+    g += `<g class="ln" data-team="${esc(s.t)}"><path d="${path}" fill="none" stroke="${c}" stroke-width="${all ? 2.5 : 3}" stroke-linejoin="round"/>`;
+    g += s.pts.map(p => `<circle cx="${X(tx(p))}" cy="${Y(p.r)}" r="${all ? 3.5 : 5}" fill="${c}" stroke="var(--bg)" stroke-width="1.5" tabindex="0" data-tip="${esc(pointTip(s.t, p))}"/>`).join("");
+    g += `</g>`;
+  }
+  const mons = [];
+  for (let d = new Date(d0); d.getTime() <= d1; d.setDate(d.getDate() + 1)) if (d.getDate() === 1 || mons.length === 0) mons.push(new Date(d));
+  if (mons.length > 1 && X(mons[1].getTime()) - X(mons[0].getTime()) < 50) mons.shift();   // first label would collide with the next
+  g += mons.map(d => `<text x="${X(d.getTime())}" y="${H - 8}" font-size="12" fill="var(--mute)" text-anchor="${d.getTime() === mons[0].getTime() ? "start" : "middle"}">${MON[d.getMonth()]} ${d.getDate()}</text>`).join("");
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = g;
+  leg.innerHTML = all ? ser.map(s => `<button data-pick="${esc(s.t)}" aria-label="Show ${esc(s.t)} alone"><i class="sw" style="background:${col(s.t)}"></i>${esc(s.t)} ${Math.round(rating(s.t))}</button>`).join("") : "";
+}
+// one team across every season: games evenly spaced, seasons marked
+function drawHistChart(svg, t, leg = $("legend")) {
+  const pts = HISTALL[t] || [], c = col(t);
+  leg.innerHTML = "";
+  if (!pts.length) { svg.innerHTML = ""; return; }
+  const W = svg.clientWidth || 600, H = 300, pad = {l: 44, r: 12, t: 22, b: 28};
+  const vals = pts.map(p => p.r).concat([1500]);
+  const lo = Math.floor((Math.min(...vals) - 20) / 50) * 50, hi = Math.ceil((Math.max(...vals) + 20) / 50) * 50;
+  const X = i => pad.l + (W - pad.l - pad.r) * (pts.length > 1 ? i / (pts.length - 1) : 0.5);
+  const Y = r => pad.t + (H - pad.t - pad.b) * (1 - (r - lo) / (hi - lo));
+  let g = "";
+  for (let v = lo; v <= hi; v += 50) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="12" fill="var(--mute)">${v}</text>`;
+  g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(1500)}" y2="${Y(1500)}" stroke="var(--mute)" stroke-dasharray="4 4"/>`;
+  pts.forEach((p, i) => { if (!p.date) g += `<line x1="${X(i)}" x2="${X(i)}" y1="${pad.t - 6}" y2="${H - pad.b}" stroke="var(--mute)" stroke-dasharray="2 4"/><text x="${X(i) + 4}" y="${pad.t - 8}" font-size="12" fill="var(--mute)">${p.season}</text>`; });
+  // break the line at each season change so the summer gap isn't drawn as a slope
+  let path = "";
+  pts.forEach((p, i) => { path += `${i === 0 || (!p.date && p.carried) ? "M" : "L"}${X(i).toFixed(1)},${Y(p.r).toFixed(1)}`; });
+  g += `<path d="${path}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round"/>`;
+  g += pts.map((p, i) => `<circle cx="${X(i)}" cy="${Y(p.r)}" r="${p.date ? 3.5 : 5}" fill="${p.date ? c : "var(--bg)"}" stroke="${c}" stroke-width="2" tabindex="0" data-tip="${esc(pointTip(t, p))}"/>`).join("");
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = g;
+}
+// in the all-teams view, hovering a line brings it forward
+document.addEventListener("pointerover", e => {
+  const g = e.target.closest?.("#chart .ln");
+  for (const l of document.querySelectorAll("#chart .ln")) l.style.opacity = g && l !== g ? 0.18 : 1;
+  if (g) g.parentNode.appendChild(g);
+});
+
+function renderTeam() {
+  let t = $("tSel").value;
+  if (!(t in R)) return;   // still typing, or not a team in the data
+  const mode = $("tView").value, all = mode === "all";
+  $("tName").innerHTML = all ? "All 12 SIRR teams" : `<i style="background:${col(t)}"></i>${esc(t)}: ${Math.round(rating(t))}`;
+  $("tSel").disabled = all;
+  $("tres").hidden = all;
+  const rows = (mode === "hist" ? HISTALL[t] : HIST[t]) || [];
+  $("tres").tBodies[0].innerHTML = rows.filter(h => h.date).map(h => {
+    const won = h.my > h.th, where = h.site === "home" ? (h.home ? "vs" : "@") : "vs", d = Math.round(h.delta);
+    const home = h.site === "home" ? (h.home ? t : h.opp) : t, away = home === t ? h.opp : t;
+    return `<tr data-tip="${esc(pointTip(t, h))}" tabindex="0"><td>${mode === "hist" ? h.date.slice(0, 4) + " " : ""}${short(h.date)}</td><td>${where} ${esc(h.opp)}${h.site === "neutral" ? " (neutral)" : ""}</td><td><span class="${won ? "w" : "l"}">${won ? "W" : "L"}</span> ${h.my}-${h.th}${h.ot ? " " + esc(h.ot) : ""}</td><td class="n">${pct(h.pre)}</td><td class="n">${d >= 0 ? "+" : "−"}${Math.abs(d)}</td><td>${gameLink(h.date, t, h.opp)}</td></tr>`;
+  }).reverse().join("");
+  drawChart();
+}
+
+
+function brierBars(me) {
+  const rows = [["Coin flip", 0.25, ""], ["This model", me, "me"]];
+  return rows.map(([n, v, c]) => `<div class="r ${c}"><span>${n}</span><div class="t"><i style="width:${v / 0.25 * 100}%"></i></div><span>${v.toFixed(3)}</span></div>`).join("")
+    + `<div style="font-size:14px;color:var(--mute)">Brier score: average squared miss. Shorter is better; a perfect forecaster scores 0.</div>`;
+}
+
+// backtest games: the picked season, Dec. 4 on, skipping any game where a team had no earlier game in the data
+const BT_NOTES = {
+  "2026-27": "This season's games from Dec. 4 on, each predicted from ratings built only on earlier games.",
+  "2025-26": "Last season's games from Dec. 4 on, each predicted from ratings built only on earlier games (starting from carried-over 2024-25 ratings). Some holiday-tournament weeks and the playoffs are missing from the data.",
+  "2024-25": "2024-25 games from Dec. 4 to Jan. 24 (the end of the archived copy), starting from 2022-23 ratings pulled back twice across the missing 2023-24 season. With no late-season games, this is the hardest stretch to grade.",
+  "2022-23": "2022-23 games from Dec. 4 through the playoffs. This is the first season in the data, so every team started at 1500 in November; by Dec. 4 the ratings had two weeks of games to settle.",
+};
+const btSeason = () => ($("btSeason") && $("btSeason").value) || CUR;
+// which report card is showing: "current" (saved forecasts) or "backtest" (replayed season)
+let REC_TAB = "current", LIVE_EV = [], LATE = 0;
+const recEv = () => REC_TAB === "current" ? LIVE_EV : btGames(btSeason());
+function setRecTab(t) {
+  REC_TAB = t;
+  for (const b of document.querySelectorAll(".subtabs button")) b.setAttribute("aria-selected", String(b.dataset.rt === t));
+  $("btPick").hidden = t !== "backtest";
+  $("liveMore").hidden = t !== "current";
+  $("recTitle").textContent = t === "current" ? "Current forecasts" : "Backtest";
+  $("dots").setAttribute("aria-label", t === "current" ? "Each graded forecast as a square" : "Each backtest game as a square");
+  $("pick").innerHTML = "";
+  renderBacktest(); renderScores();
+}
+const btGames = se => PREALL.filter(x => x.season === se && !x.cold && x.g.date.slice(5) >= "12-04" || x.season === se && !x.cold && x.g.date.slice(5) < "08-01");
+// a season's final ratings, for the hindsight check
+function seasonEnd(se) {
+  if (se === CUR) return t => rating(t);
+  const end = {};
+  for (const t in HISTALL) { const h = HISTALL[t].filter(x => x.season === se && x.date); if (h.length) end[t] = h[h.length - 1].r; }
+  return t => end[t] ?? 1500;
+}
+function renderRecord() {
+  // live log: forecasts saved before games, matched to results
+  // every saved version of every game is graded; a version counts only if it was saved before the game's date
+  // (a version saved on game day could have been saved after tip-off, so those games stay backtest-only)
+  const res = new Map(D.games.map(g => [`${g.date}|${[g.home, g.away].sort().join("|")}`, g]));
+  const days = (a, b) => Math.round((dt(b) - dt(a)) / 864e5);
+  const vmap = versions(), graded = [];
+  let nVers = 0;
+  for (const vs0 of vmap.values()) {
+    const vs = vs0.filter(v => v.rated && v.data_through < v.date && v.made < v.date);
+    nVers += vs0.length;
+    if (!vs.length) { if (vs0.some(v => v.made >= v.date && res.has(`${v.date}|${[v.home, v.away].sort().join("|")}`))) LATE++; continue; }
+    const f0 = vs[0], g = res.get(`${f0.date}|${[f0.home, f0.away].sort().join("|")}`);
+    if (!g) continue;
+    const homeWon = (g.home === f0.home ? g.hs > g.as : g.as > g.hs) ? 1 : 0;
+    graded.push({vs, final: vs[vs.length - 1], first: vs[0], g, homeWon});
+  }
+  // the same games in the shape the report card uses, from each game's final saved forecast
+  const preBy = new Map(PREALL.filter(x => x.season === CUR).map(x => [pair2(x.g.date, x.g.home, x.g.away), x]));
+  LIVE_EV = graded.map(({final: f, g, homeWon}) => {
+    const flip = g.home !== f.home, hs = flip ? g.as : g.hs, as = flip ? g.hs : g.as;
+    const px = preBy.get(pair2(f.date, f.home, f.away)), same = px && px.g.home === f.home;
+    const hn = px ? (same ? px.sp.hn : px.sp.an) : f.hs_pred, an = px ? (same ? px.sp.an : px.sp.hn) : f.as_pred;
+    return {season: CUR, g: {date: f.date, home: f.home, away: f.away, hs, as, ot: g.ot || "", site: f.neutral ? "neutral" : "home"}, p: f.p, res: homeWon, sp: {m: f.margin, hs: f.hs_pred, as: f.as_pred, hn, an}};
+  }).sort((a, b) => byDate(a.g, b.g));
+  const pendingGames = [...vmap.values()].filter(vs => vs[0].date > D.updated).length;
+  $("liveNote").textContent = `Settings frozen ${fmt(D.model?.frozen || "2026-12-19")}. Every update saves a new version of the forecast for each game not yet played, so a game can have several. ${nVers} versions saved for ${vmap.size} games; ${graded.length} game${graded.length === 1 ? "" : "s"} graded, ${pendingGames} still to be played. Versions are never edited; grades are recomputed from the latest scores, so a corrected or late-reported score updates its grade.`;
+  if (!graded.length) {
+    const next = [...vmap.values()].map(vs => vs[0]).filter(f => f.date > D.updated).sort(byDate)[0];
+    $("live").innerHTML = `<div class="empty">No logged games have been played yet. The first ones tip off ${next ? fmt(next.date) : "soon"}. Once scores are in, each game is graded on its final pre-game forecast, and every earlier version is graded too, grouped by how far ahead it was made.</div>`;
+  } else {
+    const B = (p, y) => (p - y) ** 2, mean = a => a.reduce((s, x) => s + x, 0) / a.length;
+    const right = graded.filter(x => (x.final.p >= 0.5) === (x.homeWon === 1)).length;
+    const bFinal = mean(graded.map(x => B(x.final.p, x.homeWon)));
+    const bFirst = mean(graded.map(x => B(x.first.p, x.homeWon)));
+    const all = graded.flatMap(x => x.vs.map(v => ({lead: days(v.data_through, v.date), b: B(v.p, x.homeWon), ok: (v.p >= 0.5) === (x.homeWon === 1)})));
+    const bAll = mean(all.map(a => a.b));
+    // one point per day of lead time; the chart fills in as forecasts made further ahead get graded
+    LEAD = [...new Set(all.map(a => a.lead))].sort((a, b) => a - b).map(d => {
+      const xs = all.filter(a => a.lead === d);
+      return {d, b: mean(xs.map(a => a.b)), n: xs.length, right: xs.filter(a => a.ok).length};
+    });
+    $("live").innerHTML = `<h3 style="font-size:20px;margin-top:6px">First forecast or final one?</h3>
+      <div class="brier">${[["Coin flip", 0.25, ""], ["First forecast", bFirst, ""], ["Every version", bAll, ""], ["Final forecast", bFinal, "me"]].map(([n, v, c]) => `<div class="r ${c}"><span>${n}</span><div class="t"><i style="width:${v / 0.25 * 100}%"></i></div><span>${v.toFixed(3)}</span></div>`).join("")}
+        <div style="font-size:14px;color:var(--mute)">Same ${graded.length} game${graded.length === 1 ? "" : "s"} each time. If updates help, the final forecast should score lowest.</div></div>
+      <h3 style="font-size:20px;margin-top:6px">By how far ahead the forecast was made</h3>
+      <p class="note" style="margin:2px 0 4px">Brier score of every graded version, by days between the results it was built from and tip-off. Game day is on the right. The line fills in as forecasts made further ahead get graded; if the model learns from new results, it should slope down toward game day. Dot size shows how many forecasts.</p>
+      <svg id="leadChart" role="img" aria-label="Brier score by days ahead the forecast was made" style="width:100%;height:240px;display:block"></svg>
+      <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Game</th><th>Forecasts, first to final</th><th>Final</th><th></th></tr></thead><tbody>
+      ${graded.sort((a, b) => byDate(b.final, a.final)).map(({vs, final: f, g, homeWon}) => {
+        const fav = f.p >= 0.5 ? f.home : f.away, fp = Math.max(f.p, 1 - f.p), ok = (f.p >= 0.5) === (homeWon === 1);
+        const hs = g.home === f.home ? g.hs : g.as, as = g.home === f.home ? g.as : g.hs;
+        const path = vs.map(v => pct(v.p)).join(" → ");
+        return `<tr><td>${short(f.date)}</td><td><a href="#${gid(f.date, f.away, f.home)}">${esc(f.away)} @ ${esc(f.home)}</a></td><td>${esc(f.home)}: ${path}<br><span style="color:var(--mute)">final pick ${esc(fav)} ${pct(fp)}, ${esc(byTxt(f.home, f.away, f.margin))}</span></td><td>${esc(byTxt(f.home, f.away, hs - as))}<br><span style="color:var(--mute)">${as}-${hs}</span></td><td class="${ok ? "w" : "l"}">${ok ? "Hit" : "Miss"}</td></tr>`;
+      }).join("")}</tbody></table></div>`;
+  }
+
+  setRecTab(REC_TAB);
+}
+function renderBacktest() {
+  const cur = REC_TAB === "current", se = cur ? CUR : btSeason(), endR = seasonEnd(se);
+  const ev = recEv();
+  $("btNote").textContent = cur ? `Each game graded on its final forecast saved before game day, built only from results reported earlier. ${ev.length} game${ev.length === 1 ? "" : "s"} graded so far${ev.length && ev.length < 100 ? "; with this few, expect the numbers to swing" : ""}.${LATE ? ` ${LATE} played game${LATE === 1 ? " was" : "s were"} first logged on game day, possibly after tip-off, so ${LATE === 1 ? "it counts" : "they count"} only in the Backtest.` : ""}` : (BT_NOTES[se] || "");
+  $("recBody").hidden = !ev.length;
+  $("recEmpty").innerHTML = ev.length ? "" : `<div class="empty">No saved forecasts have been graded yet. Once a logged game's score is in, it shows up here with the same grades as the backtest.</div>`;
+  if (!ev.length) { CAL = []; PICKS = []; return; }
+  const fav = ev.map(x => x.p >= 0.5 ? {p: x.p, w: x.res} : {p: 1 - x.p, w: 1 - x.res});
+  const right = fav.filter(x => x.w).length, brier = ev.reduce((s, x) => s + (x.p - x.res) ** 2, 0) / ev.length;
+  const said = fav.reduce((s, x) => s + x.p, 0) / fav.length;
+  $("figs").innerHTML = [
+    [`${right}-${ev.length - right}`, "favorites' record"],
+    [`${Math.round(said * 100)}%`, "average stated chance"],
+    [`${Math.round(right / ev.length * 100)}%`, "favorites actually won"],
+  ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+  $("brier").innerHTML = brierBars(brier);
+  CAL = [[0.5, 0.6], [0.6, 0.7], [0.7, 0.8], [0.8, 0.9], [0.9, 1.01]].map(([lo, hi]) => {
+    const xs = fav.filter(x => x.p >= lo && x.p < hi);
+    return xs.length ? {lo, hi, said: xs.reduce((s, x) => s + x.p, 0) / xs.length, won: xs.reduce((s, x) => s + x.w, 0) / xs.length, n: xs.length, up: xs.filter(x => !x.w).length, sd: Math.sqrt(xs.reduce((s, x) => s + x.p * (1 - x.p), 0)) / xs.length} : null;
+  }).filter(Boolean);
+  drawCalib();
+  // hindsight: the same games graded with today's ratings, which already know the results
+  const hind = ev.reduce((s, x) => {
+    const p = winP(endR(x.g.home) + (x.g.site === "home" ? P.HCA : 0) - endR(x.g.away));
+    return s + (p - x.res) ** 2;
+  }, 0) / ev.length;
+  $("hind").innerHTML = `<h3 style="font-size:20px">Hindsight check</h3>
+    <p class="note" style="margin:2px 0 6px">The same games re-graded with ${se === CUR ? "today's ratings" : `${se}'s final ratings`}, which have already seen the results. Not a fair test; the gap shows how much the model has learned since those games.</p>
+    <div class="brier">${[["Walk-forward", brier, "me"], ["Hindsight", hind, ""]].map(([n, v, c]) => `<div class="r ${c}"><span>${n}</span><div class="t"><i style="width:${v / 0.25 * 100}%"></i></div><span>${v.toFixed(3)}</span></div>`).join("")}</div>`;
+  PICKS = ev.map((x, i) => ({x, f: fav[i]}));
+  $("dots").innerHTML = PICKS.map(({x, f}, i) => `<i tabindex="0" data-i="${i}" data-tip="${esc(pickTip(x, f))}" style="background:var(${f.w ? "--ok" : "--bad"});opacity:${(0.25 + 0.75 * (f.p - 0.5) / 0.5).toFixed(2)}"></i>`).join("");
+  const ups = PICKS.filter(({f}) => !f.w).sort((a, b) => b.f.p - a.f.p).slice(0, 10);
+  $("surp").innerHTML = `<table class="surp stack"><thead><tr><th>Date</th><th>Winner</th><th>Beat</th><th class="n">Winner's chance</th><th class="n">Score</th></tr></thead><tbody>${ups.map(({x}) => {
+    const g = x.g, hw = g.hs > g.as, w = hw ? g.home : g.away, l = hw ? g.away : g.home, wc = hw ? x.p : 1 - x.p;
+    return `<tr><td><a href="#${gid(g.date, g.away, g.home)}">${short(g.date)}</a></td><td>${teamBtn(w)}</td><td>${teamBtn(l)}</td><td class="n">${pct(wc)}</td><td class="n">${Math.max(g.hs, g.as)}-${Math.min(g.hs, g.as)}</td></tr>`;
+  }).join("")}</tbody></table>`;
+}
+function renderScores() {
+  const mean = a => a.reduce((s, x) => s + x, 0) / a.length;
+  const q = (a, p) => { const b = [...a].sort((x, y) => x - y), i = (b.length - 1) * p, lo = Math.floor(i); return b[lo] + (b[Math.ceil(i)] - b[lo]) * (i - lo); };
+  const sd = a => Math.sqrt(mean(a.map(v => v * v)) - mean(a) ** 2);
+  {   // the 95% ranges on game pages always come from this season's errors
+    // misses from the favorite's side: unknown sites list the winner as home, which would skew a home-side range
+    const cur = btGames(CUR), mres = cur.map(x => (x.sp.m >= 0 ? 1 : -1) * ((x.g.hs - x.g.as) - x.sp.m)), sres = cur.flatMap(x => [x.g.hs - x.sp.hs, x.g.as - x.sp.as]);
+    ERR = {n: cur.length, msd: sd(mres), m: [q(mres, 0.025), q(mres, 0.975)], s: [q(sres, 0.025), q(sres, 0.975)]};
+  }
+  const ev = recEv(), cur = REC_TAB === "current";
+  $("sNote").textContent = cur ? "The saved forecasts' predicted margins and scores for the same graded games, compared with a know-nothing guess of a tie at the area average." : "The same walk-forward replay for the scoreboard, for the season picked: each predicted score uses only games played before it that season. Compared with a know-nothing guess of a tie at the area average.";
+  $("sBody").hidden = !ev.length;
+  if (!ev.length) return;
+  const L0 = mean(ev.flatMap(x => [x.g.hs, x.g.as]));
+  const mMod = mean(ev.map(x => Math.abs((x.g.hs - x.g.as) - x.sp.m)));
+  const mBase = mean(ev.map(x => Math.abs(x.g.hs - x.g.as)));
+  const sMod = mean(ev.flatMap(x => [Math.abs(x.g.hs - x.sp.hs), Math.abs(x.g.as - x.sp.as)]));
+  const sBase = mean(ev.flatMap(x => [Math.abs(x.g.hs - L0), Math.abs(x.g.as - L0)]));
+  const sAvg = mean(ev.flatMap(x => [Math.abs(x.g.hs - x.sp.hn), Math.abs(x.g.as - x.sp.an)]));
+  const tMod = mean(ev.map(x => Math.abs((x.g.hs + x.g.as) - (x.sp.hs + x.sp.as))));
+  const within = ev.filter(x => Math.abs((x.g.hs - x.g.as) - x.sp.m) <= 10).length / ev.length;
+  $("sfigs").innerHTML = [
+    [mMod.toFixed(1), "points off on the margin, on average"],
+    [sMod.toFixed(1), "points off on each team's score"],
+    [`${Math.round(within * 100)}%`, "of margins within 10 points"],
+  ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+  const mx = Math.max(mBase, sBase);
+  $("sbars").innerHTML = [["Margin, guess a tie", mBase, ""], ["Margin, model", mMod, "me"], ["Team score, area avg.", sBase, ""], ["Team score, team avgs.", sAvg, ""], ["Team score, model", sMod, "me"]]
+    .map(([n, v, c]) => `<div class="r ${c}"><span>${n}</span><div class="t"><i style="width:${v / mx * 100}%"></i></div><span>${v.toFixed(1)}</span></div>`).join("")
+    + `<div style="font-size:14px;color:var(--mute)">Average miss in points; shorter is better. Combined points were off by ${tMod.toFixed(1)} on average. The model cuts the margin miss by ${Math.round((1 - mMod / mBase) * 100)}% against guessing a tie, but team scores by only ${Math.round((1 - sMod / sAvg) * 100)}% against just using each team's averages, which is why the app leads with the margin.</div>`;
+  const bins = [];
+  for (let lo = -35; lo < 35; lo += 5) bins.push({lo, n: 0});
+  for (const x of ev) {
+    const s = x.sp.m >= 0 ? 1 : -1;   // favorite's point of view
+    const e = Math.max(-34.9, Math.min(34.9, s * ((x.g.hs - x.g.as) - x.sp.m)));
+    const bn = bins[Math.floor((e + 35) / 5)]; bn.n++;
+    const g = x.g, hw = g.hs > g.as, w = hw ? g.home : g.away, l = hw ? g.away : g.home, miss = Math.abs(e);
+    if (!bn.top || miss > bn.top) { bn.top = miss; bn.ex = `${short(g.date)}, ${w} ${Math.max(g.hs, g.as)}, ${l} ${Math.min(g.hs, g.as)}, predicted margin ${Math.abs(Math.round(x.sp.m))}`; }
+  }
+  const top = Math.max(...bins.map(b => b.n));
+  $("hist").innerHTML = `<div style="display:grid;grid-template-columns:repeat(${bins.length},minmax(0,1fr));gap:3px;align-items:end;height:140px">${bins.map(b =>
+    `<div tabindex="0" data-tip="${esc(tipText(b.lo >= 0 ? `Favorite did ${b.lo}–${b.lo + 5} points better than predicted` : `Favorite did ${-(b.lo + 5)}–${-b.lo} points worse than predicted`, `${b.n} game${b.n === 1 ? "" : "s"} (${Math.round(b.n / ev.length * 100)}% of ${ev.length}).`, b.ex ? `Biggest: ${b.ex}.` : ""))}" style="height:${Math.max(2, b.n / top * 100)}%;background:${b.lo === -5 || b.lo === 0 ? "var(--band)" : "var(--mute)"};border-radius:3px 3px 0 0"></div>`).join("")}</div>
+    <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:4px"><span>Favorite did 30+ worse</span><span>On target</span><span>Favorite did 30+ better</span></div>`;
+}
+
+let CONV = [];
+function renderConvergence() {
+  const teams = Object.keys(PREVFINAL).filter(t => PREVG[t] >= 10);
+  $("convN").textContent = teams.length;
+  CONV = SNAP.map(s => ({date: s.date, mad: teams.reduce((a, t) => a + Math.abs((s.r[t] ?? 1500) - PREVFINAL[t]), 0) / teams.length}))
+    .filter(c => c.date >= "2025-12-01");
+  drawConv();
+  const dec = CONV.find(c => c.date >= "2025-12-15"), jan = CONV.find(c => c.date >= "2026-01-12");
+  if (dec) {
+    const swing = p => Math.round((winP(p) - 0.5) * 100);
+    $("convNote").textContent = `In mid-December last season, ratings were on average ${Math.round(dec.mad)} points from where teams finished; that's enough to move a toss-up game about ${swing(dec.mad)} percentage points.` +
+      (jan ? ` By mid-January the gap was ${Math.round(jan.mad)}.` : "") + ` Last season also started from carried-over (2024-25) ratings, the same way this season does.`;
+  }
+}
+function drawConv() {
+  const svg = $("conv");
+  if (!svg || !CONV.length) return;
+  const W = svg.clientWidth || 480, H = 260, pad = {l: 46, r: 14, t: 14, b: 30};
+  svg.style.height = H + "px";
+  const hi = Math.ceil(Math.max(...CONV.map(c => c.mad)) / 50) * 50;
+  const X = i => pad.l + (W - pad.l - pad.r) * (CONV.length > 1 ? i / (CONV.length - 1) : 0.5), Y = v => pad.t + (H - pad.t - pad.b) * (1 - v / hi);
+  let g = "";
+  for (let v = 0; v <= hi; v += 50) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" font-size="12" text-anchor="end" fill="var(--mute)">${v}</text>`;
+  g += `<path d="${CONV.map((c, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(c.mad).toFixed(1)}`).join("")}" fill="none" stroke="var(--band)" stroke-width="3"/>`;
+  g += CONV.map((c, i) => `<circle cx="${X(i)}" cy="${Y(c.mad)}" r="5" fill="var(--band)" stroke="var(--bg)" stroke-width="1.5" tabindex="0" data-tip="${esc(tipText(`Week of ${fmt(c.date)}, 2025-26`, `Ratings averaged ${Math.round(c.mad)} points from where teams finished.`, `That's about ${Math.round((winP(c.mad) - 0.5) * 100)} percentage points on a toss-up game.`))}"/>`).join("");
+  const step = Math.max(1, Math.ceil(CONV.length / 6));
+  CONV.forEach((c, i) => { if (i % step === 0) g += `<text x="${X(i)}" y="${H - 8}" font-size="12" text-anchor="middle" fill="var(--mute)">${short(c.date)}</text>`; });
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = g;
+}
+
+let CAL = [], PICKS = [], LEAD = [];
+function drawLead() {
+  const svg = $("leadChart"); if (!svg || !LEAD.length) return;
+  const W = svg.clientWidth || 600, H = 240, pad = {l: 52, r: 22, t: 22, b: 40};
+  const maxD = Math.max(7, ...LEAD.map(x => x.d)), hiB = Math.max(0.25, ...LEAD.map(x => x.b));
+  const X = d => pad.l + (W - pad.l - pad.r) * (maxD - d) / (maxD - 1), Y = v => pad.t + (H - pad.t - pad.b) * (1 - v / hiB);
+  let g = "";
+  for (const v of [0, 0.05, 0.1, 0.15, 0.2, 0.25].filter(v => v <= hiB)) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" font-size="12" text-anchor="end" fill="var(--mute)">${v.toFixed(2)}</text>`;
+  g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(0.25)}" y2="${Y(0.25)}" stroke="var(--mute)" stroke-dasharray="5 5"/><text x="${W - pad.r}" y="${Y(0.25) - 5}" font-size="12" text-anchor="end" fill="var(--mute)">Coin flip</text>`;
+  const step = maxD <= 10 ? 1 : maxD <= 21 ? 2 : 7;
+  for (let d = 1; d <= maxD; d++) if (d === 1 || d % step === 0) g += `<text x="${X(d)}" y="${H - pad.b + 16}" font-size="12" text-anchor="middle" fill="var(--mute)">${d}</text>`;
+  g += `<text x="${(pad.l + W - pad.r) / 2}" y="${H - 6}" font-size="13" text-anchor="middle" fill="var(--mute)">Days ahead of tip-off</text>`;
+  if (LEAD.length > 1) g += `<path d="${LEAD.map((x, i) => `${i ? "L" : "M"}${X(x.d).toFixed(1)},${Y(x.b).toFixed(1)}`).join("")}" fill="none" stroke="var(--band)" stroke-width="3"/>`;
+  g += LEAD.map(x => `<circle cx="${X(x.d)}" cy="${Y(x.b)}" r="${(4 + Math.sqrt(x.n) * 0.9).toFixed(1)}" fill="var(--band)" stroke="var(--bg)" stroke-width="1.5" tabindex="0" data-tip="${esc(tipText(`Made ${x.d} day${x.d === 1 ? "" : "s"} ahead`, `${x.n} forecast${x.n === 1 ? "" : "s"} graded; favorites went ${x.right}-${x.n - x.right}.`, `Brier score ${x.b.toFixed(3)} (coin flip 0.250).`))}"/>`).join("");
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = g;
+}
+const teamBtn = t => t in R ? `<button class="tm" data-t="${esc(t)}">${esc(t)}</button>` : esc(t);
+function pickTip(x, f) {
+  const g = x.g, favT = x.p >= 0.5 ? g.home : g.away, dog = x.p >= 0.5 ? g.away : g.home;
+  const hw = g.hs > g.as, w = hw ? g.home : g.away;
+  const where = g.site === "home" ? `${g.away} at ${g.home}` : `${g.away} vs. ${g.home}${g.site === "neutral" ? " (neutral)" : ""}`;
+  return tipText(`${fmt(g.date)}: ${where}`,
+    `Pick: ${favT}, ${pct(f.p)}. Predicted margin: ${byTxt(g.home, g.away, x.sp.m)}.`,
+    `Final: ${byTxt(g.home, g.away, g.hs - g.as)} (${Math.max(g.hs, g.as)}-${Math.min(g.hs, g.as)}${g.ot ? ", " + g.ot : ""}), ${Math.round(Math.abs((g.hs - g.as) - x.sp.m))} points off the predicted margin.`,
+    f.w ? (f.p >= 0.8 ? "Favorite won, as expected." : "Favorite won.") : `Upset: ${dog} had a ${pct(1 - f.p)} chance.`);
+}
+function pinPick(i) {
+  const k = PICKS[i]; if (!k) return;
+  for (const el of document.querySelectorAll(".dots i.on")) el.classList.remove("on");
+  document.querySelector(`.dots i[data-i="${i}"]`)?.classList.add("on");
+  const [head, ...rest] = pickTip(k.x, k.f).split("|"), g = k.x.g;
+  $("pick").innerHTML = `<div class="empty" style="color:var(--ink)"><b>${esc(head)}</b><br>${rest.map(esc).join("<br>")}<br><a href="#${gid(g.date, g.away, g.home)}">Game page →</a> · <span style="color:var(--mute)">Open in Ratings:</span> ${[g.away, g.home].filter(t => SIRR[t]).map(teamBtn).join(" · ") || "neither team is in the SIRR"}</div>`;
+}
+// confidence check: best multiplier b on the gap, p = 1/(1+10^(-b*gap/400)), fit per stage of the season
+const BOLD_BINS = [[0, 2], [3, 5], [6, 8], [9, 12], [13, 99]];
+let BOLD = [];
+function fitMult(xs) {
+  const k = Math.LN10 / 400; let b = 1, h = -1;
+  for (let it = 0; it < 30; it++) {
+    let g1 = 0; h = 0;
+    for (const x of xs) { const z = x.gap * k, p = 1 / (1 + Math.exp(-b * z)); g1 += (x.res - p) * z; h -= p * (1 - p) * z * z; }
+    if (!h) break; b -= g1 / h;
+  }
+  return {b, se: 1 / Math.sqrt(-h)};
+}
+function renderBold() {
+  const groups = [["Past seasons", x => x.season !== CUR, "var(--mute)"], ["This season", x => x.season === CUR, "var(--band)"]];
+  BOLD = groups.map(([name, f, c]) => ({name, c, pts: BOLD_BINS.map(([lo, hi], i) => {
+    const xs = PREALL.filter(x => !x.cold && f(x) && x.n >= lo && x.n <= hi);
+    return xs.length >= 40 ? {i, lo, hi, n: xs.length, ...fitMult(xs)} : null;
+  }).filter(Boolean)}));
+  $("boldKey").innerHTML = BOLD.map(s => `<span style="--c:${s.c}">${s.name} (${s.pts.reduce((a, p) => a + p.n, 0).toLocaleString()} games)</span>`).join("");
+  const cur = BOLD[1].pts;
+  $("boldNote").textContent = cur.length < BOLD_BINS.length
+    ? `This season fills in as teams play more games; a stage shows once it has 40 games. In past seasons the model was too confident in a team's first couple of games and a little too cautious after that. Tested on seasons it hadn't seen, adjusting for this didn't reliably improve forecasts, so it isn't used yet.`
+    : `Past seasons: too confident in a team's first couple of games, a little too cautious after that.`;
+  drawBold();
+}
+function drawBold() {
+  const svg = $("bold"); if (!svg || !BOLD.length) return;
+  const W = svg.clientWidth || 480, H = 260, pad = {l: 44, r: 12, t: 12, b: 40};
+  const all = BOLD.flatMap(s => s.pts.flatMap(p => [p.b - 1.96 * p.se, p.b + 1.96 * p.se]));
+  const lo = Math.min(0.4, Math.floor(Math.min(...all) * 5) / 5), hi = Math.max(1.6, Math.ceil(Math.max(...all) * 5) / 5);
+  const X = (i, k) => pad.l + (W - pad.l - pad.r) * (i + 0.5) / BOLD_BINS.length + (k ? 9 : -9);
+  const Y = v => pad.t + (H - pad.t - pad.b) * (1 - (v - lo) / (hi - lo));
+  let g = "";
+  for (let v = Math.ceil(lo * 5) / 5; v <= hi + 1e-9; v += 0.2) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" font-size="12" text-anchor="end" fill="var(--mute)">${v.toFixed(1)}</text>`;
+  g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(1)}" y2="${Y(1)}" stroke="var(--ink)" stroke-dasharray="5 4"/>`;
+  BOLD_BINS.forEach(([a, b], i) => g += `<text x="${X(i, 0) + 9}" y="${H - pad.b + 16}" font-size="12" text-anchor="middle" fill="var(--mute)">${b === 99 ? `${a}+` : `${a}–${b}`}</text>`);
+  g += `<text x="${(pad.l + W - pad.r) / 2}" y="${H - 6}" font-size="13" text-anchor="middle" fill="var(--mute)">Games played this season (the team with fewer)</text>`;
+  BOLD.forEach((s, k) => s.pts.forEach(p => {
+    const x = X(p.i, k), verdict = p.b - 1.96 * p.se > 1 ? "too cautious" : p.b + 1.96 * p.se < 1 ? "too confident" : "can't tell from 1 (about right)";
+    const ex = winP(Math.log10(0.7 / 0.3) * 400 * p.b);
+    g += `<line x1="${x}" x2="${x}" y1="${Y(p.b - 1.96 * p.se)}" y2="${Y(p.b + 1.96 * p.se)}" stroke="${s.c}" stroke-width="2.5"/>`;
+    g += `<circle cx="${x}" cy="${Y(p.b)}" r="6" fill="${s.c}" tabindex="0" data-tip="${esc(tipText(`${s.name}, ${p.hi === 99 ? `${p.lo}+` : `${p.lo}–${p.hi}`} games played`, `Best multiplier ${p.b.toFixed(2)} (95% range ${(p.b - 1.96 * p.se).toFixed(2)} to ${(p.b + 1.96 * p.se).toFixed(2)}), from ${p.n} games.`, `At this stage a 70% call should have been about ${Math.round(ex * 100)}%. Verdict: ${verdict}.`))}"/>`;
+  }));
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.innerHTML = g;
+}
+function drawCalib() {
+  const svg = $("calib"), W = svg.clientWidth || 480, H = 320, pad = {l: 62, r: 14, t: 12, b: 40};
+  const X = v => pad.l + (W - pad.l - pad.r) * (v - 0.5) / 0.5, Y = v => pad.t + (H - pad.t - pad.b) * (1 - (v - 0.4) / 0.6);
+  let g = "";
+  for (const v of [0.5, 0.6, 0.7, 0.8, 0.9, 1]) g += `<line x1="${X(v)}" x2="${X(v)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--line)"/><text x="${X(v)}" y="${H - pad.b + 16}" font-size="12" text-anchor="middle" fill="var(--mute)">${Math.round(v * 100)}%</text>`;
+  for (const v of [0.4, 0.6, 0.8, 1]) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" font-size="12" text-anchor="end" fill="var(--mute)">${Math.round(v * 100)}%</text>`;
+  g += `<line x1="${X(0.5)}" y1="${Y(0.5)}" x2="${X(1)}" y2="${Y(1)}" stroke="var(--mute)" stroke-dasharray="5 5"/>`;
+  g += `<text x="${(pad.l + W - pad.r) / 2}" y="${H - 6}" font-size="13" text-anchor="middle" fill="var(--mute)">Model's chance for the favorite</text>`;
+  g += `<text transform="translate(13 ${(pad.t + H - pad.b) / 2}) rotate(-90)" font-size="13" text-anchor="middle" fill="var(--mute)">How often it won</text>`;
+  for (const c of CAL) {
+    const r = 5 + Math.sqrt(c.n) * 1.1;
+    const lo = Math.max(0.4, c.said - 1.96 * c.sd), hi = Math.min(1, c.said + 1.96 * c.sd), inside = c.won >= c.said - 1.96 * c.sd && c.won <= c.said + 1.96 * c.sd;
+    const gap = Math.round((c.won - c.said) * 100), wob = `Normal wobble for ${c.n} games: ${pct(c.said - 1.96 * c.sd)} to ${pct(Math.min(1, c.said + 1.96 * c.sd))}.`;
+    const verdict = inside ? (Math.abs(gap) <= 3 ? "about right" : `${Math.abs(gap)} points ${gap > 0 ? "better" : "worse"} than promised, but within normal wobble`) : gap > 0 ? `favorites did ${gap} points better than promised, more than chance usually explains (model too cautious)` : `favorites did ${-gap} points worse than promised, more than chance usually explains (model too confident)`;
+    g += `<rect x="${X(c.said) - 7}" y="${Y(hi)}" width="14" height="${Y(lo) - Y(hi)}" rx="3" fill="var(--mute)" fill-opacity=".18"/><line x1="${X(c.said) - 7}" x2="${X(c.said) + 7}" y1="${Y(c.said)}" y2="${Y(c.said)}" stroke="var(--mute)" stroke-opacity=".6"/>`;
+    g += `<circle cx="${X(c.said)}" cy="${Y(c.won)}" r="${r}" fill="var(--band)" fill-opacity=".85" tabindex="0" data-tip="${esc(tipText(`Games where the favorite had ${Math.round(c.lo * 100)}–${Math.min(100, Math.round(c.hi * 100))}%`, `${c.n} games. The model said ${pct(c.said)} on average; favorites won ${pct(c.won)} (${c.n - c.up} won, ${c.up} ${c.up === 1 ? "upset" : "upsets"}).`, `${wob} Verdict: ${verdict}.`))}"${inside ? "" : ` stroke="var(--bad)" stroke-width="2"`}/>`;
+    g += `<text x="${X(c.said) + r + 4}" y="${Y(c.won) + 4}" font-size="12" fill="var(--ink)">${c.n}</text>`;
+  }
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = g;
+}
+
+// ---------- game pages ----------
+let ERR = null, GAMES = new Map(), PAIRID = new Map();
+const gameLink = (date, a, b) => { const id = PAIRID.get(pair2(date, a, b)); return id ? `<a href="#${id}">Game page</a>` : ""; };
+const slug = t => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const gid = (date, away, home) => `game-${date}-${slug(away)}-at-${slug(home)}`;
+const pair2 = (date, a, b) => `${date}|${[a, b].sort().join("|")}`;
+function Phi(z) { const t = 1 / (1 + 0.2316419 * Math.abs(z)), d = 0.3989423 * Math.exp(-z * z / 2);
+  const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - p : p; }
+function buildGames() {
+  const byPair = new Map();
+  for (const vs of versions().values()) {
+    const f = vs[vs.length - 1];
+    byPair.set(pair2(f.date, f.home, f.away), {date: f.date, home: f.home, away: f.away, site: f.neutral ? "neutral" : "home", conf: f.conf, vs});
+  }
+  for (const x of PREALL) {
+    const g = x.g, k = pair2(g.date, g.home, g.away), cur = x.season === CUR;
+    const e = byPair.get(k) || {date: g.date, home: g.home, away: g.away, site: g.site, season: x.season, conf: cur && SIRR[g.home] && SIRR[g.away] ? true : cur ? false : undefined, vs: []};
+    e.pre = x; e.result = g; byPair.set(k, e);
+  }
+  GAMES = new Map([...byPair.values()].map(e => [gid(e.date, e.away, e.home), e]));
+  PAIRID = new Map([...GAMES].map(([id, e]) => [pair2(e.date, e.home, e.away), id]));
+}
+function seasonOf(date) { const [y, m] = date.split("-").map(Number); const fy = m >= 8 ? y : y - 1; return `${fy}-${String(fy + 1).slice(2)}`; }
+function lastGames(t, before, n = 5) {
+  const se = seasonOf(before);
+  return (HISTALL[t] || []).filter(h => h.date && h.season === se && h.date < before).slice(-n).reverse();
+}
+function renderGame(id) {
+  const e = GAMES.get(id), body = $("gamebody");
+  if (!e) { body.innerHTML = `<a class="back" href="#next">← Next games</a><h2>Game not found</h2><p class="lede">This game isn't in the data anymore; the schedule may have changed.</p>`; return; }
+  const pre = e.vs.filter(v => v.data_through < e.date), saved = pre.length ? pre[pre.length - 1] : e.vs[e.vs.length - 1];
+  let f, src;
+  if (saved && saved.rated) { f = saved; src = `Saved forecast, version ${e.vs.indexOf(saved) + 1} of ${e.vs.length}, built from results through ${fmt(saved.data_through)}.`; }
+  else if (e.pre) { const x = e.pre; f = {p: x.p, margin: x.sp.m, hs_pred: Math.round(x.sp.hs), as_pred: Math.round(x.sp.as)}; src = "Backtest forecast: what the frozen model would have said from the ratings just before this game. It wasn't saved ahead of time."; }
+  else { f = saved; src = "Saved forecast. At least one team had no results when it was made, so treat it as a rough guess."; }
+  const neutralish = e.site !== "home";
+  const sideNote = e.site === "home" ? `at ${e.home}` : e.site === "neutral" ? "neutral site" : "site unknown; treated as neutral";
+  const kind = e.season && e.season !== CUR ? `${e.season} season` : e.conf === undefined || e.conf === false ? "Non-conference" : SIRR[e.home] === SIRR[e.away] ? `${SIRR[e.home]} division` : "Conference, cross-division";
+  const [ca, ch] = pair(e.away, e.home), r = e.result;
+  const hsR = r ? (r.home === e.home ? r.hs : r.as) : null, asR = r ? (r.home === e.home ? r.as : r.hs) : null;
+  const m = f.margin, sg = m >= 0 ? 1 : -1, mA = m + sg * ERR.m[0], mB = m + sg * ERR.m[1], mLo = Math.min(mA, mB), mHi = Math.max(mA, mB);
+  const P = (lo, hi) => Phi((hi - m) / ERR.msd) - Phi((lo - m) / ERR.msd);
+  // margin range bar, home team's point of view, on a scale centered on even
+  // scale centered on the predicted margin; colors switch teams at an even result, not at the middle of the range
+  const actMg = r ? hsR - asR : null;
+  const span = Math.ceil(Math.max(Math.abs(mLo - m), Math.abs(mHi - m), actMg != null ? Math.abs(actMg - m) : 0) / 5) * 5 + 5;
+  const X = v => ((v - m + span) / (2 * span) * 100).toFixed(2) + "%";
+  const segStop = v => ((v - mLo) / (mHi - mLo) * 100).toFixed(2) + "%";
+  const grad = mHi <= -2 ? ca : mLo >= 2 ? ch : `linear-gradient(90deg,${ca} 0%,${ca} ${segStop(-2)},${ch} ${segStop(2)},${ch} 100%)`;
+  const zeroIn = 0 > m - span && 0 < m + span;
+  const mRow = `<div class="rng mg" tabindex="0" data-tip="${esc(tipText(`Predicted margin: ${byTxt(e.home, e.away, m)}`, `95% range: ${byTxt(e.home, e.away, mLo)} to ${byTxt(e.home, e.away, mHi)}.`, `Based on how far off ${ERR.n} backtest margin predictions were.`, actMg != null ? `Actual: ${byTxt(e.home, e.away, actMg)}, ${Math.round(Math.abs(actMg - m))} points off.` : ""))}">
+      <div class="lab"><b><i class="sw" style="background:${m >= 0 ? ch : ca}"></i>${esc(byTxt(e.home, e.away, m))}</b><small>95% range: ${esc(byTxt(e.home, e.away, mLo))} to ${esc(byTxt(e.home, e.away, mHi))}</small></div>
+      <div class="t"><i style="left:${X(mLo)};width:calc(${X(mHi)} - ${X(mLo)});background:${grad}"></i>${zeroIn ? `<b style="position:absolute;left:${X(0)};top:-4px;bottom:-4px;width:2px;background:var(--ink)" title="Even"></b><em style="position:absolute;left:${X(0)};top:-20px;transform:translateX(-50%);font-size:12px;font-style:normal;color:var(--mute)">Even</em>` : ""}<u style="left:calc(${X(m)} - 1px)"></u>${actMg != null ? `<s style="left:${X(actMg)}"></s>` : ""}</div>
+      <div class="scale"><span>${esc(byTxt(e.home, e.away, m - span))}</span><span>Predicted: ${esc(byTxt(e.home, e.away, m))}</span><span>${esc(byTxt(e.home, e.away, m + span))}</span></div></div>`;
+  // margin distribution, home team's point of view, 4-point bins centered on 0
+  const c0 = 4 * Math.round(m / 4) - 2, bins = []; for (let b = c0 - 40; b <= c0 + 40; b += 4) bins.push(b);
+  const pr = bins.map(b => P(b, b + 4)), top = Math.max(...pr);
+  const actM = r ? hsR - asR : null;
+  const dist = `<div class="dist" style="grid-template-columns:repeat(${bins.length},minmax(0,1fr))">${bins.map((b, i) => {
+    const mid = b + 2, who = mid > 0 ? e.home : mid < 0 ? e.away : null, c = mid > 0 ? ch : ca;
+    const label = b === -2 ? "Within 2 points either way" : `${who} by ${Math.abs(mid > 0 ? b : b + 4)}–${Math.abs(mid > 0 ? b + 4 : b)}`;
+    const isAct = actM != null && actM >= b && actM < b + 4;
+    return `<div class="${isAct ? "act" : ""}" tabindex="0" data-tip="${esc(tipText(label, `Chance: ${(pr[i] * 100).toFixed(1)}%`, isAct ? "The actual result landed here." : ""))}" style="height:${Math.max(1.5, pr[i] / top * 100)}%;background:${b === -2 ? "var(--mute)" : c}"></div>`;
+  }).join("")}</div>
+  <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:4px"><span>${esc(byTxt(e.home, e.away, bins[0]))}</span><span>Predicted: ${esc(byTxt(e.home, e.away, m))}</span><span>${esc(byTxt(e.home, e.away, bins[bins.length - 1] + 4))}</span></div>`;
+  const outs = [[`${e.home} by 10+`, 1 - Phi((10 - m) / ERR.msd)], ["Decided by 5 or fewer", P(-5, 5)], [`${e.away} by 10+`, Phi((-10 - m) / ERR.msd)]];
+  // verdict for played games
+  let verdict = "";
+  if (r) {
+    const won = hsR > asR ? e.home : e.away, favH = f.p >= 0.5, hit = (hsR > asR) === favH, inR = actM >= mLo && actM <= mHi;
+    const srcNote = [r.src === "IHSA" ? "Score from IHSA (fan-reported); A Baseline View didn't list this game." : r.confirmed ? "Score from A Baseline View, matched by IHSA." : "Score from A Baseline View.",
+      r.site_src ? `Home and away from ${r.site_src}.` : ""].filter(Boolean).join(" ");
+    verdict = `<div class="verdict"><b>Final: ${esc(e.away)} ${asR}, ${esc(e.home)} ${hsR}${r.ot ? " (" + esc(r.ot) + ")" : ""}.</b> <span style="color:var(--mute);font-size:15px">${esc(srcNote)}</span><br> ${hit ? "The favorite won" : `Upset: ${esc(won)} had a ${pct(favH ? 1 - f.p : f.p)} chance`}. The margin was ${inR ? "inside" : "outside"} the 95% range${inR ? "" : " — a surprise even allowing for normal noise"}.</div>`;
+  }
+  // forecast history: each team's chance across versions, then the versions newest first
+  const VSHOW = 5, vlist = e.vs.map((v, i) => ({v, i})).reverse();
+  // a version is the final pre-game one only once no later one can come: the game is played or it was built from results through the day before
+  const dayBefore = (() => { const d = dt(e.date); d.setDate(d.getDate() - 1); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; })();
+  const status = v => v.data_through >= e.date ? "After tip-off; not graded" : v.made >= e.date ? "Saved on game day; not graded" : v !== saved ? "Earlier" : (e.result || v.data_through >= dayBefore) ? "Final pre-game" : "Latest so far";
+  const vrow = ({v, i}, k) => `<tr${k >= VSHOW ? ' class="vmore" hidden' : ""}><td>${i + 1}</td><td>${fmt(v.data_through)}</td><td class="n">${pct(v.p)}</td><td class="n">${esc(byTxt(e.home, e.away, v.margin))}</td><td>${status(v)}</td></tr>`;
+  // mode "p": each team's win chance; mode "m": predicted margin (home side up, away side down)
+  const vchart = mode => {
+    const W = Math.max(320, Math.min(900, (body.clientWidth || 640) - 42)), H = 220, pad = {l: mode === "m" ? 54 : 46, r: 20, t: 16, b: 34}, vs = e.vs;
+    const ms = d => +dt(d), t0 = ms(vs[0].data_through), t1 = Math.max(ms(e.date), ms(vs[vs.length - 1].data_through) + 864e5);
+    const X = d => pad.l + (W - pad.l - pad.r) * (ms(d) - t0) / Math.max(864e5, t1 - t0);
+    const mMax = Math.max(10, Math.ceil(Math.max(...vs.map(v => Math.abs(v.margin))) / 5) * 5 + 5);
+    const lo = mode === "m" ? -mMax : 0, hi = mode === "m" ? mMax : 1, mid = mode === "m" ? 0 : 0.5;
+    const Y = v => pad.t + (H - pad.t - pad.b) * (1 - (v - lo) / (hi - lo));
+    const tickLab = v => mode === "m" ? (v === 0 ? "Even" : `${v > 0 ? "+" : "−"}${Math.abs(v)}`) : `${Math.round(v * 100)}%`;
+    const ticks = mode === "m" ? [-mMax, -mMax / 2, 0, mMax / 2, mMax] : [0, 0.25, 0.5, 0.75, 1];
+    let g = "";
+    for (const v of ticks) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v === mid ? "var(--mute)" : "var(--line)"}"${v === mid ? ' stroke-dasharray="5 5"' : ""}/><text x="${pad.l - 6}" y="${Y(v) + 4}" font-size="12" text-anchor="end" fill="var(--mute)">${tickLab(v)}</text>`;
+    g += `<line x1="${X(e.date)}" x2="${X(e.date)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity=".5"/><text x="${X(e.date) - 4}" y="${H - pad.b + 16}" font-size="12" text-anchor="end" fill="var(--ink)">Tip-off ${short(e.date)}</text>`;
+    g += `<text x="${X(vs[0].data_through)}" y="${H - pad.b + 16}" font-size="12" fill="var(--mute)">${short(vs[0].data_through)}</text>`;
+    const label = (t, c, x, y, up) => { const nearEnd = x > W - pad.r - 140;
+      return `<text x="${nearEnd ? x - 10 : x + 10}" y="${y + (nearEnd ? (up ? -10 : 18) : 4)}" font-size="12" font-weight="600" text-anchor="${nearEnd ? "end" : "start"}" fill="${c}">${esc(t)}</text>`; };
+    const last = vs[vs.length - 1], lx = X(last.data_through);
+    if (mode === "p") {
+      // one line per team, in its color; the two always add to 100%
+      for (const [t, c, pf] of [[e.away, ca, v => 1 - v.p], [e.home, ch, v => v.p]]) {
+        if (vs.length > 1) g += `<path d="${vs.map((v, i) => `${i ? "L" : "M"}${X(v.data_through).toFixed(1)},${Y(pf(v)).toFixed(1)}`).join("")}" fill="none" stroke="${c}" stroke-width="3"/>`;
+        g += vs.map(v => `<circle cx="${X(v.data_through)}" cy="${Y(pf(v))}" r="6" fill="${c}" stroke="var(--bg)" stroke-width="1.5"/>`).join("");
+        g += label(t, c, lx, Y(pf(last)), pf(last) >= 0.5);
+      }
+    } else {
+      // one margin line; above even it's the home team's color, below it's the away team's
+      const id = `vm${Math.random().toString(36).slice(2, 8)}`, path = vs.map((v, i) => `${i ? "L" : "M"}${X(v.data_through).toFixed(1)},${Y(v.margin).toFixed(1)}`).join("");
+      g += `<defs><clipPath id="${id}a"><rect x="0" y="0" width="${W}" height="${Y(0)}"/></clipPath><clipPath id="${id}b"><rect x="0" y="${Y(0)}" width="${W}" height="${H}"/></clipPath></defs>`;
+      if (vs.length > 1) g += `<path d="${path}" fill="none" stroke="${ch}" stroke-width="3" clip-path="url(#${id}a)"/><path d="${path}" fill="none" stroke="${ca}" stroke-width="3" clip-path="url(#${id}b)"/>`;
+      g += vs.map(v => `<circle cx="${X(v.data_through)}" cy="${Y(v.margin)}" r="6" fill="${v.margin >= 0 ? ch : ca}" stroke="var(--bg)" stroke-width="1.5"/>`).join("");
+      g += `<text x="${pad.l + 8}" y="${Y(hi) + 15}" font-size="12" font-weight="600" fill="${ch}">${esc(e.home)} favored</text><text x="${pad.l + 8}" y="${Y(lo) - 7}" font-size="12" font-weight="600" fill="${ca}">${esc(e.away)} favored</text>`;
+    }
+    // hover anywhere: each version owns a full-height column out to halfway to its neighbors
+    const xs = vs.map(v => X(v.data_through));
+    g += vs.map((v, i) => {
+      const a = i ? (xs[i - 1] + xs[i]) / 2 : pad.l, b = i < vs.length - 1 ? (xs[i] + xs[i + 1]) / 2 : W - pad.r;
+      return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0" data-tip="${esc(tipText(`Version ${i + 1}, results through ${fmt(v.data_through)}`, ...(mode === "m" ? [`*${byTxt(e.home, e.away, v.margin)}`] : [`*${e.home} ${pct(v.p)}`, `*${e.away} ${pct(1 - v.p)}`]), `${status(v)}${status(v).endsWith("graded") ? "" : " version"}.`))}"/><line x1="${xs[i]}" x2="${xs[i]}" y1="${pad.t}" y2="${H - pad.b}" class="vguide" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`;
+    }).join("");
+    return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:${W}px;height:auto;display:block;margin:6px 0 10px" role="img" aria-label="${mode === "m" ? "Predicted margin" : "Each team's chance"} across forecast versions">${g}</svg>`;
+  };
+  const vrows = e.vs.length ? `<div class="subtabs" role="tablist" aria-label="Chart" style="margin:6px 0 0"><button role="tab" aria-selected="true" data-vc="p">Win chance</button><button role="tab" aria-selected="false" data-vc="m">Predicted margin</button></div><div data-vcp="p">${vchart("p")}</div><div data-vcp="m" hidden>${vchart("m")}</div><div class="scroll"><table class="vers stack"><thead><tr><th>Version</th><th>Results through</th><th class="n">${esc(e.home)} chance</th><th class="n">Predicted margin</th><th>Status</th></tr></thead><tbody>${vlist.map(vrow).join("")}</tbody></table></div>${vlist.length > VSHOW ? `<button id="vMore" type="button" style="margin-top:12px">See ${vlist.length - VSHOW} older version${vlist.length - VSHOW === 1 ? "" : "s"}</button>` : ""}`
+    : `<p class="note">No saved versions: this game was played before the forecast log started on Dec. 19, 2026.</p>`;
+  const teamPanel = (t, c) => {
+    const rows = lastGames(t, e.date).map(h => `<tr data-tip="${esc(pointTip(t, h))}" tabindex="0"><td>${(gp => gp ? `<a href="#${gp}">${short(h.date)}</a>` : short(h.date))(PAIRID.get(pair2(h.date, t, h.opp)))}</td><td>${h.site === "home" ? (h.home ? "vs" : "@") : "vs"} ${teamBtn(h.opp)}</td><td><span class="${h.my > h.th ? "w" : "l"}">${h.my > h.th ? "W" : "L"}</span> ${h.my}-${h.th}</td><td class="n">${Math.round(h.delta) >= 0 ? "+" : "−"}${Math.abs(Math.round(h.delta))}</td></tr>`).join("");
+    const se = seasonOf(e.date), hs0 = (HISTALL[t] || []).filter(h => h.season === se && (!h.date || h.date < e.date));
+    const before = hs0[hs0.length - 1];
+    return `<div class="panel"><h3 style="display:flex;gap:10px;align-items:center"><i class="sw" style="width:20px;height:20px;background:${c}"></i>${teamBtn(t)}</h3>
+      <p class="note">Rating before this game: ${before ? Math.round(before.r) : 1500}${SIRR[t] ? ` · ${esc(SIRR[t])} Division` : ""}</p>
+      ${rows ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Opponent</th><th>Result</th><th class="n">Rating</th></tr></thead><tbody>${rows}</tbody></table></div>` : `<p class="note">No earlier results in the data this season.</p>`}</div>`;
+  };
+  body.innerHTML = `<a class="back" href="${!r ? "#next" : e.season && e.season !== CUR ? "#history" : "#record"}">← ${!r ? "Next games" : e.season && e.season !== CUR ? "History" : "Model record"}</a>
+    <h2>${teamBtn(e.away)} ${neutralish ? "vs." : "at"} ${teamBtn(e.home)}</h2>
+    <p class="lede">${fmt(e.date)} · ${kind} · ${esc(sideNote)}</p>
+    ${verdict}
+    <div class="gp-top" style="margin-top:16px">
+      <div><h3 style="font-size:20px;margin-bottom:8px">Pre-game prediction</h3>${card(e, f, {noMeta: true, link: false, neutral: neutralish, extra: ""})}<p class="note" style="margin-top:8px">${esc(src)}</p></div>
+      <div class="panel"><h3>Predicted margin</h3><p class="note">Where the final margin should land 19 times out of 20, judging by how far off ${ERR.n} earlier margin predictions were. Black tick: prediction${r ? "; green dashes: actual" : ""}.</p>
+        <div class="ranges">${mRow}</div>
+        <p class="note" style="margin-top:12px">Rough score: ${esc(e.away)} ${f.as_pred}, ${esc(e.home)} ${f.hs_pred}. Individual team scores are much harder to call: in backtests they were off by about 9 points each, only a little better than guessing each team's average.</p></div>
+    </div>
+    <div class="panel" style="margin-top:18px"><h3>How the margin could go</h3>
+      <p class="note">Chance of each final margin, using the predicted margin and the typical miss of ${ERR.msd.toFixed(1)} points. This spread comes from the score model, so its odds can differ a little from the win chance above.${r ? " The outlined bar is where the game actually ended." : ""}</p>
+      ${dist}
+      <div class="outs">${outs.map(([n, v]) => `<div><b>${pct(v)}</b><span>${esc(n)}</span></div>`).join("")}</div></div>
+    <div class="panel" style="margin-top:18px"><h3>Forecast history</h3><p class="note">Every saved version of this forecast, newest first. Only versions built before the game's date are graded.</p>${vrows}</div>
+    <h3 style="font-size:26px;margin:24px 0 10px">The teams coming in</h3>
+    <div class="teams2">${teamPanel(e.away, ca)}${teamPanel(e.home, ch)}</div>`;
+  for (const btn of body.querySelectorAll("[data-vc]")) btn.addEventListener("click", () => {
+    for (const x of body.querySelectorAll("[data-vc]")) x.setAttribute("aria-selected", String(x === btn));
+    for (const p of body.querySelectorAll("[data-vcp]")) p.hidden = p.dataset.vcp !== btn.dataset.vc;
+  });
+  $("vMore")?.addEventListener("click", ev => { for (const tr of body.querySelectorAll("tr.vmore")) tr.hidden = false; ev.currentTarget.remove(); });
+}
+
+// ---------- history: every game, every season ----------
+let HLIMIT = 100;
+function histRows() {
+  const se = $("hSeason").value, t = $("hTeam").value.trim(), sc = $("hScope").value;
+  let xs = PREALL;
+  if (se) xs = xs.filter(x => x.season === se);
+  if (t) { const q = t.toLowerCase(); xs = xs.filter(x => x.g.home.toLowerCase().includes(q) || x.g.away.toLowerCase().includes(q)); }
+  xs = xs.filter(x => gameFits(sc, x.g.home, x.g.away, x.g.site === "neutral"));
+  if (sc === "upset") xs = xs.filter(x => (x.p >= 0.5) !== (x.res === 1));
+  return [...xs].sort((a, b) => a.g.date < b.g.date ? 1 : a.g.date > b.g.date ? -1 : 0);
+}
+function histCard(x) {
+  const g = x.g, known = g.site === "home", hw = g.hs > g.as;
+  // unknown site: the data lists the winner first, so show winner on top with "vs."
+  const [top, bot, ts, bs, tw] = known ? [g.away, g.home, g.as, g.hs, !hw] : [hw ? g.home : g.away, hw ? g.away : g.home, Math.max(g.hs, g.as), Math.min(g.hs, g.as), true];
+  const pTop = known ? 1 - x.p : (hw ? x.p : 1 - x.p), pBot = 1 - pTop;
+  const [ct, cb] = pair(top, bot);
+  const mTop = known ? -x.sp.m : (hw ? x.sp.m : -x.sp.m);
+  const favTop = pTop >= 0.5, fav = favTop ? top : bot, m = Math.abs(mTop);
+  const upset = (pTop >= 0.5) !== tw, id = PAIRID.get(pair2(g.date, g.home, g.away));
+  const real = tw ? ts - bs : bs - ts, winner = tw ? top : bot;
+  const kind = SIRR[g.home] && SIRR[g.away] ? (SIRR[g.home] === SIRR[g.away] ? `${SIRR[g.home]} division` : "SIRR, cross-division")
+    : (confOf(g.home).find(a => a.c !== "Independents" && g.site !== "neutral" && confOf(g.away).some(b => b.c === a.c))?.c ?? "") + (known ? "" : (g.site === "neutral" ? " · neutral site" : " · site unknown"));
+  const src = g.src === "IHSA" ? "IHSA" : g.confirmed ? "ABV + IHSA" : "ABV";
+  const tipTxt = tipText(`${winner} won by ${real}`, `Before the game: ${fav} ${pct(Math.max(pTop, pBot))}, predicted ${fav} by ${m < 1 ? "less than 1" : Math.round(m)}.`,
+    upset ? "An upset." : `Margin off by ${Math.round(Math.abs((tw ? 1 : -1) * real - mTop))} points.`, x.cold ? "One team had no earlier games, so this wasn't graded." : "");
+  return `<div class="g">
+    <div class="meta"><span>${fmt(g.date)}, ${g.date.slice(0, 4)}</span><span class="${SIRR[g.home] && SIRR[g.away] ? "c" : ""}">${esc(kind.replace(/^ · /, "").replace(/^\w/, c => c.toUpperCase()))}</span></div>
+    <div class="trow${tw ? " won" : ""}"><span><i class="sw" style="background:${ct}"></i>${teamBtn(top)}</span><span class="sc">${ts}</span></div>
+    <div class="trow${tw ? "" : " won"}"><span><i class="sw" style="background:${cb}"></i>${known ? "@" : "vs"} ${teamBtn(bot)}</span><span class="sc">${bs}</span></div>
+    <div class="pbar" aria-hidden="true" data-tip="${esc(tipTxt)}"><i style="width:${pTop * 100}%;background:${ct}"></i><i style="width:${pBot * 100}%;background:${cb}"></i></div>
+    <div class="pick" tabindex="0" data-tip="${esc(tipTxt)}">Final${g.ot ? ` (${esc(g.ot)})` : ""} · before: ${esc(fav)} ${pct(Math.max(pTop, pBot))}, by ${m < 1 ? "<1" : Math.round(m)}${upset ? ` · <span class="up">upset</span>` : ""} · ${src}</div>
+    ${id ? `<a class="back" style="margin:8px 0 0" href="#${id}">Game details →</a>` : ""}
+  </div>`;
+}
+function renderHistory() {
+  const xs = histRows(), cards = $("hView").value === "cards";
+  $("hcards").hidden = !cards; $("htabWrap").hidden = cards;
+  if (cards) $("hcards").innerHTML = xs.slice(0, HLIMIT).map(histCard).join("") || `<p class="lede">No games match.</p>`;
+  $("hCount").textContent = `${xs.length.toLocaleString()} game${xs.length === 1 ? "" : "s"}${xs.length > HLIMIT ? `, showing the newest ${HLIMIT}` : ""}.`;
+  if (!cards) $("htab").tBodies[0].innerHTML = xs.slice(0, HLIMIT).map(x => {
+    const g = x.g, hw = g.hs > g.as, w = hw ? g.home : g.away, l = hw ? g.away : g.home, wc = hw ? x.p : 1 - x.p;
+    const known = g.site === "home";
+    const fin = known ? `${g.as}-${g.hs}` : `${Math.max(g.hs, g.as)}-${Math.min(g.hs, g.as)}`;
+    const id = PAIRID.get(pair2(g.date, g.home, g.away));
+    return `<tr><td>${g.date.slice(0, 4)} ${short(g.date)}</td><td>${known ? `${teamBtn(g.away)} at ${teamBtn(g.home)}` : `${teamBtn(w)} vs. ${teamBtn(l)}`}${id ? ` <a href="#${id}" aria-label="Game details">→</a>` : ""}${g.ot ? ` (${esc(g.ot)})` : ""}</td><td class="sc">${fin}</td><td>${known ? "Home" : g.site === "neutral" ? "Neutral" : "Unknown"}</td><td class="n">${pct(wc)}${wc < 0.5 ? " · upset" : ""}</td><td>${g.src === "IHSA" ? "IHSA" : g.confirmed ? "ABV + IHSA" : "ABV"}</td></tr>`;
+  }).join("");
+  $("hMore").hidden = xs.length <= HLIMIT;
+}
+const SEASON_FILES = [["All seasons", "games_all_seasons.csv"], ["2026-27", "games_2026-27.csv"], ["2025-26", "games_2025-26.csv"], ["2024-25", "games_2024-25.csv"], ["2022-23", "games_2022-23.csv"]];
+async function setupDownloads() {
+  const box = $("dl");
+  box.innerHTML = SEASON_FILES.map(([n, f]) => `<button data-f="${f}">${n} (.csv)</button>`).join("") + `<span id="dlMsg" class="note" style="align-self:center"></span>`;
+  const dl = await window.claude?.use?.("downloads").catch(() => null);
+  box.addEventListener("click", async e => {
+    const b = e.target.closest("[data-f]"); if (!b) return;
+    const msg = $("dlMsg");
+    try {
+      const text = await (await fetch("csv/" + b.dataset.f)).text();
+      if (!dl) {   // a regular web host (GitHub Pages): an ordinary file download
+        const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type: "text/csv"})); a.download = b.dataset.f;
+        document.body.append(a); a.click(); a.remove(); msg.textContent = `Downloaded ${b.dataset.f}.`; return;
+      }
+      await dl.save({filename: b.dataset.f, data: text});
+      msg.textContent = `Saved ${b.dataset.f}.`;
+    } catch (err) {
+      msg.textContent = err?.code === "declined" ? "Download canceled." : err?.code === "host_unavailable" ? "This app can't save files; open it in a browser to download." : "Couldn't download that file. Try again.";
+    }
+  });
+}
+
+// ---------- simulations ----------
+const titleName = t => t.div ? `${confName(t.conf)} ${t.conf === "SIRR" ? `${t.div} Division` : t.div}` : confName(t.conf);
+const p1 = x => x >= 0.995 && x < 1 ? ">99%" : x > 0 && x < 0.005 ? "<1%" : `${Math.round(x * 100)}%`;
+const shade = x => `background:color-mix(in srgb, var(--band) ${Math.round(Math.min(1, x) * 85)}%, transparent);color:${x > 0.75 ? "#fff" : "var(--ink)"};font-weight:${x > 0.3 ? 700 : 400}`;
+function renderSims() {
+  const S = D.sims;
+  if (!S) { $("simLede").textContent = "No simulations have been run yet."; return; }
+  $("simLede").innerHTML = `Each page plays out the rest of the season ${S.n.toLocaleString()} times with the model, using results through ${fmt(S.run)}. Ratings move inside each simulated season, so a team that starts hot in a run stays stronger in that run. These are the model's odds, not a prediction that any one result will happen.`;
+  const firstDay = t => (t.games || []).reduce((m, g) => g.date < m ? g.date : m, "9999");
+  const lastDay = t => t.end || (t.games || []).reduce((m, g) => g.date > m ? g.date : m, "0000");
+  const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  const live = t => firstDay(t) <= today && today <= lastDay(t);
+  const all = [...S.tournaments.map(t => ({t, sim: true})), ...(S.pending || []).map(t => ({t, sim: false}))]
+    .sort((a, b) => (live(b.t) - live(a.t)) || firstDay(a.t).localeCompare(firstDay(b.t)) || (a.t.short || "").localeCompare(b.t.short || ""));
+  $("simTours").innerHTML = all.map(({t, sim}) => `<a href="#sim-${t.slug}"${live(t) ? ' class="live"' : ""}><b>${esc(t.short || t.name)}</b><span>${esc(t.dates)} · at ${esc(t.host)} · ${sim ? `favorite: ${esc(t.teams[0].team)} ${p1(t.teams[0].champ)}` : `${t.field.length} teams · <i>not simulated yet</i>`}</span></a>`).join("");
+  const by = new Map(); for (const t of S.titles) { if (!by.has(t.conf)) by.set(t.conf, []); by.get(t.conf).push(t); }
+  $("simTitles").innerHTML = [...by].map(([c, ts]) => `<h4 style="margin:14px 0 0">${esc(confName(c))}</h4><div class="simlist" style="margin-top:8px">${ts.map(t => `<a href="#sim-${t.slug}"><b>${esc(t.div ? (c === "SIRR" ? `${t.div} Division` : t.div) : "League title")}</b><span>Favorite: ${esc(t.teams[0].team)} ${p1(t.teams[0].title)} · ${t.games_left.length} league game${t.games_left.length === 1 ? "" : "s"} left on the schedule</span></a>`).join("")}</div>`).join("");
+}
+// bracket drawing: the main (winners) bracket, first round on the left, champion on the right
+function bracketHTML(t, simulated) {
+  const B = t.bracket; if (!B) return "";
+  const byId = new Map(t.games.map(g => [g.id, g]));
+  const result = g => D.games.find(x => pair2(x.date, x.home, x.away) === pair2(g.date, g.a, g.b));
+  const fcast = g => { const id = PAIRID.get(pair2(g.date, g.a, g.b)), e = id && GAMES.get(id); if (!e) return null;
+    const pre = e.vs.filter(v => v.data_through < e.date), v = pre.length ? pre[pre.length - 1] : e.vs[e.vs.length - 1]; return {id, e, v}; };
+  const slot = (team, right, cls = "") => `<div class="bks${cls}"><span>${team}</span><span class="n">${right}</span></div>`;
+  const first = B.order.map(id => byId.get(id)).filter(Boolean);
+  const cols = [];
+  cols.push({h: `First round${first[0] ? ` · ${short(first[0].date)}` : ""}`, ms: first.map(g => {
+    const r = result(g), f = fcast(g);
+    const side = tm => { const sc = r ? (tm === r.home ? r.hs : r.as) : null, won = r && sc === Math.max(r.hs, r.as);
+      const pr = simulated ? g.reach?.[tm]?.win : f ? (tm === f.e.home ? f.v.p : 1 - f.v.p) : null;
+      return slot(`<i class="sw" style="background:${col(tm)}"></i>${teamBtn(tm)}`, r ? `<b style="color:var(--ink)">${sc}</b>${won ? " W" : ""}` : pr != null ? `<b style="color:var(--ink)">${pct(pr)}</b>` : ""); };
+    return `<div class="bkm"><div class="meta">${f ? `<a href="#${f.id}">Game ${esc(g.id.slice(1))}</a>` : `Game ${esc(g.id.slice(1))}`}${g.time ? ` · ${esc(g.time)}` : ""}</div>${side(g.a)}${side(g.b)}</div>`;
+  })});
+  // later rounds: for a simulated bracket, each slot lists the likeliest teams to reach it
+  let feeders = first.map(g => g.id);
+  B.rounds.forEach((rd, ri) => {
+    const n = feeders.length / 2, ms = [];
+    for (let i = 0; i < n; i++) {
+      const fa = feeders[2 * i], fb = feeders[2 * i + 1], gid2 = rd.games?.[i], g2 = gid2 && byId.get(gid2);
+      const cand = f => { const gf = byId.get(f); if (!simulated || !gf?.reach) return slot(ri === 0 ? `Winner of Game ${esc(f.slice(1))}` : "To be decided", "", " tbd");
+        return Object.entries(gf.reach).filter(([, v]) => v.win > 0).sort((x, y) => y[1].win - x[1].win).slice(0, 2)
+          .map(([tm, v], k) => slot(`${k ? "" : ""}<i class="sw" style="background:${col(tm)}"></i>${teamBtn(tm)}`, p1(v.win), k ? " tbd" : "")).join(""); };
+      ms.push(`<div class="bkm">${g2 ? `<div class="meta">Game ${esc(g2.id.slice(1))}${g2.time ? ` · ${esc(g2.time)}` : ""}</div>` : ""}${cand(fa)}${cand(fb)}</div>`);
+    }
+    cols.push({h: `${esc(rd.name)}${rd.date ? ` · ${short(rd.date)}` : ""}`, ms});
+    feeders = (rd.games && rd.games.length === n) ? rd.games : Array.from({length: n}, (_, i) => `R${ri}_${i}`);
+  });
+  // champion
+  const last = byId.get(feeders[0]);
+  const champ = simulated && last?.reach ? Object.entries(last.reach).filter(([, v]) => v.win > 0).sort((x, y) => y[1].win - x[1].win).slice(0, 4)
+    .map(([tm, v]) => slot(`<i class="sw" style="background:${col(tm)}"></i>${teamBtn(tm)}`, `<b style="color:var(--ink)">${p1(v.win)}</b>`)).join("") : slot("Champion", "", " tbd");
+  cols.push({h: "Champion", ms: [`<div class="bkm">${champ}</div>`]});
+  return `<div class="panel" style="margin-top:18px"><h3>Bracket</h3><p class="note">${simulated ? "First-round boxes show each team's chance to win that game. Later boxes show the two teams most likely to fill each spot, with the chance they get there; the champion box shows the likeliest winners." : "First-round boxes show each team's chance to win. Later rounds fill in as results come in."} Placement games for the other spots are listed below.${B.note ? " " + esc(B.note) : ""}</p>
+    <div class="bk">${cols.map((c, i) => `<h5 style="grid-column:${i + 1};grid-row:1">${c.h}</h5><div class="bkcol" style="grid-column:${i + 1}">${c.ms.join("")}</div>`).join("")}</div></div>`;
+}
+function simGameLink(date, a, b) { const id = PAIRID.get(pair2(date, a, b)); return id ? `<a href="#${id}" style="font-size:13px">Game page →</a>` : ""; }
+function renderSimPage(slug) {
+  const S = D.sims, body = $("simbody");
+  const tr = S?.tournaments.find(t => t.slug === slug), ti = S?.titles.find(t => t.slug === slug), tp = S?.pending?.find(t => t.slug === slug);
+  const back = `<a class="back" href="#simulations">← Simulations</a>`;
+  const how = `<p class="note">Simulated ${S ? S.n.toLocaleString() : ""} times with results through ${S ? fmt(S.run) : ""}. Percentages are shares of those runs. ${tr ? "Each place column adds up to 100%." : "Title chances can add up to more than 100%, because a shared title counts for every team in the tie."} Click a team for its page.</p>`;
+  if (tr) {
+    const n = tr.teams.length, places = ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th"].slice(0, n);
+    const table = `<div class="scroll"><table class="heat"><thead><tr><th>Team</th><th class="n">Champion</th><th class="n">Reaches final</th><th class="n">Wins first game</th><th class="n">Avg. finish</th>${places.map(p => `<th class="n">${p}</th>`).join("")}</tr></thead><tbody>${tr.teams.map(r => `<tr><td><i class="sw" style="background:${col(r.team)}"></i>${teamBtn(r.team)}</td><td class="n"><b>${p1(r.champ)}</b></td><td class="n">${p1(r.final)}</td><td class="n">${p1(r.semi)}</td><td class="n">${r.avg_place.toFixed(1)}</td>${r.place.map(x => `<td class="h" style="${shade(x)}">${x ? p1(x) : ""}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    const desc = s => s.startsWith("W:") ? `Winner of ${s.slice(2).replace("G", "Game ")}` : s.startsWith("L:") ? `Loser of ${s.slice(2).replace("G", "Game ")}` : s;
+    const days = [...new Set(tr.games.map(g => g.date))];
+    const gcard = g => {
+      const fixed = !g.a.includes(":");
+      const head = `<div class="meta"><span>Game ${g.id.slice(1)} · ${esc(g.round)}</span><span>${short(g.date)}, ${esc(g.time)}</span></div>`;
+      if (fixed) {
+        const ra = g.reach[g.a]?.win ?? 0, rb = g.reach[g.b]?.win ?? 0;
+        return `<div class="bg">${head}${[[g.a, ra], [g.b, rb]].map(([t, w]) => `<div class="r"><span><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}</span><span class="n"><b style="color:var(--ink)">${p1(w)}</b></span></div>`).join("")}<div style="margin-top:6px">${simGameLink(g.date, g.a, g.b)}</div></div>`;
+      }
+      const reach = Object.entries(g.reach).sort((x, y) => y[1].in - x[1].in);
+      return `<div class="bg">${head}<div class="note" style="margin:0 0 6px">${esc(desc(g.a))} vs. ${esc(desc(g.b))}</div>
+        <div class="r" style="font-size:13px;color:var(--mute)"><span>Team</span><span>Plays in it · wins it</span></div>
+        ${reach.map(([t, v]) => `<div class="r"><span><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}</span><span class="n">${p1(v.in)} · <b style="color:var(--ink)">${p1(v.win)}</b></span></div>`).join("")}
+        <details style="margin-top:6px"><summary style="cursor:pointer;font-size:14px">Most likely matchups</summary>${g.matchups.map(m => `<div class="r" style="font-size:14px"><span>${esc(m.a)} vs. ${esc(m.b)}</span><span class="n">${p1(m.share)} of runs; ${esc(m.a_wins >= 0.5 ? m.a : m.b)} wins ${p1(Math.max(m.a_wins, 1 - m.a_wins))}</span></div>`).join("")}</details></div>`;
+    };
+    body.innerHTML = `${back}<h2>${esc(tr.name)}</h2><p class="lede">${esc(tr.dates)} · hosted by ${teamBtn(tr.host)} · ${esc(tr.format)} ${tr.host} plays at home; every other game is treated as a neutral site.</p>
+      <div class="panel" style="margin-top:14px"><h3>How each team finishes</h3>${how}${table}</div>
+      ${bracketHTML(tr, true)}
+      <div class="panel" style="margin-top:18px"><h3>Game by game</h3><p class="note">First-round games show each team's chance to win. Later games show how often each team ends up playing in that game, and how often it wins it.</p>
+      <div class="bracket">${days.map(d => `<div><h4>${fmt(d)}</h4>${tr.games.filter(g => g.date === d).map(gcard).join("")}</div>`).join("")}</div></div>
+      <p class="note" style="margin-top:14px">Bracket from <a href="${esc(tr.source)}" target="_blank" rel="noopener">A Baseline View's tournament page</a>.</p>`;
+    return;
+  }
+  if (ti) {
+    const recOf = r => `${r.w}-${r.l}`, proj = r => `${r.proj_w.toFixed(1)}-${r.proj_l.toFixed(1)}`;
+    const table = `<div class="scroll"><table class="heat"><thead><tr><th>Team</th><th class="n">Title (incl. shared)</th><th class="n">Outright</th><th class="n">${ti.by_div ? "Division" : "League"} record now</th><th class="n">Games left</th><th class="n">Projected final</th><th class="n">Projected overall</th></tr></thead><tbody>${ti.teams.map(r => `<tr><td><i class="sw" style="background:${col(r.team)}"></i>${teamBtn(r.team)}</td><td class="h" style="${shade(r.title)}"><b>${p1(r.title)}</b></td><td class="n">${p1(r.outright)}</td><td class="n">${recOf(r)}</td><td class="n">${r.left}</td><td class="n">${proj(r)}</td><td class="n">${r.season_w.toFixed(0)}-${r.season_l.toFixed(0)}</td></tr>`).join("")}</tbody></table></div>`;
+    const left = ti.games_left.map(g => { const id = PAIRID.get(pair2(g.date, g.home, g.away)), e = id && GAMES.get(id), v = e && e.vs[e.vs.length - 1];
+      return `<tr><td>${id ? `<a href="#${id}">${short(g.date)}</a>` : short(g.date)}</td><td>${teamBtn(g.away)} @ ${teamBtn(g.home)}</td><td class="n">${v ? `${esc(v.p >= 0.5 ? g.home : g.away)} ${pct(Math.max(v.p, 1 - v.p))}` : ""}</td></tr>`; }).join("");
+    const rule = ti.conf === "SIRR" ? "The division title goes to the best division record; teams tied at the top share it." : ti.by_div ? "Counted by division record: games between two division members that weren't at a tournament site. Teams tied at the top share it." : "Counted by league record: games between two league members that weren't at a tournament site, so a non-league meeting between members can count. Teams tied at the top share it.";
+    body.innerHTML = `${back}<h2>${esc(titleName(ti))} title</h2><p class="lede">${rule}${ti.conf === "SIRR" ? "" : " The remaining league schedule comes from the teams' schedules on A Baseline View, so a missing game would change these odds."}</p>
+      <div class="panel" style="margin-top:14px"><h3>Title chances</h3>${how}${table}<p class="note" style="margin-top:8px">In ${p1(ti.shared_any)} of runs the title is shared. "Projected overall" is the average full-season record across every game on the schedule we track.</p></div>
+      <div class="panel" style="margin-top:18px"><h3>${ti.games_left.length} ${ti.by_div ? "division" : "league"} game${ti.games_left.length === 1 ? "" : "s"} left</h3>${left ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Game</th><th class="n">Forecast</th></tr></thead><tbody>${left}</tbody></table></div>` : `<p class="note">None left on the schedule.</p>`}</div>`;
+    return;
+  }
+  if (tp) {
+    const res = (g) => D.games.find(x => x.date === g.date && pair2(x.date, x.home, x.away) === pair2(g.date, g.a, g.b));
+    const rec = {}; for (const t of tp.field) rec[t] = {w: 0, l: 0};
+    for (const g of tp.games) { const r = res(g); if (!r) continue; const hw = r.hs > r.as; rec[hw ? r.home : r.away].w++; rec[hw ? r.away : r.home].l++; }
+    const played = tp.games.filter(res).length;
+    const card = g => {
+      const r = res(g), id = PAIRID.get(pair2(g.date, g.a, g.b)), e = id && GAMES.get(id);
+      const pre = e ? e.vs.filter(v => v.data_through < e.date) : [], v = pre.length ? pre[pre.length - 1] : e && e.vs[e.vs.length - 1];
+      const chance = t => !v ? "" : pct(t === e.home ? v.p : 1 - v.p);
+      const atHome = [g.a, g.b].includes(g.host) ? g.host : null;   // the host school plays at home; other games are neutral
+      const rows = [g.a, g.b].map(t => {
+        const sc = r ? (t === r.home ? r.hs : r.as) : null, won = r && sc === Math.max(r.hs, r.as);
+        return `<div class="r"><span><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}${atHome === t ? ` <span style="color:var(--mute);font-size:13px">(home)</span>` : ""}</span><span class="n">${r ? `<b style="color:var(--ink)">${sc}</b>${won ? " W" : ""}` : `<b style="color:var(--ink)">${chance(t)}</b>`}</span></div>`;
+      }).join("");
+      return `<div class="bg"><div class="meta"><span>${esc(g.round)}</span><span>${short(g.date)}${r ? " · final" : ""}</span></div>${rows}${r && v ? `<div class="note" style="margin:6px 0 0">Before: ${esc(v.p >= 0.5 ? e.home : e.away)} ${pct(Math.max(v.p, 1 - v.p))}${(v.p >= 0.5) !== (r.home === e.home ? r.hs > r.as : r.as > r.hs) ? " · upset" : ""}</div>` : ""}${id ? `<div style="margin-top:6px"><a href="#${id}" style="font-size:13px">Game page →</a></div>` : ""}</div>`;
+    };
+    const days = [...new Set(tp.games.map(g => g.date))].sort();
+    const field = [...tp.field].sort((a, b) => rating(b) - rating(a));
+    body.innerHTML = `${back}<h2>${esc(tp.name)}</h2><p class="lede">${esc(tp.dates)} · at ${esc(tp.host)}. ${esc(tp.format)}</p>
+      <div class="empty" style="margin-top:12px;color:var(--ink)"><b>Not simulated yet.</b> This page shows the field and the games posted so far, each with its forecast. Title odds come once the simulation is set up for this format.</div>
+      <div class="panel" style="margin-top:16px"><h3>The field</h3><p class="note">Ranked by current rating.${played ? ` Tournament record from the ${played} game${played === 1 ? "" : "s"} played so far.` : ""}</p>
+      <div class="scroll"><table><thead><tr><th>Team</th><th class="n">Rating</th><th class="n">Season record</th>${played ? `<th class="n">In this tournament</th>` : ""}</tr></thead><tbody>${field.map(t => { const [w, l] = seasonRecord(t); return `<tr><td><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}</td><td class="n">${t in R ? Math.round(rating(t)) : "new"}</td><td class="n">${w + l ? `${w}-${l}` : "no games yet"}</td>${played ? `<td class="n">${rec[t].w}-${rec[t].l}</td>` : ""}</tr>`; }).join("")}</tbody></table></div></div>
+      ${bracketHTML(tp, false)}${tp.bracket_note ? `<p class="note" style="margin-top:12px">${esc(tp.bracket_note)}</p>` : ""}
+      <div class="panel" style="margin-top:18px"><h3>Games posted so far</h3><p class="note">Each team's chance to win, from the newest forecast saved before the game. Played games show the final score.${tp.games.some(g => g.round === "First round") ? " Later rounds aren't listed until the matchups are known." : ""}</p>
+      <div class="bracket">${days.map(d => `<div><h4>${fmt(d)}</h4>${tp.games.filter(g => g.date === d).map(card).join("")}</div>`).join("")}</div></div>
+      <p class="note" style="margin-top:14px">Schedule from <a href="${esc(tp.source)}" target="_blank" rel="noopener">A Baseline View's tournament page</a>.</p>`;
+    return;
+  }
+  body.innerHTML = `${back}<h2>Simulation not found</h2><p class="lede">This page isn't in the latest simulations.</p>`;
+}
+// ---------- teams tab and team pages ----------
+const tslug = t => "team-" + t.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+let TPAGE = null;
+function teamTile(t) {
+  const [w, l] = seasonRecord(t);
+  return `<a href="#${tslug(t)}"><i class="sw" style="background:${col(t)}"></i>${esc(t)}<span>${w + l ? `${w}-${l} · ` : ""}${Math.round(rating(t))}</span></a>`;
+}
+function renderTeams() {
+  const q = $("tpFind").value.trim().toLowerCase(), hit = t => !q || t.toLowerCase().includes(q);
+  const listed = new Set();
+  let h = "";
+  for (const c of D.conferences || []) {
+    const ts = c.divisions.flatMap(dv => dv.teams).filter(t => t in R && hit(t)).sort((a, b) => rating(b) - rating(a));
+    ts.forEach(t => listed.add(t));
+    if (ts.length) h += `<h3 class="tconf">${esc(c.name === "SIRR" ? "River-to-River" : c.name === "Independents" ? "Independents and others" : c.name)}</h3><div class="tgrid">${ts.map(teamTile).join("")}</div>`;
+  }
+  const rest = Object.keys(R).filter(t => !listed.has(t) && !SIRR[t] && hit(t)).sort();
+  if (rest.length) h += `<h3 class="tconf">Other teams in the data</h3><p class="note" style="margin-top:-4px">Schools outside the leagues on A Baseline View's standings page, mostly opponents in tournaments and statewide pastes. Many have only a few games.</p><div class="tgrid">${rest.map(teamTile).join("")}</div>`;
+  $("tlist").innerHTML = h || `<p class="lede">No team matches “${esc(q)}”.</p>`;
+}
+function drawTeamPageChart() {
+  if (!TPAGE || !$("tpChart")) return;
+  drawChart({svg: $("tpChart"), mode: $("tpView").value, team: TPAGE, legend: $("tpLegend")});
+}
+function renderTeamPage(h) {
+  const t = Object.keys(R).find(x => tslug(x) === h), body = $("teambody");
+  if (!t) { body.innerHTML = `<a class="back" href="#teams">← Teams</a><h2>Team not found</h2>`; return; }
+  TPAGE = t;
+  const all = Object.keys(R).sort((a, b) => rating(b) - rating(a)), rank = all.indexOf(t) + 1;
+  const [w, l] = seasonRecord(t), lab = confLabel(t);
+  const confTxt = SIRR[t] ? `River-to-River, ${SIRR[t]} Division` : lab || "Not in a listed league";
+  // upcoming: newest saved version of each future game
+  const up = [...versions().values()].filter(vs => vs[0].date > D.updated && (vs[0].home === t || vs[0].away === t)).map(vs => vs[vs.length - 1]).sort(byDate);
+  const played = PREALL.filter(x => x.season === CUR && (x.g.home === t || x.g.away === t)).sort((a, b) => a.g.date < b.g.date ? 1 : -1);
+  const events = (D.events?.[t] || []).filter(e => e.date >= D.updated);
+  const past = ["2025-26", "2024-25", "2022-23"].map(se => {
+    const xs = PREALL.filter(x => x.season === se && (x.g.home === t || x.g.away === t));
+    if (!xs.length) return "";
+    const ww = xs.filter(x => (x.g.home === t) === (x.g.hs > x.g.as)).length;
+    const hs = (HISTALL[t] || []).filter(p => p.season === se && p.date), fin = hs.length ? hs[hs.length - 1].r : null;
+    const hi = hs.length ? Math.max(...hs.map(p => p.r)) : null;
+    const pf = xs.reduce((a, x) => a + (x.g.home === t ? x.g.hs : x.g.as), 0), pa = xs.reduce((a, x) => a + (x.g.home === t ? x.g.as : x.g.hs), 0);
+    return `<tr><td>${se}</td><td class="n">${ww}-${xs.length - ww}</td><td class="n">${(pf / xs.length).toFixed(1)}-${(pa / xs.length).toFixed(1)}</td><td class="n">${fin ? Math.round(fin) : "–"}</td><td class="n">${hi ? Math.round(hi) : "–"}</td></tr>`;
+  }).join("");
+  const SEASON_NOTE = "2025-26 is missing some holiday weeks and the playoffs; 2024-25 stops on Jan. 24; there's no 2023-24 data.";
+  body.innerHTML = `<a class="back" href="#teams">← Teams</a>
+    <div class="thead"><i style="background:${col(t)}"></i><h2>${esc(t)}</h2></div>
+    <p class="lede" style="margin-bottom:18px">${esc(confTxt)}</p>
+    <div class="figs"><div><b>${Math.round(rating(t))}</b><span>Rating, #${rank} of ${all.length}</span></div><div><b>${w}-${l}</b><span>This season</span></div>${up.length ? `<div><b>${up.length}</b><span>Upcoming games on file</span></div>` : ""}</div>
+    <h3 style="font-size:26px;margin:22px 0 8px">Upcoming</h3>
+    ${up.length ? `<div class="gcards">${up.map(f => card(f, f)).join("")}</div>` : `<p class="note">No upcoming games on file. Schedules come from A Baseline View's pages for the River-to-River and the 11 other leagues plus independents on its standings page; other teams' games appear once they're played.</p>`}
+    ${events.length ? `<p class="note" style="margin-top:10px">Tournaments: ${events.map(e => `${esc(e.event)} (${short(e.date)})`).join("; ")}</p>` : ""}
+    <h3 style="font-size:26px;margin:28px 0 8px">Results this season</h3>
+    ${played.length ? `<div class="hcards">${played.map(histCard).join("")}</div>` : `<p class="note">No games this season in the data yet.</p>`}
+    <h3 style="font-size:26px;margin:28px 0 8px">Rating</h3>
+    <div class="mu" style="margin-bottom:6px"><div><label for="tpView">Chart</label><select id="tpView"><option value="one">This season</option><option value="hist">All seasons</option></select></div></div>
+    <svg id="tpChart" role="img" aria-label="${esc(t)} rating over time"></svg><div class="legend" id="tpLegend"></div>
+    <h3 style="font-size:26px;margin:28px 0 8px">Past seasons</h3>
+    ${past ? `<div class="scroll"><table class="stack"><thead><tr><th>Season</th><th class="n">Record in the data</th><th class="n">Points for-against per game</th><th class="n">Final rating</th><th class="n">Peak rating</th></tr></thead><tbody>${past}</tbody></table></div><p class="note" style="margin-top:6px">${SEASON_NOTE}</p>` : `<p class="note">No games from earlier seasons in the data.</p>`}`;
+  $("tpView").addEventListener("change", drawTeamPageChart);
+  drawTeamPageChart();
+}
+
+const TABS = ["next", "standings", "ratings", "teams", "simulations", "record", "history", "about"];
+function show() {
+  const h = location.hash.slice(1), isGame = h.startsWith("game-"), isTeam = h.startsWith("team-"), isSim = h.startsWith("sim-");
+  const id = isGame ? "game" : isTeam ? "team" : isSim ? "sim" : TABS.includes(h) ? h : "next";
+  for (const t of [...TABS, "game", "team", "sim"]) $(t).hidden = t !== id;
+  if (isGame) { renderGame(h); scrollTo(0, 0); }
+  if (isTeam) { renderTeamPage(h); scrollTo(0, 0); }
+  if (isSim) { renderSimPage(h.slice(4)); scrollTo(0, 0); }
+  for (const a of document.querySelectorAll(".tabs a")) {
+    if (a.getAttribute("href") === "#" + (id === "team" ? "teams" : id === "sim" ? "simulations" : id)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  }
+  if (id === "ratings") drawChart();
+  if (id === "record") { drawCalib(); drawConv(); drawBold(); drawLead(); }
+  if (id === "history") renderHistory();
+}
+
+async function start() {
+  try { D = await (await fetch("data.json")).json(); }
+  catch (e) { $("sub").textContent = "Couldn't load the results file. Try reloading the page."; return; }
+  for (const [div, ts] of Object.entries(D.divisions)) for (const t of ts) SIRR[t] = div;
+  for (const c of D.conferences || []) for (const dv of c.divisions) for (const t of dv.teams) (CONF[t] ||= []).push({c: c.name, d: dv.name});
+  for (const [t, cs] of Object.entries(D.colors || {})) if (!COLORS[t]) COLORS[t] = cs;
+  const others = (D.conferences || []).filter(c => c.name !== "SIRR");
+  $("stConf").innerHTML = `<option value="all">All leagues</option>` + (D.conferences || []).map(c => `<option value="${esc(c.name)}">${esc(confName(c.name))}</option>`).join("");
+  $("rScope").innerHTML = teamScopeOpts("All rated teams");
+  $("fScope").innerHTML = gameScopeOpts();
+  $("hScope").innerHTML = gameScopeOpts(`<option value="upset">Upsets only</option>`);
+  runElo();
+  const rec = records();
+  $("sub").textContent = `Boys basketball, 2026-27. Results through ${fmt(D.updated)}: ${D.games.length} games this season, ${(D.prev_games || []).length} from last season, ${Object.keys(R).length} teams rated.`;
+  renderScores(); buildGames();
+  renderRatings(rec); renderGames(); renderStandings(rec); renderRecord(); renderConvergence(); renderBold();
+  $("tSel").value = Object.keys(SIRR).sort((a, b) => rating(b) - rating(a))[0];
+  renderTeam(); renderTeams(); renderSims();
+  $("issues").innerHTML = D.issues.map(s => `<li>${esc(s)}</li>`).join("");
+  $("fTeam").addEventListener("change", renderGames);
+  $("fScope").addEventListener("change", () => { NLIMIT = 18; renderGames(); });
+  $("gMore").addEventListener("click", () => { NLIMIT += 36; renderGames(); });
+  $("tSel").addEventListener("change", renderTeam);
+  $("tSel").addEventListener("input", () => { if ($("tSel").value in R) renderTeam(); });
+  $("rScope").addEventListener("change", renderRtab);
+  $("stConf").addEventListener("change", () => renderStandings(rec));
+  $("btSeason").addEventListener("change", () => { renderBacktest(); renderScores(); });
+  for (const b of document.querySelectorAll(".subtabs button")) b.addEventListener("click", () => { setRecTab(b.dataset.rt); if (!$("record").hidden) { drawCalib(); drawLead(); } });
+  $("rFind").addEventListener("input", renderRtab);
+  for (const id of ["hSeason", "hScope", "hView"]) $(id).addEventListener("change", () => { HLIMIT = 100; renderHistory(); });
+  $("hTeam").addEventListener("input", () => { HLIMIT = 100; renderHistory(); });
+  $("hMore").addEventListener("click", () => { HLIMIT += 200; renderHistory(); });
+  $("hSeason").innerHTML += ["2026-27", "2025-26", "2024-25", "2022-23"].map(x => `<option>${x}</option>`).join("");
+  $("hSeasons").innerHTML = [["2026-27", "this season, through " + short(D.updated)], ["2025-26", "late Nov. to Feb. 21, gaps"], ["2024-25", "Nov. 25 to Jan. 24"], ["2022-23", "Nov. 21 to Mar. 6, with playoffs"]].map(([k, n]) => {
+    const c = PREALL.filter(x => x.season === k).length;
+    return `<div><b>${c.toLocaleString()}</b><span>${k} games · ${n}</span></div>`;
+  }).join("");
+  setupDownloads();
+  $("tView").addEventListener("change", renderTeam);
+  $("legend").addEventListener("click", e => {
+    const b = e.target.closest("[data-pick]");
+    if (!b) return;
+    $("tSel").value = b.dataset.pick; $("tView").value = "one"; renderTeam();
+  });
+  $("tpFind").addEventListener("input", renderTeams);
+  $("tpFind").addEventListener("change", () => { const t = $("tpFind").value; if (t in R) location.hash = tslug(t); });
+  $("dots").addEventListener("click", e => { const d = e.target.closest("[data-i]"); if (d) pinPick(+d.dataset.i); });
+  $("dots").addEventListener("keydown", e => { const d = e.target.closest("[data-i]"); if (d && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pinPick(+d.dataset.i); } });
+  document.addEventListener("click", e => {
+    const b = e.target.closest(".tm");
+    if (!b) return;
+    location.hash = tslug(b.dataset.t);
+  });
+  addEventListener("hashchange", show);
+  show();
+  const ro = new ResizeObserver(() => { drawChart(); if (!$("team").hidden) drawTeamPageChart(); drawCalib(); drawConv(); drawBold(); drawLead(); }); ro.observe(document.body);
+  addEventListener("claude:export", e => e.detail.setRows("#rtab", Object.keys(SIRR).map(t => ({Team: t, Division: SIRR[t], Rating: Math.round(rating(t)), Record: `${rec[t].w}-${rec[t].l}`}))));
+}
+start();
+}
+</script>
+</body>
+</html>

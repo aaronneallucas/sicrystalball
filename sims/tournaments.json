@@ -1,0 +1,1351 @@
+[
+ {
+  "slug": "cobden-appleknocker",
+  "name": "Cobden “Appleknocker” Holiday Tournament",
+  "short": "Appleknocker Tournament",
+  "host": "Cobden",
+  "dates": "Dec. 28–30, 2026",
+  "source": "https://abaselineview.com/abvtourcobden.html",
+  "format": "Eight-team bracket that plays out every place: first-round losers play for fifth through eighth.",
+  "games": [
+   {
+    "id": "G1",
+    "round": "First round",
+    "date": "2026-12-28",
+    "time": "10:00 am",
+    "a": "Ullin Century",
+    "b": "Pope County"
+   },
+   {
+    "id": "G2",
+    "round": "First round",
+    "date": "2026-12-28",
+    "time": "11:30 am",
+    "a": "Cairo",
+    "b": "Elverado"
+   },
+   {
+    "id": "G3",
+    "round": "First round",
+    "date": "2026-12-28",
+    "time": "1:00 pm",
+    "a": "Egyptian",
+    "b": "Zeigler-Royalton"
+   },
+   {
+    "id": "G4",
+    "round": "First round",
+    "date": "2026-12-28",
+    "time": "2:30 pm",
+    "a": "Cobden",
+    "b": "Johnston City"
+   },
+   {
+    "id": "G5",
+    "round": "Consolation semifinal",
+    "date": "2026-12-29",
+    "time": "10:00 am",
+    "a": "L:G1",
+    "b": "L:G2"
+   },
+   {
+    "id": "G6",
+    "round": "Consolation semifinal",
+    "date": "2026-12-29",
+    "time": "11:30 am",
+    "a": "L:G3",
+    "b": "L:G4"
+   },
+   {
+    "id": "G7",
+    "round": "Semifinal",
+    "date": "2026-12-29",
+    "time": "1:00 pm",
+    "a": "W:G1",
+    "b": "W:G2"
+   },
+   {
+    "id": "G8",
+    "round": "Semifinal",
+    "date": "2026-12-29",
+    "time": "2:30 pm",
+    "a": "W:G3",
+    "b": "W:G4"
+   },
+   {
+    "id": "G9",
+    "round": "Seventh place",
+    "date": "2026-12-30",
+    "time": "10:00 am",
+    "a": "L:G5",
+    "b": "L:G6",
+    "place": 7
+   },
+   {
+    "id": "G10",
+    "round": "Consolation championship",
+    "date": "2026-12-30",
+    "time": "11:30 am",
+    "a": "W:G5",
+    "b": "W:G6",
+    "place": 5
+   },
+   {
+    "id": "G11",
+    "round": "Third place",
+    "date": "2026-12-30",
+    "time": "1:00 pm",
+    "a": "L:G7",
+    "b": "L:G8",
+    "place": 3
+   },
+   {
+    "id": "G12",
+    "round": "Championship",
+    "date": "2026-12-30",
+    "time": "2:30 pm",
+    "a": "W:G7",
+    "b": "W:G8",
+    "place": 1
+   }
+  ],
+  "bracket": {
+   "order": [
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+   ],
+   "rounds": [
+    {
+     "name": "Semifinals",
+     "date": "2026-12-29",
+     "games": [
+      "G7",
+      "G8"
+     ]
+    },
+    {
+     "name": "Championship",
+     "date": "2026-12-30",
+     "games": [
+      "G12"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "dongola-christmas",
+  "name": "Dongola Christmas Tournament",
+  "short": "Dongola Christmas",
+  "host": "Dongola",
+  "dates": "Dec. 19, 21 and 22, 2026",
+  "source": "https://abaselineview.com/abvtourdongola.html",
+  "format": "Four-team round robin: everyone plays everyone once; best record wins.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-19",
+    "a": "Ullin Century",
+    "b": "Egyptian",
+    "host": "Dongola",
+    "id": "G1",
+    "round": "Round robin"
+   },
+   {
+    "date": "2026-12-19",
+    "a": "Dongola",
+    "b": "Joppa-Maple Grove",
+    "host": "Dongola",
+    "id": "G2",
+    "round": "Round robin"
+   },
+   {
+    "date": "2026-12-21",
+    "a": "Joppa-Maple Grove",
+    "b": "Ullin Century",
+    "host": "Dongola",
+    "id": "G3",
+    "round": "Round robin"
+   },
+   {
+    "date": "2026-12-21",
+    "a": "Egyptian",
+    "b": "Dongola",
+    "host": "Dongola",
+    "id": "G4",
+    "round": "Round robin"
+   },
+   {
+    "date": "2026-12-22",
+    "a": "Egyptian",
+    "b": "Joppa-Maple Grove",
+    "host": "Dongola",
+    "id": "G5",
+    "round": "Round robin"
+   },
+   {
+    "date": "2026-12-22",
+    "a": "Dongola",
+    "b": "Ullin Century",
+    "host": "Dongola",
+    "id": "G6",
+    "round": "Round robin"
+   }
+  ]
+ },
+ {
+  "slug": "mater-dei-holiday",
+  "name": "Breese Mater Dei Holiday Tournament",
+  "short": "Mater Dei Holiday",
+  "host": "Breese Mater Dei",
+  "dates": "Dec. 26 and 28, 2026 (pool play)",
+  "source": "https://abaselineview.com/abvtourmaterdei.html",
+  "format": "Pool play. Only the pool games are posted so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "St. Charles (MO.) West",
+    "b": "Edwardsville Metro-East Lutheran",
+    "host": "Breese Mater Dei",
+    "id": "G1",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Wesclin",
+    "b": "Glen Carbon Father McGivney",
+    "host": "Breese Mater Dei",
+    "id": "G2",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Breese Central",
+    "b": "Orchard Farm (MO.)",
+    "host": "Breese Mater Dei",
+    "id": "G3",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Edwardsville Metro-East Lutheran",
+    "b": "Nashville",
+    "host": "Breese Mater Dei",
+    "id": "G4",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Glen Carbon Father McGivney",
+    "b": "Breese Mater Dei",
+    "host": "Breese Mater Dei",
+    "id": "G5",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Highland",
+    "b": "Mascoutah",
+    "host": "Breese Mater Dei",
+    "id": "G6",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Waterloo Gibault",
+    "b": "Highland",
+    "host": "Breese Mater Dei",
+    "id": "G7",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Orchard Farm (MO.)",
+    "b": "Centralia Christ Our Rock Lutheran",
+    "host": "Breese Mater Dei",
+    "id": "G8",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Nashville",
+    "b": "St. Charles (MO.) West",
+    "host": "Breese Mater Dei",
+    "id": "G9",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Mascoutah",
+    "b": "Waterloo Gibault",
+    "host": "Breese Mater Dei",
+    "id": "G10",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Breese Mater Dei",
+    "b": "Wesclin",
+    "host": "Breese Mater Dei",
+    "id": "G11",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Centralia Christ Our Rock Lutheran",
+    "b": "Breese Central",
+    "host": "Breese Mater Dei",
+    "id": "G12",
+    "round": "Pool play"
+   }
+  ]
+ },
+ {
+  "slug": "dieterich-holiday",
+  "name": "Dieterich Holiday Tournament",
+  "short": "Dieterich Holiday",
+  "host": "Dieterich",
+  "dates": "Dec. 26 and 28, 2026 (pool play)",
+  "source": "https://abaselineview.com/abvtourdieterich.html",
+  "format": "Pool play. Only the pool games are posted so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Charleston",
+    "b": "Dieterich",
+    "host": "Dieterich",
+    "id": "G1",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Red Hill",
+    "b": "Robinson",
+    "host": "Dieterich",
+    "id": "G2",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Sullivan",
+    "b": "Charleston",
+    "host": "Dieterich",
+    "id": "G3",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Robinson",
+    "b": "Ramsey",
+    "host": "Dieterich",
+    "id": "G4",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Phillips",
+    "b": "Red Hill",
+    "host": "Dieterich",
+    "id": "G5",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Dieterich",
+    "b": "CHBC",
+    "host": "Dieterich",
+    "id": "G6",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Ramsey",
+    "b": "Red Hill",
+    "host": "Dieterich",
+    "id": "G7",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "CHBC",
+    "b": "Charleston",
+    "host": "Dieterich",
+    "id": "G8",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago Phillips",
+    "b": "Ramsey",
+    "host": "Dieterich",
+    "id": "G9",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Sullivan",
+    "b": "CHBC",
+    "host": "Dieterich",
+    "id": "G10",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Robinson",
+    "b": "Chicago Phillips",
+    "host": "Dieterich",
+    "id": "G11",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Dieterich",
+    "b": "Sullivan",
+    "host": "Dieterich",
+    "id": "G12",
+    "round": "Pool play"
+   }
+  ]
+ },
+ {
+  "slug": "kansas-tri-county",
+  "name": "Kansas Tri-County Holiday Tournament",
+  "short": "Kansas Tri-County Holiday",
+  "host": "Tri-County",
+  "dates": "Dec. 28 and 29, 2026 (pool play)",
+  "source": "https://abaselineview.com/abvtourkansas.html",
+  "format": "Pool play. Only the pool games are posted so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Heritage",
+    "b": "Tri-County",
+    "host": "Tri-County",
+    "id": "G1",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Martinsville",
+    "b": "Windsor/Stewardson-Strasburg",
+    "host": "Tri-County",
+    "id": "G2",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Westville",
+    "b": "Cerro Gordo/Bement",
+    "host": "Tri-County",
+    "id": "G3",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Arcola",
+    "b": "Chrisman",
+    "host": "Tri-County",
+    "id": "G4",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Tri-County",
+    "b": "Martinsville",
+    "host": "Tri-County",
+    "id": "G5",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Windsor/Stewardson-Strasburg",
+    "b": "Heritage",
+    "host": "Tri-County",
+    "id": "G6",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chrisman",
+    "b": "Westville",
+    "host": "Tri-County",
+    "id": "G7",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Cerro Gordo/Bement",
+    "b": "Arcola",
+    "host": "Tri-County",
+    "id": "G8",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Tri-County",
+    "b": "Windsor/Stewardson-Strasburg",
+    "host": "Tri-County",
+    "id": "G9",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Chrisman",
+    "b": "Cerro Gordo/Bement",
+    "host": "Tri-County",
+    "id": "G10",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Arcola",
+    "b": "Westville",
+    "host": "Tri-County",
+    "id": "G11",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Martinsville",
+    "b": "Heritage",
+    "host": "Tri-County",
+    "id": "G12",
+    "round": "Pool play"
+   }
+  ]
+ },
+ {
+  "slug": "monticello-hoopla",
+  "name": "Monticello Holiday Hoopla",
+  "short": "Monticello Holiday Hoopla",
+  "host": "Monticello",
+  "dates": "Dec. 26 and 28, 2026 (pool play)",
+  "source": "https://abaselineview.com/abvtourmonticello.html",
+  "format": "Pool play. Only the pool games are posted so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Ridgeview",
+    "b": "Clinton",
+    "host": "Monticello",
+    "id": "G1",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Monticello",
+    "b": "Neoga",
+    "host": "Monticello",
+    "id": "G2",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Maroa-Forsyth",
+    "b": "Oakwood",
+    "host": "Monticello",
+    "id": "G3",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Tuscola",
+    "b": "Paxton-Buckley-Loda",
+    "host": "Monticello",
+    "id": "G4",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Neoga",
+    "b": "Ridgeview",
+    "host": "Monticello",
+    "id": "G5",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Clinton",
+    "b": "Monticello",
+    "host": "Monticello",
+    "id": "G6",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Oakwood",
+    "b": "Tuscola",
+    "host": "Monticello",
+    "id": "G7",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Maroa-Forsyth",
+    "b": "Paxton-Buckley-Loda",
+    "host": "Monticello",
+    "id": "G8",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Clinton",
+    "b": "Neoga",
+    "host": "Monticello",
+    "id": "G9",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Monticello",
+    "b": "Ridgeview",
+    "host": "Monticello",
+    "id": "G10",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Paxton-Buckley-Loda",
+    "b": "Oakwood",
+    "host": "Monticello",
+    "id": "G11",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Tuscola",
+    "b": "Maroa-Forsyth",
+    "host": "Monticello",
+    "id": "G12",
+    "round": "Pool play"
+   }
+  ]
+ },
+ {
+  "slug": "vandalia-holiday",
+  "name": "Vandalia Holiday Tournament",
+  "short": "Vandalia Holiday",
+  "host": "Vandalia",
+  "dates": "Dec. 26, 28 and 29, 2026 (pool play)",
+  "source": "https://abaselineview.com/abvtourvandalia.html",
+  "format": "Pool play. Only the pool games are posted so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Shelbyville",
+    "b": "Pana",
+    "host": "Vandalia",
+    "id": "G1",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Flora",
+    "b": "Cumberland",
+    "host": "Vandalia",
+    "id": "G2",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Altamont",
+    "b": "Nokomis",
+    "host": "Vandalia",
+    "id": "G3",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Roxana",
+    "b": "Macon Meridian",
+    "host": "Vandalia",
+    "id": "G4",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Nokomis",
+    "b": "Shelbyville",
+    "host": "Vandalia",
+    "id": "G5",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Vandalia",
+    "b": "Flora",
+    "host": "Vandalia",
+    "id": "G6",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Altamont",
+    "b": "Greenville",
+    "host": "Vandalia",
+    "id": "G7",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Cumberland",
+    "b": "Roxana",
+    "host": "Vandalia",
+    "id": "G8",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Vandalia",
+    "b": "Macon Meridian",
+    "host": "Vandalia",
+    "id": "G9",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Nokomis",
+    "b": "Greenville",
+    "host": "Vandalia",
+    "id": "G10",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Roxana",
+    "b": "Flora",
+    "host": "Vandalia",
+    "id": "G11",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Altamont",
+    "b": "Pana",
+    "host": "Vandalia",
+    "id": "G12",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Vandalia",
+    "b": "Cumberland",
+    "host": "Vandalia",
+    "id": "G13",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Greenville",
+    "b": "Shelbyville",
+    "host": "Vandalia",
+    "id": "G14",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Cumberland",
+    "b": "Macon Meridian",
+    "host": "Vandalia",
+    "id": "G15",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Pana",
+    "b": "Nokomis",
+    "host": "Vandalia",
+    "id": "G16",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Macon Meridian",
+    "b": "Flora",
+    "host": "Vandalia",
+    "id": "G17",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Greenville",
+    "b": "Pana",
+    "host": "Vandalia",
+    "id": "G18",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Altamont",
+    "b": "Shelbyville",
+    "host": "Vandalia",
+    "id": "G19",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Vandalia",
+    "b": "Roxana",
+    "host": "Vandalia",
+    "id": "G20",
+    "round": "Pool play"
+   }
+  ]
+ },
+ {
+  "slug": "piasa-southwestern-christmas",
+  "name": "Piasa Southwestern Christmas Classic",
+  "short": "Southwestern Christmas Classic",
+  "host": "Piasa Southwestern",
+  "dates": "Dec. 28 and 29, 2026",
+  "source": "https://abaselineview.com/abvtoursouthwestern.html",
+  "format": "Four-team round robin: everyone plays everyone once; best record wins.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Dupo",
+    "b": "Piasa Southwestern",
+    "host": "Piasa Southwestern",
+    "id": "G1",
+    "round": "Round robin"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Valmeyer",
+    "b": "O'Fallon First Baptist Academy",
+    "host": "Piasa Southwestern",
+    "id": "G2",
+    "round": "Round robin"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "O'Fallon First Baptist Academy",
+    "b": "Dupo",
+    "host": "Piasa Southwestern",
+    "id": "G3",
+    "round": "Round robin"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Piasa Southwestern",
+    "b": "Valmeyer",
+    "host": "Piasa Southwestern",
+    "id": "G4",
+    "round": "Round robin"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Valmeyer",
+    "b": "Dupo",
+    "host": "Piasa Southwestern",
+    "id": "G5",
+    "round": "Round robin"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "O'Fallon First Baptist Academy",
+    "b": "Piasa Southwestern",
+    "host": "Piasa Southwestern",
+    "id": "G6",
+    "round": "Round robin"
+   }
+  ]
+ },
+ {
+  "slug": "eldorado-holiday",
+  "name": "Eldorado Holiday Tournament",
+  "short": "Eldorado Holiday",
+  "host": "Eldorado",
+  "dates": "Dec. 26, 28 and 29, 2026",
+  "source": "https://abaselineview.com/abvtoureldorado.html",
+  "format": "Sixteen-team bracket with placement games. First round Dec. 26, quarterfinals Dec. 28, semifinals and finals Dec. 29.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Carterville",
+    "b": "Carrier Mills-Stonefort",
+    "host": "Eldorado",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Anna-Jonesboro",
+    "b": "Vienna",
+    "host": "Eldorado",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Benton",
+    "b": "Hamilton County",
+    "host": "Eldorado",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Norris City-Omaha-Enfield",
+    "b": "West Frankfort",
+    "host": "Eldorado",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Fairfield",
+    "b": "Gallatin County",
+    "host": "Eldorado",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Massac County",
+    "b": "Hardin County",
+    "host": "Eldorado",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Harrisburg",
+    "b": "Eldorado",
+    "host": "Eldorado",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Herrin",
+    "b": "Carmi-White County",
+    "host": "Eldorado",
+    "id": "G8",
+    "round": "First round"
+   }
+  ],
+  "bracket": {
+   "order": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8"
+   ],
+   "rounds": [
+    {
+     "name": "Quarterfinals",
+     "date": "2026-12-28"
+    },
+    {
+     "name": "Semifinals",
+     "date": "2026-12-29"
+    },
+    {
+     "name": "Championship",
+     "date": "2026-12-29"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "sesser-valier-holiday",
+  "name": "Sesser-Valier Holiday Tournament",
+  "short": "Sesser-Valier Holiday",
+  "host": "Sesser-Valier",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://abaselineview.com/abvtoursesservalier.html",
+  "format": "Eight-team bracket. Only the first round is set; later games depend on results.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Waltonville",
+    "b": "Red Bud",
+    "host": "Sesser-Valier",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Goreville",
+    "b": "Marissa/Coulterville",
+    "host": "Sesser-Valier",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Woodlawn",
+    "b": "Sesser-Valier",
+    "host": "Sesser-Valier",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Du Quoin",
+    "b": "New Athens",
+    "host": "Sesser-Valier",
+    "id": "G4",
+    "round": "First round"
+   }
+  ],
+  "bracket": {
+   "order": [
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+   ],
+   "rounds": [
+    {
+     "name": "Semifinals"
+    },
+    {
+     "name": "Championship"
+    }
+   ],
+   "note": "Later pairings assume first-round winners meet in the order the games are listed on A Baseline View."
+  }
+ },
+ {
+  "slug": "carlinville-holiday",
+  "name": "Carlinville Holiday Tournament",
+  "short": "Carlinville Holiday",
+  "host": "Carlinville",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://abaselineview.com/abvtourcarlinville.html",
+  "format": "Eight-team bracket. Only the first round is set; later games depend on results.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Carlinville",
+    "b": "Hardin Calhoun",
+    "host": "Carlinville",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Bunker Hill",
+    "b": "East Alton-Wood River",
+    "host": "Carlinville",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Staunton",
+    "b": "Gillespie",
+    "host": "Carlinville",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Litchfield",
+    "b": "Hillsboro",
+    "host": "Carlinville",
+    "id": "G4",
+    "round": "First round"
+   }
+  ],
+  "bracket": {
+   "order": [
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+   ],
+   "rounds": [
+    {
+     "name": "Semifinals"
+    },
+    {
+     "name": "Championship"
+    }
+   ],
+   "note": "Later pairings assume first-round winners meet in the order the games are listed on A Baseline View."
+  }
+ },
+ {
+  "slug": "wayne-city-holiday",
+  "name": "Conrad Allen Wayne City Holiday Tournament",
+  "short": "Wayne City Holiday",
+  "host": "Wayne City",
+  "dates": "Dec. 28–30, 2026",
+  "source": "https://abaselineview.com/abvtourwaynecity.html",
+  "format": "Fourteen-team bracket with placement games. Top seeds Trico and Webber Township have first-round byes.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Patoka/Odin",
+    "b": "Mulberry Grove",
+    "host": "Wayne City",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Thompsonville",
+    "b": "Sandoval",
+    "host": "Wayne City",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "South Central",
+    "b": "Cisne",
+    "host": "Wayne City",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Wayne City",
+    "b": "Grayville",
+    "host": "Wayne City",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Edwards County",
+    "b": "Crab Orchard",
+    "host": "Wayne City",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "North Clay",
+    "b": "Christopher",
+    "host": "Wayne City",
+    "id": "G6",
+    "round": "First round"
+   }
+  ],
+  "bracket_note": "No bracket drawn yet: two teams have byes and the page doesn't show where they slot in."
+ },
+ {
+  "slug": "duster-thomas",
+  "name": "Pinckneyville “Duster Thomas Hoops Classic”",
+  "short": "Duster Thomas Hoops Classic",
+  "host": "Pinckneyville",
+  "dates": "Dec. 28–30, 2026",
+  "source": "https://abaselineview.com/abvtourpinckneyville.html",
+  "format": "Sixteen-team bracket that plays out every place, in Thomas Gym and the auxiliary gym. First round Dec. 28, quarterfinals and semifinals Dec. 29, finals Dec. 30.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Red Bay (AL.)",
+    "b": "Chester",
+    "host": "Pinckneyville",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Okawville",
+    "b": "Civic Memorial",
+    "host": "Pinckneyville",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Murphysboro",
+    "b": "Jerseyville",
+    "host": "Pinckneyville",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Mt. Carmel",
+    "b": "Carlyle",
+    "host": "Pinckneyville",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Sparta",
+    "b": "Steeleville",
+    "host": "Pinckneyville",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Pinckneyville",
+    "b": "Mounds Meridian",
+    "host": "Pinckneyville",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Salem",
+    "b": "Maryville Christian",
+    "host": "Pinckneyville",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Alton Marquette",
+    "b": "Columbia",
+    "host": "Pinckneyville",
+    "id": "G8",
+    "round": "First round"
+   }
+  ],
+  "bracket": {
+   "order": [
+    "G5",
+    "G2",
+    "G3",
+    "G4",
+    "G1",
+    "G6",
+    "G7",
+    "G8"
+   ],
+   "rounds": [
+    {
+     "name": "Quarterfinals",
+     "date": "2026-12-29"
+    },
+    {
+     "name": "Semifinals",
+     "date": "2026-12-29"
+    },
+    {
+     "name": "Championship",
+     "date": "2026-12-30"
+    }
+   ]
+  }
+ },
+ {
+  "slug": "effingham-teutopolis-christmas",
+  "name": "Effingham/Teutopolis “Christmas Classic”",
+  "short": "Effingham/Teutopolis Christmas Classic",
+  "host": "Effingham and Teutopolis",
+  "dates": "Dec. 28–30, 2026",
+  "source": "https://abaselineview.com/abvtoureffinghamteutopolis.html",
+  "format": "Sixteen-team bracket that plays out every place, split between Effingham and Teutopolis. First round Dec. 28, quarterfinals and semifinals Dec. 29, finals Dec. 30.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Tolono Unity",
+    "b": "Lutheran North",
+    "host": "Teutopolis",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Oregon",
+    "b": "Mattoon",
+    "host": "Effingham",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Dixon",
+    "b": "Pleasant Plains",
+    "host": "Teutopolis",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Lawrenceville",
+    "b": "St. Anthony",
+    "host": "Effingham",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Newton",
+    "b": "Central A&M",
+    "host": "Teutopolis",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Richland County",
+    "b": "Chicago Brooks",
+    "host": "Effingham",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Belvidere",
+    "b": "Teutopolis",
+    "host": "Teutopolis",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Champaign Centennial",
+    "b": "Effingham",
+    "host": "Effingham",
+    "id": "G8",
+    "round": "First round"
+   }
+  ],
+  "bracket": {
+   "order": [
+    "G1",
+    "G3",
+    "G5",
+    "G7",
+    "G2",
+    "G4",
+    "G6",
+    "G8"
+   ],
+   "rounds": [
+    {
+     "name": "Quarterfinals",
+     "date": "2026-12-29"
+    },
+    {
+     "name": "Semifinals",
+     "date": "2026-12-29"
+    },
+    {
+     "name": "Championship",
+     "date": "2026-12-30"
+    }
+   ]
+  }
+ }
+]
