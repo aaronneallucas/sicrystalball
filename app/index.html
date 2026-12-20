@@ -282,6 +282,14 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 .rng.mg .lab b{font-family:"Barlow Condensed",sans-serif;font-size:26px}.rng.mg .lab .r50{font-weight:700;font-size:16px}
 .rng .t i.i50{top:0;bottom:0;opacity:1;box-shadow:0 0 0 2px var(--bg)}
 .dist div.out{opacity:.32}
+.pkbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:8px 0 12px}
+.pkjoint{font-size:17px}.pkjoint b{font-family:"Barlow Condensed",sans-serif;font-size:28px;margin-right:4px}
+.bks.pk .ck{font:inherit;font-size:13px;line-height:1;width:26px;height:26px;min-height:0;padding:0;margin-right:8px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--mute);cursor:pointer}
+.bks.pk .ck[aria-pressed=true]{background:var(--ok, #2e9d57);border-color:transparent;color:#fff}
+.bks.pk .ck.done{display:inline-flex;align-items:center;justify-content:center;background:var(--soft);cursor:default}
+.bks.pk.on{background:color-mix(in srgb, #2e9d57 12%, transparent)}
+.bks.pk>span:first-child{display:flex;align-items:center}
+.bks.tbd.sub{padding-top:0;font-size:12.5px}
 .r50s{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .r50s>div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .r50s b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:32px;line-height:1}
@@ -1470,7 +1478,90 @@ function pendingGamesPanel(t) {
     <p class="note" style="margin-top:14px">Schedule from <a href="${esc(t.source)}" target="_blank" rel="noopener">A Baseline View's tournament page</a>.</p>`;
 }
 function simGameLink(date, a, b) { const id = PAIRID.get(pair2(date, a, b)); return id ? `<a href="#${id}" style="font-size:13px">Game page →</a>` : ""; }
+// ---------- pick'em bracket: choose winners, see the chance they all happen and how everyone's odds change ----------
+// Exact bracket math from today's ratings (each game's chance comes straight from the rating gap and home court),
+// so with no picks it can differ a point or two from the simulation table, whose ratings move inside each run.
+const MYPICKS = new Map();   // tournament slug -> {nodeId: team}
+function pickerShell(t) {
+  if (!t.bracket) return "";
+  return `<div class="panel" style="margin-top:18px"><h3>Bracket — pick your winners</h3>
+    <p class="note">Tap ✓ next to a team to have it win that game. Later games fill in as you pick, every team's odds update to match your picks, and the box at the top shows the chance that all of them come true. Results already played are filled in for you. These odds use today's ratings game by game, so before any picks they can differ a point or two from the simulation above.${t.main_only ? " Placement games for the other spots aren't included." : ""}${t.bracket.note ? " " + esc(t.bracket.note) : ""}</p>
+    <div class="pkbar"><div id="pkJoint" class="pkjoint"></div><button type="button" id="pkClear">Clear picks</button></div>
+    <div class="bk" id="pkBk" data-slug="${esc(t.slug)}"></div></div>`;
+}
+function mountPicker(t) {
+  const host = $("pkBk"); if (!host || !t.bracket) return;
+  const byId = new Map(t.games.map(g => [g.id, g]));
+  const realHost = tm => tm && (tm in R || D.games.some(g => g.home === tm || g.away === tm)) ? tm : null;
+  // build the tree: round 0 = first-round games in bracket order, later rounds pair up the previous round
+  const rounds = [t.bracket.order.map(id => ({id, g: byId.get(id), kids: null}))];
+  t.bracket.rounds.forEach((rd, ri) => {
+    const prev = rounds[ri], ids = rd.games || [];
+    rounds.push(Array.from({length: prev.length / 2}, (_, i) => ({id: ids[i] || `r${ri}_${i}`, g: byId.get(ids[i]) || {date: rd.date, round: rd.name}, kids: [prev[2 * i], prev[2 * i + 1]]})));
+  });
+  const root = rounds[rounds.length - 1][0];
+  const picks = MYPICKS.get(t.slug) || {}; MYPICKS.set(t.slug, picks);
+  const pWin = (a, b, g) => { const h = realHost(g?.host || t.host); return winP(rating(a) - rating(b) + (h === a ? P.HCA : h === b ? -P.HCA : 0)); };
+  const played = (g, a, b) => g?.date && D.games.find(x => x.date === g.date && pair2(x.date, x.home, x.away) === pair2(g.date, a, b));
+  function solve() {
+    // unnormalized: dist[node] = {team: chance this team wins the node AND every pick inside it comes true}
+    const dist = new Map(), fixed = new Map();
+    const walk = n => {
+      let out = {};
+      if (!n.kids) {
+        const {a, b} = n.g, r = played(n.g, a, b);
+        if (r) { const w = r.hs > r.as ? r.home : r.away; out[w] = 1; fixed.set(n.id, w); }
+        else { const pa = pWin(a, b, n.g); out[a] = pa; out[b] = 1 - pa; }
+      } else {
+        const L = walk(n.kids[0]), Rr = walk(n.kids[1]);
+        const la = Object.keys(L), ra = Object.keys(Rr);
+        const r = la.length === 1 && ra.length === 1 ? played(n.g, la[0], ra[0]) : null;
+        if (r) { const w = r.hs > r.as ? r.home : r.away; out[w] = L[la[0]] * Rr[ra[0]]; fixed.set(n.id, w); }
+        else for (const i of la) for (const j of ra) { const pij = pWin(i, j, n.g), w = L[i] * Rr[j]; out[i] = (out[i] || 0) + w * pij; out[j] = (out[j] || 0) + w * (1 - pij); }
+      }
+      const pk = picks[n.id];
+      if (pk && pk in out) out = {[pk]: out[pk]}; else if (pk) delete picks[n.id];   // a pick that's no longer possible is dropped
+      dist.set(n.id, out); return out;
+    };
+    const top = walk(root), joint = Object.values(top).reduce((s, x) => s + x, 0);
+    return {dist, joint, fixed};
+  }
+  function draw() {
+    const {dist, joint, fixed} = solve();
+    const norm = id => { const d = dist.get(id), z = Object.values(d).reduce((s, x) => s + x, 0) || 1; return Object.fromEntries(Object.entries(d).map(([k, v]) => [k, v / z])); };
+    const known = n => { const d = dist.get(n.id), ks = Object.keys(d); return ks.length === 1 ? ks[0] : null; };   // decided by a pick or a result
+    const label = n => /^G\d+$/.test(n.id) ? `Game ${n.id.slice(1)}` : (n.g?.round || "").replace(/s$/, "");
+    const nPicks = Object.keys(picks).length;
+    $("pkJoint").innerHTML = nPicks ? `<b>${p1(joint)}</b> ${nPicks === 1 ? "chance your pick comes true" : `chance all ${nPicks} of your picks come true`}${joint > 0 && joint < 0.5 ? ` <span style="color:var(--mute)">(about 1 in ${Math.round(1 / joint).toLocaleString()})</span>` : ""}` : `<span style="color:var(--mute)">No picks yet. Tap ✓ next to a team to pick it.</span>`;
+    $("pkClear").hidden = !nPicks;
+    const row = (n, tm, chance) => {
+      const on = picks[n.id] === tm, fx = fixed.get(n.id) === tm;
+      return `<div class="bks pk${on ? " on" : ""}${fx ? " fx" : ""}"><span>${fx ? `<span class="ck done" title="Already won">✓</span>` : `<button type="button" class="ck" data-n="${esc(n.id)}" data-t="${esc(tm)}" aria-pressed="${on}" aria-label="Pick ${esc(tm)} to win ${esc(label(n))}">✓</button>`}<i class="sw" style="background:${col(tm)}"></i>${teamBtn(tm)}</span><span class="n"><b style="color:var(--ink)">${p1(chance)}</b></span></div>`;
+    };
+    const cols = rounds.map((rd, ri) => ({h: `${ri === 0 ? "First round" : esc(t.bracket.rounds[ri - 1].name)}${(ri === 0 ? rd[0]?.g?.date : t.bracket.rounds[ri - 1].date) ? ` · ${short(ri === 0 ? rd[0].g.date : t.bracket.rounds[ri - 1].date)}` : ""}`,
+      ms: rd.map(n => {
+        const nw = norm(n.id);
+        const sides = n.kids ? n.kids.map(k => { const kt = known(k); if (kt) return row(n, kt, nw[kt] || 0);
+            const cand = Object.entries(norm(k.id)).sort((x, y) => y[1] - x[1]).slice(0, 2);
+            return `<div class="bks tbd"><span>Winner of ${esc(label(k))}</span><span class="n"></span></div>${cand.map(([tm, v]) => `<div class="bks tbd sub"><span><i class="sw" style="background:${col(tm)}"></i>${esc(tm)}</span><span class="n">${p1(v)} to get here</span></div>`).join("")}`; })
+          : [row(n, n.g.a, nw[n.g.a] || 0), row(n, n.g.b, nw[n.g.b] || 0)];
+        return `<div class="bkm"><div class="meta">${esc(label(n))}${n.g?.time ? ` · ${esc(n.g.time)}` : ""}</div>${sides.join("")}</div>`;
+      })}));
+    const champ = Object.entries(norm(root.id)).sort((x, y) => y[1] - x[1]).slice(0, 5);
+    cols.push({h: "Champion", ms: [`<div class="bkm">${champ.map(([tm, v]) => `<div class="bks"><span><i class="sw" style="background:${col(tm)}"></i>${teamBtn(tm)}</span><span class="n"><b style="color:var(--ink)">${p1(v)}</b></span></div>`).join("")}</div>`]});
+    host.innerHTML = cols.map((c, i) => `<h5 style="grid-column:${i + 1};grid-row:1">${c.h}</h5><div class="bkcol" style="grid-column:${i + 1}">${c.ms.join("")}</div>`).join("");
+  }
+  host.onclick = ev => { const b = ev.target.closest("button.ck"); if (!b) return; const id = b.dataset.n, tm = b.dataset.t;
+    if (picks[id] === tm) delete picks[id]; else picks[id] = tm; draw(); };
+  $("pkClear").onclick = () => { for (const k of Object.keys(picks)) delete picks[k]; draw(); };
+  draw();
+}
 function renderSimPage(slug) {
+  renderSimPage0(slug);
+  const t = D.sims?.tournaments.find(x => x.slug === slug);
+  if (t) mountPicker(t);
+}
+function renderSimPage0(slug) {
   const S = D.sims, body = $("simbody");
   const tr = S?.tournaments.find(t => t.slug === slug), ti = S?.titles.find(t => t.slug === slug), tp = S?.pending?.find(t => t.slug === slug);
   const back = `<a class="back" href="#simulations">← Simulations</a>`;
@@ -1490,7 +1581,7 @@ function renderSimPage(slug) {
     const table = `<div class="scroll"><table class="heat"><thead><tr><th>Team</th>${cols2.map(c => `<th class="n">${c}</th>`).join("")}</tr></thead><tbody>${tr.teams.map(r => `<tr><td><i class="sw" style="background:${col(r.team)}"></i>${teamBtn(r.team)}</td>${r.round_wins.map((x, i) => i === r.round_wins.length - 1 ? `<td class="h" style="${shade(x)}"><b>${p1(x)}</b></td>` : `<td class="n">${p1(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
     body.innerHTML = `${back}<h2>${esc(tr.name)}</h2><p class="lede">${esc(tr.dates)} · at ${esc(tr.host)}. ${esc(tr.format)}</p>
       <div class="panel" style="margin-top:14px"><h3>Chance to win each round</h3><p class="note">Simulated ${S.n.toLocaleString()} times with results through ${fmt(S.run)}, through the main bracket only; placement games for the other spots aren't simulated yet. The host plays at home${tr.slug.startsWith("effingham") ? " in its own gym in the first round; later rounds are treated as neutral because the gym isn't known yet" : ""}; other games are neutral.${tr.bracket?.note ? " " + esc(tr.bracket.note) : ""}</p>${table}</div>
-      ${bracketHTML(tr, true)}
+      ${pickerShell(tr)}
       <p class="note" style="margin-top:14px">Schedule from <a href="${esc(tr.source)}" target="_blank" rel="noopener">A Baseline View's tournament page</a>.</p>`;
     return;
   }
@@ -1514,7 +1605,7 @@ function renderSimPage(slug) {
     };
     body.innerHTML = `${back}<h2>${esc(tr.name)}</h2><p class="lede">${esc(tr.dates)} · hosted by ${teamBtn(tr.host)} · ${esc(tr.format)} ${tr.host} plays at home; every other game is treated as a neutral site.</p>
       <div class="panel" style="margin-top:14px"><h3>How each team finishes</h3>${how}${table}</div>
-      ${bracketHTML(tr, true)}
+      ${pickerShell(tr)}
       <div class="panel" style="margin-top:18px"><h3>Game by game</h3><p class="note">First-round games show each team's chance to win. Later games show how often each team ends up playing in that game, and how often it wins it.</p>
       <div class="bracket">${days.map(d => `<div><h4>${fmt(d)}</h4>${tr.games.filter(g => g.date === d).map(gcard).join("")}</div>`).join("")}</div></div>
       <p class="note" style="margin-top:14px">Bracket from <a href="${esc(tr.source)}" target="_blank" rel="noopener">A Baseline View's tournament page</a>.</p>`;
