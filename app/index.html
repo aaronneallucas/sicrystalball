@@ -229,6 +229,9 @@ tr[hidden]{display:none!important}
       <p class="note" id="sNote"></p>
       <div id="sBody">
       <div class="figs" id="sfigs"></div>
+      <h3 style="font-size:20px;margin-top:18px">Did the middle 50% hold?</h3>
+      <p class="note" id="r50Note" style="margin:2px 0 6px"></p>
+      <div class="r50s" id="r50s"></div>
       <div class="brier" id="sbars"></div>
       <h3 style="font-size:20px;margin-top:6px">How far off was the predicted margin?</h3>
       <p class="note" style="margin:2px 0 6px">Actual margin minus predicted margin, from the favorite's side. Bars right of center: the favorite won by more than predicted (or lost by less).</p>
@@ -278,7 +281,12 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 .rng.mg{display:block}.rng.mg .lab{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:24px}
 .rng.mg .lab b{font-family:"Barlow Condensed",sans-serif;font-size:26px}.rng.mg .lab .r50{font-weight:700;font-size:16px}
 .rng .t i.i50{top:0;bottom:0;opacity:1;box-shadow:0 0 0 2px var(--bg)}
-.dist div.out{opacity:.32}.rng.mg .lab small{color:var(--mute);font-size:15px}
+.dist div.out{opacity:.32}
+.r50s{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.r50s>div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.r50s b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:32px;line-height:1}
+.r50s .lbl{font-weight:600;margin:4px 0 2px}.r50s small{display:block;color:var(--mute);font-size:13px}
+.r50s .off{color:var(--bad)}.rng.mg .lab small{color:var(--mute);font-size:15px}
 .rng.mg .scale{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
 .rng small{display:block;color:var(--mute);font-size:13px}
 .dist{display:grid;gap:2px;align-items:end;height:170px;margin-top:8px}
@@ -983,6 +991,17 @@ function renderScores() {
   const sAvg = mean(ev.flatMap(x => [Math.abs(x.g.hs - x.sp.hn), Math.abs(x.g.as - x.sp.an)]));
   const tMod = mean(ev.map(x => Math.abs((x.g.hs + x.g.as) - (x.sp.hs + x.sp.as))));
   const within = ev.filter(x => Math.abs((x.g.hs - x.g.as) - x.sp.m) <= 10).length / ev.length;
+  {   // middle-50% check, from the favorite's side: below = favorite did worse than the range, above = better
+    let lo = 0, mid = 0, hi = 0;
+    for (const x of ev) {
+      const sg = x.sp.m >= 0 ? 1 : -1, act = sg * (x.g.hs - x.g.as), [a, b] = range50(x.sp.m).map(v => sg * v), l = Math.min(a, b), h = Math.max(a, b);
+      if (act < l) lo++; else if (act > h) hi++; else mid++;
+    }
+    const n = ev.length, box = (k, exp, lbl, sub) => { const sh = n ? k / n : 0, sdv = Math.sqrt(exp * (1 - exp) / Math.max(n, 1)), far = n && Math.abs(sh - exp) > 1.96 * sdv;
+      return `<div tabindex="0" data-tip="${esc(tipText(lbl, `*${k} of ${n} games (${pct(sh)})`, `Expected ${Math.round(exp * 100)}%; normal wobble for ${n} games: ${pct(Math.max(0, exp - 1.96 * sdv))} to ${pct(Math.min(1, exp + 1.96 * sdv))}.`, far ? "Outside normal wobble." : "Within normal wobble."))}"><b class="${far ? "off" : ""}">${pct(sh)}</b><div class="lbl">${lbl}</div><small>${k} of ${n} games · expected ${Math.round(exp * 100)}%</small><small>${sub}</small></div>`; };
+    $("r50s").innerHTML = box(lo, 0.25, "Below the 50% range", "Favorite did worse than expected (or lost)") + box(mid, 0.5, "In the 50% range", "Margin landed in the middle band") + box(hi, 0.25, "Above the 50% range", "Favorite won by more than expected");
+    $("r50Note").textContent = `Where each final margin landed against its middle-50% range, from the favorite's side. If the ranges are right, about 25% land below, 50% inside and 25% above. A red number is further off than chance alone would usually explain.${!cur && btSeason() === CUR ? " For this season's backtest the ranges are built from these same games, so it matches by design; the Current tab and past seasons are the real test." : ""}`;
+  }
   $("sfigs").innerHTML = [
     [mMod.toFixed(1), "points off on the margin, on average"],
     [sMod.toFixed(1), "points off on each team's score"],
