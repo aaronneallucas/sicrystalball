@@ -276,7 +276,9 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 .rng .t u{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--ink);border-radius:2px}
 .rng .t s{position:absolute;top:-5px;bottom:-5px;width:0;border-left:3px dashed var(--ok)}
 .rng.mg{display:block}.rng.mg .lab{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:24px}
-.rng.mg .lab b{font-family:"Barlow Condensed",sans-serif;font-size:26px}.rng.mg .lab small{color:var(--mute);font-size:15px}
+.rng.mg .lab b{font-family:"Barlow Condensed",sans-serif;font-size:26px}.rng.mg .lab .r50{font-weight:700;font-size:16px}
+.rng .t i.i50{top:0;bottom:0;opacity:1;box-shadow:0 0 0 2px var(--bg)}
+.dist div.out{opacity:.32}.rng.mg .lab small{color:var(--mute);font-size:15px}
 .rng.mg .scale{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
 .rng small{display:block;color:var(--mute);font-size:13px}
 .dist{display:grid;gap:2px;align-items:end;height:170px;margin-top:8px}
@@ -950,15 +952,25 @@ function renderBacktest() {
     return `<tr><td><a href="#${gid(g.date, g.away, g.home)}">${short(g.date)}</a></td><td>${teamBtn(w)}</td><td>${teamBtn(l)}</td><td class="n">${pct(wc)}</td><td class="n">${Math.max(g.hs, g.as)}-${Math.min(g.hs, g.as)}</td></tr>`;
   }).join("")}</tbody></table>`;
 }
+// margin ranges always come from this season's backtest misses, measured from the favorite's side
+// (unknown sites list the winner as home, which would skew a home-side range)
+function computeERR() {
+  if (ERR) return ERR;
+  const mean = a => a.reduce((s, x) => s + x, 0) / a.length;
+  const q = (a, p) => { const b = [...a].sort((x, y) => x - y), i = (b.length - 1) * p, lo = Math.floor(i); return b[lo] + (b[Math.ceil(i)] - b[lo]) * (i - lo); };
+  const sd = a => Math.sqrt(mean(a.map(v => v * v)) - mean(a) ** 2);
+  const cur = btGames(CUR), mres = cur.map(x => (x.sp.m >= 0 ? 1 : -1) * ((x.g.hs - x.g.as) - x.sp.m)), sres = cur.flatMap(x => [x.g.hs - x.sp.hs, x.g.as - x.sp.as]);
+  ERR = {n: cur.length, msd: sd(mres), m: [q(mres, 0.025), q(mres, 0.975)], m50: [q(mres, 0.25), q(mres, 0.75)], s: [q(sres, 0.025), q(sres, 0.975)]};
+  return ERR;
+}
+// the middle-50% range around a predicted margin (home team's point of view): results land inside it half the time
+function range50(m) { computeERR(); const sg = m >= 0 ? 1 : -1, a = m + sg * ERR.m50[0], b = m + sg * ERR.m50[1]; return [Math.min(a, b), Math.max(a, b)]; }
+const range50Txt = (home, away, m) => { const [lo, hi] = range50(m); return `${byTxt(home, away, lo)} to ${byTxt(home, away, hi)}`; };
 function renderScores() {
   const mean = a => a.reduce((s, x) => s + x, 0) / a.length;
   const q = (a, p) => { const b = [...a].sort((x, y) => x - y), i = (b.length - 1) * p, lo = Math.floor(i); return b[lo] + (b[Math.ceil(i)] - b[lo]) * (i - lo); };
   const sd = a => Math.sqrt(mean(a.map(v => v * v)) - mean(a) ** 2);
-  {   // the 95% ranges on game pages always come from this season's errors
-    // misses from the favorite's side: unknown sites list the winner as home, which would skew a home-side range
-    const cur = btGames(CUR), mres = cur.map(x => (x.sp.m >= 0 ? 1 : -1) * ((x.g.hs - x.g.as) - x.sp.m)), sres = cur.flatMap(x => [x.g.hs - x.sp.hs, x.g.as - x.sp.as]);
-    ERR = {n: cur.length, msd: sd(mres), m: [q(mres, 0.025), q(mres, 0.975)], s: [q(sres, 0.025), q(sres, 0.975)]};
-  }
+  computeERR();
   const ev = recEv(), cur = REC_TAB === "current";
   $("sNote").textContent = cur ? "The saved forecasts' predicted margins and scores for the same graded games, compared with a know-nothing guess of a tie at the area average." : "The same walk-forward replay for the scoreboard, for the season picked: each predicted score uses only games played before it that season. Compared with a know-nothing guess of a tie at the area average.";
   $("sBody").hidden = !ev.length;
@@ -1050,6 +1062,7 @@ function pickTip(x, f) {
   const where = g.site === "home" ? `${g.away} at ${g.home}` : `${g.away} vs. ${g.home}${g.site === "neutral" ? " (neutral)" : ""}`;
   return tipText(`${fmt(g.date)}: ${where}`,
     `Pick: ${favT}, ${pct(f.p)}. Predicted margin: ${byTxt(g.home, g.away, x.sp.m)}.`,
+    `*Middle 50%: ${range50Txt(g.home, g.away, x.sp.m)}${(([lo, hi]) => g.hs - g.as >= lo && g.hs - g.as <= hi ? " (landed inside)" : " (landed outside)")(range50(x.sp.m))}`,
     `Final: ${byTxt(g.home, g.away, g.hs - g.as)} (${Math.max(g.hs, g.as)}-${Math.min(g.hs, g.as)}${g.ot ? ", " + g.ot : ""}), ${Math.round(Math.abs((g.hs - g.as) - x.sp.m))} points off the predicted margin.`,
     f.w ? (f.p >= 0.8 ? "Favorite won, as expected." : "Favorite won.") : `Upset: ${dog} had a ${pct(1 - f.p)} chance.`);
 }
@@ -1167,19 +1180,21 @@ function renderGame(id) {
   const kind = e.season && e.season !== CUR ? `${e.season} season` : e.conf === undefined || e.conf === false ? "Non-conference" : SIRR[e.home] === SIRR[e.away] ? `${SIRR[e.home]} division` : "Conference, cross-division";
   const [ca, ch] = pair(e.away, e.home), r = e.result;
   const hsR = r ? (r.home === e.home ? r.hs : r.as) : null, asR = r ? (r.home === e.home ? r.as : r.hs) : null;
+  computeERR();
   const m = f.margin, sg = m >= 0 ? 1 : -1, mA = m + sg * ERR.m[0], mB = m + sg * ERR.m[1], mLo = Math.min(mA, mB), mHi = Math.max(mA, mB);
+  const [hLo, hHi] = range50(m);
   const P = (lo, hi) => Phi((hi - m) / ERR.msd) - Phi((lo - m) / ERR.msd);
   // margin range bar, home team's point of view, on a scale centered on even
   // scale centered on the predicted margin; colors switch teams at an even result, not at the middle of the range
   const actMg = r ? hsR - asR : null;
   const span = Math.ceil(Math.max(Math.abs(mLo - m), Math.abs(mHi - m), actMg != null ? Math.abs(actMg - m) : 0) / 5) * 5 + 5;
   const X = v => ((v - m + span) / (2 * span) * 100).toFixed(2) + "%";
-  const segStop = v => ((v - mLo) / (mHi - mLo) * 100).toFixed(2) + "%";
-  const grad = mHi <= -2 ? ca : mLo >= 2 ? ch : `linear-gradient(90deg,${ca} 0%,${ca} ${segStop(-2)},${ch} ${segStop(2)},${ch} 100%)`;
+  const gradFor = (lo, hi) => { const st = v => ((v - lo) / (hi - lo) * 100).toFixed(2) + "%"; return hi <= -2 ? ca : lo >= 2 ? ch : `linear-gradient(90deg,${ca} 0%,${ca} ${st(-2)},${ch} ${st(2)},${ch} 100%)`; };
+  const grad = gradFor(mLo, mHi), grad50 = gradFor(hLo, hHi);
   const zeroIn = 0 > m - span && 0 < m + span;
-  const mRow = `<div class="rng mg" tabindex="0" data-tip="${esc(tipText(`Predicted margin: ${byTxt(e.home, e.away, m)}`, `95% range: ${byTxt(e.home, e.away, mLo)} to ${byTxt(e.home, e.away, mHi)}.`, `Based on how far off ${ERR.n} backtest margin predictions were.`, actMg != null ? `Actual: ${byTxt(e.home, e.away, actMg)}, ${Math.round(Math.abs(actMg - m))} points off.` : ""))}">
-      <div class="lab"><b><i class="sw" style="background:${m >= 0 ? ch : ca}"></i>${esc(byTxt(e.home, e.away, m))}</b><small>95% range: ${esc(byTxt(e.home, e.away, mLo))} to ${esc(byTxt(e.home, e.away, mHi))}</small></div>
-      <div class="t"><i style="left:${X(mLo)};width:calc(${X(mHi)} - ${X(mLo)});background:${grad}"></i>${zeroIn ? `<b style="position:absolute;left:${X(0)};top:-4px;bottom:-4px;width:2px;background:var(--ink)" title="Even"></b><em style="position:absolute;left:${X(0)};top:-20px;transform:translateX(-50%);font-size:12px;font-style:normal;color:var(--mute)">Even</em>` : ""}<u style="left:calc(${X(m)} - 1px)"></u>${actMg != null ? `<s style="left:${X(actMg)}"></s>` : ""}</div>
+  const mRow = `<div class="rng mg" tabindex="0" data-tip="${esc(tipText(`Predicted margin: ${byTxt(e.home, e.away, m)}`, `*Middle 50%: ${byTxt(e.home, e.away, hLo)} to ${byTxt(e.home, e.away, hHi)}`, `95% range: ${byTxt(e.home, e.away, mLo)} to ${byTxt(e.home, e.away, mHi)}.`, `Based on how far off ${ERR.n} backtest margin predictions were.`, actMg != null ? `Actual: ${byTxt(e.home, e.away, actMg)}, ${Math.round(Math.abs(actMg - m))} points off.` : ""))}">
+      <div class="lab"><b><i class="sw" style="background:${m >= 0 ? ch : ca}"></i>${esc(byTxt(e.home, e.away, m))}</b><span class="r50">Middle 50%: ${esc(byTxt(e.home, e.away, hLo))} to ${esc(byTxt(e.home, e.away, hHi))}</span><small>95%: ${esc(byTxt(e.home, e.away, mLo))} to ${esc(byTxt(e.home, e.away, mHi))}</small></div>
+      <div class="t"><i style="left:${X(mLo)};width:calc(${X(mHi)} - ${X(mLo)});background:${grad};opacity:.28"></i><i class="i50" style="left:${X(hLo)};width:calc(${X(hHi)} - ${X(hLo)});background:${grad50}"></i>${zeroIn ? `<b style="position:absolute;left:${X(0)};top:-4px;bottom:-4px;width:2px;background:var(--ink)" title="Even"></b><em style="position:absolute;left:${X(0)};top:-20px;transform:translateX(-50%);font-size:12px;font-style:normal;color:var(--mute)">Even</em>` : ""}<u style="left:calc(${X(m)} - 1px)"></u>${actMg != null ? `<s style="left:${X(actMg)}"></s>` : ""}</div>
       <div class="scale"><span>${esc(byTxt(e.home, e.away, m - span))}</span><span>Predicted: ${esc(byTxt(e.home, e.away, m))}</span><span>${esc(byTxt(e.home, e.away, m + span))}</span></div></div>`;
   // margin distribution, home team's point of view, 4-point bins centered on 0
   const c0 = 4 * Math.round(m / 4) - 2, bins = []; for (let b = c0 - 40; b <= c0 + 40; b += 4) bins.push(b);
@@ -1188,18 +1203,18 @@ function renderGame(id) {
   const dist = `<div class="dist" style="grid-template-columns:repeat(${bins.length},minmax(0,1fr))">${bins.map((b, i) => {
     const mid = b + 2, who = mid > 0 ? e.home : mid < 0 ? e.away : null, c = mid > 0 ? ch : ca;
     const label = b === -2 ? "Within 2 points either way" : `${who} by ${Math.abs(mid > 0 ? b : b + 4)}–${Math.abs(mid > 0 ? b + 4 : b)}`;
-    const isAct = actM != null && actM >= b && actM < b + 4;
-    return `<div class="${isAct ? "act" : ""}" tabindex="0" data-tip="${esc(tipText(label, `Chance: ${(pr[i] * 100).toFixed(1)}%`, isAct ? "The actual result landed here." : ""))}" style="height:${Math.max(1.5, pr[i] / top * 100)}%;background:${b === -2 ? "var(--mute)" : c}"></div>`;
+    const isAct = actM != null && actM >= b && actM < b + 4, in50 = b + 4 > hLo && b < hHi;
+    return `<div class="${[isAct ? "act" : "", in50 ? "" : "out"].join(" ").trim()}" tabindex="0" data-tip="${esc(tipText(label, `*Chance: ${(pr[i] * 100).toFixed(1)}%`, in50 ? "Inside the middle 50%." : "", isAct ? "The actual result landed here." : ""))}" style="height:${Math.max(1.5, pr[i] / top * 100)}%;background:${b === -2 ? "var(--mute)" : c}"></div>`;
   }).join("")}</div>
   <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:4px"><span>${esc(byTxt(e.home, e.away, bins[0]))}</span><span>Predicted: ${esc(byTxt(e.home, e.away, m))}</span><span>${esc(byTxt(e.home, e.away, bins[bins.length - 1] + 4))}</span></div>`;
   const outs = [[`${e.home} by 10+`, 1 - Phi((10 - m) / ERR.msd)], ["Decided by 5 or fewer", P(-5, 5)], [`${e.away} by 10+`, Phi((-10 - m) / ERR.msd)]];
   // verdict for played games
   let verdict = "";
   if (r) {
-    const won = hsR > asR ? e.home : e.away, favH = f.p >= 0.5, hit = (hsR > asR) === favH, inR = actM >= mLo && actM <= mHi;
+    const won = hsR > asR ? e.home : e.away, favH = f.p >= 0.5, hit = (hsR > asR) === favH, inR = actM >= mLo && actM <= mHi, in50 = actM >= hLo && actM <= hHi;
     const srcNote = [r.src === "IHSA" ? "Score from IHSA (fan-reported); A Baseline View didn't list this game." : r.confirmed ? "Score from A Baseline View, matched by IHSA." : "Score from A Baseline View.",
       r.site_src ? `Home and away from ${r.site_src}.` : ""].filter(Boolean).join(" ");
-    verdict = `<div class="verdict"><b>Final: ${esc(e.away)} ${asR}, ${esc(e.home)} ${hsR}${r.ot ? " (" + esc(r.ot) + ")" : ""}.</b> <span style="color:var(--mute);font-size:15px">${esc(srcNote)}</span><br> ${hit ? "The favorite won" : `Upset: ${esc(won)} had a ${pct(favH ? 1 - f.p : f.p)} chance`}. The margin was ${inR ? "inside" : "outside"} the 95% range${inR ? "" : " — a surprise even allowing for normal noise"}.</div>`;
+    verdict = `<div class="verdict"><b>Final: ${esc(e.away)} ${asR}, ${esc(e.home)} ${hsR}${r.ot ? " (" + esc(r.ot) + ")" : ""}.</b> <span style="color:var(--mute);font-size:15px">${esc(srcNote)}</span><br> ${hit ? "The favorite won" : `Upset: ${esc(won)} had a ${pct(favH ? 1 - f.p : f.p)} chance`}. The margin was ${in50 ? "inside the middle 50%" : inR ? "outside the middle 50% but inside the 95% range" : "outside the 95% range — a surprise even allowing for normal noise"}.</div>`;
   }
   // forecast history: each team's chance across versions, then the versions newest first
   const VSHOW = 5, vlist = e.vs.map((v, i) => ({v, i})).reverse();
@@ -1212,7 +1227,7 @@ function renderGame(id) {
     const W = Math.max(320, Math.min(900, (body.clientWidth || 640) - 42)), H = 220, pad = {l: mode === "m" ? 54 : 46, r: 20, t: 16, b: 34}, vs = e.vs;
     const ms = d => +dt(d), t0 = ms(vs[0].data_through), t1 = Math.max(ms(e.date), ms(vs[vs.length - 1].data_through) + 864e5);
     const X = d => pad.l + (W - pad.l - pad.r) * (ms(d) - t0) / Math.max(864e5, t1 - t0);
-    const mMax = Math.max(10, Math.ceil(Math.max(...vs.map(v => Math.abs(v.margin))) / 5) * 5 + 5);
+    const mMax = Math.max(10, Math.ceil(Math.max(...vs.flatMap(v => [v.margin, ...range50(v.margin)].map(Math.abs))) / 5) * 5 + 5);
     const lo = mode === "m" ? -mMax : 0, hi = mode === "m" ? mMax : 1, mid = mode === "m" ? 0 : 0.5;
     const Y = v => pad.t + (H - pad.t - pad.b) * (1 - (v - lo) / (hi - lo));
     const tickLab = v => mode === "m" ? (v === 0 ? "Even" : `${v > 0 ? "+" : "−"}${Math.abs(v)}`) : `${Math.round(v * 100)}%`;
@@ -1234,6 +1249,10 @@ function renderGame(id) {
     } else {
       // one margin line; above even it's the home team's color, below it's the away team's
       const id = `vm${Math.random().toString(36).slice(2, 8)}`, path = vs.map((v, i) => `${i ? "L" : "M"}${X(v.data_through).toFixed(1)},${Y(v.margin).toFixed(1)}`).join("");
+      // middle-50% band around each version's predicted margin (a short bar when there's only one version)
+      const bands = vs.map(v => range50(v.margin)), cl = v => Math.max(lo, Math.min(hi, v));
+      g += vs.length > 1 ? `<path d="${vs.map((v, i) => `${i ? "L" : "M"}${X(v.data_through).toFixed(1)},${Y(cl(bands[i][1])).toFixed(1)}`).join("")}${[...vs].reverse().map((v, j) => `L${X(v.data_through).toFixed(1)},${Y(cl(bands[vs.length - 1 - j][0])).toFixed(1)}`).join("")}Z" fill="var(--ink)" fill-opacity=".1"/>`
+        : `<rect x="${X(vs[0].data_through) - 9}" y="${Y(cl(bands[0][1]))}" width="18" height="${Y(cl(bands[0][0])) - Y(cl(bands[0][1]))}" rx="4" fill="var(--ink)" fill-opacity=".12"/>`;
       g += `<defs><clipPath id="${id}a"><rect x="0" y="0" width="${W}" height="${Y(0)}"/></clipPath><clipPath id="${id}b"><rect x="0" y="${Y(0)}" width="${W}" height="${H}"/></clipPath></defs>`;
       if (vs.length > 1) g += `<path d="${path}" fill="none" stroke="${ch}" stroke-width="3" clip-path="url(#${id}a)"/><path d="${path}" fill="none" stroke="${ca}" stroke-width="3" clip-path="url(#${id}b)"/>`;
       g += vs.map(v => `<circle cx="${X(v.data_through)}" cy="${Y(v.margin)}" r="6" fill="${v.margin >= 0 ? ch : ca}" stroke="var(--bg)" stroke-width="1.5"/>`).join("");
@@ -1243,7 +1262,7 @@ function renderGame(id) {
     const xs = vs.map(v => X(v.data_through));
     g += vs.map((v, i) => {
       const a = i ? (xs[i - 1] + xs[i]) / 2 : pad.l, b = i < vs.length - 1 ? (xs[i] + xs[i + 1]) / 2 : W - pad.r;
-      return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0" data-tip="${esc(tipText(`Version ${i + 1}, results through ${fmt(v.data_through)}`, ...(mode === "m" ? [`*${byTxt(e.home, e.away, v.margin)}`] : [`*${e.home} ${pct(v.p)}`, `*${e.away} ${pct(1 - v.p)}`]), `${status(v)}${status(v).endsWith("graded") ? "" : " version"}.`))}"/><line x1="${xs[i]}" x2="${xs[i]}" y1="${pad.t}" y2="${H - pad.b}" class="vguide" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`;
+      return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0" data-tip="${esc(tipText(`Version ${i + 1}, results through ${fmt(v.data_through)}`, ...(mode === "m" ? [`*${byTxt(e.home, e.away, v.margin)}`, `*Middle 50%: ${range50Txt(e.home, e.away, v.margin)}`] : [`*${e.home} ${pct(v.p)}`, `*${e.away} ${pct(1 - v.p)}`]), `${status(v)}${status(v).endsWith("graded") ? "" : " version"}.`))}"/><line x1="${xs[i]}" x2="${xs[i]}" y1="${pad.t}" y2="${H - pad.b}" class="vguide" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`;
     }).join("");
     return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:${W}px;height:auto;display:block;margin:6px 0 10px" role="img" aria-label="${mode === "m" ? "Predicted margin" : "Each team's chance"} across forecast versions">${g}</svg>`;
   };
@@ -1263,12 +1282,12 @@ function renderGame(id) {
     ${verdict}
     <div class="gp-top" style="margin-top:16px">
       <div><h3 style="font-size:20px;margin-bottom:8px">Pre-game prediction</h3>${card(e, f, {noMeta: true, link: false, neutral: neutralish, extra: ""})}<p class="note" style="margin-top:8px">${esc(src)}</p></div>
-      <div class="panel"><h3>Predicted margin</h3><p class="note">Where the final margin should land 19 times out of 20, judging by how far off ${ERR.n} earlier margin predictions were. Black tick: prediction${r ? "; green dashes: actual" : ""}.</p>
+      <div class="panel"><h3>Predicted margin</h3><p class="note">The bold band is the middle 50%: half of results should land inside it. The faint band is where they should land 19 times out of 20. Both come from how far off ${ERR.n} earlier margin predictions were. Black tick: prediction${r ? "; green dashes: actual" : ""}.</p>
         <div class="ranges">${mRow}</div>
         <p class="note" style="margin-top:12px">Rough score: ${esc(e.away)} ${f.as_pred}, ${esc(e.home)} ${f.hs_pred}. Individual team scores are much harder to call: in backtests they were off by about 9 points each, only a little better than guessing each team's average.</p></div>
     </div>
     <div class="panel" style="margin-top:18px"><h3>How the margin could go</h3>
-      <p class="note">Chance of each final margin, using the predicted margin and the typical miss of ${ERR.msd.toFixed(1)} points. This spread comes from the score model, so its odds can differ a little from the win chance above.${r ? " The outlined bar is where the game actually ended." : ""}</p>
+      <p class="note">Chance of each final margin, using the predicted margin and the typical miss of ${ERR.msd.toFixed(1)} points. Full-color bars are the middle 50% (${esc(byTxt(e.home, e.away, hLo))} to ${esc(byTxt(e.home, e.away, hHi))}); faded bars are less likely. This spread comes from the score model, so its odds can differ a little from the win chance above.${r ? " The outlined bar is where the game actually ended." : ""}</p>
       ${dist}
       <div class="outs">${outs.map(([n, v]) => `<div><b>${pct(v)}</b><span>${esc(n)}</span></div>`).join("")}</div></div>
     <div class="panel" style="margin-top:18px"><h3>Forecast history</h3><p class="note">Every saved version of this forecast, newest first. Only versions built before the game's date are graded.</p>${vrows}</div>
