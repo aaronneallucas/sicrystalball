@@ -342,7 +342,25 @@ for _f in sorted(_glob.glob(os.path.join(ROOT, "conf", "*.json"))):
     for _r in json.load(open(_f)):
         TEAM_COLORS[_r["team"]] = _r["colors"]
 
+# a team name seen only once anywhere (scores, schedules, other seasons, leagues) is usually a typo
+_seen = {}
+for _g in out_games + prev + as_list(prev2_games, prev2_sites) + as_list(prev3_games, prev3_sites):
+    for _t in (_g["home"], _g["away"]): _seen[_t] = _seen.get(_t, 0) + 1
+_known = {t for ds in CONF_MEMBERS.values() for ts in ds.values() for t in ts} | set(TEAM_COLORS)
+for _s in schedule + nonconf:
+    for _k in ("home", "away", "team", "opp"):
+        if isinstance(_s.get(_k), str): _known.add(_s[_k])
+import difflib as _dl
+_others = sorted((set(_seen) | _known))
+NEW_NAMES = {}
+for _t in sorted({t for g in out_games for t in (g["home"], g["away"]) if _seen.get(t, 0) == 1 and t not in _known}):
+    _m = _dl.get_close_matches(_t, [o for o in _others if o != _t], n=1, cutoff=0.9)
+    if _m: NEW_NAMES[_t] = _m[0]   # one-off name that looks like a known team: probably a typo
+for _t, _m in NEW_NAMES.items():
+    issues.insert(0, f"Check the spelling of '{_t}' (did you mean '{_m}'?): it appears in only one game, so it was rated as a brand-new team.")
+
 data = {
+    "new_names": NEW_NAMES,
     "conferences": CONFERENCES,
     "colors": TEAM_COLORS,
     "prev3_games": as_list(prev3_games, prev3_sites),

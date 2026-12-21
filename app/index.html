@@ -79,6 +79,7 @@ header p{margin:8px 0 14px;font-size:17px;opacity:.95}
     <label for="fScope">Show</label>
     <select id="fScope"></select>
   </div>
+  <div id="nameWarn" class="empty" style="margin:0 0 14px;color:var(--ink);border-color:var(--bad)" hidden></div>
   <details class="panel" id="waitBox" style="margin:0 0 18px" hidden><summary style="cursor:pointer;font-weight:600;font-size:18px" id="waitSum"></summary>
     <p class="note" style="margin:8px 0 6px">Games we have a forecast for whose date has passed, but with no score in the data yet. A game leaves this list once its score is added. Postponed games stay here until they're rescheduled or dropped from the schedule.</p>
     <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Game</th><th>League</th><th class="n">Forecast</th></tr></thead><tbody id="waitRows"></tbody></table></div></details>
@@ -1860,6 +1861,9 @@ async function start() {
   renderRatings(rec); renderGames(); renderStandings(rec); renderRecord(); renderConvergence(); renderBold();
   $("tSel").value = Object.keys(SIRR).sort((a, b) => rating(b) - rating(a))[0];
   renderTeam(); renderTeams(); renderSims();
+  { const nn = Object.entries(D.new_names || {});
+    $("nameWarn").hidden = !nn.length;
+    $("nameWarn").innerHTML = nn.length ? `<b>Check a team name.</b> ${nn.map(([t, m]) => `"${esc(t)}" appears in only one game and looks like ${esc(m)}`).join("; ")}. It was rated as a new team; fix the spelling in the score file and commit again.` : ""; }
   for (const btn of document.querySelectorAll("[data-st]")) btn.addEventListener("click", () => {
     for (const x of document.querySelectorAll("[data-st]")) x.setAttribute("aria-selected", String(x === btn));
     for (const p of document.querySelectorAll("[data-stp]")) p.hidden = p.dataset.stp !== btn.dataset.st;

@@ -16065,7 +16065,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.161,
-  "margin": -17.9,
+  "margin": -17.8,
   "hs_pred": 42,
   "as_pred": 60
  },
@@ -16205,7 +16205,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9962,
-  "margin": 60.4,
+  "margin": 60.3,
   "hs_pred": 86,
   "as_pred": 26
  },
@@ -16234,7 +16234,7 @@
   "rated": true,
   "p": 0.8169,
   "margin": 16.2,
-  "hs_pred": 60,
+  "hs_pred": 59,
   "as_pred": 43
  },
  {
@@ -16374,7 +16374,7 @@
   "rated": true,
   "p": 0.9588,
   "margin": 34.0,
-  "hs_pred": 65,
+  "hs_pred": 64,
   "as_pred": 30
  },
  {
@@ -16415,13 +16415,13 @@
   "neutral": true,
   "rated": true,
   "p": 0.795,
-  "margin": 14.7,
+  "margin": 14.6,
   "hs_pred": 62,
   "as_pred": 47
  },
  {
   "made": "2026-12-20",
-  "made_at": "2026-12-21T02:04Z",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2026-12-22",
   "home": "Marion",
@@ -16429,8 +16429,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8707,
-  "margin": 20.6,
+  "p": 0.855,
+  "margin": 19.2,
   "hs_pred": 66,
   "as_pred": 46
  },
@@ -16514,7 +16514,7 @@
   "neutral": true,
   "rated": true,
   "p": 0.0083,
-  "margin": -51.7,
+  "margin": -51.6,
   "hs_pred": 30,
   "as_pred": 82
  },
@@ -16556,7 +16556,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9558,
-  "margin": 33.3,
+  "margin": 33.2,
   "hs_pred": 69,
   "as_pred": 35
  },
@@ -16626,7 +16626,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9056,
-  "margin": 24.5,
+  "margin": 24.4,
   "hs_pred": 68,
   "as_pred": 43
  },
@@ -16897,7 +16897,8 @@
   "as_pred": 54
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2026-12-26",
   "home": "Eldorado",
@@ -16905,9 +16906,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2552,
-  "margin": -11.6,
-  "hs_pred": 51,
+  "p": 0.2734,
+  "margin": -10.6,
+  "hs_pred": 52,
   "as_pred": 63
  },
  {
@@ -17145,7 +17146,7 @@
   "rated": true,
   "p": 0.7229,
   "margin": 10.4,
-  "hs_pred": 60,
+  "hs_pred": 59,
   "as_pred": 49
  },
  {
@@ -17508,7 +17509,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.0383,
-  "margin": -34.9,
+  "margin": -34.8,
   "hs_pred": 34,
   "as_pred": 69
  },
@@ -17536,7 +17537,7 @@
   "neutral": true,
   "rated": true,
   "p": 0.9936,
-  "margin": 54.5,
+  "margin": 54.4,
   "hs_pred": 79,
   "as_pred": 24
  },
@@ -17900,7 +17901,7 @@
   "neutral": false,
   "rated": false,
   "p": 0.7564,
-  "margin": 12.3,
+  "margin": 12.2,
   "hs_pred": 61,
   "as_pred": 49
  },
@@ -18082,7 +18083,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9764,
-  "margin": 40.3,
+  "margin": 40.2,
   "hs_pred": 69,
   "as_pred": 29
  },
@@ -18115,7 +18116,8 @@
   "as_pred": 49
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-01-02",
   "home": "Harrisburg",
@@ -18123,10 +18125,10 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.239,
-  "margin": -12.5,
+  "p": 0.2223,
+  "margin": -13.5,
   "hs_pred": 50,
-  "as_pred": 63
+  "as_pred": 64
  },
  {
   "made": "2026-12-19",
@@ -18278,7 +18280,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9317,
-  "margin": 28.3,
+  "margin": 28.2,
   "hs_pred": 74,
   "as_pred": 46
  },
@@ -18320,7 +18322,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9898,
-  "margin": 49.5,
+  "margin": 49.4,
   "hs_pred": 75,
   "as_pred": 26
  },
@@ -18572,7 +18574,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.3446,
-  "margin": -7.0,
+  "margin": -6.9,
   "hs_pred": 51,
   "as_pred": 58
  },
@@ -19034,7 +19036,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.1259,
-  "margin": -21.0,
+  "margin": -20.9,
   "hs_pred": 46,
   "as_pred": 67
  },
@@ -19076,7 +19078,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.6699,
-  "margin": 7.7,
+  "margin": 7.6,
   "hs_pred": 56,
   "as_pred": 48
  },
@@ -19445,7 +19447,8 @@
   "as_pred": 57
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-01-08",
   "home": "Murphysboro",
@@ -19453,9 +19456,9 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.8781,
-  "margin": 21.4,
-  "hs_pred": 67,
+  "p": 0.8878,
+  "margin": 22.4,
+  "hs_pred": 68,
   "as_pred": 45
  },
  {
@@ -19860,7 +19863,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.8428,
-  "margin": 18.2,
+  "margin": 18.1,
   "hs_pred": 61,
   "as_pred": 43
  },
@@ -20028,7 +20031,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.2351,
-  "margin": -12.8,
+  "margin": -12.7,
   "hs_pred": 45,
   "as_pred": 58
  },
@@ -20112,7 +20115,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.0968,
-  "margin": -24.2,
+  "margin": -24.1,
   "hs_pred": 50,
   "as_pred": 74
  },
@@ -20243,7 +20246,8 @@
   "as_pred": 52
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-01-09",
   "home": "Harrisburg",
@@ -20251,10 +20255,10 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3717,
-  "margin": -5.7,
+  "p": 0.35,
+  "margin": -6.7,
   "hs_pred": 54,
-  "as_pred": 59
+  "as_pred": 60
  },
  {
   "made": "2026-12-19",
@@ -20336,7 +20340,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.8301,
-  "margin": 17.2,
+  "margin": 17.1,
   "hs_pred": 61,
   "as_pred": 43
  },
@@ -20518,7 +20522,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9898,
-  "margin": 49.5,
+  "margin": 49.4,
   "hs_pred": 85,
   "as_pred": 35
  },
@@ -20560,7 +20564,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.4367,
-  "margin": -2.8,
+  "margin": -2.7,
   "hs_pred": 54,
   "as_pred": 56
  },
@@ -20691,7 +20695,8 @@
   "as_pred": 84
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-01-12",
   "home": "Harrisburg",
@@ -20699,10 +20704,10 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3653,
-  "margin": -6.0,
+  "p": 0.3438,
+  "margin": -7.0,
   "hs_pred": 57,
-  "as_pred": 63
+  "as_pred": 64
  },
  {
   "made": "2026-12-19",
@@ -20756,7 +20761,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.13,
-  "margin": -20.6,
+  "margin": -20.5,
   "hs_pred": 46,
   "as_pred": 66
  },
@@ -20785,7 +20790,7 @@
   "rated": true,
   "p": 0.959,
   "margin": 34.1,
-  "hs_pred": 71,
+  "hs_pred": 70,
   "as_pred": 36
  },
  {
@@ -20896,7 +20901,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.1738,
-  "margin": -16.9,
+  "margin": -16.8,
   "hs_pred": 48,
   "as_pred": 65
  },
@@ -21064,7 +21069,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.6103,
-  "margin": 4.9,
+  "margin": 4.8,
   "hs_pred": 57,
   "as_pred": 52
  },
@@ -21106,7 +21111,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.096,
-  "margin": -24.3,
+  "margin": -24.2,
   "hs_pred": 39,
   "as_pred": 63
  },
@@ -21120,7 +21125,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.0366,
-  "margin": -35.4,
+  "margin": -35.3,
   "hs_pred": 38,
   "as_pred": 73
  },
@@ -21246,7 +21251,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.7094,
-  "margin": 9.7,
+  "margin": 9.6,
   "hs_pred": 61,
   "as_pred": 51
  },
@@ -21289,7 +21294,7 @@
   "rated": true,
   "p": 0.287,
   "margin": -9.8,
-  "hs_pred": 48,
+  "hs_pred": 49,
   "as_pred": 58
  },
  {
@@ -21350,7 +21355,7 @@
  },
  {
   "made": "2026-12-20",
-  "made_at": "2026-12-21T02:04Z",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-01-12",
   "home": "Mounds Meridian",
@@ -21358,10 +21363,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.199,
-  "margin": -15.1,
+  "p": 0.2209,
+  "margin": -13.6,
   "hs_pred": 51,
-  "as_pred": 66
+  "as_pred": 65
  },
  {
   "made": "2026-12-19",
@@ -21443,7 +21448,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.2436,
-  "margin": -12.3,
+  "margin": -12.2,
   "hs_pred": 49,
   "as_pred": 62
  },
@@ -21471,7 +21476,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.8975,
-  "margin": 23.5,
+  "margin": 23.4,
   "hs_pred": 67,
   "as_pred": 43
  },
@@ -21513,7 +21518,7 @@
   "neutral": false,
   "rated": false,
   "p": 0.2905,
-  "margin": -9.7,
+  "margin": -9.6,
   "hs_pred": 49,
   "as_pred": 59
  },
@@ -21555,7 +21560,7 @@
   "neutral": true,
   "rated": true,
   "p": 0.8791,
-  "margin": 21.5,
+  "margin": 21.4,
   "hs_pred": 65,
   "as_pred": 44
  },
@@ -21644,7 +21649,8 @@
   "as_pred": 69
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-01-15",
   "home": "Harrisburg",
@@ -21652,10 +21658,10 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.237,
-  "margin": -12.6,
+  "p": 0.2204,
+  "margin": -13.7,
   "hs_pred": 51,
-  "as_pred": 64
+  "as_pred": 65
  },
  {
   "made": "2026-12-19",
@@ -22003,7 +22009,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9317,
-  "margin": 28.3,
+  "margin": 28.2,
   "hs_pred": 68,
   "as_pred": 40
  },
@@ -22059,7 +22065,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.882,
-  "margin": 21.8,
+  "margin": 21.7,
   "hs_pred": 66,
   "as_pred": 44
  },
@@ -22372,7 +22378,8 @@
   "as_pred": 56
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-01-16",
   "home": "Gallatin County",
@@ -22380,9 +22387,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7303,
-  "margin": 10.8,
-  "hs_pred": 61,
+  "p": 0.7484,
+  "margin": 11.8,
+  "hs_pred": 62,
   "as_pred": 50
  },
  {
@@ -22521,7 +22528,7 @@
   "neutral": false,
   "rated": false,
   "p": 0.318,
-  "margin": -8.3,
+  "margin": -8.2,
   "hs_pred": 51,
   "as_pred": 60
  },
@@ -22549,7 +22556,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.117,
-  "margin": -21.9,
+  "margin": -21.8,
   "hs_pred": 44,
   "as_pred": 66
  },
@@ -22691,7 +22698,7 @@
   "p": 0.4145,
   "margin": -3.7,
   "hs_pred": 51,
-  "as_pred": 55
+  "as_pred": 54
  },
  {
   "made": "2026-12-19",
@@ -22787,7 +22794,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.0461,
-  "margin": -32.8,
+  "margin": -32.7,
   "hs_pred": 35,
   "as_pred": 68
  },
@@ -22927,7 +22934,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.3021,
-  "margin": -9.1,
+  "margin": -9.0,
   "hs_pred": 52,
   "as_pred": 61
  },
@@ -23095,7 +23102,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.6103,
-  "margin": 4.9,
+  "margin": 4.8,
   "hs_pred": 55,
   "as_pred": 50
  },
@@ -23333,7 +23340,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.5427,
-  "margin": 1.9,
+  "margin": 1.8,
   "hs_pred": 52,
   "as_pred": 50
  },
@@ -23361,7 +23368,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9903,
-  "margin": 50.1,
+  "margin": 50.0,
   "hs_pred": 83,
   "as_pred": 33
  },
@@ -23529,7 +23536,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9712,
-  "margin": 38.1,
+  "margin": 38.0,
   "hs_pred": 74,
   "as_pred": 36
  },
@@ -23544,7 +23551,7 @@
   "rated": true,
   "p": 0.9113,
   "margin": 25.2,
-  "hs_pred": 68,
+  "hs_pred": 67,
   "as_pred": 42
  },
  {
@@ -23585,7 +23592,7 @@
   "neutral": true,
   "rated": true,
   "p": 0.092,
-  "margin": -24.8,
+  "margin": -24.7,
   "hs_pred": 39,
   "as_pred": 64
  },
@@ -23669,7 +23676,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.0151,
-  "margin": -45.2,
+  "margin": -45.1,
   "hs_pred": 34,
   "as_pred": 79
  },
@@ -23786,7 +23793,8 @@
   "as_pred": 51
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-01-26",
   "home": "Harrisburg",
@@ -23794,10 +23802,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5784,
-  "margin": 3.4,
+  "p": 0.5553,
+  "margin": 2.4,
   "hs_pred": 55,
-  "as_pred": 52
+  "as_pred": 53
  },
  {
   "made": "2026-12-19",
@@ -24369,7 +24377,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9937,
-  "margin": 54.7,
+  "margin": 54.6,
   "hs_pred": 80,
   "as_pred": 26
  },
@@ -24383,7 +24391,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.6103,
-  "margin": 4.9,
+  "margin": 4.8,
   "hs_pred": 55,
   "as_pred": 50
  },
@@ -24453,7 +24461,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.8771,
-  "margin": 21.3,
+  "margin": 21.2,
   "hs_pred": 66,
   "as_pred": 44
  },
@@ -24486,7 +24494,8 @@
   "as_pred": 57
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-01-29",
   "home": "Harrisburg",
@@ -24494,10 +24503,10 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2196,
-  "margin": -13.7,
+  "p": 0.2039,
+  "margin": -14.7,
   "hs_pred": 50,
-  "as_pred": 64
+  "as_pred": 65
  },
  {
   "made": "2026-12-19",
@@ -24509,7 +24518,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.5881,
-  "margin": 3.9,
+  "margin": 3.8,
   "hs_pred": 59,
   "as_pred": 55
  },
@@ -24705,7 +24714,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.961,
-  "margin": 34.7,
+  "margin": 34.6,
   "hs_pred": 76,
   "as_pred": 41
  },
@@ -24817,7 +24826,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9881,
-  "margin": 47.8,
+  "margin": 47.7,
   "hs_pred": 79,
   "as_pred": 31
  },
@@ -25041,7 +25050,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.6427,
-  "margin": 6.4,
+  "margin": 6.3,
   "hs_pred": 59,
   "as_pred": 53
  },
@@ -25391,7 +25400,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9647,
-  "margin": 35.8,
+  "margin": 35.7,
   "hs_pred": 67,
   "as_pred": 32
  },
@@ -25410,7 +25419,8 @@
   "as_pred": 49
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-02-02",
   "home": "Harrisburg",
@@ -25418,10 +25428,10 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3581,
-  "margin": -6.3,
+  "p": 0.3368,
+  "margin": -7.3,
   "hs_pred": 53,
-  "as_pred": 59
+  "as_pred": 60
  },
  {
   "made": "2026-12-19",
@@ -25503,9 +25513,9 @@
   "neutral": false,
   "rated": true,
   "p": 0.9293,
-  "margin": 27.9,
+  "margin": 27.8,
   "hs_pred": 68,
-  "as_pred": 40
+  "as_pred": 41
  },
  {
   "made": "2026-12-19",
@@ -25671,7 +25681,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.3322,
-  "margin": -7.6,
+  "margin": -7.5,
   "hs_pred": 50,
   "as_pred": 58
  },
@@ -25685,7 +25695,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9008,
-  "margin": 23.9,
+  "margin": 23.8,
   "hs_pred": 68,
   "as_pred": 45
  },
@@ -26329,7 +26339,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9474,
-  "margin": 31.3,
+  "margin": 31.2,
   "hs_pred": 69,
   "as_pred": 38
  },
@@ -26390,7 +26400,8 @@
   "as_pred": 56
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-02-05",
   "home": "Massac County",
@@ -26398,9 +26409,9 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.8879,
-  "margin": 22.4,
-  "hs_pred": 69,
+  "p": 0.897,
+  "margin": 23.4,
+  "hs_pred": 70,
   "as_pred": 47
  },
  {
@@ -26455,7 +26466,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9859,
-  "margin": 46.0,
+  "margin": 45.9,
   "hs_pred": 78,
   "as_pred": 32
  },
@@ -26595,7 +26606,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9808,
-  "margin": 42.6,
+  "margin": 42.5,
   "hs_pred": 74,
   "as_pred": 31
  },
@@ -26679,7 +26690,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.1536,
-  "margin": -18.5,
+  "margin": -18.4,
   "hs_pred": 45,
   "as_pred": 64
  },
@@ -26777,7 +26788,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9269,
-  "margin": 27.5,
+  "margin": 27.4,
   "hs_pred": 68,
   "as_pred": 41
  },
@@ -27225,7 +27236,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.7245,
-  "margin": 10.5,
+  "margin": 10.4,
   "hs_pred": 57,
   "as_pred": 47
  },
@@ -27477,7 +27488,7 @@
   "neutral": true,
   "rated": false,
   "p": 0.9287,
-  "margin": 27.8,
+  "margin": 27.7,
   "hs_pred": 69,
   "as_pred": 41
  },
@@ -27636,7 +27647,8 @@
   "as_pred": 65
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-02-09",
   "home": "Carterville",
@@ -27644,9 +27656,9 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.864,
-  "margin": 20.0,
-  "hs_pred": 66,
+  "p": 0.8747,
+  "margin": 21.0,
+  "hs_pred": 67,
   "as_pred": 46
  },
  {
@@ -27939,7 +27951,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9346,
-  "margin": 28.8,
+  "margin": 28.7,
   "hs_pred": 68,
   "as_pred": 39
  },
@@ -28009,7 +28021,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.1573,
-  "margin": -18.2,
+  "margin": -18.1,
   "hs_pred": 45,
   "as_pred": 63
  },
@@ -28261,7 +28273,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9627,
-  "margin": 35.2,
+  "margin": 35.1,
   "hs_pred": 71,
   "as_pred": 35
  },
@@ -28289,7 +28301,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.8922,
-  "margin": 22.9,
+  "margin": 22.8,
   "hs_pred": 64,
   "as_pred": 41
  },
@@ -28583,7 +28595,7 @@
   "neutral": false,
   "rated": false,
   "p": 0.1975,
-  "margin": -15.2,
+  "margin": -15.1,
   "hs_pred": 52,
   "as_pred": 67
  },
@@ -28639,7 +28651,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.8868,
-  "margin": 22.3,
+  "margin": 22.2,
   "hs_pred": 63,
   "as_pred": 41
  },
@@ -28695,7 +28707,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9775,
-  "margin": 40.8,
+  "margin": 40.7,
   "hs_pred": 77,
   "as_pred": 36
  },
@@ -28742,7 +28754,8 @@
   "as_pred": 53
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-02-12",
   "home": "Harrisburg",
@@ -28750,10 +28763,10 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2169,
-  "margin": -13.9,
+  "p": 0.2014,
+  "margin": -14.9,
   "hs_pred": 49,
-  "as_pred": 63
+  "as_pred": 64
  },
  {
   "made": "2026-12-19",
@@ -28823,7 +28836,7 @@
   "p": 0.1447,
   "margin": -19.2,
   "hs_pred": 46,
-  "as_pred": 66
+  "as_pred": 65
  },
  {
   "made": "2026-12-19",
@@ -28877,7 +28890,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.0125,
-  "margin": -47.3,
+  "margin": -47.2,
   "hs_pred": 30,
   "as_pred": 77
  },
@@ -28947,7 +28960,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.3744,
-  "margin": -5.6,
+  "margin": -5.5,
   "hs_pred": 49,
   "as_pred": 54
  },
@@ -29005,7 +29018,7 @@
   "p": 0.3454,
   "margin": -6.9,
   "hs_pred": 53,
-  "as_pred": 60
+  "as_pred": 59
  },
  {
   "made": "2026-12-19",
@@ -29031,7 +29044,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.1026,
-  "margin": -23.5,
+  "margin": -23.4,
   "hs_pred": 41,
   "as_pred": 64
  },
@@ -29115,7 +29128,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.983,
-  "margin": 43.9,
+  "margin": 43.8,
   "hs_pred": 73,
   "as_pred": 29
  },
@@ -29199,7 +29212,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.8499,
-  "margin": 18.8,
+  "margin": 18.7,
   "hs_pred": 60,
   "as_pred": 41
  },
@@ -29213,7 +29226,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9203,
-  "margin": 26.5,
+  "margin": 26.4,
   "hs_pred": 65,
   "as_pred": 39
  },
@@ -29353,7 +29366,7 @@
   "neutral": true,
   "rated": true,
   "p": 0.0366,
-  "margin": -35.4,
+  "margin": -35.3,
   "hs_pred": 38,
   "as_pred": 74
  },
@@ -29415,7 +29428,7 @@
  },
  {
   "made": "2026-12-20",
-  "made_at": "2026-12-21T02:04Z",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-02-12",
   "home": "Breese Mater Dei",
@@ -29423,10 +29436,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5684,
-  "margin": 3.0,
+  "p": 0.6006,
+  "margin": 4.4,
   "hs_pred": 59,
-  "as_pred": 56
+  "as_pred": 55
  },
  {
   "made": "2026-12-19",
@@ -29536,7 +29549,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.2036,
-  "margin": -14.8,
+  "margin": -14.7,
   "hs_pred": 48,
   "as_pred": 62
  },
@@ -29789,7 +29802,7 @@
   "rated": true,
   "p": 0.9283,
   "margin": 27.7,
-  "hs_pred": 67,
+  "hs_pred": 66,
   "as_pred": 39
  },
  {
@@ -29920,7 +29933,7 @@
  },
  {
   "made": "2026-12-20",
-  "made_at": "2026-12-21T02:04Z",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-02-16",
   "home": "Marion",
@@ -29928,10 +29941,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6751,
-  "margin": 7.9,
+  "p": 0.6453,
+  "margin": 6.5,
   "hs_pred": 62,
-  "as_pred": 54
+  "as_pred": 55
  },
  {
   "made": "2026-12-19",
@@ -30377,7 +30390,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.2221,
-  "margin": -13.6,
+  "margin": -13.5,
   "hs_pred": 47,
   "as_pred": 60
  },
@@ -30405,7 +30418,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.032,
-  "margin": -36.9,
+  "margin": -36.8,
   "hs_pred": 36,
   "as_pred": 73
  },
@@ -30517,7 +30530,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9203,
-  "margin": 26.5,
+  "margin": 26.4,
   "hs_pred": 71,
   "as_pred": 44
  },
@@ -30587,7 +30600,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9775,
-  "margin": 40.8,
+  "margin": 40.7,
   "hs_pred": 77,
   "as_pred": 36
  },
@@ -30760,7 +30773,8 @@
   "as_pred": 40
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-20",
+  "made_at": "2026-12-21T02:10Z",
   "data_through": "2026-12-19",
   "date": "2027-02-18",
   "home": "Herrin",
@@ -30768,9 +30782,9 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.8653,
-  "margin": 20.1,
-  "hs_pred": 68,
+  "p": 0.8759,
+  "margin": 21.1,
+  "hs_pred": 69,
   "as_pred": 48
  },
  {
@@ -30867,7 +30881,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.2051,
-  "margin": -14.7,
+  "margin": -14.6,
   "hs_pred": 48,
   "as_pred": 63
  },
@@ -31245,7 +31259,7 @@
   "neutral": false,
   "rated": false,
   "p": 0.8153,
-  "margin": 16.1,
+  "margin": 16.0,
   "hs_pred": 62,
   "as_pred": 46
  },
@@ -31301,7 +31315,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.939,
-  "margin": 29.6,
+  "margin": 29.5,
   "hs_pred": 66,
   "as_pred": 36
  },
@@ -31413,7 +31427,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.7747,
-  "margin": 13.4,
+  "margin": 13.3,
   "hs_pred": 63,
   "as_pred": 50
  },
@@ -31455,7 +31469,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.0344,
-  "margin": -36.1,
+  "margin": -36.0,
   "hs_pred": 35,
   "as_pred": 71
  },
@@ -31497,7 +31511,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.95,
-  "margin": 31.9,
+  "margin": 31.8,
   "hs_pred": 68,
   "as_pred": 36
  },
