@@ -1,0 +1,78 @@
+# Tip times, one game per line:  YYYY-MM-DD | Team vs. Team | time
+# A Baseline View's regular-season schedules don't list times, so only games with a posted time are here.
+# Tournament games in sims/tournaments.json can carry their own "time" too. Add any game you know.
+# ---- shootouts (abvshootoutschedules.html, checked Dec. 21) ----
+2026-12-05 | Waltonville vs. Lawrenceville | 1:30 pm
+2026-12-05 | Effingham vs. Carbondale | 3:00 pm
+2026-12-05 | Principia (MO.) vs. Memphis (TN.) Lausanne | 4:30 pm
+2026-12-05 | Marion vs. Belleville East | 6:00 pm
+2026-12-05 | Nashville vs. Dieterich | 11:45 am
+2026-12-05 | Murray (KY.) vs. Triad | 2:45 pm
+2026-12-05 | Richland County vs. Webber Township | 4:15 pm
+2026-12-05 | Belleville West vs. St. Louis (MO.) DeSmet | 5:45 pm
+2026-12-05 | Mt. Vernon vs. Champaign Central | 7:15 pm
+2026-12-05 | Gillespie vs. Ramsey | 10:00 am
+2026-12-05 | Hartburg-Emden vs. Mt. Olive | 11:30 am
+2026-12-05 | Cerro Gordo/Bement vs. Illini Central | 2:30 pm
+2026-12-05 | Pleasant Plains vs. Pana | 4:00 pm
+2026-12-05 | Edinburg/South Fork vs. Carlinville | 7:00 pm
+2026-12-12 | Robinson vs. Evansville (IN.) Christian | 2:30 pm
+2026-12-12 | Linton-Stockton (IN.) vs. Robinson | 7:00 pm
+2026-12-12 | Newton vs. Chrisman | 3:00 pm
+2026-12-12 | Williamsville vs. Sullivan | 7:00 pm
+2026-12-12 | Murphysboro vs. Mt. Zion | 11:00 am
+2026-12-12 | Waltonville vs. Carbondale | 8:00 pm
+2026-12-12 | Collinsville vs. Teutopolis | 2:00 pm
+2026-12-12 | Pinckneyville vs. Pittsfield | 3:30 pm
+2026-12-12 | Kingsport (TN.) Dobyns-Bennett vs. Quincy | 5:00 pm
+2026-12-12 | Centralia vs. Ashland (KY.) Blazer | 6:30 pm
+2026-12-12 | Roxana vs. Hillsboro | 12:30 pm
+2026-12-12 | Litchfield vs. Lincolnwood/Morrisonville | 3:30 pm
+2026-12-12 | Nokomis vs. Carlinville | 5:00 pm
+2026-12-12 | Staunton vs. Paris (TN.) Page | 8:00 pm
+2026-12-19 | Riverton vs. Carterville | 3:00 pm
+2026-12-19 | Highland vs. Greenville | 4:30 pm
+2026-12-19 | Edwardsville vs. Teutopolis | 6:00 pm
+2026-12-19 | Neoga vs. Centralia Christ Our Rock Lutheran | 9:30 am
+2026-12-19 | Goreville vs. Okawville | 11:00 am
+2026-12-19 | Wesclin vs. Charleston | 12:30 pm
+2026-12-19 | Sparta vs. Salem | 2:00 pm
+2026-12-19 | Breese Mater Dei vs. Richland County | 3:30 pm
+2026-12-19 | Nashville vs. St. Louis (MO.) Confluence Prep | 5:00 pm
+2026-12-19 | Mt. Vernon vs. Breese Central | 6:30 pm
+2026-12-19 | Centralia vs. Cahokia | 8:00 pm
+2026-12-22 | Flora vs. Goreville | 12:00 pm
+2026-12-22 | Benton vs. Madison | 1:30 pm
+2026-12-22 | Marion vs. Calloway County (KY.) | 5:00 pm
+2027-01-16 | South Central vs. Marshall | 2:30 pm
+2027-01-16 | Affton (MO.) vs. Robinson | 4:00 pm
+2027-01-16 | Shelbyville vs. Dieterich | 5:30 pm
+2027-01-16 | St. Elmo/Brownstown vs. Vandalia | 4:00 pm
+2027-02-06 | Hardin Calhoun vs. Columbia | 10:30 am
+2027-02-06 | Litchfield vs. Red Bud | 12:00 pm
+2027-02-06 | Carrollton vs. Freeburg | 1:30 pm
+2027-02-06 | Staunton vs. Alton | 4:30 pm
+2027-02-06 | Piasa Southwestern vs. East Alton-Wood River | 7:30 pm
+# ---- tournaments (A Baseline View tournament pages) ----
+2026-12-19 | Ullin Century vs. Egyptian | 5:30 pm
+2026-12-19 | Dongola vs. Joppa-Maple Grove | 7:00 pm
+2026-12-21 | Joppa-Maple Grove vs. Ullin Century | 5:30 pm
+2026-12-21 | Egyptian vs. Dongola | 7:00 pm
+2026-12-22 | Egyptian vs. Joppa-Maple Grove | 5:30 pm
+2026-12-22 | Dongola vs. Ullin Century | 7:00 pm
+2026-12-28 | Red Bay (AL.) vs. Chester | 9:00 am
+2026-12-28 | Okawville vs. Civic Memorial | 10:30 am
+2026-12-28 | Murphysboro vs. Jerseyville | 12:00 pm
+2026-12-28 | Mt. Carmel vs. Carlyle | 1:30 pm
+2026-12-28 | Sparta vs. Steeleville | 4:00 pm
+2026-12-28 | Pinckneyville vs. Mounds Meridian | 5:30 pm
+2026-12-28 | Salem vs. Maryville Christian | 7:00 pm
+2026-12-28 | Alton Marquette vs. Columbia | 8:30 pm
+2026-12-28 | Tolono Unity vs. Lutheran North | 3:00 pm
+2026-12-28 | Oregon vs. Mattoon | 3:00 pm
+2026-12-28 | Dixon vs. Pleasant Plains | 4:30 pm
+2026-12-28 | Lawrenceville vs. St. Anthony | 4:30 pm
+2026-12-28 | Newton vs. Central A&M | 6:00 pm
+2026-12-28 | Richland County vs. Chicago Brooks | 6:00 pm
+2026-12-28 | Belvidere vs. Teutopolis | 7:30 pm
+2026-12-28 | Champaign Centennial vs. Effingham | 7:30 pm

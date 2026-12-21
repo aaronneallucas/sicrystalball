@@ -67,6 +67,8 @@ def completed_tournaments(canon):
 # Shootouts: one-day events of unrelated games at one site. Played ones come from "## neutral NAME" blocks in the
 # score files whose name says Shootout or Hoopfest (plus the host's own game on the "A @ Host" line right after
 # the block); upcoming ones come from the top of schedules_other/shootouts.txt.
+SHOOTOUT_NAMES = {("2026-12-22", "Marion"): "Marion Southern Illinois Shootout", ("2027-01-16", "St. Elmo/Brownstown"): "St. Elmo Shootout",
+                  ("2027-02-06", "East Alton-Wood River"): "East Alton-Wood River State Farm Shootout"}
 def shootouts(canon):
     import re, glob
     line_re = re.compile(r"^(.+?)\s+(\d+),\s*(.+?)\s+(\d+)(?:\s*\((\d?OT)\))?\s*$")
@@ -108,7 +110,7 @@ def shootouts(canon):
         d, h, mt = [x.strip() for x in raw.split("|")]
         a, b = [canon(x.strip()) for x in mt.split(" vs. ")]
         hc = canon(h)
-        name = clean(h) if h.lower().endswith("shootout") else f"{clean(h)} Shootout"
+        name = SHOOTOUT_NAMES.get((d, h)) or (clean(h) if h.lower().endswith("shootout") else f"{clean(h)} Shootout")
         so = get(d, name)
         host = hc if hc in (a, b) else None
         if host and not so["host"]: so["host"] = host
@@ -385,6 +387,17 @@ def main():
                               "games_left": games_left, "shared_any": round(float((nt > 1).mean()), 4)})
     out["completed"] = completed_tournaments(canon)
     out["shootouts"] = shootouts(canon)
+    # tip times: schedules_other/times.txt, plus any "time" on a tournament game with both teams known
+    times = {}
+    for raw in open(os.path.join(ROOT, "schedules_other", "times.txt")):
+        if raw.startswith("#") or raw.count("|") != 2: continue
+        d, mt, tm = [x.strip() for x in raw.split("|")]
+        a, b = [canon(x.strip()) for x in mt.split(" vs. ")]
+        times["|".join([d] + sorted([a, b]))] = tm
+    for tr in all_tours:
+        for g in tr["games"]:
+            if g.get("time") and ":" not in g["a"]: times.setdefault("|".join([g["date"]] + sorted([g["a"], g["b"]])), g["time"])
+    out["times"] = times
     # forward test: keep every run's title and tournament odds so they can be graded once the season plays out
     log_path = os.path.join(ROOT, "sim_log.json")
     log = json.load(open(log_path)) if os.path.exists(log_path) else []

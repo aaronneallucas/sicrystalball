@@ -532,6 +532,8 @@ function forecast(home, away, site) {
 
 // "Massac County by 14" from the home team's point of view (m > 0: home ahead)
 const byTxt = (home, away, m) => Math.abs(m) < 0.5 ? "even" : `${m > 0 ? home : away} by ${Math.round(Math.abs(m))}`;
+// tip time, when one was posted (tournament and shootout pages, or schedules_other/times.txt)
+const timeOf = (date, a, b) => (D.sims?.times || {})[[date, ...[a, b].sort()].join("|")] || "";
 // which tournament a game belongs to: listed, simulated and finished tournaments, keyed like pair2()
 let TOURN = null;
 function tourOf(date, a, b) {
@@ -553,7 +555,7 @@ function card(s, f, opts = {}) {
     : (lg ? `${lg.c}${lg.d && confOf(s.away).some(b => b.c === lg.c && b.d === lg.d) ? " " + lg.d : ""}` : "Non-conference") + (s.neutral ? " · neutral" : "");
   const at = opts.neutral || s.neutral ? "vs" : "@";
   return `<div class="g">
-    ${opts.noMeta ? "" : (tg => `<div class="meta"><span>${fmt(s.date)}</span><span class="${s.conf ? "c" : ""}">${tg ? `${tourLink(tg)}${tg.round ? ` · ${esc(tg.round)}` : ""}` : kind}</span></div>`)(s.date && tourOf(s.date, s.home, s.away))}
+    ${opts.noMeta ? "" : (tg => `<div class="meta"><span>${fmt(s.date)}${(tm => tm ? ` · ${tm}` : "")(timeOf(s.date, s.home, s.away))}</span><span class="${s.conf ? "c" : ""}">${tg ? `${tourLink(tg)}${tg.round ? ` · ${esc(tg.round)}` : ""}` : kind}</span></div>`)(s.date && tourOf(s.date, s.home, s.away))}
     <div class="trow${favHome ? "" : " fav"}"><span><i class="sw" style="background:${ca}"></i>${esc(s.away)}</span><span class="sc">${pct(pa)}</span></div>
     <div class="trow${favHome ? " fav" : ""}"><span><i class="sw" style="background:${ch}"></i>${at} ${esc(s.home)}</span><span class="sc">${pct(f.p)}</span></div>
     <div class="pbar" aria-hidden="true"><i style="width:${pa * 100}%;background:${ca}"></i><i style="width:${f.p * 100}%;background:${ch}"></i></div>
@@ -1362,7 +1364,7 @@ function renderGame(id) {
   };
   body.innerHTML = `<a class="back" href="${!r ? "#next" : e.season && e.season !== CUR ? "#history" : "#record"}">← ${!r ? "Next games" : e.season && e.season !== CUR ? "History" : "Model record"}</a>
     <h2>${teamBtn(e.away)} ${neutralish ? "vs." : "at"} ${teamBtn(e.home)}</h2>
-    <p class="lede">${fmt(e.date)} · ${kind} · ${esc(sideNote)}${(tg => tg ? ` · Part of the <a href="#sim-${tg.slug}">${esc(tg.full)}</a>${tg.round ? ` (${esc(tg.round.toLowerCase())})` : ""}` : "")(tourOf(e.date, e.home, e.away))}</p>
+    <p class="lede">${fmt(e.date)}${(tm => tm ? `, ${tm}` : "")(timeOf(e.date, e.home, e.away))} · ${kind} · ${esc(sideNote)}${(tg => tg ? ` · Part of the <a href="#sim-${tg.slug}">${esc(tg.full)}</a>${tg.round ? ` (${esc(tg.round.toLowerCase())})` : ""}` : "")(tourOf(e.date, e.home, e.away))}</p>
     ${verdict}
     <div class="gp-top" style="margin-top:16px">
       <div><h3 style="font-size:20px;margin-bottom:8px">Pre-game prediction</h3>${card(e, f, {noMeta: true, link: false, neutral: neutralish, extra: ""})}<p class="note" style="margin-top:8px">${esc(src)}</p></div>
@@ -1534,7 +1536,7 @@ function pendingGamesPanel(t) {
     const atHome = [g.a, g.b].includes(g.host) ? g.host : null;
     const rows = [g.a, g.b].map(tm => { const sc = r ? (tm === r.home ? r.hs : r.as) : null, won = r && sc === Math.max(r.hs, r.as);
       return `<div class="r"><span><i class="sw" style="background:${col(tm)}"></i>${teamBtn(tm)}${atHome === tm ? ` <span style="color:var(--mute);font-size:13px">(home)</span>` : ""}</span><span class="n">${r ? `<b style="color:var(--ink)">${sc}</b>${won ? " W" : ""}` : v ? `<b style="color:var(--ink)">${pct(tm === e.home ? v.p : 1 - v.p)}</b>` : ""}</span></div>`; }).join("");
-    return `<div class="bg"><div class="meta"><span>${esc(g.round)}</span><span>${short(g.date)}${r ? " · final" : ""}</span></div>${rows}${id ? `<div style="margin-top:6px"><a href="#${id}" style="font-size:13px">Game page →</a></div>` : ""}</div>`;
+    return `<div class="bg"><div class="meta"><span>${esc(g.round)}</span><span>${short(g.date)}${(tm => tm ? `, ${tm}` : "")(timeOf(g.date, g.a, g.b))}${r ? " · final" : ""}</span></div>${rows}${id ? `<div style="margin-top:6px"><a href="#${id}" style="font-size:13px">Game page →</a></div>` : ""}</div>`;
   };
   const days = [...new Set(t.games.map(g => g.date))].sort();
   return `<div class="panel" style="margin-top:18px"><h3>Every game</h3><p class="note">Each team's chance to win, from the newest forecast saved before the game. Played games show the final score.</p>
@@ -1736,7 +1738,7 @@ function renderSimPage0(slug) {
       if (r && pa != null && !(x && x.cold)) { graded++; if ((pa >= 0.5) === aw) right++; }
       const row = (t, sc) => `<div class="r"><span><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}${g.host === t ? ` <span style="color:var(--mute);font-size:13px">(home)</span>` : ""}</span><span class="n">${r ? `<b style="color:var(--ink)">${sc}</b>${t === w ? " W" : ""}` : pa != null ? `<b style="color:var(--ink)">${pct(t === g.a ? pa : 1 - pa)}</b>` : ""}</span></div>`;
       const upset = r && pa != null && (pa >= 0.5) !== aw;
-      return `<div class="bg"><div class="meta"><span>${g.host ? "Host game" : "Neutral site"}</span><span>${r ? "final" : "forecast"}</span></div>${row(g.a, g.as)}${row(g.b, g.bs)}
+      return `<div class="bg"><div class="meta"><span>${g.host ? "Host game" : "Neutral site"}</span><span>${(tm => tm ? `${tm} · ` : "")(timeOf(g.date, g.a, g.b))}${r ? "final" : "forecast"}</span></div>${row(g.a, g.as)}${row(g.b, g.bs)}
         ${r && pa != null ? `<div class="note" style="margin:6px 0 0">Before: ${esc(pa >= 0.5 ? g.a : g.b)} ${pct(Math.max(pa, 1 - pa))}${upset ? ` · <span class="up">upset</span>` : ""}</div>` : ""}
         ${id ? `<div style="margin-top:6px"><a href="#${id}" style="font-size:13px">Game page →</a></div>` : ""}</div>`;
     });
@@ -1783,7 +1785,7 @@ function renderSimPage0(slug) {
         const sc = r ? (t === r.home ? r.hs : r.as) : null, won = r && sc === Math.max(r.hs, r.as);
         return `<div class="r"><span><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}${atHome === t ? ` <span style="color:var(--mute);font-size:13px">(home)</span>` : ""}</span><span class="n">${r ? `<b style="color:var(--ink)">${sc}</b>${won ? " W" : ""}` : `<b style="color:var(--ink)">${chance(t)}</b>`}</span></div>`;
       }).join("");
-      return `<div class="bg"><div class="meta"><span>${esc(g.round)}</span><span>${short(g.date)}${r ? " · final" : ""}</span></div>${rows}${r && v ? `<div class="note" style="margin:6px 0 0">Before: ${esc(v.p >= 0.5 ? e.home : e.away)} ${pct(Math.max(v.p, 1 - v.p))}${(v.p >= 0.5) !== (r.home === e.home ? r.hs > r.as : r.as > r.hs) ? " · upset" : ""}</div>` : ""}${id ? `<div style="margin-top:6px"><a href="#${id}" style="font-size:13px">Game page →</a></div>` : ""}</div>`;
+      return `<div class="bg"><div class="meta"><span>${esc(g.round)}</span><span>${short(g.date)}${(tm => tm ? `, ${tm}` : "")(timeOf(g.date, g.a, g.b))}${r ? " · final" : ""}</span></div>${rows}${r && v ? `<div class="note" style="margin:6px 0 0">Before: ${esc(v.p >= 0.5 ? e.home : e.away)} ${pct(Math.max(v.p, 1 - v.p))}${(v.p >= 0.5) !== (r.home === e.home ? r.hs > r.as : r.as > r.hs) ? " · upset" : ""}</div>` : ""}${id ? `<div style="margin-top:6px"><a href="#${id}" style="font-size:13px">Game page →</a></div>` : ""}</div>`;
     };
     const days = [...new Set(tp.games.map(g => g.date))].sort();
     const field = [...tp.field].sort((a, b) => rating(b) - rating(a));
