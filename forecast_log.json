@@ -16168,7 +16168,8 @@
   "as_pred": 56
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2026-12-22",
   "home": "Columbia",
@@ -16176,9 +16177,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1426,
-  "margin": -19.4,
-  "hs_pred": 48,
+  "p": 0.1374,
+  "margin": -19.9,
+  "hs_pred": 47,
   "as_pred": 67
  },
  {
@@ -19167,7 +19168,8 @@
   "as_pred": 47
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-01-05",
   "home": "Cahokia",
@@ -19175,10 +19177,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5304,
-  "margin": 1.3,
-  "hs_pred": 51,
-  "as_pred": 50
+  "p": 0.5197,
+  "margin": 0.9,
+  "hs_pred": 50,
+  "as_pred": 49
  },
  {
   "made": "2026-12-19",
@@ -19588,7 +19590,8 @@
   "as_pred": 50
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-01-08",
   "home": "Centralia",
@@ -19596,10 +19599,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9358,
-  "margin": 29.0,
+  "p": 0.9383,
+  "margin": 29.4,
   "hs_pred": 67,
-  "as_pred": 38
+  "as_pred": 37
  },
  {
   "made": "2026-12-19",
@@ -20906,7 +20909,8 @@
   "as_pred": 65
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-01-12",
   "home": "Freeburg",
@@ -20914,9 +20918,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1721,
-  "margin": -17.0,
-  "hs_pred": 43,
+  "p": 0.1661,
+  "margin": -17.4,
+  "hs_pred": 42,
   "as_pred": 60
  },
  {
@@ -21069,7 +21073,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.6103,
-  "margin": 4.8,
+  "margin": 4.9,
   "hs_pred": 57,
   "as_pred": 52
  },
@@ -21294,7 +21298,7 @@
   "rated": true,
   "p": 0.287,
   "margin": -9.8,
-  "hs_pred": 49,
+  "hs_pred": 48,
   "as_pred": 58
  },
  {
@@ -21776,7 +21780,8 @@
   "as_pred": 54
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-01-15",
   "home": "Centralia",
@@ -21784,10 +21789,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.928,
-  "margin": 27.6,
+  "p": 0.9308,
+  "margin": 28.1,
   "hs_pred": 68,
-  "as_pred": 41
+  "as_pred": 40
  },
  {
   "made": "2026-12-19",
@@ -22421,7 +22426,8 @@
   "as_pred": 67
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-01-16",
   "home": "Centralia",
@@ -22429,10 +22435,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8355,
-  "margin": 17.6,
+  "p": 0.8413,
+  "margin": 18.0,
   "hs_pred": 62,
-  "as_pred": 45
+  "as_pred": 44
  },
  {
   "made": "2026-12-19",
@@ -22687,7 +22693,8 @@
   "as_pred": 62
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-01-18",
   "home": "Jerseyville",
@@ -22695,10 +22702,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4145,
-  "margin": -3.7,
-  "hs_pred": 51,
-  "as_pred": 54
+  "p": 0.4248,
+  "margin": -3.3,
+  "hs_pred": 50,
+  "as_pred": 53
  },
  {
   "made": "2026-12-19",
@@ -22934,7 +22941,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.3021,
-  "margin": -9.0,
+  "margin": -9.1,
   "hs_pred": 52,
   "as_pred": 61
  },
@@ -23244,7 +23251,7 @@
   "p": 0.5316,
   "margin": 1.4,
   "hs_pred": 57,
-  "as_pred": 56
+  "as_pred": 55
  },
  {
   "made": "2026-12-19",
@@ -25181,7 +25188,8 @@
   "as_pred": 48
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-01-30",
   "home": "Springfield",
@@ -25189,8 +25197,8 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.1324,
-  "margin": -20.3,
+  "p": 0.1275,
+  "margin": -20.8,
   "hs_pred": 43,
   "as_pred": 64
  },
@@ -25616,7 +25624,8 @@
   "as_pred": 51
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-02-02",
   "home": "Jerseyville",
@@ -25624,8 +25633,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0548,
-  "margin": -30.8,
+  "p": 0.0526,
+  "margin": -31.2,
   "hs_pred": 37,
   "as_pred": 68
  },
@@ -26513,7 +26522,8 @@
   "as_pred": 63
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-02-05",
   "home": "Centralia",
@@ -26521,10 +26531,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8484,
-  "margin": 18.6,
+  "p": 0.8538,
+  "margin": 19.1,
   "hs_pred": 61,
-  "as_pred": 43
+  "as_pred": 42
  },
  {
   "made": "2026-12-19",
@@ -27199,7 +27209,8 @@
   "as_pred": 50
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-02-06",
   "home": "Salem",
@@ -27207,9 +27218,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3479,
-  "margin": -6.8,
-  "hs_pred": 52,
+  "p": 0.3383,
+  "margin": -7.2,
+  "hs_pred": 51,
   "as_pred": 59
  },
  {
@@ -27858,7 +27869,8 @@
   "as_pred": 57
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-02-09",
   "home": "Waterloo",
@@ -27866,10 +27878,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6539,
-  "margin": 6.9,
+  "p": 0.6634,
+  "margin": 7.3,
   "hs_pred": 58,
-  "as_pred": 51
+  "as_pred": 50
  },
  {
   "made": "2026-12-19",
@@ -28595,7 +28607,7 @@
   "neutral": false,
   "rated": false,
   "p": 0.1975,
-  "margin": -15.1,
+  "margin": -15.2,
   "hs_pred": 52,
   "as_pred": 67
  },
@@ -28651,7 +28663,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.8868,
-  "margin": 22.2,
+  "margin": 22.3,
   "hs_pred": 63,
   "as_pred": 41
  },
@@ -28937,7 +28949,8 @@
   "as_pred": 47
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-02-12",
   "home": "Centralia",
@@ -28945,8 +28958,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9231,
-  "margin": 26.9,
+  "p": 0.926,
+  "margin": 27.3,
   "hs_pred": 71,
   "as_pred": 44
  },
@@ -28960,7 +28973,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.3744,
-  "margin": -5.5,
+  "margin": -5.6,
   "hs_pred": 49,
   "as_pred": 54
  },
@@ -30073,7 +30086,8 @@
   "as_pred": 46
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-02-16",
   "home": "Centralia",
@@ -30081,8 +30095,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.916,
-  "margin": 25.8,
+  "p": 0.9193,
+  "margin": 26.3,
   "hs_pred": 68,
   "as_pred": 42
  },
@@ -30942,7 +30956,8 @@
   "as_pred": 58
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-02-18",
   "home": "Cahokia",
@@ -30950,10 +30965,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1978,
-  "margin": -15.1,
-  "hs_pred": 47,
-  "as_pred": 63
+  "p": 0.1911,
+  "margin": -15.6,
+  "hs_pred": 46,
+  "as_pred": 62
  },
  {
   "made": "2026-12-19",
@@ -31166,7 +31181,8 @@
   "as_pred": 58
  },
  {
-  "made": "2026-12-19",
+  "made": "2026-12-21",
+  "made_at": "2026-12-21T17:48Z",
   "data_through": "2026-12-19",
   "date": "2027-02-19",
   "home": "Civic Memorial",
@@ -31174,9 +31190,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1204,
-  "margin": -21.5,
-  "hs_pred": 42,
+  "p": 0.116,
+  "margin": -22.0,
+  "hs_pred": 41,
   "as_pred": 63
  },
  {
