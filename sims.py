@@ -64,6 +64,65 @@ def completed_tournaments(canon):
                     "games": gs, "records": {k: v for k, v in sorted(rec.items(), key=lambda kv: (-kv[1][0], kv[1][1]))}})
     return sorted(out, key=lambda t: (t["end"], t["name"]), reverse=True)
 
+# Shootouts: one-day events of unrelated games at one site. Played ones come from "## neutral NAME" blocks in the
+# score files whose name says Shootout or Hoopfest (plus the host's own game on the "A @ Host" line right after
+# the block); upcoming ones come from the top of schedules_other/shootouts.txt.
+def shootouts(canon):
+    import re, glob
+    line_re = re.compile(r"^(.+?)\s+(\d+),\s*(.+?)\s+(\d+)(?:\s*\((\d?OT)\))?\s*$")
+    slugify = lambda x: "so-" + "".join(ch.lower() if ch.isalnum() else "-" for ch in x).strip("-").replace("--", "-")
+    clean = lambda n: re.sub(r"^At\s+", "", re.sub(r"\s*@\s*.*$", "", n)).strip()
+    S = {}
+    def get(date, name, host=None):
+        k = (date, clean(name).lower())
+        if k not in S: S[k] = {"name": clean(name), "date": date, "host": host, "games": []}
+        if host and not S[k]["host"]: S[k]["host"] = host
+        return S[k]
+    for path in sorted(glob.glob(os.path.join(ROOT, "scores", "p*.txt"))):
+        date = None; block = None; last = None; pend_host = None
+        for raw in open(path):
+            l = raw.strip()
+            if not l: continue
+            if l.startswith("# "): m, d, y = l[2:].split("/"); date = f"{y}-{m}-{d}"; last = None; continue
+            if l.startswith("## neutral"):
+                nm = l[len("## neutral"):].strip()
+                block = nm if re.search(r"shootout|hoopfest", nm, re.I) else None
+                last = None; continue
+            if l.startswith("## end"):
+                last = block; block = None; continue
+            if " @ " in l and "," not in l:
+                pend_host = canon(l.split(" @ ")[1].strip()) if last else None; continue
+            m = line_re.match(l)
+            if not m: last = None; continue
+            a, as_, b, bs = canon(m.group(1)), int(m.group(2)), canon(m.group(3)), int(m.group(4))
+            if block: so, host = get(date, block), None
+            elif last and pend_host in (a, b): so, host = get(date, last, pend_host), pend_host
+            else: last = None; pend_host = None; continue
+            pend_host = None
+            if not any({g["a"], g["b"]} == {a, b} for g in so["games"]):
+                so["games"].append({"date": date, "a": a, "b": b, "as": as_, "bs": bs, "host": host})
+            if not block: last = None
+    for raw in open(os.path.join(ROOT, "schedules_other", "shootouts.txt")):
+        if raw.startswith("# ----"): break          # the rest of the file is tournaments
+        if raw.startswith("#") or "|" not in raw: continue
+        d, h, mt = [x.strip() for x in raw.split("|")]
+        a, b = [canon(x.strip()) for x in mt.split(" vs. ")]
+        hc = canon(h)
+        name = clean(h) if h.lower().endswith("shootout") else f"{clean(h)} Shootout"
+        so = get(d, name)
+        host = hc if hc in (a, b) else None
+        if host and not so["host"]: so["host"] = host
+        if not so["host"] and not h.lower().endswith("college"): so["host"] = hc
+        if not any({g["a"], g["b"]} == {a, b} for g in so["games"]):
+            so["games"].append({"date": d, "a": a, "b": b, "host": host})
+    out = []
+    for so in S.values():
+        if not so["games"]: continue
+        so["slug"] = slugify(f"{so['name']} {so['date']}")
+        so["games"].sort(key=lambda g: "as" in g)
+        out.append(so)
+    return sorted(out, key=lambda s: s["date"])
+
 def main():
     data = json.load(open(os.path.join(ROOT, "app", "data.json")))
     R0, ppe = elo.run(data); G0 = elo.run.G
@@ -325,6 +384,7 @@ def main():
         out["titles"].append({"slug": slug, "conf": u["conf"], "div": u["div"], "by_div": u["by_div"], "teams": rows,
                               "games_left": games_left, "shared_any": round(float((nt > 1).mean()), 4)})
     out["completed"] = completed_tournaments(canon)
+    out["shootouts"] = shootouts(canon)
     # forward test: keep every run's title and tournament odds so they can be graded once the season plays out
     log_path = os.path.join(ROOT, "sim_log.json")
     log = json.load(open(log_path)) if os.path.exists(log_path) else []

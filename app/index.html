@@ -49,7 +49,7 @@ header p{margin:8px 0 14px;font-size:17px;opacity:.95}
   <p style="margin:2px 0 6px;font-weight:600;opacity:.85">Southern Illinois basketball forecasts</p>
   <p id="sub">Boys basketball, 2026-27. Loading results…</p>
   <nav class="tabs scroll" aria-label="Sections">
-    <a href="#next">Next games</a><a href="#standings">Standings</a><a href="#ratings">Ratings</a><a href="#teams">Teams</a><a href="#simulations">Simulations</a><a href="#record">Model record</a><a href="#history">History</a><a href="#about">How it works</a>
+    <a href="#next">Next games</a><a href="#standings">Standings</a><a href="#ratings">Ratings</a><a href="#teams">Teams</a><a href="#shootouts">Shootouts</a><a href="#simulations">Simulations</a><a href="#record">Model record</a><a href="#history">History</a><a href="#about">How it works</a>
   </nav>
 </div></header>
 
@@ -384,6 +384,12 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
   <div data-stp="test" hidden id="simTest"></div>
   <div data-stp="done" hidden><p class="note" id="simDoneNote"></p><div class="simlist" id="simDone"></div></div>
 </div></section>
+<section class="band" id="shootouts" hidden><div class="wrap">
+  <h2>Shootouts</h2>
+  <p class="lede">One-day events where several unrelated games are played at one site. Each page lists every boys varsity game with its forecast or final score. The host school plays at home; every other game is neutral.</p>
+  <h3>Coming up</h3><div class="simlist" id="soNext"></div>
+  <h3>Played</h3><div class="simlist" id="soPast"></div>
+</div></section>
 <section class="band" id="sim" hidden><div class="wrap" id="simbody"></div></section>
 <section class="band" id="about" hidden><div class="wrap">
   <h2>How it works</h2>
@@ -534,6 +540,7 @@ function tourOf(date, a, b) {
     const S = D.sims || {};
     for (const t of [...(S.tournaments || []), ...(S.pending || [])]) for (const g of t.games || []) if (!g.a.includes(":")) TOURN.set(pair2(g.date, g.a, g.b), {slug: t.slug, name: t.short || t.name, full: t.name, round: g.round});
     for (const t of S.completed || []) for (const g of t.games) TOURN.set(pair2(g.date, g.a, g.b), {slug: t.slug, name: t.name, full: t.name, round: ""});
+    for (const t of S.shootouts || []) for (const g of t.games) TOURN.set(pair2(g.date, g.a, g.b), {slug: t.slug, name: t.name, full: t.name, round: ""});
   }
   return TOURN.get(pair2(date, a, b));
 }
@@ -1471,6 +1478,12 @@ function renderSims() {
   $("simDoneNote").textContent = `${done.length} tournament${done.length === 1 ? "" : "s"} finished so far this season, newest first. Each page shows every boys varsity result A Baseline View posted, with what the model gave each team beforehand.`;
   $("simDone").innerHTML = done.map(t => `<a href="#sim-${t.slug}"><b>${esc(t.name)}</b><span>${short(t.start)}${t.end !== t.start ? `–${short(t.end)}` : ""} · ${t.host ? `at ${esc(t.host)} · ` : ""}${t.n} game${t.n === 1 ? "" : "s"}${t.best ? ` · best record: ${esc(t.best[0])} ${t.best[1][0]}-${t.best[1][1]}` : ""}</span></a>`).join("");
   renderSimTest();
+  { const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+    const sos = S.shootouts || [], card = t => { const pl = t.games.filter(g => "as" in g).length;
+      return `<a href="#sim-${t.slug}"${t.date === today ? ' class="live"' : ""}><b>${esc(t.name)}</b><span>${fmt(t.date)}${t.host ? ` · at ${esc(t.host)}` : ""} · ${t.games.length} boys game${t.games.length === 1 ? "" : "s"}${pl && pl < t.games.length ? ` · ${pl} final` : ""}</span></a>`; };
+    const nx = sos.filter(t => t.date >= today && t.games.some(g => !("as" in g))), past = sos.filter(t => !nx.includes(t)).reverse();
+    $("soNext").innerHTML = nx.length ? nx.map(card).join("") : `<p class="note">None on the schedules right now.</p>`;
+    $("soPast").innerHTML = past.map(card).join(""); }
   const by = new Map(); for (const t of S.titles) { if (!by.has(t.conf)) by.set(t.conf, []); by.get(t.conf).push(t); }
   $("simTitles").innerHTML = [...by].map(([c, ts]) => `<h4 style="margin:14px 0 0">${esc(confName(c))}</h4><div class="simlist" style="margin-top:8px">${ts.map(t => `<a href="#sim-${t.slug}"><b>${esc(t.div ? (c === "SIRR" ? `${t.div} Division` : t.div) : "League title")}</b><span>Favorite: ${esc(t.teams[0].team)} ${p1(t.teams[0].title)} · ${t.games_left.length} league game${t.games_left.length === 1 ? "" : "s"} left on the schedule</span></a>`).join("")}</div>`).join("");
 }
@@ -1712,6 +1725,28 @@ function renderSimPage0(slug) {
       <div class="panel" style="margin-top:18px"><h3>${ti.games_left.length} ${ti.by_div ? "division" : "league"} game${ti.games_left.length === 1 ? "" : "s"} left</h3>${left ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Game</th><th class="n">Forecast</th></tr></thead><tbody>${left}</tbody></table></div>` : `<p class="note">None left on the schedule.</p>`}</div>`;
     return;
   }
+  const so = S?.shootouts?.find(t => t.slug === slug);
+  if (so) {
+    let right = 0, graded = 0;
+    const cards = so.games.map(g => {
+      const id = PAIRID.get(pair2(g.date, g.a, g.b)), e = id && GAMES.get(id), x = PREALL.find(x => pair2(x.g.date, x.g.home, x.g.away) === pair2(g.date, g.a, g.b));
+      const r = "as" in g ? g : null, aw = r && g.as > g.bs, w = r ? (aw ? g.a : g.b) : null;
+      const pre = e ? e.vs.filter(v => v.data_through < e.date) : [], v = pre.length ? pre[pre.length - 1] : e && e.vs[e.vs.length - 1];
+      const pa = x ? (x.g.home === g.a ? x.p : 1 - x.p) : v ? (e.home === g.a ? v.p : 1 - v.p) : null;
+      if (r && pa != null && !(x && x.cold)) { graded++; if ((pa >= 0.5) === aw) right++; }
+      const row = (t, sc) => `<div class="r"><span><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}${g.host === t ? ` <span style="color:var(--mute);font-size:13px">(home)</span>` : ""}</span><span class="n">${r ? `<b style="color:var(--ink)">${sc}</b>${t === w ? " W" : ""}` : pa != null ? `<b style="color:var(--ink)">${pct(t === g.a ? pa : 1 - pa)}</b>` : ""}</span></div>`;
+      const upset = r && pa != null && (pa >= 0.5) !== aw;
+      return `<div class="bg"><div class="meta"><span>${g.host ? "Host game" : "Neutral site"}</span><span>${r ? "final" : "forecast"}</span></div>${row(g.a, g.as)}${row(g.b, g.bs)}
+        ${r && pa != null ? `<div class="note" style="margin:6px 0 0">Before: ${esc(pa >= 0.5 ? g.a : g.b)} ${pct(Math.max(pa, 1 - pa))}${upset ? ` · <span class="up">upset</span>` : ""}</div>` : ""}
+        ${id ? `<div style="margin-top:6px"><a href="#${id}" style="font-size:13px">Game page →</a></div>` : ""}</div>`;
+    });
+    body.innerHTML = `<a class="back" href="#shootouts">← Shootouts</a><h2>${esc(so.name)}</h2><p class="lede">${fmt(so.date)}${so.host ? ` · hosted by ${teamBtn(so.host)}` : ""} · ${so.games.length} boys varsity game${so.games.length === 1 ? "" : "s"}.</p>
+      ${graded ? `<div class="figs" style="margin-top:12px"><div><b>${right}-${graded - right}</b><span>favorites' record</span></div></div>` : ""}
+      <div class="panel" style="margin-top:16px"><h3>Games</h3><p class="note">Upcoming games show each team's chance from the newest forecast. Played games show the final score and what the model gave beforehand (the backtest forecast, made only from earlier games). Girls, JV and junior high games on the same card aren't included.</p>
+      <div class="bracket">${cards.map(c => `<div>${c}</div>`).join("")}</div></div>
+      <p class="note" style="margin-top:14px">From <a href="https://abaselineview.com/abvshootoutschedules.html" target="_blank" rel="noopener">A Baseline View's shootout page</a>.</p>`;
+    return;
+  }
   const td = S?.completed?.find(t => t.slug === slug);
   if (td) {
     const hist = g => { const id = PAIRID.get(pair2(g.date, g.a, g.b)); const x = PREALL.find(x => pair2(x.g.date, x.g.home, x.g.away) === pair2(g.date, g.a, g.b)); return {id, x}; };
@@ -1827,7 +1862,7 @@ function renderTeamPage(h) {
   drawTeamPageChart();
 }
 
-const TABS = ["next", "standings", "ratings", "teams", "simulations", "record", "history", "about"];
+const TABS = ["next", "standings", "ratings", "teams", "shootouts", "simulations", "record", "history", "about"];
 function show() {
   const h = location.hash.slice(1), isGame = h.startsWith("game-"), isTeam = h.startsWith("team-"), isSim = h.startsWith("sim-");
   const id = isGame ? "game" : isTeam ? "team" : isSim ? "sim" : TABS.includes(h) ? h : "next";
@@ -1836,7 +1871,7 @@ function show() {
   if (isTeam) { renderTeamPage(h); scrollTo(0, 0); }
   if (isSim) { renderSimPage(h.slice(4)); scrollTo(0, 0); }
   for (const a of document.querySelectorAll(".tabs a")) {
-    if (a.getAttribute("href") === "#" + (id === "team" ? "teams" : id === "sim" ? "simulations" : id)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    if (a.getAttribute("href") === "#" + (id === "team" ? "teams" : id === "sim" ? (h.startsWith("sim-so-") ? "shootouts" : "simulations") : id)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   }
   if (id === "ratings") drawChart();
   if (id === "record") { drawCalib(); drawConv(); drawBold(); drawLead(); }
