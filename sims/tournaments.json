@@ -198,45 +198,6 @@
   "kind": "rr"
  },
  {
-  "slug": "marion-southern-illinois-shootout",
-  "name": "Marion Southern Illinois Shootout",
-  "short": "Marion Shootout",
-  "host": "Marion",
-  "dates": "Dec. 22, 2026",
-  "source": "https://abaselineview.com/abvshootoutschedules.html",
-  "format": "Three-game shootout at Marion. Each game stands alone; there's no bracket or champion.",
-  "simulate": false,
-  "games": [
-   {
-    "date": "2026-12-22",
-    "a": "Flora",
-    "b": "Goreville",
-    "host": "Marion",
-    "id": "G1",
-    "round": "Game 1",
-    "time": "12:00 pm"
-   },
-   {
-    "date": "2026-12-22",
-    "a": "Benton",
-    "b": "Madison",
-    "host": "Marion",
-    "id": "G2",
-    "round": "Game 2",
-    "time": "1:30 pm"
-   },
-   {
-    "date": "2026-12-22",
-    "a": "Marion",
-    "b": "Calloway County (KY.)",
-    "host": "Marion",
-    "id": "G3",
-    "round": "Game 3",
-    "time": "5:00 pm"
-   }
-  ]
- },
- {
   "slug": "mater-dei-holiday",
   "name": "Breese Mater Dei Holiday Tournament",
   "short": "Mater Dei Holiday",
