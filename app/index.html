@@ -1054,6 +1054,11 @@ function renderScores() {
   const L0 = mean(ev.flatMap(x => [x.g.hs, x.g.as]));
   const mMod = mean(ev.map(x => Math.abs((x.g.hs - x.g.as) - x.sp.m)));
   const mBase = mean(ev.map(x => Math.abs(x.g.hs - x.g.as)));
+  // fairer simple rule: each team's average margin this season before the game; the guess is the average of the two,
+  // seen from the home side ((home avg − away avg) / 2). A team with no games yet counts as even.
+  const avgMg = (t, x) => { const hs = (HISTALL[t] || []).filter(h => h.date && h.season === x.season && h.date < x.g.date); return hs.length ? mean(hs.map(h => h.my - h.th)) : 0; };
+  const mAvgG = x => (avgMg(x.g.home, x) - avgMg(x.g.away, x)) / 2;
+  const mAvg = mean(ev.map(x => Math.abs((x.g.hs - x.g.as) - mAvgG(x))));
   const sMod = mean(ev.flatMap(x => [Math.abs(x.g.hs - x.sp.hs), Math.abs(x.g.as - x.sp.as)]));
   const sBase = mean(ev.flatMap(x => [Math.abs(x.g.hs - L0), Math.abs(x.g.as - L0)]));
   const sAvg = mean(ev.flatMap(x => [Math.abs(x.g.hs - x.sp.hn), Math.abs(x.g.as - x.sp.an)]));
@@ -1076,9 +1081,9 @@ function renderScores() {
     [`${Math.round(within * 100)}%`, "of margins within 10 points"],
   ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
   const mx = Math.max(mBase, sBase);
-  $("sbars").innerHTML = [["Margin, guess a tie", mBase, ""], ["Margin, model", mMod, "me"], ["Team score, area avg.", sBase, ""], ["Team score, team avgs.", sAvg, ""], ["Team score, model", sMod, "me"]]
+  $("sbars").innerHTML = [["Margin, guess a tie", mBase, ""], ["Margin, team avg. margins", mAvg, ""], ["Margin, model", mMod, "me"], ["Team score, area avg.", sBase, ""], ["Team score, team avgs.", sAvg, ""], ["Team score, model", sMod, "me"]]
     .map(([n, v, c]) => `<div class="r ${c}"><span>${n}</span><div class="t"><i style="width:${v / mx * 100}%"></i></div><span>${v.toFixed(1)}</span></div>`).join("")
-    + `<div style="font-size:14px;color:var(--mute)">Average miss in points; shorter is better. Combined points were off by ${tMod.toFixed(1)} on average. The model cuts the margin miss by ${Math.round((1 - mMod / mBase) * 100)}% against guessing a tie, but team scores by only ${Math.round((1 - sMod / sAvg) * 100)}% against just using each team's averages, which is why the app leads with the margin.</div>`;
+    + `<div style="font-size:14px;color:var(--mute)">Average miss in points; shorter is better. Combined points were off by ${tMod.toFixed(1)} on average. "Team avg. margins" averages the two teams' typical margins so far this season (a team that wins by 10 against one that loses by 10 gives a 10-point guess). The model cuts the margin miss by ${Math.round((1 - mMod / mBase) * 100)}% against guessing a tie and ${Math.round((1 - mMod / mAvg) * 100)}% against the team averages, but team scores by only ${Math.round((1 - sMod / sAvg) * 100)}% against just using each team's averages, which is why the app leads with the margin.</div>`;
   const bins = [];
   for (let lo = -35; lo < 35; lo += 5) bins.push({lo, n: 0});
   for (const x of ev) {
