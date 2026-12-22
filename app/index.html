@@ -582,8 +582,10 @@ function trail(vs) {
 function waitingGames() {
   const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
   const have = new Set(D.games.map(g => pair2(g.date, g.home, g.away)));
-  return [...versions().values()].map(vs => vs[vs.length - 1])
-    .filter(f => (f.date <= D.updated || f.date < today) && !have.has(pair2(f.date, f.home, f.away)));
+  const last = [...versions().values()].map(vs => vs[vs.length - 1]);
+  // a game moved to a later date shows up again under the new date; don't wait on the old one
+  const teams = f => [f.home, f.away].sort().join("|"), moved = f => last.some(o => o !== f && teams(o) === teams(f) && o.date > f.date && (+dt(o.date) - +dt(f.date)) <= 7 * 864e5);
+  return last.filter(f => (f.date <= D.updated || f.date < today) && !have.has(pair2(f.date, f.home, f.away)) && !moved(f));
 }
 function renderWaiting(team, scope) {
   let xs = waitingGames();
