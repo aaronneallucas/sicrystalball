@@ -2,7 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#ec5f12">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Crystal Ball">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script>try{const t=JSON.parse(localStorage.getItem("cb:theme")||'"auto"');if(t!=="auto")document.documentElement.dataset.theme=t}catch(e){}</script>
 <title>Aaron's Crystal Ball</title>
 <meta name="claude:search" content="A forecast app for boys basketball in the Southern Illinois River-to-River Conference. An Elo model rates every team and gives a win probability, and predicted margin for each upcoming game, drawn in each school's colors. Tabs cover next games, standings, ratings, standings for every area conference, team pages, the model's record with a log of forecasts saved before each game, and a searchable history of every game across four seasons with CSV downloads.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1961,8 +1970,407 @@ async function start() {
   const ro = new ResizeObserver(() => { drawChart(); if (!$("team").hidden) drawTeamPageChart(); drawCalib(); drawConv(); drawBold(); drawLead(); }); ro.observe(document.body);
   addEventListener("claude:export", e => e.detail.setRows("#rtab", Object.keys(SIRR).map(t => ({Team: t, Division: SIRR[t], Rating: Math.round(rating(t)), Record: `${rec[t].w}-${rec[t].l}`}))));
 }
+// ---------- phone app layer: bottom bar, slim app bar, sheets, day strip, favorites, cards ----------
+const MQ = matchMedia("(max-width:700px)"), isM = () => MQ.matches;
+const COARSE = matchMedia("(pointer:coarse)");
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+};
+let FAVS = new Set(store.get("cb:favs", []));
+const isFav = t => FAVS.has(t);
+function toggleFav(t) { FAVS.has(t) ? FAVS.delete(t) : FAVS.add(t); store.set("cb:favs", [...FAVS]); }
+const chiToday = () => { const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA", {timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit"}).formatToParts(new Date()).map(x => [x.type, x.value])); return `${p.year}-${p.month}-${p.day}`; };
+const addDays = (d, n) => { const x = dt(d); x.setDate(x.getDate() + n); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
+const ICON = {
+  next: '<path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M8 13h3v3H8z"/>',
+  teams: '<path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3Z"/><path d="M9 12l2 2 4-4"/>',
+  simulations: '<circle cx="12" cy="11" r="7"/><path d="M8 21h8M10 18l-1 3M14 18l1 3"/><path d="M9.5 8.5a3 3 0 0 1 3-1.5"/>',
+  history: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/>',
+  more: '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>',
+  standings: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  ratings: '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+  shootouts: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3 2.4 3 10.4 0 12.8M18.4 5.6c-3 2.4-3 10.4 0 12.8"/>',
+  record: '<path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/>',
+  about: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
+  filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
+  back: '<path d="M15 5l-7 7 7 7"/>',
+};
+const svgI = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
+const TITLES = {next: "Next games", standings: "Standings", ratings: "Ratings", teams: "Teams", shootouts: "Shootouts", simulations: "Simulations", record: "Model record", history: "History", about: "About"};
+const BAR = ["next", "teams", "simulations", "history"], MORE = ["standings", "ratings", "shootouts", "record", "about"];
+for (const t of TABS) $(t).classList.add("mainpage");
+
+// chrome: big title, slim bar, bottom bar, sheet, pull-to-refresh pill
+document.querySelector("header .wrap h1").insertAdjacentHTML("afterend", `<div id="mTitle" aria-hidden="true"></div>`);
+document.body.insertAdjacentHTML("beforeend", `
+  <div id="appbar"><button id="abBack" type="button" aria-label="Back" hidden>${svgI("back")}</button><b id="abTitle"></b></div>
+  <nav id="bbar" aria-label="App sections">${BAR.map(k => `<a href="#${k}" data-bb="${k}">${svgI(k)}<span>${k === "next" ? "Games" : TITLES[k]}</span></a>`).join("")}<button type="button" id="bbMore" data-bb="more">${svgI("more")}<span>More</span></button></nav>
+  <div id="sheet" aria-hidden="true"><div class="bd"></div><div class="pn" role="dialog" aria-modal="true"><div class="grab"></div><div id="sheetBody"></div></div></div>
+  <div id="ptr"><i></i><span>Pull to refresh</span></div>`);
+
+// ---- sheet ----
+let SHEET_CLOSE = null;
+function openSheet(html, onClose) {
+  if (SHEET_CLOSE) closeSheet();
+  $("sheetBody").innerHTML = html; $("sheet").classList.add("open"); $("sheet").setAttribute("aria-hidden", "false");
+  SHEET_CLOSE = onClose || (() => {});
+}
+function closeSheet() {
+  if (!SHEET_CLOSE) return;
+  const f = SHEET_CLOSE; SHEET_CLOSE = null; f();
+  $("sheet").classList.remove("open"); $("sheet").setAttribute("aria-hidden", "true");
+}
+$("sheet").querySelector(".bd").addEventListener("click", closeSheet);
+addEventListener("keydown", e => { if (e.key === "Escape") closeSheet(); });
+$("sheet").addEventListener("click", e => { if (e.target.closest("[data-close], .mlinks a")) closeSheet(); });
+
+// ---- More sheet with the other sections and the theme switch ----
+const themeNow = () => store.get("cb:theme", "auto");
+function setTheme(t) { store.set("cb:theme", t); if (t === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t; }
+$("bbMore").addEventListener("click", () => {
+  const cur = location.hash.slice(1);
+  openSheet(`<h3>More <button type="button" data-close>Done</button></h3>
+    <div class="mlinks">${MORE.map(k => `<a href="#${k}"${cur === k ? ' aria-current="page"' : ""}>${svgI(k)}${TITLES[k]}</a>`).join("")}</div>
+    <p class="note" style="margin:0 0 6px;font-weight:600;color:var(--ink)">Appearance</p>
+    <div class="seg" role="group" aria-label="Appearance">${[["auto", "Match phone"], ["light", "Light"], ["dark", "Dark"]].map(([k, n]) => `<button type="button" data-theme-set="${k}" aria-pressed="${themeNow() === k}">${n}</button>`).join("")}</div>
+    <p class="note" style="margin-top:14px">To add Crystal Ball to your home screen, open the site in Safari or Chrome and choose "Add to Home Screen." Starred teams are saved on this phone only.</p>`);
+});
+$("sheetBody").addEventListener("click", e => {
+  const b = e.target.closest("[data-theme-set]"); if (!b) return;
+  setTheme(b.dataset.themeSet);
+  for (const x of $("sheetBody").querySelectorAll("[data-theme-set]")) x.setAttribute("aria-pressed", String(x === b));
+  if (!$("record").hidden) { drawCalib(); drawConv(); drawBold(); drawLead(); }
+});
+
+// ---- filters: each page's pickers live behind a Filter button that opens a sheet ----
+function filterSummary(f) {
+  return [...f.querySelectorAll("select, input")].map(el => el.tagName === "SELECT" ? el.selectedOptions[0]?.textContent : el.value).filter(Boolean).join(" · ") || "None";
+}
+function setupFilterButtons() {
+  for (const f of document.querySelectorAll(".mainpage .filters")) {
+    if (f.previousElementSibling?.classList.contains("fbtn")) continue;
+    const b = document.createElement("button"); b.type = "button"; b.className = "fbtn";
+    b.innerHTML = `${svgI("filter")}Filter <span></span>`;
+    f.before(b);
+    b.addEventListener("click", () => {
+      const mark = document.createComment("filters");
+      f.before(mark);
+      openSheet(`<h3>Filter <button type="button" data-close>Done</button></h3>`, () => { mark.replaceWith(f); refreshFilterButtons(); });
+      $("sheetBody").append(f);
+    });
+  }
+  refreshFilterButtons();
+}
+function refreshFilterButtons() { for (const b of document.querySelectorAll(".fbtn")) { const f = b.nextElementSibling?.classList.contains("filters") ? b.nextElementSibling : $("sheetBody").querySelector(".filters"); if (f) b.querySelector("span").textContent = filterSummary(f); } }
+document.addEventListener("change", () => { if (isM()) refreshFilterButtons(); });
+
+// ---- tables become labeled cards on phones ----
+let CARD_Q = 0;
+function cardTables() {
+  CARD_Q = 0;
+  if (!isM()) return;
+  for (const t of document.querySelectorAll("main table, section table")) {
+    if (!t.classList.contains("mcard")) t.classList.add("mcard");
+    const head = t.tHead?.rows[0]; if (!head) continue;
+    if (head.cells[0]?.textContent.trim() === "#") t.classList.add("rk");
+    for (const c of t.querySelectorAll("tbody td:not([data-l])")) { let i = 0, p = c; while ((p = p.previousElementSibling)) i += p.colSpan; c.dataset.l = head.cells[i]?.textContent || ""; }
+  }
+}
+new MutationObserver(() => { if (isM() && !CARD_Q) CARD_Q = requestAnimationFrame(cardTables); }).observe(document.body, {childList: true, subtree: true});
+
+// ---- tap popups open as a bottom sheet on touch screens ----
+const showTip0 = showTip;
+showTip = function (el, x, y) {
+  showTip0(el, x, y);
+  tip.classList.toggle("tsheet", isM() && COARSE.matches);
+};
+tip.addEventListener("click", () => { if (tip.classList.contains("tsheet")) tip.hidden = true; });
+
+// ---- slim bar and bottom bar follow the page ----
+let NAVS = 0;
+addEventListener("hashchange", () => { NAVS++; closeSheet(); });
+function parentOf(h) { return h.startsWith("game-") ? "#next" : h.startsWith("team-") ? "#teams" : h.startsWith("sim-so-") ? "#shootouts" : h.startsWith("sim-") ? "#simulations" : "#next"; }
+$("abBack").addEventListener("click", () => { if (NAVS > 0) history.back(); else location.hash = parentOf(location.hash.slice(1)); });
+function mChrome() {
+  const h = location.hash.slice(1), inner = /^(game|team|sim)-/.test(h), id = TABS.includes(h) ? h : inner ? null : "next";
+  document.body.classList.toggle("inner", inner);
+  let title = id ? TITLES[id] : "";
+  if (h.startsWith("game-")) title = "Game";
+  if (h.startsWith("team-")) title = TPAGE || "Team";
+  if (h.startsWith("sim-")) title = $("simbody").querySelector("h2")?.textContent || "Simulation";
+  $("mTitle").textContent = title; $("abTitle").textContent = title;
+  $("abBack").hidden = !inner;
+  const tab = id || (h.startsWith("team-") ? "teams" : h.startsWith("sim-so-") ? "more" : h.startsWith("sim-") ? "simulations" : "next");
+  for (const a of $("bbar").querySelectorAll("[data-bb]")) {
+    const on = a.dataset.bb === tab || (a.dataset.bb === "more" && MORE.includes(tab));
+    on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
+  }
+  onScroll();
+}
+function onScroll() {
+  const hh = document.querySelector("header").offsetHeight || 0;
+  $("appbar").classList.toggle("on", document.body.classList.contains("inner") || scrollY > hh - 40);
+}
+addEventListener("scroll", onScroll, {passive: true});
+const show0 = show;
+let LAST_TAB = null;
+show = function () {
+  show0(); mChrome();
+  const h = location.hash.slice(1) || "next";
+  if (isM()) { decorateGame(); decorateTeam(); if (h !== LAST_TAB && TABS.includes(h)) scrollTo(0, 0); }
+  LAST_TAB = h;
+};
+
+// ---- next games on phones: starred teams first, then one day at a time ----
+let MDAY = null;
+const tMin = s => { const m = /(\d+):(\d+)\s*(am|pm)/i.exec(s || ""); if (!m) return 9999; let h = +m[1] % 12; if (/pm/i.test(m[3])) h += 12; return h * 60 + +m[2]; };
+function mRow(f, withDate) {
+  const fav = f.p >= 0.5 ? f.home : f.away, pf = Math.max(f.p, 1 - f.p), [ca, ch] = pair(f.away, f.home);
+  const tm = timeOf(f.date, f.home, f.away), star = isFav(f.home) || isFav(f.away);
+  const line = (t, c, pre) => `<span class="${t === fav ? "" : "lo"}"><i class="sw" style="background:${c}"></i>${pre}${esc(t)}${isFav(t) ? ' <span class="star" aria-label="starred">★</span>' : ""}</span>`;
+  return `<a class="mrow${star ? " fv" : ""}" href="#${gid(f.date, f.away, f.home)}">
+    <div class="tm0">${withDate ? `${esc(short(f.date))}<br>` : ""}${tm ? esc(tm) : withDate ? "" : "Time TBA"}</div>
+    <div class="tl">${line(f.away, ca, "")}${line(f.home, ch, f.neutral ? "vs " : "@ ")}</div>
+    <div class="pc"><b>${pct(pf)}</b><small>${esc(fav)}<br>by ${Math.max(1, Math.round(Math.abs(f.margin)))}</small></div></a>`;
+}
+function dayLabel(d) { const t = chiToday(); return d === t ? "Today" : d === addDays(t, 1) ? "Tomorrow" : fmt(d).split(",")[0]; }
+const renderGames0 = renderGames;
+renderGames = function () {
+  renderGames0();
+  const g = $("games");
+  g.classList.toggle("mlist", isM());
+  $("mFav")?.remove(); $("mDay")?.remove();
+  if (!isM()) return;
+  const team = $("fTeam").value, scope = $("fScope").value;
+  let list = [...versions().values()].filter(vs => vs[0].date > D.updated).map(vs => vs[vs.length - 1]);
+  if (team) list = list.filter(f => f.home === team || f.away === team); else list = list.filter(f => gameFits(scope, f.home, f.away, f.neutral));
+  // starred teams' next games, above the day strip
+  let favHtml = "";
+  if (!team) {
+    if (FAVS.size) {
+      const all = [...versions().values()].filter(vs => vs[0].date > D.updated).map(vs => vs[vs.length - 1]).sort((a, b) => byDate(a, b) || tMin(timeOf(a.date, a.home, a.away)) - tMin(timeOf(b.date, b.home, b.away)));
+      const seen = new Set(), rows = [];
+      for (const t of [...FAVS].sort()) { const f = all.find(x => x.home === t || x.away === t); if (f && !seen.has(gkey(f))) { seen.add(gkey(f)); rows.push(f); } }
+      rows.sort(byDate);
+      favHtml = `<h3>Your teams</h3>${rows.length ? rows.map(f => mRow(f, true)).join("") : `<p class="note">No upcoming games on file for your starred teams.</p>`}`;
+    } else favHtml = `<a class="mprompt" href="#teams" style="color:inherit;text-decoration:none"><b>☆</b><span><b style="font-size:16px;color:var(--ink)">Star teams to see them first.</b><br>Open any team and tap Star.</span></a>`;
+  }
+  const days = [...new Set(list.map(f => f.date))].sort(), today = chiToday();
+  if (!days.includes(MDAY)) MDAY = days.find(d => d >= today) || days[0] || null;
+  const strip = days.length ? `<div class="mday" id="mDay" role="group" aria-label="Day">${days.slice(0, 60).map(d => `<button type="button" data-d="${d}" aria-pressed="${d === MDAY}">${esc(dayLabel(d))}<small>${esc(short(d))}</small></button>`).join("")}</div>` : "";
+  const dayList = list.filter(f => f.date === MDAY).sort((a, b) => (isFav(b.home) || isFav(b.away)) - (isFav(a.home) || isFav(a.away)) || tMin(timeOf(a.date, a.home, a.away)) - tMin(timeOf(b.date, b.home, b.away)) || a.home.localeCompare(b.home));
+  g.insertAdjacentHTML("beforebegin", `${favHtml ? `<div class="mfav" id="mFav">${favHtml}</div>` : ""}${strip}`);
+  g.innerHTML = MDAY ? `<div class="mdayh">${esc(fmt(MDAY))} · ${dayList.length} game${dayList.length === 1 ? "" : "s"}</div>${dayList.map(f => mRow(f, false)).join("")}${days.length > 1 ? `<p class="mswipe">Swipe left or right for other days</p>` : ""}`
+    : `<p class="lede">No upcoming games on file for this choice.</p>`;
+  const on = $("mDay")?.querySelector("[aria-pressed=true]"); if (on) on.scrollIntoView({inline: "center", block: "nearest"});
+};
+function pickDay(d) { if (!d) return; MDAY = d; renderGames(); }
+document.addEventListener("click", e => { const b = e.target.closest("#mDay [data-d]"); if (b) pickDay(b.dataset.d); });
+{ // swipe between days
+  let sx = 0, sy = 0, ok = false;
+  $("games").addEventListener("touchstart", e => { if (!isM()) return; const t = e.touches[0]; sx = t.clientX; sy = t.clientY; ok = true; }, {passive: true});
+  $("games").addEventListener("touchend", e => {
+    if (!ok || !isM()) return; ok = false;
+    const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+    if (Math.abs(dx) < 60 || Math.abs(dy) > 45) return;
+    const days = [...$("mDay")?.querySelectorAll("[data-d]") || []].map(b => b.dataset.d), i = days.indexOf(MDAY);
+    pickDay(days[i + (dx < 0 ? 1 : -1)]);
+  });
+}
+
+// ---- game page: Overview / History / Teams tabs ----
+function decorateGame() {
+  const b = $("gamebody"); if ($("game").hidden || b.querySelector(".gtabs") || !b.querySelector(".gp-top")) return;
+  const kids = [...b.children], lede = b.querySelector(":scope > .lede");
+  for (const k of kids) {
+    if (k === lede || k.matches("a.back, h2")) continue;
+    const isHist = k.querySelector?.("h3")?.textContent === "Forecast history";
+    const isTeams = k.classList.contains("teams2") || (k.tagName === "H3" && /teams coming in/i.test(k.textContent));
+    k.dataset.gt = isHist ? "history" : isTeams ? "teams" : "overview";
+  }
+  lede.insertAdjacentHTML("afterend", `<div class="gtabs" role="tablist" aria-label="Game">${[["overview", "Overview"], ["history", "History"], ["teams", "Teams"]].map(([k, n], i) => `<button type="button" role="tab" data-gtab="${k}" aria-selected="${!i}">${n}</button>`).join("")}</div>`);
+  b.dataset.tab = "overview";
+}
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-gtab]"); if (!t) return;
+  $("gamebody").dataset.tab = t.dataset.gtab;
+  for (const x of $("gamebody").querySelectorAll("[data-gtab]")) x.setAttribute("aria-selected", String(x === t));
+});
+
+// ---- team page: banner in the team color, with a star ----
+const lum = hex => { const n = parseInt(hex.replace("#", "").slice(0, 6), 16), c = [n >> 16, (n >> 8) & 255, n & 255].map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+function decorateTeam() {
+  const b = $("teambody"), t = TPAGE;
+  if ($("team").hidden || !t || b.querySelector(".tbanner")) return;
+  const all = Object.keys(R).sort((x, y) => rating(y) - rating(x)), [w, l] = seasonRecord(t), bg = /^#[0-9a-f]{6}/i.test(col(t)) ? col(t) : "#5e5a63";
+  const fg = lum(bg) > 0.4 ? "#141215" : "#ffffff";
+  const confTxt = SIRR[t] ? `River-to-River, ${SIRR[t]} Division` : confLabel(t) || "Not in a listed league";
+  for (const el of [b.querySelector(".thead"), b.querySelector(":scope > .lede"), b.querySelector(":scope > .figs")]) el?.classList.add("dsk");
+  b.insertAdjacentHTML("afterbegin", `<div class="tbanner" style="background:${bg};--tbfg:${fg};--tbbg:${bg}"><h2>${esc(t)}</h2><p>${esc(confTxt)}</p>
+    <div class="tbf"><div><b>${w}-${l}</b><span>This season</span></div><div><b>${Math.round(rating(t))}</b><span>Rating, #${all.indexOf(t) + 1}</span></div>
+    <button type="button" id="tbStar" aria-pressed="${isFav(t)}"><span>${isFav(t) ? "★ Starred" : "☆ Star"}</span></button></div></div>`);
+  const gc = b.querySelector(".gcards");
+  if (gc) { const up = [...versions().values()].filter(vs => vs[0].date > D.updated && (vs[0].home === t || vs[0].away === t)).map(vs => vs[vs.length - 1]).sort(byDate); gc.outerHTML = `<div>${up.map(f => mRow(f, true)).join("")}</div>`; }
+  $("tbStar").addEventListener("click", e => { toggleFav(t); const on = isFav(t); e.currentTarget.setAttribute("aria-pressed", String(on)); e.currentTarget.firstElementChild.textContent = on ? "★ Starred" : "☆ Star"; renderGames(); });
+}
+
+// ---- pull to refresh ----
+{
+  let y0 = null, pulled = 0, busy = false;
+  const pill = $("ptr"), lab = pill.querySelector("span");
+  addEventListener("touchstart", e => { if (!isM() || busy || scrollY > 0 || $("sheet").classList.contains("open")) { y0 = null; return; } y0 = e.touches[0].clientY; pulled = 0; }, {passive: true});
+  addEventListener("touchmove", e => {
+    if (y0 == null) return;
+    pulled = e.touches[0].clientY - y0;
+    if (pulled <= 0 || scrollY > 0) { pill.style.transform = ""; return; }
+    pill.style.transform = `translate(-50%,${Math.min(pulled, 110) - 80}px)`;
+    lab.textContent = pulled > 80 ? "Release to refresh" : "Pull to refresh";
+  }, {passive: true});
+  addEventListener("touchend", async () => {
+    if (y0 == null) return; y0 = null;
+    if (pulled <= 80 || scrollY > 0) { pill.style.transform = ""; return; }
+    busy = true; pill.classList.add("spin"); pill.style.transform = "translate(-50%,20px)"; lab.textContent = "Checking for new scores…";
+    try {
+      const j = await (await fetch("data.json", {cache: "reload"})).json();
+      if (j.updated === D.updated && j.forecasts?.length === D.forecasts?.length && j.games?.length === D.games?.length) {
+        lab.textContent = "Already up to date"; pill.classList.remove("spin");
+        setTimeout(() => { pill.style.transform = ""; busy = false; }, 1200);
+      } else { lab.textContent = "New results, reloading…"; location.reload(); }
+    } catch (err) { lab.textContent = "Couldn't refresh. Check your connection."; pill.classList.remove("spin"); setTimeout(() => { pill.style.transform = ""; busy = false; }, 1800); }
+  });
+}
+
+// ---- switching between phone and wide layouts ----
+MQ.addEventListener("change", () => {
+  closeSheet();
+  if (!isM()) for (const t of document.querySelectorAll("table.mcard")) t.classList.remove("mcard");
+  if (D) { renderGames(); show(); cardTables(); }
+});
+const start0 = start;
+start = async function () { await start0(); setupFilterButtons(); cardTables(); mChrome(); };
+
 start();
 }
 </script>
+<style>
+/* ---------- phone app layout (phones only; wide screens keep the site layout) ---------- */
+#bbar,#appbar,#mTitle,.fbtn,.gtabs,.tbanner,#ptr,#sheet,.mday,.mfav{display:none}
+@media (max-width:700px){
+  :root{--bbar:calc(62px + env(safe-area-inset-bottom))}
+  html{scroll-padding-top:64px}
+  body{padding-bottom:var(--bbar);overscroll-behavior-y:contain;-webkit-tap-highlight-color:transparent}
+  .band{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-block:16px 22px}
+  /* big title that hands off to a slim bar */
+  header.band{padding-top:calc(14px + env(safe-area-inset-top));padding-bottom:16px}
+  header .tabs,header #sub,header p{display:none}
+  header h1{font-size:13px;font-family:Barlow,system-ui,sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+  #mTitle{display:block;font:800 40px/1.02 "Barlow Condensed",Impact,sans-serif;margin-top:4px}
+  #appbar{display:flex;position:fixed;top:0;left:0;right:0;z-index:40;align-items:center;gap:6px;background:var(--band);color:#fff;
+    padding:env(safe-area-inset-top) 12px 0;height:calc(52px + env(safe-area-inset-top));transform:translateY(-100%);transition:transform .18s ease;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+  #appbar.on{transform:none}
+  #appbar b{font:700 21px/1 "Barlow Condensed",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+  #appbar button{background:none;border:0;color:#fff;min-height:44px;min-width:44px;padding:0;display:flex;align-items:center;justify-content:center}
+  #appbar #abBack[hidden]+b{padding-left:6px}
+  body.inner header.band{display:none}
+  body.inner{padding-top:calc(52px + env(safe-area-inset-top))}
+  body.inner .back{display:none}
+  .mainpage > .wrap > h2:first-child,#next > .wrap > .lede{display:none}
+  h2{font-size:30px}
+  .lede{font-size:15px}
+  /* bottom tab bar */
+  #bbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--bg);border-top:1px solid var(--line);
+    padding:4px max(4px,env(safe-area-inset-left)) env(safe-area-inset-bottom);height:var(--bbar)}
+  #bbar a,#bbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:600 11px/1.1 Barlow,sans-serif;color:var(--mute);text-decoration:none;
+    background:none;border:0;min-height:54px;padding:0;border-radius:10px}
+  #bbar svg{width:25px;height:25px}
+  #bbar [aria-current=page]{color:var(--band)}
+  /* sheets: filters, More, tap popups */
+  #sheet{display:block;position:fixed;inset:0;z-index:70;pointer-events:none}
+  #sheet .bd{position:absolute;inset:0;background:rgba(0,0,0,.4);opacity:0;transition:opacity .18s}
+  #sheet .pn{position:absolute;left:0;right:0;bottom:0;max-height:82vh;overflow-y:auto;background:var(--bg);border-radius:18px 18px 0 0;padding:10px 18px calc(18px + env(safe-area-inset-bottom));
+    transform:translateY(100%);transition:transform .2s ease;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+  #sheet.open{pointer-events:auto}#sheet.open .bd{opacity:1}#sheet.open .pn{transform:none}
+  #sheet .grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 10px}
+  #sheet h3{font-size:24px;margin:0 0 12px;display:flex;justify-content:space-between;align-items:center}
+  #sheet h3 button{font-family:Barlow,sans-serif;font-size:16px;font-weight:600}
+  #sheet .filters{display:flex!important;flex-direction:column;align-items:stretch;gap:6px}
+  #sheet .filters select,#sheet .filters input{width:100%}
+  #sheet .filters label{margin-top:8px}
+  .mlinks{display:grid;gap:2px;margin-bottom:16px}
+  .mlinks a{display:flex;align-items:center;gap:12px;padding:12px 8px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:18px}
+  .mlinks a svg{width:22px;height:22px;color:var(--mute)}
+  .mlinks a[aria-current=page]{background:var(--soft)}
+  .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--soft);padding:4px;border-radius:12px}
+  .seg button{border:0;background:none;font-weight:600}.seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 4px rgba(0,0,0,.15)}
+  .mainpage .filters{display:none}
+  .fbtn{display:flex;align-items:center;gap:8px;width:100%;justify-content:flex-start;margin-bottom:14px;border-radius:12px;background:var(--soft);border-color:transparent;font-weight:600;text-align:left}
+  .fbtn span{color:var(--mute);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .fbtn svg{flex:none;width:20px;height:20px}
+  #tip.tsheet{left:0!important;right:0;top:auto!important;bottom:0;max-width:none;width:auto;border-radius:18px 18px 0 0;padding:16px 20px calc(18px + var(--bbar));font-size:16px;z-index:60;pointer-events:auto;box-shadow:0 -6px 24px rgba(0,0,0,.3)}
+  #tip.tsheet b{font-size:18px;margin-bottom:6px}
+  #tip.tsheet::after{content:"Tap anywhere to close";display:block;margin-top:10px;font-size:13px;opacity:.6}
+  /* tables become cards */
+  table.mcard{border-collapse:separate;font-size:15px}
+  table.mcard thead{display:none}
+  table.mcard tbody{display:grid;gap:10px}
+  table.mcard tr{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px 12px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+  table.mcard td{display:block;border:0;padding:0;text-align:start!important;font-variant-numeric:tabular-nums;line-height:1.25}
+  table.mcard td::before{content:attr(data-l);display:block;float:none;width:auto;margin:0 0 2px;white-space:normal;color:var(--mute);font-size:12px;line-height:1.2}
+  table.mcard td:first-child{grid-column:1/-1}
+  table.mcard td:empty{display:none}
+  table.mcard td:first-child{font-weight:700;font-size:16px}
+  table.mcard.rk td:first-child{grid-column:auto;color:var(--mute)}table.mcard.rk td:first-child::before{display:none}
+  table.mcard.rk td:nth-child(2){grid-column:2/-1;font-weight:700;font-size:16px}table.mcard.rk td:nth-child(2)::before{display:none}table.mcard td:first-child::before{display:none}
+  .scroll:has(> table.mcard){overflow:visible;max-height:none!important}
+  /* next games: favorites, day strip, rows */
+  #gCount,#gMore{display:none!important}
+  .mfav{display:block;margin-bottom:16px}
+  .mfav h3{font-size:22px;margin-bottom:8px}
+  .mprompt{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--soft);font-size:15px}
+  .mprompt b{font-size:22px;color:var(--band)}
+  .mday{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 12px;padding:2px 16px;position:sticky;top:calc(52px + env(safe-area-inset-top));z-index:5;background:var(--bg)}
+  .mday::-webkit-scrollbar{display:none}
+  .mday button{flex:none;display:flex;flex-direction:column;align-items:center;min-width:64px;min-height:56px;border-radius:12px;padding:4px 10px;line-height:1.15;border:1px solid var(--line)}
+  .mday button small{font-size:12px;color:var(--mute)}
+  .mday button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.mday button[aria-pressed=true] small{color:var(--bg);opacity:.75}
+  #games.mlist{display:block}
+  .mdayh{font:700 20px/1.1 "Barlow Condensed",sans-serif;margin:4px 0 8px;color:var(--mute)}
+  .mrow{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;color:var(--ink);text-decoration:none}
+  .mrow.fv{border-color:var(--band);box-shadow:inset 4px 0 0 var(--band)}
+  .mrow .tm0{font-size:13px;color:var(--mute);line-height:1.2}
+  .mrow .tl{display:grid;gap:3px;font-weight:600;font-size:16px}
+  .mrow .tl span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mrow .tl span.lo{color:var(--mute);font-weight:500}
+  .mrow .pc{text-align:right;font-variant-numeric:tabular-nums;line-height:1.2}
+  .mrow .pc b{display:block;font:700 24px/1 "Barlow Condensed",sans-serif}
+  .mrow .pc small{font-size:12px;color:var(--mute)}
+  .mrow .star{color:var(--band)}
+  .mswipe{text-align:center;font-size:13px;color:var(--mute);margin-top:10px}
+  /* pull to refresh */
+  #ptr{display:flex;position:fixed;left:50%;top:calc(8px + env(safe-area-inset-top));z-index:80;transform:translate(-50%,-80px);background:var(--bg);color:var(--ink);border-radius:20px;
+    padding:8px 14px;font-size:14px;font-weight:600;box-shadow:0 3px 14px rgba(0,0,0,.25);gap:8px;align-items:center;transition:transform .15s}
+  #ptr i{width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--band);border-radius:50%}
+  #ptr.spin i{animation:ptrs .8s linear infinite}@keyframes ptrs{to{transform:rotate(360deg)}}
+  /* game page tabs */
+  .gtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--soft);padding:4px;border-radius:12px;margin:4px 0 14px;position:sticky;top:calc(56px + env(safe-area-inset-top));z-index:5}
+  .gtabs button{border:0;background:none;font-weight:600}.gtabs button[aria-selected=true]{background:var(--bg);box-shadow:0 1px 4px rgba(0,0,0,.15)}
+  #gamebody[data-tab=overview] [data-gt]:not([data-gt=overview]),#gamebody[data-tab=history] [data-gt]:not([data-gt=history]),#gamebody[data-tab=teams] [data-gt]:not([data-gt=teams]){display:none!important}
+  #gamebody h2{font-size:28px}
+  #gamebody .gp-top,#gamebody .teams2{grid-template-columns:minmax(0,1fr)!important}
+  .winby{font-size:23px}
+  /* team page banner */
+  .tbanner{display:block;margin:-16px -16px 16px;padding:18px 16px 16px;color:var(--tbfg)}
+  .tbanner h2{font-size:34px;margin:0 0 2px;color:inherit}
+  .tbanner p{margin:0 0 12px;opacity:.85;font-size:15px}
+  .tbanner .tbf{display:flex;gap:22px;align-items:flex-end}
+  .tbanner .tbf div b{display:block;font:800 30px/1 "Barlow Condensed",sans-serif}
+  .tbanner .tbf div span{font-size:13px;opacity:.85}
+  .tbanner button{margin-left:auto;background:rgba(255,255,255,.18);border:1px solid currentColor;color:inherit;font-weight:700;border-radius:22px;padding:0 14px}
+  .tbanner button[aria-pressed=true]{background:currentColor}.tbanner button[aria-pressed=true] span{color:var(--tbbg)}
+  #teambody .dsk{display:none}
+  #games .g,.gcards .g{border-radius:14px}
+}
+</style>
 </body>
 </html>
