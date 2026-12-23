@@ -90,6 +90,10 @@ if __name__ == "__main__":
         f = forecast(R, ppe, pts, s["home"], s["away"], neutral=s.get("neutral", False))
         old = kept.get((s["date"], s["home"], s["away"]))
         same = old and abs(old["p"] - f["p"]) < 5e-4 and abs(old["margin"] - f["margin"]) < 0.15
+        if old and s["date"] <= made:
+            # a game on or before today already has its saved forecast for these results; a rerun
+            # (for example after adding older seasons' scores) never rewrites it once tip-off day has come
+            new.append(old); continue
         stamp = {"made": old["made"], "made_at": old.get("made_at")} if same else {"made": made, "made_at": datetime.now(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%MZ")}
         if not stamp["made_at"]: stamp.pop("made_at")
         new.append({**stamp, "data_through": through, "date": s["date"], "home": s["home"], "away": s["away"],

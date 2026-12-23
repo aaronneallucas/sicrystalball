@@ -2094,6 +2094,35 @@ season,date,home,away,home_score,away_score,winner,site,ot,score_source,site_sou
 2024-25,2025-01-24,,,,,Shelbyville,unknown,,A Baseline View,,,Shelbyville,62,Altamont,49
 2024-25,2025-01-24,,,,,South Central,unknown,,A Baseline View,,,South Central,70,CHBC,28
 2024-25,2025-01-24,,,,,Tuscola,unknown,,A Baseline View,,,Tuscola,63,Clinton,50
+2024-25,2025-01-29,Du Quoin,West Frankfort,60,42,Du Quoin,home,,A Baseline View,A Baseline View schedule,,Du Quoin,60,West Frankfort,42
+2024-25,2025-01-29,Murphysboro,Harrisburg,61,48,Murphysboro,home,,A Baseline View,A Baseline View schedule,,Murphysboro,61,Harrisburg,48
+2024-25,2025-01-31,Benton,Du Quoin,65,38,Benton,home,,A Baseline View,A Baseline View schedule,,Benton,65,Du Quoin,38
+2024-25,2025-01-31,Herrin,Carterville,45,32,Herrin,home,,A Baseline View,A Baseline View schedule,,Herrin,45,Carterville,32
+2024-25,2025-01-31,Murphysboro,Massac County,54,43,Murphysboro,home,,A Baseline View,A Baseline View schedule,,Murphysboro,54,Massac County,43
+2024-25,2025-01-31,Nashville,Anna-Jonesboro,60,36,Nashville,home,,A Baseline View,A Baseline View schedule,,Nashville,60,Anna-Jonesboro,36
+2024-25,2025-01-31,Pinckneyville,West Frankfort,83,33,Pinckneyville,home,,A Baseline View,A Baseline View schedule,,Pinckneyville,83,West Frankfort,33
+2024-25,2025-02-03,Carterville,Massac County,67,47,Carterville,home,,A Baseline View,A Baseline View schedule,,Carterville,67,Massac County,47
+2024-25,2025-02-04,Pinckneyville,Nashville,62,70,Nashville,home,,A Baseline View,A Baseline View schedule,,Pinckneyville,62,Nashville,70
+2024-25,2025-02-07,Anna-Jonesboro,Benton,35,73,Benton,home,,A Baseline View,A Baseline View schedule,,Anna-Jonesboro,35,Benton,73
+2024-25,2025-02-07,Du Quoin,Pinckneyville,35,78,Pinckneyville,home,,A Baseline View,A Baseline View schedule,,Du Quoin,35,Pinckneyville,78
+2024-25,2025-02-07,Herrin,Murphysboro,40,48,Murphysboro,home,,A Baseline View,A Baseline View schedule,,Herrin,40,Murphysboro,48
+2024-25,2025-02-07,Massac County,Harrisburg,41,55,Harrisburg,home,,A Baseline View,A Baseline View schedule,,Massac County,41,Harrisburg,55
+2024-25,2025-02-07,West Frankfort,Nashville,25,60,Nashville,home,,A Baseline View,A Baseline View schedule,,West Frankfort,25,Nashville,60
+2024-25,2025-02-11,Benton,Nashville,45,53,Nashville,home,,A Baseline View,A Baseline View schedule,,Benton,45,Nashville,53
+2024-25,2025-02-11,Carterville,Harrisburg,60,49,Carterville,home,,A Baseline View,A Baseline View schedule,,Carterville,60,Harrisburg,49
+2024-25,2025-02-11,Massac County,Herrin,70,76,Herrin,home,,A Baseline View,A Baseline View schedule,,Massac County,70,Herrin,76
+2024-25,2025-02-11,West Frankfort,Du Quoin,54,40,West Frankfort,home,,A Baseline View,A Baseline View schedule,,West Frankfort,54,Du Quoin,40
+2024-25,2025-02-14,Anna-Jonesboro,Du Quoin,68,53,Anna-Jonesboro,home,,A Baseline View,A Baseline View schedule,,Anna-Jonesboro,68,Du Quoin,53
+2024-25,2025-02-14,Benton,West Frankfort,77,23,Benton,home,,A Baseline View,A Baseline View schedule,,Benton,77,West Frankfort,23
+2024-25,2025-02-14,Harrisburg,Murphysboro,42,46,Murphysboro,home,,A Baseline View,A Baseline View schedule,,Harrisburg,42,Murphysboro,46
+2024-25,2025-02-14,Massac County,Carterville,35,53,Carterville,home,,A Baseline View,A Baseline View schedule,,Massac County,35,Carterville,53
+2024-25,2025-02-14,Nashville,Pinckneyville,51,71,Pinckneyville,home,,A Baseline View,A Baseline View schedule,,Nashville,51,Pinckneyville,71
+2024-25,2025-02-15,Pinckneyville,Anna-Jonesboro,72,42,Pinckneyville,home,,A Baseline View,A Baseline View schedule,,Pinckneyville,72,Anna-Jonesboro,42
+2024-25,2025-02-20,West Frankfort,Anna-Jonesboro,42,54,Anna-Jonesboro,home,,A Baseline View,A Baseline View schedule,,West Frankfort,42,Anna-Jonesboro,54
+2024-25,2025-02-21,Du Quoin,Nashville,48,71,Nashville,home,,A Baseline View,A Baseline View schedule,,Du Quoin,48,Nashville,71
+2024-25,2025-02-21,Herrin,Harrisburg,46,36,Herrin,home,,A Baseline View,A Baseline View schedule,,Herrin,46,Harrisburg,36
+2024-25,2025-02-21,Murphysboro,Carterville,33,52,Carterville,home,,A Baseline View,A Baseline View schedule,,Murphysboro,33,Carterville,52
+2024-25,2025-02-21,Pinckneyville,Benton,56,55,Pinckneyville,home,,A Baseline View,A Baseline View schedule,,Pinckneyville,56,Benton,55
 2025-26,2025-11-24,,,,,Decatur Unity Christian,neutral,,A Baseline View,,,Decatur Unity Christian,69,CHBC,26
 2025-26,2025-11-24,,,,,Goreville,unknown,,A Baseline View,,,Goreville,71,Gallatin County,57
 2025-26,2025-11-24,,,,,Herrin,unknown,,A Baseline View,,,Herrin,58,West Frankfort,37
@@ -2470,6 +2499,7 @@ season,date,home,away,home_score,away_score,winner,site,ot,score_source,site_sou
 2025-26,2025-12-19,,,,,Tuscola,unknown,,A Baseline View,,,Tuscola,64,Altamont,53
 2025-26,2025-12-19,,,,,Wesclin,unknown,,A Baseline View,,,Wesclin,49,Carlyle,35
 2025-26,2025-12-19,,,,,Woodlawn,unknown,,A Baseline View,,,Woodlawn,48,Waltonville,43
+2025-26,2026-01-02,Carterville,Harrisburg,73,44,Carterville,home,,A Baseline View,A Baseline View schedule,,Carterville,73,Harrisburg,44
 2025-26,2026-01-03,,,,,Breese Central,unknown,,A Baseline View,,,Breese Central,65,Freeburg,42
 2025-26,2026-01-03,,,,,Carterville,unknown,,A Baseline View,,,Carterville,61,Du Quoin,58
 2025-26,2026-01-03,,,,,Cobden,unknown,,A Baseline View,,,Cobden,67,Zeigler-Royalton,48
