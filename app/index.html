@@ -467,8 +467,10 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 
     <h3 id="ab-sims">Simulations</h3>
     <p>The Simulations tab plays out the rest of the season <b id="abSimN">10,000</b> times. Each run starts from today's ratings. Every remaining game gets a random final margin drawn from that game's bell curve: usually close to the prediction, sometimes far from it. Then ratings move inside that run, so a team that gets hot in one simulated season stays stronger for the rest of that run, which is how streaks and slumps happen in real life too.</p>
-    <p><b>Tournaments use the full refit.</b> After every simulated tournament game, the ratings are refit exactly as they would be for a real result. A shortcut makes this fast: a new game only changes the fit through the two teams in it, so only the tournament's own teams need tracking. Tournament runs start from today's ratings and play only the tournament's games.</p>
-    <p><b>One limitation, for league titles.</b> The season-long simulations behind title races cover every remaining game, and refitting every team after each of them, 10,000 times over, would take hours. So inside a simulated season, ratings move by a simpler step after each game: about the miss times a step size that shrinks as teams play more games, with misses capped at 25 points. That step rule predicts less well than the full refit (in backtests its margins missed by about 0.8 more points per game), so title odds far down the road are a bit rougher. Today's ratings, the starting point of every run, come from the full refit.</p>
+    <p><b>Every simulated game is refit exactly.</b> Inside each run, the ratings are refit after simulated games exactly as they would be after real ones, so a team that starts hot in a run stays stronger in that run. Refitting every team the obvious way, 10,000 times over, would take hours, so two shortcuts make it take seconds. Both give the same ratings as a full refit, not an approximation.</p>
+    <p>For league title races, which cover every remaining game: in every run the same games are played in the same order, and only the scores differ. The expensive part of a refit depends only on who played whom, so it is worked out once per game and shared by all the runs. As in the real model, each day's games are predicted from the ratings at the start of that day, then refit together.</p>
+    <p>For tournaments: a new game only changes the fit through the two teams in it, so only the tournament's own teams need tracking. Tournament runs start from today's ratings and play only the tournament's games.</p>
+
     <p>Tournaments are played round by round in the bracket order, with each simulated winner moving on. Pool play and round robins count every game. Title races count each run's final records. "Best record (incl. ties)" counts a share of first, so those chances can add up to more than 100%. Games already played count as they finished.</p>
     <p>A Brier score on one title race says little, so the simulations are tested differently: stop the clock partway through a past season, simulate the rest, and compare with what happened. <span id="abSimTest"></span> Details are on Simulations → Track record.</p>
 
@@ -587,7 +589,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
     <ul>
       <li>Girls' basketball and junior-varsity games aren't included.</li>
       <li>Overtime counts with its final margin, the same as a regular game.</li>
-      <li>Simulations assume schedules happen as listed; postponements and added games change the picture. For league title races, ratings inside a simulated season move by a simpler step than the daily refit, which predicts a little less well; tournament simulations use the full refit (see How it works → Simulations).</li>
+      <li>Simulations assume schedules happen as listed; postponements and added games change the picture. Tournament runs start from today's ratings and skip the regular-season games before them.</li>
     </ul>
     <h3>Questions</h3>
     <div class="qa">
@@ -1776,7 +1778,7 @@ const shade = x => `background:color-mix(in srgb, var(--band) ${Math.round(Math.
 function renderSims() {
   const S = D.sims;
   if (!S) { $("simLede").textContent = "No simulations have been run yet."; return; }
-  $("simLede").innerHTML = `Each page plays out the rest of the season ${S.n.toLocaleString()} times with the model, using results through ${fmt(S.run)}. Each run starts from today's ratings, and ratings move inside each simulated season, so a team that starts hot in a run stays stronger in that run. Tournaments are refit exactly after every simulated game; for league title races, ratings inside a run move by a simpler step that predicts a little less well, so title odds far down the road are a bit rougher (<a href="#about">How it works</a>). These are the model's odds, not a prediction that any one result will happen.`;
+  $("simLede").innerHTML = `Each page plays out the rest of the season ${S.n.toLocaleString()} times with the model, using results through ${fmt(S.run)}. Each run starts from today's ratings, and ratings move inside each simulated season, so a team that starts hot in a run stays stronger in that run. Ratings are refit exactly after every simulated day, just like after real games (<a href="#about">How it works</a>). These are the model's odds, not a prediction that any one result will happen.`;
   const firstDay = t => (t.games || []).reduce((m, g) => g.date < m ? g.date : m, "9999");
   const lastDay = t => t.end || (t.games || []).reduce((m, g) => g.date > m ? g.date : m, "0000");
   const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;

@@ -64,3 +64,43 @@ def simulate(tr, base, Minv, gix, results, rng, N):
         games[g["id"]] = (A, Bs, Wn, Ln, hc, ac, won)
         if "place" in g: place[g["place"]] = Wn; place[g["place"] + 1] = Ln
     return field, games, place
+
+
+def inverse_from(games, prior, extra=()):
+    """Fit (points) and inverse normal matrix for `games` pulled toward `prior`, over those teams plus `extra`."""
+    teams = sorted({t for g in games for t in (g["home"], g["away"])} | set(prior) | set(extra))
+    ix = {t: i for i, t in enumerate(teams)}; n = len(teams)
+    M = P["lam"] * np.eye(n)
+    for g in games:
+        h, a = ix[g["home"]], ix[g["away"]]
+        M[h, h] += 1; M[a, a] += 1; M[h, a] -= 1; M[a, h] -= 1
+    fitp = elo.fit(games, prior, teams)
+    return np.array([fitp[t] for t in teams]), np.linalg.inv(M), ix
+
+
+class Season:
+    """Exact refit for a whole simulated season, all runs at once.
+
+    The schedule is the same in every run (only margins differ), so the inverse matrix's update after a game is the
+    same in every run and is done once; each run then moves its ratings by a cheap step. Like the real model, every
+    game on a day is predicted from the ratings at the start of that day, and the refit happens after the day."""
+    def __init__(self, x0, Minv, ix, N, rng):
+        self.ix, self.N, self.rng = ix, N, rng
+        self.M = Minv.copy()
+        self.x = np.tile(x0.astype(np.float32)[None], (N, 1))
+
+    def day(self, games):
+        """games: list of (home, away, neutral). Returns a home-won bool array per game."""
+        idx = [(self.ix[h], self.ix[a], 0.0 if nt else P["HCA_pts"]) for h, a, nt in games]
+        out, rs = [], []
+        for i, j, hp in idx:   # predict everything from start-of-day ratings
+            d = self.x[:, i] - self.x[:, j] + hp + SD * self.rng.standard_normal(self.N).astype(np.float32)
+            won = d > 0
+            d = np.where(won, np.maximum(1.0, np.round(d)), np.minimum(-1.0, np.round(d)))
+            out.append(won); rs.append(np.clip(d, -P["cap"], P["cap"]) - hp)
+        for (i, j, hp), r in zip(idx, rs):   # then refit with the day's games
+            z = self.M[:, i] - self.M[:, j]; den = 1 + z[i] - z[j]
+            c = (r - (self.x[:, i] - self.x[:, j])) / den
+            self.x += np.outer(c, z.astype(np.float32))
+            self.M -= np.outer(z, z) / den
+        return out

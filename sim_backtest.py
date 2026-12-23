@@ -40,23 +40,16 @@ def inv_norm(p):
     out[mid] = (((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5])*q / (((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1)
     return out
 
-def simulate(R0, G0, ppe, games):
-    """Hot simulation of `games` (in date order); returns {game index: bool array home-won}."""
-    teams = sorted(set(R0) | {t for g in games for t in (g["home"], g["away"])})
-    ix = {t: i for i, t in enumerate(teams)}
-    R = np.tile(np.array([R0.get(t, 1500.0) for t in teams])[:, None], (1, N))
-    G = np.tile(np.array([float(G0.get(t, 0)) for t in teams])[:, None], (1, N))
-    cols = np.arange(N); out = []
-    for g in games:
-        h, a = ix[g["home"]], ix[g["away"]]
-        gap = R[h] + (P["HCA"] if g["site"] == "home" else 0.0) - R[a]
-        p = 1 / (1 + 10 ** (-gap / 400)); m = gap * ppe; z = inv_norm(p)
-        sd = np.where(np.abs(z) > 0.05, np.clip(np.abs(m) / np.maximum(np.abs(z), 1e-9), 8.0, 25.0), 14.0)
-        d = m + sd * rng.standard_normal(N); won = d > 0
-        d = np.where(won, np.maximum(1.0, np.round(d)), np.minimum(-1.0, np.round(d)))
-        delta = elo.sim_step(gap, d, G[h], G[a])
-        R[h] += delta; R[a] -= delta; G[h] += 1; G[a] += 1
-        out.append(won)
+def simulate(data, key, cutoff, games):
+    """Simulate `games` (in date order) with the exact refit after every simulated day; returns home-won arrays."""
+    import tsim
+    before = [g for g in data[key] if g["date"] < cutoff]
+    x0, M, ix = tsim.inverse_from(before, elo.chain_priors(data, key), {t for g in games for t in (g["home"], g["away"])})
+    season = tsim.Season(x0, M, ix, N, rng); out = []
+    byday = {}
+    for g in games: byday.setdefault(g["date"], []).append(g)
+    for d in sorted(byday):
+        out += season.day([(g["home"], g["away"], g["site"] != "home") for g in byday[d]])
     return out
 
 def units_for(data):
@@ -86,8 +79,7 @@ def main():
         for cut in CHECKS[season]:
             before = [g for g in allg if g["date"] < cut]; after = [g for g in allg if g["date"] >= cut]
             if len(after) < 20: continue
-            R0, G0, ppe = ratings_at(data, season, cut)
-            won = simulate(R0, G0, ppe, after)
+            won = simulate(data, key, cut, after)
             # ---- win totals over each team's remaining games ----
             sim_w, act_w, ng = {}, {}, {}
             for g, w in zip(after, won):

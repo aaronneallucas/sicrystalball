@@ -140,8 +140,6 @@ def main():
     tours = [t for t in all_tours if t.get("simulate", True)]   # the rest are listed, not simulated yet
     teams = sorted(set(R0) | {t for tr in tours for g in tr["games"] for t in (g["a"], g["b"]) if ":" not in t})
     ix = {t: i for i, t in enumerate(teams)}
-    R = np.tile(np.array([R0.get(t, 1500.0) for t in teams])[:, None], (1, N))
-    G = np.tile(np.array([float(G0.get(t, 0)) for t in teams])[:, None], (1, N))
 
     # games still to play: the newest forecast of every logged game without a result
     have = {pair(g["date"], g["home"], g["away"]) for g in data["games"]}
@@ -158,37 +156,6 @@ def main():
     rr_key = {pair(g["date"], g["a"], g["b"]): tr["slug"] for tr in rrs for g in tr["games"]}
     rr_out = {tr["slug"]: [] for tr in rrs}   # (home, away, won array) per game, played or simulated
     remaining = sorted((f for k, f in latest.items() if k not in tour_first), key=lambda f: f["date"])
-
-    # inverse of the normal curve, vectorized: turns a win chance into how many spreads the predicted margin is from even
-    def inv_norm(p):
-        # Acklam's rational approximation
-        a = [-3.969683028665376e+01, 2.209460984245205e+02, -2.759285104469687e+02, 1.383577518672690e+02, -3.066479806614716e+01, 2.506628277459239e+00]
-        b = [-5.447609879822406e+01, 1.615858368580409e+02, -1.556989798598866e+02, 6.680131188771972e+01, -1.328068155288572e+01]
-        c = [-7.784894002430293e-03, -3.223964580411365e-01, -2.400758277161838e+00, -2.549732539343734e+00, 4.374664141464968e+00, 2.938163982698783e+00]
-        dd = [7.784695709041462e-03, 3.224671290700398e-01, 2.445134137142996e+00, 3.754408661907416e+00]
-        p = np.clip(p, 1e-6, 1 - 1e-6); out = np.empty_like(p)
-        lo, hi = p < 0.02425, p > 1 - 0.02425; mid = ~(lo | hi)
-        q = np.sqrt(-2 * np.log(p[lo])); out[lo] = (((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) / ((((dd[0]*q+dd[1])*q+dd[2])*q+dd[3])*q+1)
-        q = np.sqrt(-2 * np.log(1 - p[hi])); out[hi] = -(((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) / ((((dd[0]*q+dd[1])*q+dd[2])*q+dd[3])*q+1)
-        q = p[mid] - 0.5; r = q * q
-        out[mid] = (((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5])*q / (((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1)
-        return out
-
-    def play_fast(h, a, neutral):
-        cols = np.arange(N)
-        rh, ra = R[h, cols], R[a, cols]
-        gap = rh + (0.0 if neutral else P["HCA"]) - ra
-        p = 1 / (1 + 10 ** (-gap / 400))
-        m = gap * ppe
-        z = inv_norm(p)
-        sd = np.where(np.abs(z) > 0.05, np.clip(np.abs(m) / np.maximum(np.abs(z), 1e-9), SD_FLOOR, SD_CAP), SD_EVEN)
-        d = m + sd * rng.standard_normal(N)
-        won = d > 0
-        d = np.where(won, np.maximum(1.0, np.round(d)), np.minimum(-1.0, np.round(d)))
-        delta = elo.sim_step(gap, d, G[h, cols], G[a, cols])
-        R[h, cols] += delta; R[a, cols] -= delta
-        G[h, cols] += 1; G[a, cols] += 1
-        return won
 
     # ---- league membership and current records (same rules as the Standings tab) ----
     units = []   # one per title: a division where divisions are named, else the whole league
@@ -228,50 +195,23 @@ def main():
     events.sort(key=lambda e: (e[0], e[1]))
     tstate = {tr["slug"]: {"W": {}, "L": {}, "place": {}} for tr in tours}
 
+    # ---- the rest of the season: exact refit after every simulated day (tsim.Season) ----
+    x0, Mfull, six = tsim.inverse_from(data["games"], elo.chain_priors(data, "games"), teams)
+    season = tsim.Season(x0, Mfull, six, N, rng)
+    byday = {}
     for date, _, kind, obj in events:
-        if kind == "game":
-            f = obj; h, a = f["home"], f["away"]
-            if h not in ix or a not in ix: continue
-            won = play_fast(ix[h], ix[a], f.get("neutral", False))
-            k_ = pair(f["date"], h, a)
-            pass
+        if obj["home"] in ix and obj["away"] in ix: byday.setdefault(date, []).append(obj)
+    for date in sorted(byday):
+      fs = byday[date]
+      wons = season.day([(f["home"], f["away"], f.get("neutral", False)) for f in fs])
+      for f, won in zip(fs, wons):
+            h, a = f["home"], f["away"]
             overall_w[h] += won; overall_l[h] += ~won; overall_w[a] += ~won; overall_l[a] += won
             for u in units:
                 if counts_for(u, h, a, f.get("neutral", False)):
                     u["left"].append(f)
                     for t, w in ((h, won), (a, ~won)):
                         if t in u["sw"]: u["sw"][t] += w; u["sl"][t] += ~w
-        else:
-            tr, g = obj; st = tstate[tr["slug"]]
-            def side(s):
-                if s.startswith("W:"): return st["W"][s[2:]]
-                if s.startswith("L:"): return st["L"][s[2:]]
-                return np.full(N, ix[s])
-            A, B = side(g["a"]), side(g["b"])
-            host = ix.get(g.get("host") or tr.get("host"), -1)   # a game's own host (two-gym events), else the tournament's
-            # the host plays at home; every other game is neutral. Play row-wise with gathered ratings.
-            cols = np.arange(N)
-            hcol = np.where(B == host, B, A); acol = np.where(B == host, A, B)   # put the host on the home side
-            neutral = ~((hcol == host) | (acol == host))
-            rh, ra = R[hcol, cols], R[acol, cols]
-            gap = rh + np.where(neutral, 0.0, P["HCA"]) - ra
-            p = 1 / (1 + 10 ** (-gap / 400)); m = gap * ppe; z = inv_norm(p)
-            sd = np.where(np.abs(z) > 0.05, np.clip(np.abs(m) / np.maximum(np.abs(z), 1e-9), SD_FLOOR, SD_CAP), SD_EVEN)
-            d = m + sd * rng.standard_normal(N); won = d > 0
-            fixed = results.get(pair(g["date"], teams[A[0]], teams[B[0]])) if (A == A[0]).all() and (B == B[0]).all() else None
-            if fixed:   # already played: use the real result (ratings already include it)
-                won = np.full(N, (fixed["hs"] > fixed["as"]) == (fixed["home"] == teams[hcol[0]]))
-                d = np.where(won, 1.0, -1.0) * abs(fixed["hs"] - fixed["as"])
-            d = np.where(won, np.maximum(1.0, np.round(d)), np.minimum(-1.0, np.round(d)))
-            delta = elo.sim_step(gap, d, G[hcol, cols], G[acol, cols])
-            if fixed: delta = np.zeros(N)
-            np.add.at(R, (hcol, cols), delta); np.add.at(R, (acol, cols), -delta)
-            np.add.at(G, (hcol, cols), 1); np.add.at(G, (acol, cols), 1)
-            W = np.where(won, hcol, acol); L = np.where(won, acol, hcol)
-            st["W"][g["id"]], st["L"][g["id"]] = W, L
-            st.setdefault("pairs", {})[g["id"]] = (A, B, np.where(won == (hcol == A), A, B))
-            if "place" in g: st["place"][g["place"]] = W; st["place"][g["place"] + 1] = L
-
     for tr in tours:
         field, tg, place = tsim.simulate(tr, base, Minv, gix, results, trng, N)
         gl = np.array([ix[t] for t in field])   # tournament-local index -> season-sim index
