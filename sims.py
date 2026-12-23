@@ -12,6 +12,7 @@ import elo
 ROOT = os.path.dirname(os.path.abspath(__file__))
 N = 10000
 P = elo.P
+TREND_FROM = "2026-12-22"   # first results date simulated with the current (hindsight) ratings
 SD_FLOOR, SD_CAP, SD_EVEN = 8.0, 25.0, 14.0   # margin spread around the predicted margin
 rng = np.random.default_rng(20261220)
 
@@ -399,16 +400,20 @@ def main():
     log_path = os.path.join(ROOT, "sim_log.json")
     log = json.load(open(log_path)) if os.path.exists(log_path) else []
     entry = {"run": out["run"], "titles": {t["slug"]: {r["team"]: r["title"] for r in t["teams"] if r["title"] > 0} for t in out["titles"]},
-             "tournaments": {t["slug"]: {r["team"]: (r.get("best") if t.get("kind") == "rr" else r.get("champ")) for r in t["teams"]} for t in out["tournaments"]}}
+             "tournaments": {t["slug"]: {r["team"]: (r.get("best") if t.get("kind") == "rr" else r["place"][0] if r.get("place") else r.get("champ", 0)) for r in t["teams"]} for t in out["tournaments"]}}
     log = [e for e in log if e["run"] != out["run"]] + [entry]   # one entry per results date; a rerun replaces it
     json.dump(log, open(log_path, "w"), separators=(",", ":"))
     out["log_runs"] = [e["run"] for e in log]
-    # chance to win each tournament, day by day
-    import trend
-    page = {}
-    for t in out["tournaments"]:
-        page[t["slug"]] = {r["team"]: (r.get("best") if t.get("kind") == "rr" else r["place"][0] if r.get("place") else r.get("champ", 0)) for r in t["teams"]}
-    out["trend"] = trend.build(data, tours, page)
+    # chance to win each tournament over time: each update's own full simulation, from the current model's first run on
+    out["trend"] = {}
+    for e in log:
+        if e["run"] < TREND_FROM: continue
+        for slug, odds in e.get("tournaments", {}).items():
+            tr = out["trend"].setdefault(slug, {"days": [], "p": {}})
+            tr["days"].append(e["run"])
+            for team, p in odds.items(): tr["p"].setdefault(team, [None] * (len(tr["days"]) - 1)).append(p)
+            for team in tr["p"]:
+                if len(tr["p"][team]) < len(tr["days"]): tr["p"][team].append(None)
     data["sims"] = out
     json.dump(data, open(os.path.join(ROOT, "app", "data.json"), "w"), separators=(",", ":"))
     for t in out["tournaments"]:
