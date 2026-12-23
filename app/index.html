@@ -81,7 +81,7 @@ header p{margin:8px 0 14px;font-size:17px;opacity:.95}
 </style>
 <section class="band" id="next"><div class="wrap">
   <h2>Next games</h2>
-  <p class="lede">Each update saves a new version of every forecast before the game is played, so the model can be graded honestly afterward, on its last pre-game call and on every earlier one. Big numbers are each team's chance to win, also shown in the bar in school colors; below is the predicted margin.</p>
+  <p class="lede">Every upcoming game we track, with each team's chance to win (the big numbers, also shown in the bar in school colors) and the predicted margin. Forecasts refresh whenever new scores come in, and every version is saved before tip-off, so the model's record can be checked honestly afterward on the Model record tab.</p>
   <div class="filters">
     <label for="fTeam">Team</label>
     <select id="fTeam"><option value="">All teams</option></select>
@@ -485,30 +485,29 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
   <div class="abp" data-ap="data" hidden>
     <h3>Where the scores come from</h3>
     <ul>
-      <li><b>A Baseline View</b> (abaselineview.com) is the main source. Its daily scoreboard images are transcribed by hand into score files, one file per day. Schedules, tournament and shootout pages, tip times, leagues and school colors come from its other pages.</li>
-      <li><b>River-to-River conference sheets</b> (the league's standings files on sportszone.mhs.org) filled 30 conference games A Baseline View's data was missing: 29 from late 2024-25 and 1 from 2025-26. Where both have a game, A Baseline View's score is kept; six small disagreements are listed in the data notes.</li>
+      <li><b>A Baseline View</b> (abaselineview.com) is the main source. Its daily scoreboards are entered into the data each day. Schedules, tournament and shootout pages, tip times, leagues and school colors come from its other pages.</li>
+      <li><b>River-to-River conference sheets</b> (the league's standings files on sportszone.mhs.org) filled 30 conference games A Baseline View's data was missing: 29 from late 2024-25 and 1 from 2025-26. Where both have a game, A Baseline View's score is kept; the two disagreed on six games, five of them by one to four points.</li>
       <li><b>IHSA ScoreZone</b> is fan-reported and isn't used for scores. In 44 games that appeared in both, 7 IHSA scores differed. IHSA only fills in home and away (and tournament sites) where A Baseline View doesn't say.</li>
     </ul>
     <h3>Seasons in the data</h3>
     <div class="scroll"><table id="abSeasons"><thead><tr><th>Season</th><th class="n">Games</th><th>From</th><th>To</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
     <h3>How a score gets in</h3>
     <ul>
-      <li>Each game is one line in a score file, like <code>Marion 77, Harrisburg 52</code>, under a date line. A line like <code>Harrisburg @ Marion</code> above it says who was home; a block marked neutral covers tournaments and shootouts.</li>
-      <li>When new scores are pushed to GitHub, a workflow rebuilds everything: data, ratings, a new saved forecast for every upcoming game, simulations and tests.</li>
-      <li>Safety checks: a team name that appears only once and looks like a known team (like "Harrisbug") is flagged on Next games. A schedule game that never happened can be marked void, and a game moved to another day stops waiting on the old date.</li>
+      <li>New scores are added from each day's scoreboard. Then everything is rebuilt automatically: ratings, a new saved forecast for every upcoming game, the simulations and the tests.</li>
+      <li>Checks catch common slips: a team name that appears only once and looks like a known team is flagged for review, a game that was scheduled but never played is marked as canceled rather than counted, and a game moved to another day is tracked under its new date.</li>
     </ul>
     <h3>Schedules, sites and times</h3>
     <ul>
       <li>Schedules cover the River-to-River and, since Dec. 19, the other leagues and independents on A Baseline View's standings page. A game both schools list within 4 days of each other counts once; when both list it as a home game, it's treated as neutral.</li>
       <li>For most games between two non-conference teams the home team isn't known, so they count as neutral-site games.</li>
-      <li>Tip times come from tournament and shootout pages. Regular-season schedules don't list them; times can be added by hand.</li>
+      <li>Tip times come from tournament and shootout pages. Regular-season schedules usually don't list them, so many games show a date only.</li>
       <li>Leagues and divisions come from A Baseline View's standings page; River-to-River divisions follow who plays whom twice (Mississippi: Anna-Jonesboro, Benton, Du Quoin, Nashville, Pinckneyville, West Frankfort. Ohio: Carterville, Harrisburg, Herrin, Massac County, Murphysboro, Salem). Colors come from the schedule-page banners; teams outside those leagues show in grey.</li>
     </ul>
-    <h3>Data notes</h3>
-    <ul id="issues"></ul>
+    <details class="math"><summary>Technical data notes</summary><p class="note">Details from building this season's data: schedule conflicts and how they were resolved, games where sources disagreed, and similar.</p>
+    <ul id="issues"></ul></details>
     <h3>Questions</h3>
     <div class="qa">
-      <details><summary>A score is wrong or missing. What happens?</summary><p>Fix or add it in the day's score file and push. Everything is rebuilt. Forecasts already saved stay as they were; only future forecasts use the corrected data.</p></details>
+      <details><summary>What if a score is wrong or missing?</summary><p>Corrections are made as soon as they're found, and everything is rebuilt. Forecasts already saved stay exactly as they were; only later forecasts use the corrected data. A game whose score hasn't come in yet is listed under "Waiting on scores" on Next games.</p></details>
       <details><summary>Why are some out-of-area teams rated?</summary><p>Every team that appears in a score is rated, because the games against them are real evidence. Teams with only a handful of games in the data have rough ratings; the Ratings tab shows how many games each team has.</p></details>
       <details><summary>Why are there no 2023-24 games?</summary><p>No copy of that season's scores could be found. The model bridges the gap by pulling ratings toward 1500 twice.</p></details>
     </div>
@@ -574,7 +573,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
       <li>Holiday and early-season tournament games sometimes aren't in the scoreboard images. Missing games mean ratings miss that evidence.</li>
       <li>Out-of-area teams (Missouri, Kentucky, Indiana and far-off Illinois schools) often appear only a few times, so their ratings, and forecasts against them, are rougher.</li>
       <li>Many sites are unknown and count as neutral, which slightly blurs home court.</li>
-      <li>Scores are transcribed by hand; a typo can slip in. The name check catches some, not all.</li>
+      <li>Scores are entered from scoreboard images, so a typo can occasionally slip in until it's caught.</li>
     </ul>
     <h3>Game style and change during a season</h3>
     <p>One number can't capture a matchup: a team that struggles against a press, or one that slows the game to keep scores close. The model also reacts to improvement only as results show it, so a team that gets much better in February is a few games behind. Coaching changes, new systems and late-season growth all show up gradually.</p>
@@ -593,7 +592,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
   </div>
 </div></section>
 <div id="tip" role="tooltip" hidden></div>
-<footer>Personal forecast app. Scores and schedules: A Baseline View (abaselineview.com).</footer>
+<footer>Aaron's Crystal Ball: forecasts for Southern Illinois high school boys basketball. Scores and schedules from A Baseline View (abaselineview.com). Forecasts are estimates, not guarantees. Not affiliated with the IHSA, A Baseline View, any conference or any school.</footer>
 
 <script>
 {
@@ -708,7 +707,7 @@ function forecast(home, away, site) {
 
 // "Massac County by 14" from the home team's point of view (m > 0: home ahead)
 const byTxt = (home, away, m) => Math.abs(m) < 0.5 ? "even" : `${m > 0 ? home : away} by ${Math.round(Math.abs(m))}`;
-// tip time, when one was posted (tournament and shootout pages, or schedules_other/times.txt)
+// tip time, when one was posted (tournament and shootout pages, or a times list kept with the schedules)
 const timeOf = (date, a, b) => (D.sims?.times || {})[[date, ...[a, b].sort()].join("|")] || "";
 // which tournament a game belongs to: listed, simulated and finished tournaments, keyed like pair2()
 let TOURN = null;
@@ -2107,14 +2106,14 @@ function renderTeamPage(h) {
     <div class="thead"><i style="background:${col(t)}"></i><h2>${esc(t)}</h2></div>
     <p class="lede" style="margin-bottom:18px">${esc(confTxt)}</p>
     <div class="figs"><div><b>${Math.round(rating(t))}</b><span>${rank ? `Rating, #${rank} of ${all.length}` : `Rating, unranked until ${MINGP} games`}</span></div><div><b>${w}-${l}</b><span>This season</span></div>${up.length ? `<div><b>${up.length}</b><span>Upcoming games on file</span></div>` : ""}</div>
-    <h3 style="font-size:26px;margin:22px 0 8px">Upcoming</h3>
+    <h3 style="font-size:26px;margin:22px 0 8px">Rating</h3>
+    <div class="mu" style="margin-bottom:6px"><div><label for="tpView">Chart</label><select id="tpView"><option value="one">This season</option><option value="hist">All seasons</option></select></div></div>
+    <svg id="tpChart" role="img" aria-label="${esc(t)} rating over time"></svg><div class="legend" id="tpLegend"></div>
+    <h3 style="font-size:26px;margin:28px 0 8px">Upcoming</h3>
     ${up.length ? `<div class="gcards">${up.map(f => card(f, f)).join("")}</div>` : `<p class="note">No upcoming games on file. Schedules come from A Baseline View's pages for the River-to-River and the 11 other leagues plus independents on its standings page; other teams' games appear once they're played.</p>`}
     ${events.length ? `<p class="note" style="margin-top:10px">Tournaments: ${events.map(e => `${esc(e.event)} (${short(e.date)})`).join("; ")}</p>` : ""}
     <h3 style="font-size:26px;margin:28px 0 8px">Results this season</h3>
     ${played.length ? `<div class="hcards">${played.map(histCard).join("")}</div>` : `<p class="note">No games this season in the data yet.</p>`}
-    <h3 style="font-size:26px;margin:28px 0 8px">Rating</h3>
-    <div class="mu" style="margin-bottom:6px"><div><label for="tpView">Chart</label><select id="tpView"><option value="one">This season</option><option value="hist">All seasons</option></select></div></div>
-    <svg id="tpChart" role="img" aria-label="${esc(t)} rating over time"></svg><div class="legend" id="tpLegend"></div>
     <h3 style="font-size:26px;margin:28px 0 8px">Past seasons</h3>
     ${past ? `<div class="scroll"><table class="stack"><thead><tr><th>Season</th><th class="n">Record in the data</th><th class="n">Points for-against per game</th><th class="n">Final rating</th><th class="n">Peak rating</th></tr></thead><tbody>${past}</tbody></table></div><p class="note" style="margin-top:6px">${SEASON_NOTE}</p>` : `<p class="note">No games from earlier seasons in the data.</p>`}`;
   $("tpView").addEventListener("change", drawTeamPageChart);
@@ -2156,7 +2155,7 @@ async function start() {
   $("tSel").value = Object.keys(SIRR).sort((a, b) => rating(b) - rating(a))[0];
   renderTeam(); renderTeams(); renderSims();
   { const nn = Object.entries(D.new_names || {});
-    $("nameWarn").hidden = !nn.length;
+    $("nameWarn").hidden = !nn.length || !new URLSearchParams(location.search).has("check");   // a data-entry check, shown only with ?check in the address
     $("nameWarn").innerHTML = nn.length ? `<b>Check a team name.</b> ${nn.map(([t, m]) => `"${esc(t)}" appears in only one game and looks like ${esc(m)}`).join("; ")}. It was rated as a new team; fix the spelling in the score file and commit again.` : ""; }
   for (const btn of document.querySelectorAll("[data-st]")) btn.addEventListener("click", () => {
     for (const x of document.querySelectorAll("[data-st]")) x.setAttribute("aria-selected", String(x === btn));
