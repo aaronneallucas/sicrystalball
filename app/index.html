@@ -887,10 +887,13 @@ function seasonRecord(t) {
   for (const g of D.games) if (g.home === t || g.away === t) ((g.home === t) === (g.hs > g.as)) ? w++ : l++;
   return [w, l];
 }
+const MINGP = 3, ranked = t => { const [w, l] = seasonRecord(t); return w + l >= MINGP; };
 function renderRtab() {
   const scope = $("rScope").value, q = $("rFind").value.trim().toLowerCase();
   const inConf = t => scope.startsWith("c:") && confOf(t).some(x => x.c === scope.slice(2));
   let ts = (scope === "all" ? Object.keys(R) : [...new Set([...Object.keys(R), ...(scope === "c:SIRR" ? Object.keys(SIRR) : [])])].filter(inConf)).sort((a, b) => rating(b) - rating(a));
+  const few = ts.filter(t => !ranked(t)).length;
+  ts = ts.filter(ranked);   // a team is listed once it has played 3 games this season
   const rank = new Map(ts.map((t, i) => [t, i + 1]));
   if (q) ts = ts.filter(t => t.toLowerCase().includes(q));
   const shown = ts.slice(0, 400);
@@ -898,7 +901,7 @@ function renderRtab() {
     const [w, l] = seasonRecord(t), n = (HISTALL[t] || []).filter(h => h.date).length;
     return `<tr><td>${rank.get(t)}</td><td><i class="sw" style="background:${col(t)}"></i><button class="tm" data-t="${esc(t)}">${esc(t)}</button>${starBtn(t)}${confOf(t).length ? ` <span style="color:var(--mute);font-size:14px">${esc(scope === "c:SIRR" ? SIRR[t] : confLabel(t).replace(/^(Mississippi|Ohio)$/, "SIRR $1"))}</span>` : ""}</td><td class="n">${Math.round(rating(t))}</td><td class="n">${w + l ? `${w}-${l}` : "–"}</td><td class="n">${n}</td></tr>`;
   }).join("") || `<tr><td colspan="5" style="color:var(--mute)">No team matches “${esc(q)}”.</td></tr>`;
-  $("rNote").textContent = scope === "all" ? `${Object.keys(R).length} teams have games in the data. Teams with few games have rough ratings; check the games column. Conference labels cover the leagues on A Baseline View's standings page.` : scope.startsWith("c:") ? "Rank is within this conference." : "";
+  $("rNote").textContent = `${scope.startsWith("c:") ? "Rank is within this conference. " : ""}Teams are listed once they've played ${MINGP} games this season${few ? `; ${few} team${few === 1 ? " hasn't" : "s haven't"} yet and ${few === 1 ? "isn't" : "aren't"} shown (${few === 1 ? "its rating is" : "their ratings are"} still on ${few === 1 ? "its team page" : "their team pages"})` : ""}.${scope === "all" ? " Conference labels cover the leagues on A Baseline View's standings page." : ""}`;
 }
 function renderRatings(rec) {
   const ts = Object.keys(SIRR).sort((a, b) => rating(b) - rating(a));
@@ -2080,7 +2083,7 @@ function renderTeamPage(h) {
   const t = Object.keys(R).find(x => tslug(x) === h), body = $("teambody");
   if (!t) { body.innerHTML = `<a class="back" href="#teams">← Teams</a><h2>Team not found</h2>`; return; }
   TPAGE = t;
-  const all = Object.keys(R).sort((a, b) => rating(b) - rating(a)), rank = all.indexOf(t) + 1;
+  const all = Object.keys(R).filter(ranked).sort((a, b) => rating(b) - rating(a)), rank = all.indexOf(t) + 1;
   const [w, l] = seasonRecord(t), lab = confLabel(t);
   const confTxt = SIRR[t] ? `River-to-River, ${SIRR[t]} Division` : lab || "Not in a listed league";
   // upcoming: newest saved version of each future game
@@ -2100,7 +2103,7 @@ function renderTeamPage(h) {
   body.innerHTML = `<a class="back" href="#teams">← Teams</a>
     <div class="thead"><i style="background:${col(t)}"></i><h2>${esc(t)}</h2></div>
     <p class="lede" style="margin-bottom:18px">${esc(confTxt)}</p>
-    <div class="figs"><div><b>${Math.round(rating(t))}</b><span>Rating, #${rank} of ${all.length}</span></div><div><b>${w}-${l}</b><span>This season</span></div>${up.length ? `<div><b>${up.length}</b><span>Upcoming games on file</span></div>` : ""}</div>
+    <div class="figs"><div><b>${Math.round(rating(t))}</b><span>${rank ? `Rating, #${rank} of ${all.length}` : `Rating, unranked until ${MINGP} games`}</span></div><div><b>${w}-${l}</b><span>This season</span></div>${up.length ? `<div><b>${up.length}</b><span>Upcoming games on file</span></div>` : ""}</div>
     <h3 style="font-size:26px;margin:22px 0 8px">Upcoming</h3>
     ${up.length ? `<div class="gcards">${up.map(f => card(f, f)).join("")}</div>` : `<p class="note">No upcoming games on file. Schedules come from A Baseline View's pages for the River-to-River and the 11 other leagues plus independents on its standings page; other teams' games appear once they're played.</p>`}
     ${events.length ? `<p class="note" style="margin-top:10px">Tournaments: ${events.map(e => `${esc(e.event)} (${short(e.date)})`).join("; ")}</p>` : ""}
@@ -2461,12 +2464,12 @@ const lum = hex => { const n = parseInt(hex.replace("#", "").slice(0, 6), 16), c
 function decorateTeam() {
   const b = $("teambody"), t = TPAGE;
   if ($("team").hidden || !t || b.querySelector(".tbanner")) return;
-  const all = Object.keys(R).sort((x, y) => rating(y) - rating(x)), [w, l] = seasonRecord(t), bg = /^#[0-9a-f]{6}/i.test(col(t)) ? col(t) : "#5e5a63";
+  const all = Object.keys(R).filter(ranked).sort((x, y) => rating(y) - rating(x)), [w, l] = seasonRecord(t), bg = /^#[0-9a-f]{6}/i.test(col(t)) ? col(t) : "#5e5a63";
   const fg = lum(bg) > 0.4 ? "#141215" : "#ffffff";
   const confTxt = SIRR[t] ? `River-to-River, ${SIRR[t]} Division` : confLabel(t) || "Not in a listed league";
   for (const el of [b.querySelector(".thead"), b.querySelector(":scope > .lede"), b.querySelector(":scope > .figs")]) el?.classList.add("dsk");
   b.insertAdjacentHTML("afterbegin", `<div class="tbanner" style="background:${bg};--tbfg:${fg};--tbbg:${bg}"><h2>${esc(t)}</h2><p>${esc(confTxt)}</p>
-    <div class="tbf"><div><b>${w}-${l}</b><span>This season</span></div><div><b>${Math.round(rating(t))}</b><span>Rating, #${all.indexOf(t) + 1}</span></div>
+    <div class="tbf"><div><b>${w}-${l}</b><span>This season</span></div><div><b>${Math.round(rating(t))}</b><span>${all.includes(t) ? `Rating, #${all.indexOf(t) + 1}` : `Rating, unranked until ${MINGP} games`}</span></div>
     <button type="button" id="tbStar" aria-pressed="${isFav(t)}"><span>${isFav(t) ? "★ Starred" : "☆ Star"}</span></button></div></div>`);
   const gc = isM() && b.querySelector(".gcards");
   if (gc) { const up = [...versions().values()].filter(vs => vs[0].date > D.updated && (vs[0].home === t || vs[0].away === t)).map(vs => vs[vs.length - 1]).sort(byDate); gc.outerHTML = `<div>${up.map(f => mRow(f, true)).join("")}</div>`; }
