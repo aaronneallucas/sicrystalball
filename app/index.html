@@ -887,6 +887,8 @@ function seasonRecord(t) {
   for (const g of D.games) if (g.home === t || g.away === t) ((g.home === t) === (g.hs > g.as)) ? w++ : l++;
   return [w, l];
 }
+// the team on the chart is highlighted in the list
+function markRtab() { const t = $("tSel").value; for (const tr of $("rtab").tBodies[0].rows) tr.classList.toggle("on", tr.querySelector(".tm")?.dataset.t === t); }
 const MINGP = 3, ranked = t => { const [w, l] = seasonRecord(t); return w + l >= MINGP; };
 function renderRtab() {
   const scope = $("rScope").value, q = $("rFind").value.trim().toLowerCase();
@@ -899,8 +901,9 @@ function renderRtab() {
   const shown = ts.slice(0, 400);
   $("rtab").tBodies[0].innerHTML = shown.map(t => {
     const [w, l] = seasonRecord(t), n = (HISTALL[t] || []).filter(h => h.date).length;
-    return `<tr><td>${rank.get(t)}</td><td><i class="sw" style="background:${col(t)}"></i><button class="tm" data-t="${esc(t)}">${esc(t)}</button>${starBtn(t)}${confOf(t).length ? ` <span style="color:var(--mute);font-size:14px">${esc(scope === "c:SIRR" ? SIRR[t] : confLabel(t).replace(/^(Mississippi|Ohio)$/, "SIRR $1"))}</span>` : ""}</td><td class="n">${Math.round(rating(t))}</td><td class="n">${w + l ? `${w}-${l}` : "–"}</td><td class="n">${n}</td></tr>`;
+    return `<tr><td>${rank.get(t)}</td><td><i class="sw" style="background:${col(t)}"></i><button class="tm" data-t="${esc(t)}" title="Show ${esc(t)} on the chart">${esc(t)}</button>${starBtn(t)}<a class="tpl" href="#${tslug(t)}" aria-label="Open ${esc(t)}'s team page" title="Team page">Page →</a>${confOf(t).length ? ` <span style="color:var(--mute);font-size:14px">${esc(scope === "c:SIRR" ? SIRR[t] : confLabel(t).replace(/^(Mississippi|Ohio)$/, "SIRR $1"))}</span>` : ""}</td><td class="n">${Math.round(rating(t))}</td><td class="n">${w + l ? `${w}-${l}` : "–"}</td><td class="n">${n}</td></tr>`;
   }).join("") || `<tr><td colspan="5" style="color:var(--mute)">No team matches “${esc(q)}”.</td></tr>`;
+  markRtab();
   $("rNote").textContent = `${scope.startsWith("c:") ? "Rank is within this conference. " : ""}Teams are listed once they've played ${MINGP} games this season${few ? `; ${few} team${few === 1 ? " hasn't" : "s haven't"} yet and ${few === 1 ? "isn't" : "aren't"} shown (${few === 1 ? "its rating is" : "their ratings are"} still on ${few === 1 ? "its team page" : "their team pages"})` : ""}.${scope === "all" ? " Conference labels cover the leagues on A Baseline View's standings page." : ""}`;
 }
 function renderRatings(rec) {
@@ -1082,7 +1085,7 @@ function renderTeam() {
     const home = h.site === "home" ? (h.home ? t : h.opp) : t, away = home === t ? h.opp : t;
     return `<tr data-tip="${esc(pointTip(t, h))}" tabindex="0"><td>${mode === "hist" ? h.date.slice(0, 4) + " " : ""}${short(h.date)}</td><td>${where} ${esc(h.opp)}${h.site === "neutral" ? " (neutral)" : ""}</td><td><span class="${won ? "w" : "l"}">${won ? "W" : "L"}</span> ${h.my}-${h.th}${h.ot ? " " + esc(h.ot) : ""}</td><td class="n">${pct(h.pre)}</td><td class="n">${d >= 0 ? "+" : "−"}${Math.abs(d)}</td><td>${gameLink(h.date, t, h.opp)}</td></tr>`;
   }).reverse().join("");
-  drawChart();
+  drawChart(); markRtab();
 }
 
 
@@ -2192,6 +2195,13 @@ async function start() {
   document.addEventListener("click", e => {
     const b = e.target.closest(".tm");
     if (!b) return;
+    if (b.closest("#rtab")) {   // on the Ratings list, a team name puts that team on the chart beside it
+      $("tSel").value = b.dataset.t;
+      if ($("tView").value === "all") $("tView").value = "one";
+      renderTeam(); markRtab();
+      if (isM()) $("chart").scrollIntoView({behavior: "smooth", block: "center"});
+      return;
+    }
     location.hash = tslug(b.dataset.t);
   });
   addEventListener("hashchange", show);
@@ -2897,6 +2907,8 @@ details.math summary{cursor:pointer;font-weight:700}
 .ab2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;max-width:900px}
 .ab2 .abcard{margin:0}.ab2 h3{margin-top:0!important}
 #about code{background:var(--soft);padding:1px 5px;border-radius:5px;font-size:.92em}
+#rtab tr.on td{background:var(--soft)}#rtab tr.on .tm{text-decoration-color:var(--band)}
+.tpl{font-size:13px;color:var(--mute);margin-left:6px;white-space:nowrap}
 </style>
 </body>
 </html>
