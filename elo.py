@@ -96,7 +96,7 @@ if __name__ == "__main__":
                     "conf": s["conf"], "neutral": bool(s.get("neutral")), "rated": s["home"] in R and s["away"] in R, **f})
     log = log + new
     json.dump(log, open(logp, "w"), indent=1)
-    data["forecasts"] = log
+    data["forecasts"] = [v for v in log if not v.get("void")]  # games that were never played stay in the log, off the site
     data["model"] = {"settings": P, "frozen": FROZEN, "ppe": round(ppe, 5), "league_ppg": round(L, 2)}
     json.dump(data, open(path, "w"), indent=1)
     games = {(f["date"], f["home"], f["away"]) for f in log}

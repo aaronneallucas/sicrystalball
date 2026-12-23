@@ -568,7 +568,9 @@
   "p": 0.1718,
   "margin": -17.0,
   "hs_pred": 43,
-  "as_pred": 60
+  "as_pred": 60,
+  "void": true,
+  "void_note": "Game was not played (removed from schedule Dec. 22)"
  },
  {
   "made": "2026-12-19",
@@ -582,7 +584,9 @@
   "p": 0.3303,
   "margin": -7.6,
   "hs_pred": 49,
-  "as_pred": 56
+  "as_pred": 56,
+  "void": true,
+  "void_note": "Game was not played (removed from schedule Dec. 22)"
  },
  {
   "made": "2026-12-19",
@@ -16066,7 +16070,9 @@
   "p": 0.161,
   "margin": -17.9,
   "hs_pred": 42,
-  "as_pred": 60
+  "as_pred": 60,
+  "void": true,
+  "void_note": "Game was not played (removed from schedule Dec. 22)"
  },
  {
   "made": "2026-12-19",
@@ -16080,7 +16086,9 @@
   "p": 0.3303,
   "margin": -7.6,
   "hs_pred": 49,
-  "as_pred": 56
+  "as_pred": 56,
+  "void": true,
+  "void_note": "Game was not played (removed from schedule Dec. 22)"
  },
  {
   "made": "2026-12-19",
