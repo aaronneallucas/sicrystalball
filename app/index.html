@@ -952,7 +952,8 @@ function pointTip(t, h, prev) {
 
 // a team's season, one point per day: its rating after each day's refit, split into its own games and the refit
 function seasonDays(t) {
-  const h = HIST[t] || [], start = h.find(p => !p.date), days = DAILY[CUR]?.[t] || [];
+  const h = HIST[t] || [], start = h.find(p => !p.date);
+  const days = DAILY[CUR]?.[t]?.length ? DAILY[CUR][t] : h.filter(p => p.date).map(p => ({date: p.date, r: p.r}));   // older data files have only game days
   const games = new Map(); for (const p of h) if (p.date) { if (!games.has(p.date)) games.set(p.date, []); games.get(p.date).push(p); }
   let prev = start ? start.r : days[0]?.r ?? rating(t);
   const out = [{date: null, r: prev, start: true}];
@@ -2131,7 +2132,7 @@ function show() {
 }
 
 async function start() {
-  try { D = await (await fetch("data.json")).json(); }
+  try { D = await (await fetch("data.json", {cache: "no-cache"})).json(); }   // always check for a newer copy, so the page and its data never mismatch
   catch (e) { $("sub").textContent = "Couldn't load the results file. Try reloading the page."; return; }
   for (const [div, ts] of Object.entries(D.divisions)) for (const t of ts) SIRR[t] = div;
   for (const c of D.conferences || []) for (const dv of c.divisions) for (const t of dv.teams) (CONF[t] ||= []).push({c: c.name, d: dv.name});
