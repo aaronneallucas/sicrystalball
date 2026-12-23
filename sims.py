@@ -403,6 +403,12 @@ def main():
     log = [e for e in log if e["run"] != out["run"]] + [entry]   # one entry per results date; a rerun replaces it
     json.dump(log, open(log_path, "w"), separators=(",", ":"))
     out["log_runs"] = [e["run"] for e in log]
+    # chance to win each tournament, day by day
+    import trend
+    page = {}
+    for t in out["tournaments"]:
+        page[t["slug"]] = {r["team"]: (r.get("best") if t.get("kind") == "rr" else r["place"][0] if r.get("place") else r.get("champ", 0)) for r in t["teams"]}
+    out["trend"] = trend.build(data, tours, page)
     data["sims"] = out
     json.dump(data, open(os.path.join(ROOT, "app", "data.json"), "w"), separators=(",", ":"))
     for t in out["tournaments"]:

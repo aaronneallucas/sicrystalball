@@ -1768,7 +1768,9 @@ async function setupDownloads() {
 
 // ---------- simulations ----------
 const titleName = t => t.div ? `${confName(t.conf)} ${t.conf === "SIRR" ? `${t.div} Division` : t.div}` : confName(t.conf);
-const p1 = x => x >= 0.995 && x < 1 ? ">99%" : x > 0 && x < 0.005 ? "<1%" : `${Math.round(x * 100)}%`;
+// a chance shown in a box: an outcome every run agrees on, because the games that decide it are already played, is a checkmark
+const p1t = x => x >= 0.995 && x < 1 ? ">99%" : x > 0 && x < 0.005 ? "<1%" : `${Math.round(x * 100)}%`;
+const p1 = x => x === 1 ? `<span class="lock" title="Locked in: already decided" aria-label="Locked in">✓</span>` : p1t(x);
 const shade = x => `background:color-mix(in srgb, var(--band) ${Math.round(Math.min(1, x) * 85)}%, transparent);color:${x > 0.75 ? "#fff" : "var(--ink)"};font-weight:${x > 0.3 ? 700 : 400}`;
 function renderSims() {
   const S = D.sims;
@@ -1872,7 +1874,7 @@ function renderSimTest() {
         <h3 style="font-size:20px;margin-top:14px">Did 30% mean 30%?</h3>
         <div class="scroll"><table><thead><tr><th>Title chance given</th><th class="n">Teams</th><th class="n">Average given</th><th class="n">Actually won</th></tr></thead><tbody>${tt.bins.map(b => `<tr><td>${Math.round(b.lo * 100)}–${b.hi > 1 ? 100 : Math.round(b.hi * 100)}%</td><td class="n">${b.n}</td><td class="n">${pct(b.said)}</td><td class="n"><b>${pct(b.won)}</b></td></tr>`).join("")}</tbody></table></div>
         <details style="margin-top:12px"><summary style="cursor:pointer">Every race</summary><div class="scroll"><table class="stack"><thead><tr><th>Season</th><th>Simulated from</th><th>Race</th><th>Favorite</th><th>Champion</th></tr></thead><tbody>${tt.races.map(r => { const [fav, fp] = Object.entries(r.probs)[0], hit = r.champs.includes(fav);
-          return `<tr><td>${esc(r.season)}</td><td>${short(r.cut)}</td><td>${esc(r.race)}</td><td>${esc(fav)} ${p1(fp)}</td><td>${r.champs.map(c => `${esc(c)} (${p1(r.probs[c] || 0)})`).join(", ")} ${hit ? `<span class="done-ck">✓</span>` : ""}</td></tr>`; }).join("")}</tbody></table></div></details>
+          return `<tr><td>${esc(r.season)}</td><td>${short(r.cut)}</td><td>${esc(r.race)}</td><td>${esc(fav)} ${p1t(fp)}</td><td>${r.champs.map(c => `${esc(c)} (${p1t(r.probs[c] || 0)})`).join(", ")} ${hit ? `<span class="done-ck">✓</span>` : ""}</td></tr>`; }).join("")}</tbody></table></div></details>
       </div>
       <div class="panel"><h3>Win totals</h3>
         <p class="note">For each team at each date, the simulated number of wins in its remaining games against how many it really won: ${w.n.toLocaleString()} team-dates from 2022-23, 2024-25 and 2025-26.</p>
@@ -1943,7 +1945,7 @@ function mountPicker(t) {
     const nPicks = Object.keys(picks).length;
     const mode = !!PICKMODE.get(t.slug);
     $("pkMode").setAttribute("aria-pressed", String(mode)); $("pkMode").textContent = mode ? "Done picking" : "Make picks";
-    $("pkJoint").innerHTML = !mode && !nPicks ? `<span style="color:var(--mute)">Each team's chance to win every game, from today's ratings.</span>` : nPicks ? `<b>${p1(joint)}</b> ${nPicks === 1 ? "chance your pick comes true" : `chance all ${nPicks} of your picks come true`}${joint > 0 && joint < 0.5 ? ` <span style="color:var(--mute)">(about 1 in ${Math.round(1 / joint).toLocaleString()})</span>` : ""}` : `<span style="color:var(--mute)">No picks yet. Tap ✓ next to a team to pick it.</span>`;
+    $("pkJoint").innerHTML = !mode && !nPicks ? `<span style="color:var(--mute)">Each team's chance to win every game, from today's ratings.</span>` : nPicks ? `<b>${p1t(joint)}</b> ${nPicks === 1 ? "chance your pick comes true" : `chance all ${nPicks} of your picks come true`}${joint > 0 && joint < 0.5 ? ` <span style="color:var(--mute)">(about 1 in ${Math.round(1 / joint).toLocaleString()})</span>` : ""}` : `<span style="color:var(--mute)">No picks yet. Tap ✓ next to a team to pick it.</span>`;
     $("pkClear").hidden = !nPicks || !mode;
     const row = (n, tm, chance) => {
       const on = picks[n.id] === tm, fx = fixed.get(n.id) === tm;
@@ -1974,6 +1976,41 @@ function renderSimPage(slug) {
   renderSimPage0(slug);
   const t = D.sims?.tournaments.find(x => x.slug === slug);
   if (t) mountPicker(t);
+  const tr = D.sims?.trend?.[slug];
+  if (t && tr && tr.days.length) {
+    const lede = $("simbody").querySelector(":scope > .lede");
+    const panel = document.createElement("div"); panel.className = "panel"; panel.style.marginTop = "14px";
+    panel.innerHTML = `<h3>Chance to ${t.kind === "rr" ? "finish with the best record" : "win the tournament"}, day by day</h3>
+      <p class="note">Each day's odds, from that day's ratings and the tournament games already played, simulated ${(3000).toLocaleString()} times; the last point is today's full simulation. ${t.kind === "rr" ? "Ties for the best record count for every team tied. " : ""}${matchMedia("(hover:hover)").matches ? "Move across the chart for any day." : "Tap anywhere on the chart for any day."}</p>
+      <svg id="trendChart" role="img" aria-label="Chance to win, day by day" style="width:100%;display:block"></svg><div class="legend" id="trendLeg"></div>`;
+    (lede || $("simbody").firstElementChild).after(panel);
+    drawTrend(t, tr);
+  }
+}
+function drawTrend(t, tr) {
+  const svg = $("trendChart"); if (!svg) return;
+  const W = Math.max(320, svg.clientWidth || 640), H = 260, pad = {l: 44, r: 16, t: 22, b: 30};
+  const days = tr.days, teams = Object.keys(tr.p).sort((a, b) => tr.p[b][tr.p[b].length - 1] - tr.p[a][tr.p[a].length - 1] || Math.max(...tr.p[b]) - Math.max(...tr.p[a]));
+  const ms = d => +dt(d), start = [...t.games].map(g => g.date).sort()[0], t0 = ms(days[0]), t1 = Math.max(ms(days[days.length - 1]), t0 + 864e5);
+  const X = d => pad.l + (W - pad.l - pad.r) * (ms(d) - t0) / (t1 - t0), Y = p => pad.t + (H - pad.t - pad.b) * (1 - p);
+  let g = "";
+  for (const v of [0, 0.25, 0.5, 0.75, 1]) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" font-size="12" text-anchor="end" fill="var(--mute)">${v * 100}%</text>`;
+  if (ms(start) >= t0 && ms(start) <= t1) g += `<line x1="${X(start)}" x2="${X(start)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity=".4"/><text x="${X(start) + 4}" y="${pad.t - 6}" font-size="12" fill="var(--mute)">Tournament starts</text>`;
+  g += `<text x="${pad.l}" y="${H - 8}" font-size="12" fill="var(--mute)">${short(days[0])}</text><text x="${W - pad.r}" y="${H - 8}" font-size="12" text-anchor="end" fill="var(--mute)">${short(days[days.length - 1])}</text>`;
+  for (const tm of [...teams].reverse()) {   // leaders drawn last, on top
+    const ps = tr.p[tm], strong = teams.indexOf(tm) < 4;
+    g += `<path d="${ps.map((p, i) => `${i ? "L" : "M"}${X(days[i]).toFixed(1)},${Y(p).toFixed(1)}`).join("")}" fill="none" stroke="${col(tm)}" stroke-width="${strong ? 3 : 1.5}" stroke-opacity="${strong ? 1 : .45}" stroke-linejoin="round"/>`;
+  }
+  const xs = days.map(X);
+  g += days.map((d, i) => {
+    const a = i ? (xs[i - 1] + xs[i]) / 2 : pad.l, b = i < days.length - 1 ? (xs[i] + xs[i + 1]) / 2 : W - pad.r;
+    const now = teams.map(tm => [tm, tr.p[tm][i]]).sort((x, y) => y[1] - x[1]), top = now.filter(([, p]) => p >= 0.03).slice(0, 5);
+    const lab = p => p === 1 ? "✓ won" : p1t(p);
+    const trace = trAttr(xs[i], i === days.length - 1 ? `Now (results through ${short(d)})` : `Results through ${short(d)}`, top.map(([tm, p]) => ({y: Y(p), t: `${tm} ${lab(p)}`, c: col(tm)})), pad.t, H - pad.b);
+    return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0"${trace} data-tip="${esc(tipText(`Results through ${fmt(d)}`, ...now.filter(([, p]) => p > 0).map(([tm, p]) => `${tm}: ${lab(p)}`)))}"/>`;
+  }).join("");
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.height = "auto"; svg.innerHTML = g;
+  $("trendLeg").innerHTML = teams.slice(0, 8).map(tm => { const p = tr.p[tm][tr.p[tm].length - 1]; return `<span style="margin-right:12px;white-space:nowrap"><i class="sw" style="background:${col(tm)}"></i>${esc(tm)} <b>${p === 1 ? "✓" : p1t(p)}</b></span>`; }).join("");
 }
 function renderSimPage0(slug) {
   const S = D.sims, body = $("simbody");
@@ -2032,7 +2069,7 @@ function renderSimPage0(slug) {
       return `<tr><td>${id ? `<a href="#${id}">${short(g.date)}</a>` : short(g.date)}</td><td>${teamBtn(g.away)} @ ${teamBtn(g.home)}</td><td class="n">${v ? `${esc(v.p >= 0.5 ? g.home : g.away)} ${pct(Math.max(v.p, 1 - v.p))}` : ""}</td></tr>`; }).join("");
     const rule = ti.conf === "SIRR" ? "The division title goes to the best division record; teams tied at the top share it." : ti.by_div ? "Counted by division record: games between two division members that weren't at a tournament site. Teams tied at the top share it." : "Counted by league record: games between two league members that weren't at a tournament site, so a non-league meeting between members can count. Teams tied at the top share it.";
     body.innerHTML = `${back}<h2>${esc(titleName(ti))} title</h2><p class="lede">${rule}${ti.conf === "SIRR" ? "" : " The remaining league schedule comes from the teams' schedules on A Baseline View, so a missing game would change these odds."}</p>
-      <div class="panel" style="margin-top:14px"><h3>Title chances</h3>${how}${table}<p class="note" style="margin-top:8px">In ${p1(ti.shared_any)} of runs the title is shared. "Projected overall" is the average full-season record across every game on the schedule we track.</p></div>
+      <div class="panel" style="margin-top:14px"><h3>Title chances</h3>${how}${table}<p class="note" style="margin-top:8px">In ${p1t(ti.shared_any)} of runs the title is shared. "Projected overall" is the average full-season record across every game on the schedule we track.</p></div>
       <div class="panel" style="margin-top:18px"><h3>${ti.games_left.length} ${ti.by_div ? "division" : "league"} game${ti.games_left.length === 1 ? "" : "s"} left</h3>${left ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Game</th><th class="n">Forecast</th></tr></thead><tbody>${left}</tbody></table></div>` : `<p class="note">None left on the schedule.</p>`}</div>`;
     return;
   }
@@ -2961,6 +2998,7 @@ details.math summary{cursor:pointer;font-weight:700}
 #about code{background:var(--soft);padding:1px 5px;border-radius:5px;font-size:.92em}
 #rtab tr.on td{background:var(--soft)}#rtab tr.on .tm{text-decoration-color:var(--band)}
 .tpl{font-size:13px;color:var(--mute);margin-left:6px;white-space:nowrap}
+.lock{color:var(--ok,#2e9d57);font-weight:800;font-size:1.15em}.heat td.h .lock{color:inherit}
 text.halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .vcol[data-trace]{cursor:crosshair}.vcol[data-trace]:hover+.vguide{stroke-opacity:0!important}
 </style>
