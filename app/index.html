@@ -403,21 +403,195 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 <section class="band" id="sim" hidden><div class="wrap" id="simbody"></div></section>
 <section class="band" id="about" hidden><div class="wrap">
   <h2>How it works</h2>
-  <ul>
-    <li>Scores come from A Baseline View's daily scoreboard images (abaselineview.com), transcribed into data, and home, away and tournament dates from its schedule pages: the River-to-River since the start, and since Dec. 19 the 11 other leagues and the independents on its standings page, from Dec. 19 on. A game both schools list on different days within 4 days counts once; when both list it as a home game (19 games), it's treated as neutral. Every team in those images is rated, not just conference teams.</li>
-    <li>IHSA ScoreZone pages are fan-reported and are not used for scores. In 44 games that appeared in both, 7 IHSA scores differed from A Baseline View's. IHSA only fills in home and away (and tournament sites) for A Baseline View's games where A Baseline View doesn't say. When the two disagree on a score, the disagreement is listed in the data notes.</li>
-    <li>The backtest on the Model record tab grades a game only when both teams had played at least one earlier game in the data. A school's first game is a coin flip at 1500 and tells you nothing about the model, and statewide pastes add many of those.</li>
-    <li>Rating model (since Dec. 22, 2026): margin-based. Ratings sit on the usual 1500 scale, where 18.5 rating points equal 1 point on the scoreboard. A game's expected margin is the rating gap divided by 18.5, plus 1 point for the home team. After the game both teams move by K × (actual margin − expected margin), with the miss capped at 25 points so running up the score earns nothing past that. A team that beats its expected margin goes up even in a loss. Win chance is 1 / (1 + 10^(−gap/400)). Before Dec. 22 the forecasts came from a win/loss Elo (60 points of home court; ratings moved by K × margin factor × (result − expected chance), so a loss always cost points); those saved forecasts are kept and graded as they were made.</li>
-    <li>Ratings carry over between seasons. The model starts with about 1,450 games from 2022-23 (Nov. 21 to the Mar. 6 super-sectionals, from an archived copy of A Baseline View's text scoreboard). There's no data for 2023-24, so ratings are pulled back toward 1500 twice across that gap (to 49% of their distance from 1500). Adding 2022-23 moved the Brier score on this season's games from 0.182 to 0.181, a change too small to be sure of. It then replays about 650 games from 2024-25 (Nov. 25 to Jan. 24, from an archived copy of A Baseline View's text scoreboard), carries them into about 1,200 games from 2025-26 (late November to Feb. 21; some dates and the playoffs are missing), then into this season. At each new season every team is pulled 30% of the way back to 1500 for roster turnover; teams new to the data start at 1500. Adding 2024-25 improved the Brier score on this season's games from 0.185 to 0.183 and on last season's first 300 games from 0.221 to 0.197.</li>
-    <li>K starts at 0.77 for a team's first games and eases toward 0.11 (a team that beats its expected margin by 10 late in the season gains about 1.1 points of margin). At a new season ratings keep 95% of their distance from 1500. The margin model was first tuned on 2024-25 alone; in backtests on 2025-26 and this season, which that tuning never saw, it picked 77.6–77.9% of winners against 74.9–75.6% for the win/loss Elo, with a better Brier score (0.154–0.155 against 0.164–0.165) and margin miss (11.5–13.0 against 12.4–13.8 points). The final settings were then tuned on every game from 2024-25 through Dec. 18, 2026 and frozen on Dec. 22, 2026, so the forward test starts with the Dec. 19 games: those through Dec. 22 are regraded with forecasts built only from earlier results, and from then on every forecast is saved before tip-off. The Backtest tab grades games these settings were tuned on, so it flatters the model a little. Each time new results come in, every upcoming game gets a new saved forecast; earlier versions are kept, and each is graded once the game is played.</li>
-    <li>Predicted margin: the rating gap times <span id="ppe2">–</span> points per 100 rating points (fixed by the model). This is what the app shows on cards, charts and hover text. In backtests it misses by 12 to 14 points on average, against 18 for guessing a tie and about 14 to 15 for averaging the two teams' typical margins so far.</li>
-    <li>Rough score (game pages only): each team's expected points are the average of its own scoring and its opponent's points allowed this season, each padded with two games of the area average (<span id="ppg">–</span> points) so teams with few games don't swing wildly. Both scores are then shifted so their gap matches the predicted margin. Team scores miss by about 9 points each, only about 10% better than just using each team's averages, so they're shown as a rough guide.</li>
-    <li>Other leagues and their divisions come from A Baseline View's standings page, and school colors from the banners on its schedule pages (the River-to-River colors were picked by hand). Teams outside those leagues show in grey.</li>
-    <li>Divisions follow who plays whom twice on the schedules. Mississippi: Anna-Jonesboro, Benton, Du Quoin, Nashville, Pinckneyville, West Frankfort. Ohio: Carterville, Harrisburg, Herrin, Massac County, Murphysboro, Salem.</li>
-    <li>Known gaps: holiday and early-season tournament games aren't in the scoreboard images. For most games between two non-conference teams the home team isn't known, so those count as neutral-site games.</li>
-  </ul>
-  <h3 style="font-size:22px;margin:18px 0 6px">Data notes</h3>
-  <ul id="issues"></ul>
+  <p class="lede">Crystal Ball gives every team one number, a rating. The gap between two teams' ratings becomes a predicted margin, and the margin becomes a chance to win. After each game, both ratings move by how much the result beat or fell short of that prediction.</p>
+  <div class="subtabs" role="tablist" aria-label="About">
+    <button type="button" role="tab" data-ab="how" aria-selected="true">How it works</button>
+    <button type="button" role="tab" data-ab="data" aria-selected="false">The data</button>
+    <button type="button" role="tab" data-ab="test" aria-selected="false">Testing</button>
+    <button type="button" role="tab" data-ab="limits" aria-selected="false">Limits</button>
+  </div>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <div class="abp" data-ap="how">
+    <nav class="abtoc" aria-label="On this tab"><a href="#ab-ratings">Ratings</a><a href="#ab-chance">Win chances</a><a href="#ab-move">After a game</a><a href="#ab-example">A real upset</a><a href="#ab-calc">Try it</a><a href="#ab-seasons">Season to season</a><a href="#ab-sims">Simulations</a><a href="#ab-score">Rough scores</a><a href="#ab-old">The old model</a><a href="#ab-qa1">Questions</a></nav>
+
+    <h3 id="ab-ratings">Ratings: one number per team</h3>
+    <p>An average team is rated 1500. Every <b>18.5 rating points</b> is worth one point on the scoreboard, so a 1685 team should beat a 1500 team by about 10 on a neutral floor. Playing at home adds about <b>1 point</b>. That's smaller than most people expect, but it's what past Southern Illinois results support. A big part of it is that many games' sites aren't known and count as neutral.</p>
+    <p>The predicted margin is just the rating gap divided by 18.5, plus home court. Drag the slider to see how a rating gap turns into a margin and a chance to win.</p>
+    <div class="abfig" id="figGap"></div>
+
+    <h3 id="ab-chance">Where win chances come from</h3>
+    <p>A predicted margin isn't a promise. In past seasons the final margin landed about 12 to 13 points away from the prediction on average, in either direction. So a team picked to win by 5 still loses fairly often. The win chance is the share of likely outcomes that end with that team ahead.</p>
+    <p>Think of every possible final margin as a bell curve centered on the prediction. The part of the curve above zero is the favorite's chance. A bigger predicted margin pushes more of the curve past zero, but even a 20-point favorite loses now and then.</p>
+    <div class="abfig" id="figBell"></div>
+    <p>How wide the curve should be wasn't guessed. It was set so the stated chances match how often teams actually won in past seasons: games called 70% should be won about 70% of the time. The Model record tab checks exactly that, under "Did 70% mean 70%?"</p>
+    <details class="math"><summary>The math</summary>
+      <p>Win chance = 1 / (1 + 10<sup>−gap/400</sup>), where gap = home rating − away rating + 18.5 for a home game (0 at a neutral site). With 18.5 rating points per scoreboard point, this works out almost exactly to a normal (bell) curve with a spread (standard deviation) of about 16 points around the predicted margin. The 18.5 scale was fit by maximizing log likelihood on every game from 2024-25 through Dec. 18, 2026.</p>
+      <p>The "middle 50%" range on game pages comes from the backtest: the 25th and 75th percentiles of how far real margins landed from predictions this season, applied around each prediction.</p>
+    </details>
+
+    <h3 id="ab-move">After a game: why a loss can raise a rating</h3>
+    <p>After every game, the model compares the real margin with the predicted one. The difference is the <b>miss</b>. The team that did better than predicted gains rating, and its opponent loses the same amount. Winning and losing don't matter by themselves. Only the margin does.</p>
+    <p>That's why a loss can raise a rating. If a team was supposed to lose by 20 and lost by 6, it played 14 points better than expected, and its rating goes up. The team that won still drops, because it was expected to win by more. Try it below: set a predicted margin and a final margin.</p>
+    <div class="abfig" id="figMove"></div>
+    <p>Two safeguards keep this sensible:</p>
+    <ul>
+      <li><b>Blowouts are capped.</b> A miss counts for at most 25 points. Winning by 60 when you were picked by 20 counts the same as winning by 45, so running up the score earns nothing past that.</li>
+      <li><b>Early games count more.</b> In a team's first few games of a season the model knows little, so each result moves the rating a lot. The step size eases down over about the first 8 games, to about a seventh of where it started.</li>
+    </ul>
+    <p id="abLossEx"></p>
+    <details class="math"><summary>The math</summary>
+      <p>miss = (actual home margin) − (gap / 18.5), capped at ±25 points. Both teams move by K × miss × 18.5 rating points, the home team up and the away team down (or the reverse when the miss is negative). K = 0.112 + (0.77 − 0.112) × e<sup>−n/4</sup>, where n is the average number of games the two teams have played (counting a new season as 3 games in for teams carried over). So late in the season, beating your predicted margin by 10 adds about 1.1 points of margin, or 21 rating points.</p>
+      <p>Overtime games count with their final margin. A forfeit or a game with no score isn't in the data.</p>
+    </details>
+
+    <h3 id="ab-example">A real upset, step by step</h3>
+    <div id="abExample" class="abcard"></div>
+
+    <h3 id="ab-calc">Try it: any two teams</h3>
+    <p>Pick two teams and where they play. The calculator uses today's ratings, the same ones behind every forecast on the site. Type a final score to see how both ratings would move.</p>
+    <div id="abCalc" class="abcard"></div>
+
+    <h3 id="ab-seasons">Season to season</h3>
+    <p>Ratings carry over between seasons. Each team keeps 95% of its distance from 1500, so a 1700 team starts the next season at 1690. The data says programs change less from year to year than you might think: rosters turn over, but strong programs tend to stay strong. Early-season games then count extra, so a team that really did change gets corrected within a few weeks.</p>
+    <p>The data starts with 2022-23. There's no data for 2023-24, so across that gap ratings are pulled back twice (to 90% of their distance from 1500). A school that first appears in the data starts at 1500.</p>
+
+    <h3 id="ab-sims">Simulations</h3>
+    <p>The Simulations tab plays out the rest of the season <b id="abSimN">10,000</b> times. In each run, every remaining game gets a random final margin drawn from that game's bell curve: usually close to the prediction, sometimes far from it. Then ratings update inside that run, exactly as they would for a real result. So a team that gets hot in one simulated season stays stronger for the rest of that run, which is how streaks and slumps happen in real life too.</p>
+    <p>Tournaments are played round by round in the bracket order, with each simulated winner moving on. Pool play and round robins count every game. Title races count each run's final records. "Best record (incl. ties)" counts a share of first, so those chances can add up to more than 100%. Games already played count as they finished.</p>
+    <p>A Brier score on one title race says little, so the simulations are tested differently: stop the clock partway through a past season, simulate the rest, and compare with what happened. <span id="abSimTest"></span> Details are on Simulations → Track record.</p>
+
+    <h3 id="ab-score">Rough scores</h3>
+    <p>Game pages also show a rough final score. Each team's expected points are the average of its own scoring and its opponent's points allowed this season. Both are padded with two games of the area average (<span id="ppg">–</span> points per team), so teams with few games don't swing wildly. Then both scores are shifted so their gap matches the predicted margin. Individual scores miss by about 9 points each, only a little better than guessing each team's averages, so treat them as a rough guide.</p>
+    <p>One rating point is worth <span id="ppe2">–</span> points of margin per 100 rating points.</p>
+
+    <h3 id="ab-old">The old model, and why it changed</h3>
+    <p>Until Dec. 22, 2026 the forecasts came from a standard <b>win/loss Elo</b>: ratings moved by how surprising a win or loss was, scaled up a little for bigger margins, so a loss always cost a team rating. A close loss to a powerhouse cost little, but it never helped.</p>
+    <p>On Dec. 22 we tested the margin-based model against it. To keep the test fair, the margin model was tuned on 2024-25 only, then both models replayed 2025-26 and this season, which that tuning never saw. The margin model picked 2 to 3 more winners per 100 games, missed margins by almost a point less, and had better-calibrated win chances (results are on the Testing tab). So the site switched. The final settings were then tuned on every game through Dec. 18, and the live test of the new model starts with the Dec. 19 games.</p>
+
+    <h3 id="ab-qa1">Questions</h3>
+    <div class="qa">
+      <details><summary>Does winning by 40 help more than winning by 10?</summary><p>Only if it beats the prediction. If a team was picked to win by 35, winning by 40 adds a little. Winning by 10 would actually lower its rating. Past a 25-point miss, extra points don't count.</p></details>
+      <details><summary>Why did my team's rating go down after a win?</summary><p>It won by less than predicted. The model judges every game against expectations, so a 3-point win over a team it should have beaten by 20 counts as a 17-point underperformance.</p></details>
+      <details><summary>Why isn't home court worth more?</summary><p>That's what the results show once team strength is accounted for. Many games' sites aren't known and count as neutral, which also keeps the measured edge small. The setting was chosen by testing values from 0 to 4 points on past seasons; around 1 point predicted best.</p></details>
+      <details><summary>Does it care who a team beat?</summary><p>Yes, through the prediction. Beating a strong team by 5 can beat expectations by a lot, while beating a weak team by 5 might fall short. Strength of schedule is built in rather than added on.</p></details>
+      <details><summary>Why do a team's first games move its rating so much?</summary><p>At the start of a season, last year's rating is only a rough guess. Big early steps let the model catch up fast when a team is much better or worse than last season.</p></details>
+    </div>
+  </div>
+
+  <!-- ===================== THE DATA ===================== -->
+  <div class="abp" data-ap="data" hidden>
+    <h3>Where the scores come from</h3>
+    <ul>
+      <li><b>A Baseline View</b> (abaselineview.com) is the main source. Its daily scoreboard images are transcribed by hand into score files, one file per day. Schedules, tournament and shootout pages, tip times, leagues and school colors come from its other pages.</li>
+      <li><b>River-to-River conference sheets</b> (the league's standings files on sportszone.mhs.org) filled 30 conference games A Baseline View's data was missing: 29 from late 2024-25 and 1 from 2025-26. Where both have a game, A Baseline View's score is kept; six small disagreements are listed in the data notes.</li>
+      <li><b>IHSA ScoreZone</b> is fan-reported and isn't used for scores. In 44 games that appeared in both, 7 IHSA scores differed. IHSA only fills in home and away (and tournament sites) where A Baseline View doesn't say.</li>
+    </ul>
+    <h3>Seasons in the data</h3>
+    <div class="scroll"><table id="abSeasons"><thead><tr><th>Season</th><th class="n">Games</th><th>From</th><th>To</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
+    <h3>How a score gets in</h3>
+    <ul>
+      <li>Each game is one line in a score file, like <code>Marion 77, Harrisburg 52</code>, under a date line. A line like <code>Harrisburg @ Marion</code> above it says who was home; a block marked neutral covers tournaments and shootouts.</li>
+      <li>When new scores are pushed to GitHub, a workflow rebuilds everything: data, ratings, a new saved forecast for every upcoming game, simulations and tests.</li>
+      <li>Safety checks: a team name that appears only once and looks like a known team (like "Harrisbug") is flagged on Next games. A schedule game that never happened can be marked void, and a game moved to another day stops waiting on the old date.</li>
+    </ul>
+    <h3>Schedules, sites and times</h3>
+    <ul>
+      <li>Schedules cover the River-to-River and, since Dec. 19, the other leagues and independents on A Baseline View's standings page. A game both schools list within 4 days of each other counts once; when both list it as a home game, it's treated as neutral.</li>
+      <li>For most games between two non-conference teams the home team isn't known, so they count as neutral-site games.</li>
+      <li>Tip times come from tournament and shootout pages. Regular-season schedules don't list them; times can be added by hand.</li>
+      <li>Leagues and divisions come from A Baseline View's standings page; River-to-River divisions follow who plays whom twice (Mississippi: Anna-Jonesboro, Benton, Du Quoin, Nashville, Pinckneyville, West Frankfort. Ohio: Carterville, Harrisburg, Herrin, Massac County, Murphysboro, Salem). Colors come from the schedule-page banners; teams outside those leagues show in grey.</li>
+    </ul>
+    <h3>Data notes</h3>
+    <ul id="issues"></ul>
+    <h3>Questions</h3>
+    <div class="qa">
+      <details><summary>A score is wrong or missing. What happens?</summary><p>Fix or add it in the day's score file and push. Everything is rebuilt. Forecasts already saved stay as they were; only future forecasts use the corrected data.</p></details>
+      <details><summary>Why are some out-of-area teams rated?</summary><p>Every team that appears in a score is rated, because the games against them are real evidence. Teams with only a handful of games in the data have rough ratings; the Ratings tab shows how many games each team has.</p></details>
+      <details><summary>Why are there no 2023-24 games?</summary><p>No copy of that season's scores could be found. The model bridges the gap by pulling ratings toward 1500 twice.</p></details>
+    </div>
+  </div>
+
+  <!-- ===================== TESTING ===================== -->
+  <div class="abp" data-ap="test" hidden>
+    <h3>How grading stays honest</h3>
+    <ul>
+      <li><b>Every forecast is saved before the game.</b> Each time new results come in, every upcoming game gets a new saved version of its forecast. Versions are never edited or deleted; a game can have several.</li>
+      <li><b>Only forecasts saved before tip-off are graded.</b> A version counts if it was saved before game day, or before noon on game day. Anything saved later is marked as logged late and isn't graded.</li>
+      <li><b>A game's forecast stops changing on game day.</b> Even if older scores are added later and the model is rerun, a game's saved forecast is never rewritten once its day arrives.</li>
+      <li><b>Settings are frozen.</b> The model's settings were frozen on Dec. 22, 2026, after being tuned on games through Dec. 18. The live test of this model starts with the Dec. 19 games. Dec. 19–22 were regraded with forecasts built only from results before each game; from then on, every forecast is saved ahead of time.</li>
+      <li><b>Canceled games are marked void,</b> not deleted, so the log still shows what was forecast.</li>
+      <li><b>Live and backtest are kept apart.</b> The Model record tab has a Current card, the saved forecasts, and a Backtest card that replays seasons with today's settings. Since the settings were tuned on those seasons, the backtest flatters the model a little; the live record is the real test.</li>
+    </ul>
+    <h3>Margin model vs. the old win/loss Elo</h3>
+    <p>The test that decided the switch. The margin model was tuned on 2024-25 only, so 2025-26 and this season through Dec. 21 were games its tuning never saw.</p>
+    <div class="scroll"><table><thead><tr><th>Season</th><th>Model</th><th class="n">Picked winner</th><th class="n">Brier</th><th class="n">Margin miss</th></tr></thead><tbody>
+      <tr><td>2024-25 (tuning season)</td><td>Win/loss Elo</td><td class="n">68.6%</td><td class="n">0.198</td><td class="n">14.2</td></tr>
+      <tr><td></td><td>Margin model</td><td class="n">70.7%</td><td class="n">0.187</td><td class="n">13.6</td></tr>
+      <tr><td>2025-26 (unseen)</td><td>Win/loss Elo</td><td class="n">74.9%</td><td class="n">0.164</td><td class="n">12.4</td></tr>
+      <tr><td></td><td>Margin model</td><td class="n"><b>77.9%</b></td><td class="n"><b>0.154</b></td><td class="n"><b>11.5</b></td></tr>
+      <tr><td>2026-27 so far (unseen)</td><td>Win/loss Elo</td><td class="n">75.6%</td><td class="n">0.165</td><td class="n">13.8</td></tr>
+      <tr><td></td><td>Margin model</td><td class="n"><b>77.6%</b></td><td class="n"><b>0.155</b></td><td class="n"><b>13.0</b></td></tr>
+    </tbody></table></div>
+    <p class="note">Brier score: the average squared miss of the win chances; lower is better, and a coin flip scores 0.250. Margin miss: average points between predicted and final margin.</p>
+    <h3>Against simple rules</h3>
+    <p>The Model record tab also grades every game against rules anyone could follow: pick the better record, pick the home team, a coin flip, and averaging the two teams' margins so far, season by season. <a href="#record">See the Model record →</a></p>
+    <h3>Live record</h3>
+    <p id="abLive"></p>
+    <h3>Questions</h3>
+    <div class="qa">
+      <details><summary>Why can't the model be retuned whenever it misses?</summary><p>Then the live record would stop meaning anything: any model looks good on games it was adjusted to fit. Freezing the settings and grading only forecasts saved in advance is what makes the record honest.</p></details>
+      <details><summary>Is 75% of winners good?</summary><p>It's a solid result for high school basketball, where some games are near coin flips. Picking winners isn't the whole test, though: calibration matters too, meaning the stated chances should come true about as often as promised.</p></details>
+      <details><summary>Why are the live numbers jumpy?</summary><p>With a few dozen graded games, two or three upsets swing the record a lot. Expect it to settle as the season fills in.</p></details>
+    </div>
+  </div>
+
+  <!-- ===================== LIMITS ===================== -->
+  <div class="abp" data-ap="limits" hidden>
+    <div class="ab2">
+      <div class="abcard"><h3>What it accounts for</h3><ul>
+        <li>Every final score in the data, with the margin</li>
+        <li>Who each team played (strength of schedule is built in)</li>
+        <li>Home, away or neutral site, when known</li>
+        <li>Last season's strength, carried over</li>
+        <li>How sure it can be early in a season</li>
+        <li>How often games turn out far from the prediction</li>
+      </ul></div>
+      <div class="abcard"><h3>What it doesn't know</h3><ul>
+        <li>Players, injuries, illness or who's in the lineup</li>
+        <li>Rest, travel or games on back-to-back days</li>
+        <li>Rivalry nights, senior nights or motivation</li>
+        <li>Style, pace or matchups</li>
+        <li>Games missing from the data</li>
+      </ul></div>
+    </div>
+    <h3>Players and rosters</h3>
+    <p>The model only sees final scores. It doesn't know when a starter is hurt, sick, suspended or back from injury, when a transfer arrives, or how many seniors graduated. A team missing its best player plays like a weaker team, and the rating finds out only after the results come in. Across seasons, the 95% carry-over assumes a program's strength mostly persists; a team that lost its whole starting five will be overrated until its early games correct it.</p>
+    <h3>Schedule spots</h3>
+    <p>Every game is treated alike. The model doesn't adjust for a team playing its third game in three days at a holiday tournament, a long bus ride, a game after finals week, rivalry or senior night, or a coach resting starters in a game that doesn't matter. Home court is the same 1 point for every gym.</p>
+    <h3>Data gaps</h3>
+    <ul>
+      <li>2023-24 is missing entirely, and earlier seasons have gaps (2025-26 lacks some dates and its playoffs).</li>
+      <li>Holiday and early-season tournament games sometimes aren't in the scoreboard images. Missing games mean ratings miss that evidence.</li>
+      <li>Out-of-area teams (Missouri, Kentucky, Indiana and far-off Illinois schools) often appear only a few times, so their ratings, and forecasts against them, are rougher.</li>
+      <li>Many sites are unknown and count as neutral, which slightly blurs home court.</li>
+      <li>Scores are transcribed by hand; a typo can slip in. The name check catches some, not all.</li>
+    </ul>
+    <h3>Game style and change during a season</h3>
+    <p>One number can't capture a matchup: a team that struggles against a press, or one that slows the game to keep scores close. The model also reacts to improvement only as results show it, so a team that gets much better in February is a few games behind. Coaching changes, new systems and late-season growth all show up gradually.</p>
+    <h3>Other things it doesn't cover</h3>
+    <ul>
+      <li>Girls' basketball and junior-varsity games aren't included.</li>
+      <li>Overtime counts with its final margin, the same as a regular game.</li>
+      <li>Simulations assume schedules happen as listed; postponements and added games change the picture.</li>
+    </ul>
+    <h3>Questions</h3>
+    <div class="qa">
+      <details><summary>If a star player is out, should I trust the forecast?</summary><p>Less than usual. The forecast assumes the team plays like its recent results. If you know a key player is missing, the real chance is likely lower than shown.</p></details>
+      <details><summary>Why are forecasts for out-of-state opponents so uncertain?</summary><p>Those teams often have only one or two games in the data, so their ratings rest on very little. Their games still update area teams' ratings, but less reliably.</p></details>
+      <details><summary>Could it add injuries or rosters later?</summary><p>Only with reliable lineup data for every game, which isn't available for high school teams here. Without it, a rule for injuries would be guesswork.</p></details>
+    </div>
+  </div>
 </div></section>
 <div id="tip" role="tooltip" hidden></div>
 <footer>Personal forecast app. Scores and schedules: A Baseline View (abaselineview.com).</footer>
@@ -734,7 +908,7 @@ function renderRtab() {
   const shown = ts.slice(0, 400);
   $("rtab").tBodies[0].innerHTML = shown.map(t => {
     const [w, l] = seasonRecord(t), n = (HISTALL[t] || []).filter(h => h.date).length;
-    return `<tr><td>${rank.get(t)}</td><td><i class="sw" style="background:${col(t)}"></i><button class="tm" data-t="${esc(t)}">${esc(t)}</button>${confOf(t).length ? ` <span style="color:var(--mute);font-size:14px">${esc(scope === "c:SIRR" ? SIRR[t] : confLabel(t).replace(/^(Mississippi|Ohio)$/, "SIRR $1"))}</span>` : ""}</td><td class="n">${Math.round(rating(t))}</td><td class="n">${w + l ? `${w}-${l}` : "–"}</td><td class="n">${n}</td></tr>`;
+    return `<tr><td>${rank.get(t)}</td><td><i class="sw" style="background:${col(t)}"></i><button class="tm" data-t="${esc(t)}">${esc(t)}</button>${starBtn(t)}${confOf(t).length ? ` <span style="color:var(--mute);font-size:14px">${esc(scope === "c:SIRR" ? SIRR[t] : confLabel(t).replace(/^(Mississippi|Ohio)$/, "SIRR $1"))}</span>` : ""}</td><td class="n">${Math.round(rating(t))}</td><td class="n">${w + l ? `${w}-${l}` : "–"}</td><td class="n">${n}</td></tr>`;
   }).join("") || `<tr><td colspan="5" style="color:var(--mute)">No team matches “${esc(q)}”.</td></tr>`;
   $("rNote").textContent = scope === "all" ? `${Object.keys(R).length} teams have games in the data. Teams with few games have rough ratings; check the games column. Conference labels cover the leagues on A Baseline View's standings page.` : scope.startsWith("c:") ? "Rank is within this conference." : "";
 }
@@ -1838,7 +2012,7 @@ const tslug = t => "team-" + t.toLowerCase().replace(/&/g, "and").replace(/[^a-z
 let TPAGE = null;
 function teamTile(t) {
   const [w, l] = seasonRecord(t);
-  return `<a href="#${tslug(t)}"><i class="sw" style="background:${col(t)}"></i>${esc(t)}<span>${w + l ? `${w}-${l} · ` : ""}${Math.round(rating(t))}</span></a>`;
+  return `<div class="tt"><a href="#${tslug(t)}"><i class="sw" style="background:${col(t)}"></i>${esc(t)}<span>${w + l ? `${w}-${l} · ` : ""}${Math.round(rating(t))}</span></a>${starBtn(t)}</div>`;
 }
 function renderTeams() {
   const q = $("tpFind").value.trim().toLowerCase(), hit = t => !q || t.toLowerCase().includes(q);
@@ -2006,6 +2180,7 @@ const ICON = {
 const svgI = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
 const TITLES = {next: "Next games", standings: "Standings", ratings: "Ratings", teams: "Teams", shootouts: "Shootouts", simulations: "Simulations", record: "Model record", history: "History", about: "About"};
 const BAR = ["next", "teams", "simulations", "history"], MORE = ["standings", "ratings", "shootouts", "record", "about"];
+const themeNow = () => store.get("cb:theme", "auto");
 for (const t of TABS) $(t).classList.add("mainpage");
 
 // chrome: big title, slim bar, bottom bar, sheet, pull-to-refresh pill
@@ -2015,6 +2190,28 @@ document.body.insertAdjacentHTML("beforeend", `
   <nav id="bbar" aria-label="App sections">${BAR.map(k => `<a href="#${k}" data-bb="${k}">${svgI(k)}<span>${k === "next" ? "Games" : TITLES[k]}</span></a>`).join("")}<button type="button" id="bbMore" data-bb="more">${svgI("more")}<span>More</span></button></nav>
   <div id="sheet" aria-hidden="true"><div class="bd"></div><div class="pn" role="dialog" aria-modal="true"><div class="grab"></div><div id="sheetBody"></div></div></div>
   <div id="ptr"><i></i><span>Pull to refresh</span></div>`);
+
+// ---- wide screens: slim sticky bar with every section and the appearance switch ----
+const DTABS = ["next", "standings", "ratings", "teams", "shootouts", "simulations", "record", "history", "about"];
+document.querySelector("header.band").insertAdjacentHTML("beforebegin", `<nav id="dbar" aria-label="Sections"><a class="brand" href="#next"><img src="icons/icon-192.png" alt="" width="28" height="28"><span>Crystal Ball</span></a>
+  <div class="dl">${DTABS.map(k => `<a href="#${k}" data-db="${k}">${svgI(k === "next" ? "next" : k)}<span>${k === "about" ? "About" : TITLES[k]}</span></a>`).join("")}</div>
+  <button type="button" id="dTheme" aria-label="Appearance"></button></nav>`);
+const THEMES = [["auto", "Match device", "◐"], ["light", "Light", "☀"], ["dark", "Dark", "☾"]];
+function paintThemeBtn() { const t = THEMES.find(x => x[0] === themeNow()) || THEMES[0]; $("dTheme").innerHTML = `<span aria-hidden="true">${t[2]}</span> <span class="tl">${t[1]}</span>`; $("dTheme").title = "Appearance: " + t[1] + " (click to change)"; }
+$("dTheme").addEventListener("click", () => {
+  const i = THEMES.findIndex(x => x[0] === themeNow()); setTheme(THEMES[(i + 1) % 3][0]); paintThemeBtn();
+  if (!$("record").hidden) { drawCalib(); drawConv(); drawBold(); drawLead(); }
+});
+// stars: team banner, ratings table and team lists; saved on this device
+function starBtn(t) { const on = isFav(t); return `<button type="button" class="star" data-star="${esc(t)}" aria-pressed="${on}" aria-label="${on ? "Unstar" : "Star"} ${esc(t)}" title="${on ? "Starred: shown first on Next games" : "Star this team"}">${on ? "★" : "☆"}</button>`; }
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-star]"); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const t = b.dataset.star; toggleFav(t);
+  for (const x of document.querySelectorAll(`[data-star="${CSS.escape(t)}"]`)) x.outerHTML = starBtn(t);
+  const tb = $("tbStar"); if (tb && TPAGE === t) { const on = isFav(t); tb.setAttribute("aria-pressed", String(on)); tb.firstElementChild.textContent = on ? "★ Starred" : "☆ Star"; }
+  renderGames();
+}, true);
 
 // ---- sheet ----
 let SHEET_CLOSE = null;
@@ -2033,7 +2230,6 @@ addEventListener("keydown", e => { if (e.key === "Escape") closeSheet(); });
 $("sheet").addEventListener("click", e => { if (e.target.closest("[data-close], .mlinks a")) closeSheet(); });
 
 // ---- More sheet with the other sections and the theme switch ----
-const themeNow = () => store.get("cb:theme", "auto");
 function setTheme(t) { store.set("cb:theme", t); if (t === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t; }
 $("bbMore").addEventListener("click", () => {
   const cur = location.hash.slice(1);
@@ -2109,6 +2305,7 @@ function mChrome() {
   $("mTitle").textContent = title; $("abTitle").textContent = title;
   $("abBack").hidden = !inner;
   const tab = id || (h.startsWith("team-") ? "teams" : h.startsWith("sim-so-") ? "more" : h.startsWith("sim-") ? "simulations" : "next");
+  for (const a of $("dbar").querySelectorAll("[data-db]")) a.dataset.db === tab || (tab === "more" && a.dataset.db === "shootouts") ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
   for (const a of $("bbar").querySelectorAll("[data-bb]")) {
     const on = a.dataset.bb === tab || (a.dataset.bb === "more" && MORE.includes(tab));
     on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
@@ -2125,7 +2322,10 @@ let LAST_TAB = null;
 show = function () {
   show0(); mChrome();
   const h = location.hash.slice(1) || "next";
-  if (isM()) { decorateGame(); decorateTeam(); if (h !== LAST_TAB && TABS.includes(h)) scrollTo(0, 0); }
+  decorateTeam();
+  if (h === "about") renderAbout();
+  if (isM()) decorateGame();
+  if (h !== LAST_TAB && TABS.includes(h) && LAST_TAB !== null) scrollTo(0, 0);
   LAST_TAB = h;
 };
 
@@ -2145,32 +2345,38 @@ function dayLabel(d) { const t = chiToday(); return d === t ? "Today" : d === ad
 const renderGames0 = renderGames;
 renderGames = function () {
   renderGames0();
-  const g = $("games");
-  g.classList.toggle("mlist", isM());
+  const g = $("games"), m = isM();
+  g.classList.toggle("mlist", m);
   $("mFav")?.remove(); $("mDay")?.remove();
-  if (!isM()) return;
   const team = $("fTeam").value, scope = $("fScope").value;
-  let list = [...versions().values()].filter(vs => vs[0].date > D.updated).map(vs => vs[vs.length - 1]);
+  const allUp = [...versions().values()].filter(vs => vs[0].date > D.updated);
+  let list = allUp.map(vs => vs[vs.length - 1]);
   if (team) list = list.filter(f => f.home === team || f.away === team); else list = list.filter(f => gameFits(scope, f.home, f.away, f.neutral));
+  const vsOf = new Map(allUp.map(vs => [gkey(vs[0]), vs]));
+  const cardOf = f => { const vs = vsOf.get(gkey(f)) || [f]; return card(f, f, {extra: (f.rated ? "" : " · one team has no results yet") + ` · ${vs.length > 1 ? `version ${vs.length}` : "saved"} ${short(f.made)}${trail(vs)}`}); };
+  const tsort = (a, b) => tMin(timeOf(a.date, a.home, a.away)) - tMin(timeOf(b.date, b.home, b.away));
   // starred teams' next games, above the day strip
   let favHtml = "";
   if (!team) {
     if (FAVS.size) {
-      const all = [...versions().values()].filter(vs => vs[0].date > D.updated).map(vs => vs[vs.length - 1]).sort((a, b) => byDate(a, b) || tMin(timeOf(a.date, a.home, a.away)) - tMin(timeOf(b.date, b.home, b.away)));
+      const all = allUp.map(vs => vs[vs.length - 1]).sort((a, b) => byDate(a, b) || tsort(a, b));
       const seen = new Set(), rows = [];
       for (const t of [...FAVS].sort()) { const f = all.find(x => x.home === t || x.away === t); if (f && !seen.has(gkey(f))) { seen.add(gkey(f)); rows.push(f); } }
       rows.sort(byDate);
-      favHtml = `<h3>Your teams</h3>${rows.length ? rows.map(f => mRow(f, true)).join("") : `<p class="note">No upcoming games on file for your starred teams.</p>`}`;
-    } else favHtml = `<a class="mprompt" href="#teams" style="color:inherit;text-decoration:none"><b>☆</b><span><b style="font-size:16px;color:var(--ink)">Star teams to see them first.</b><br>Open any team and tap Star.</span></a>`;
+      favHtml = `<h3>Your teams</h3>${rows.length ? (m ? rows.map(f => mRow(f, true)).join("") : `<div class="gcards">${rows.map(cardOf).join("")}</div>`) : `<p class="note">No upcoming games on file for your starred teams.</p>`}`;
+    } else favHtml = `<a class="mprompt" href="#teams" style="color:inherit;text-decoration:none"><b>☆</b><span><b style="font-size:16px;color:var(--ink)">Star teams to see them first.</b><br>Open any team and tap Star, or use the stars on the Ratings and Teams pages.</span></a>`;
   }
   const days = [...new Set(list.map(f => f.date))].sort(), today = chiToday();
   if (!days.includes(MDAY)) MDAY = days.find(d => d >= today) || days[0] || null;
-  const strip = days.length ? `<div class="mday" id="mDay" role="group" aria-label="Day">${days.slice(0, 60).map(d => `<button type="button" data-d="${d}" aria-pressed="${d === MDAY}">${esc(dayLabel(d))}<small>${esc(short(d))}</small></button>`).join("")}</div>` : "";
-  const dayList = list.filter(f => f.date === MDAY).sort((a, b) => (isFav(b.home) || isFav(b.away)) - (isFav(a.home) || isFav(a.away)) || tMin(timeOf(a.date, a.home, a.away)) - tMin(timeOf(b.date, b.home, b.away)) || a.home.localeCompare(b.home));
+  const strip = days.length ? `<div class="mday" id="mDay" role="group" aria-label="Day">${days.slice(0, 60).map(d => `<button type="button" data-d="${d}" aria-pressed="${d === MDAY}">${esc(dayLabel(d))}<small>${esc(short(d))}${m ? "" : ` · ${list.filter(f => f.date === d).length}`}</small></button>`).join("")}</div>` : "";
+  const dayList = list.filter(f => f.date === MDAY).sort((a, b) => (isFav(b.home) || isFav(b.away)) - (isFav(a.home) || isFav(a.away)) || tsort(a, b) || a.home.localeCompare(b.home));
   g.insertAdjacentHTML("beforebegin", `${favHtml ? `<div class="mfav" id="mFav">${favHtml}</div>` : ""}${strip}`);
-  g.innerHTML = MDAY ? `<div class="mdayh">${esc(fmt(MDAY))} · ${dayList.length} game${dayList.length === 1 ? "" : "s"}</div>${dayList.map(f => mRow(f, false)).join("")}${days.length > 1 ? `<p class="mswipe">Swipe left or right for other days</p>` : ""}`
-    : `<p class="lede">No upcoming games on file for this choice.</p>`;
-  const on = $("mDay")?.querySelector("[aria-pressed=true]"); if (on) on.scrollIntoView({inline: "center", block: "nearest"});
+  const head = MDAY ? `<div class="mdayh">${esc(fmt(MDAY))} · ${dayList.length} game${dayList.length === 1 ? "" : "s"}</div>` : "";
+  g.innerHTML = !MDAY ? `<p class="lede">No upcoming games on file for this choice.</p>`
+    : m ? `${head}${dayList.map(f => mRow(f, false)).join("")}${days.length > 1 ? `<p class="mswipe">Swipe left or right for other days</p>` : ""}`
+    : `${head}${dayList.map(f => { const c = cardOf(f); return isFav(f.home) || isFav(f.away) ? c.replace('class="g', 'class="g fv') : c; }).join("")}`;
+  const strip2 = $("mDay"), on = strip2?.querySelector("[aria-pressed=true]");
+  if (on) strip2.scrollLeft = on.offsetLeft - strip2.offsetLeft - (strip2.clientWidth - on.offsetWidth) / 2;   // center the chosen day without moving the page
 };
 function pickDay(d) { if (!d) return; MDAY = d; renderGames(); }
 document.addEventListener("click", e => { const b = e.target.closest("#mDay [data-d]"); if (b) pickDay(b.dataset.d); });
@@ -2217,7 +2423,7 @@ function decorateTeam() {
   b.insertAdjacentHTML("afterbegin", `<div class="tbanner" style="background:${bg};--tbfg:${fg};--tbbg:${bg}"><h2>${esc(t)}</h2><p>${esc(confTxt)}</p>
     <div class="tbf"><div><b>${w}-${l}</b><span>This season</span></div><div><b>${Math.round(rating(t))}</b><span>Rating, #${all.indexOf(t) + 1}</span></div>
     <button type="button" id="tbStar" aria-pressed="${isFav(t)}"><span>${isFav(t) ? "★ Starred" : "☆ Star"}</span></button></div></div>`);
-  const gc = b.querySelector(".gcards");
+  const gc = isM() && b.querySelector(".gcards");
   if (gc) { const up = [...versions().values()].filter(vs => vs[0].date > D.updated && (vs[0].home === t || vs[0].away === t)).map(vs => vs[vs.length - 1]).sort(byDate); gc.outerHTML = `<div>${up.map(f => mRow(f, true)).join("")}</div>`; }
   $("tbStar").addEventListener("click", e => { toggleFav(t); const on = isFav(t); e.currentTarget.setAttribute("aria-pressed", String(on)); e.currentTarget.firstElementChild.textContent = on ? "★ Starred" : "☆ Star"; renderGames(); });
 }
@@ -2254,8 +2460,162 @@ MQ.addEventListener("change", () => {
   if (!isM()) for (const t of document.querySelectorAll("table.mcard")) t.classList.remove("mcard");
   if (D) { renderGames(); show(); cardTables(); }
 });
+// ---------- About page: tabs, interactive diagrams, worked example, calculator ----------
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-ab]"); if (!b) return;
+  for (const x of document.querySelectorAll("[data-ab]")) x.setAttribute("aria-selected", String(x === b));
+  for (const p of document.querySelectorAll("[data-ap]")) p.hidden = p.dataset.ap !== b.dataset.ab;
+});
+const KOF = n => P.K1 + (P.K0 - P.K1) * Math.exp(-n / P.tau);
+const moveBy = (gap, margin, n) => KOF(n) * Math.max(-P.cap, Math.min(P.cap, margin - gap / P.S)) * P.S;   // home side, rating points
+const SD_EQ = 1.702 * 400 / (Math.LN10 * P.S);   // bell-curve spread that matches the win-chance formula (about 16 points)
+const sgn = (x, d = 0) => (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x).toFixed(d);
+let ABOUT_DONE = false;
+function renderAbout() {
+  if (ABOUT_DONE || !D) return; ABOUT_DONE = true;
+  // --- figure 1: rating gap -> margin -> win chance
+  {
+    const el = $("figGap"), W = Math.max(320, Math.min(640, (el.clientWidth || 640) - 34)), H = 230, pad = {l: 46, r: 16, t: 14, b: 40};
+    el.innerHTML = `<label class="sl">Rating gap: <b id="fgV"></b><input type="range" id="fgR" min="-500" max="500" step="5" value="185" aria-label="Rating gap"></label>
+      <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Win chance by rating gap" id="fgS"></svg><p class="figo" id="fgO"></p>`;
+    const X = g => pad.l + (g + 500) / 1000 * (W - pad.l - pad.r), Y = p => pad.t + (1 - p) * (H - pad.t - pad.b);
+    let base = "";
+    for (const p of [0, .25, .5, .75, 1]) base += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(p)}" y2="${Y(p)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(p) + 4}" text-anchor="end" font-size="12" fill="var(--mute)">${p * 100}%</text>`;
+    for (const g of W < 500 ? [-400, 0, 400] : [-400, -200, 0, 200, 400]) base += `<text x="${X(g)}" y="${H - pad.b + 16}" text-anchor="middle" font-size="12" fill="var(--mute)">${g > 0 ? "+" : ""}${g}</text><text x="${X(g)}" y="${H - pad.b + 30}" text-anchor="middle" font-size="11" fill="var(--mute)">${g ? `${g > 0 ? "+" : "−"}${Math.round(Math.abs(g) / P.S)} pts` : "even"}</text>`;
+    let d = ""; for (let g = -500; g <= 500; g += 10) d += `${g === -500 ? "M" : "L"}${X(g).toFixed(1)},${Y(winP(g)).toFixed(1)}`;
+    base += `<path d="${d}" fill="none" stroke="var(--band)" stroke-width="3"/>`;
+    const draw = () => {
+      const g = +$("fgR").value, p = winP(g), m = g / P.S;
+      $("fgV").textContent = `${g > 0 ? "+" : ""}${g} rating points`;
+      $("fgS").innerHTML = base + `<line x1="${X(g)}" x2="${X(g)}" y1="${Y(0)}" y2="${Y(p)}" stroke="var(--ink)" stroke-dasharray="3 3"/><circle cx="${X(g)}" cy="${Y(p)}" r="7" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"/>`;
+      $("fgO").innerHTML = `A team rated <b>${Math.abs(g)}</b> points ${g >= 0 ? "higher" : "lower"} is predicted to ${Math.abs(m) < 0.5 ? "play even" : `${g >= 0 ? "win" : "lose"} by <b>${Math.abs(m).toFixed(1)}</b> points`} on a neutral floor, and wins <b>${pct(p)}</b> of the time.`;
+    };
+    $("fgR").addEventListener("input", draw); draw();
+  }
+  // --- figure 2: bell curve of outcomes; the part above zero is the win chance
+  {
+    const el = $("figBell"), W = Math.max(320, Math.min(640, (el.clientWidth || 640) - 34)), H = 220, pad = {l: 16, r: 16, t: 14, b: 34}, lo = -50, hi = 60;
+    el.innerHTML = `<label class="sl">Predicted margin: <b id="fbV"></b><input type="range" id="fbR" min="0" max="30" step="0.5" value="5" aria-label="Predicted margin"></label>
+      <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Likely final margins" id="fbS"></svg><p class="figo" id="fbO"></p>`;
+    const X = x => pad.l + (x - lo) / (hi - lo) * (W - pad.l - pad.r), pk = 1 / (SD_EQ * Math.sqrt(2 * Math.PI));
+    const Y = y => H - pad.b - y / pk * (H - pad.t - pad.b);
+    const dens = (x, m) => Math.exp(-((x - m) ** 2) / (2 * SD_EQ ** 2)) * pk;
+    const draw = () => {
+      const m = +$("fbR").value, p = winP(m * P.S);
+      $("fbV").textContent = `favorite by ${m}`;
+      let lose = `M${X(lo)},${Y(0)}`, win = `M${X(0)},${Y(0)}`, line = "";
+      for (let x = lo; x <= hi; x += 0.5) { const y = Y(dens(x, m)); if (x <= 0) lose += `L${X(x).toFixed(1)},${y.toFixed(1)}`; if (x >= 0) win += `L${X(x).toFixed(1)},${y.toFixed(1)}`; line += `${x === lo ? "M" : "L"}${X(x).toFixed(1)},${y.toFixed(1)}`; }
+      lose += `L${X(0)},${Y(0)}Z`; win += `L${X(hi)},${Y(0)}Z`;
+      let ax = ""; for (const x of W < 500 ? [-40, 0, 40] : [-40, -20, 0, 20, 40, 60]) ax += `<text x="${X(x)}" y="${H - pad.b + 18}" text-anchor="middle" font-size="12" fill="var(--mute)">${x === 0 ? "tie" : x > 0 ? `wins by ${x}` : `loses by ${-x}`}</text>`;
+      $("fbS").innerHTML = `<path d="${lose}" fill="var(--mute)" opacity=".25"/><path d="${win}" fill="var(--band)" opacity=".55"/><path d="${line}" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <line x1="${X(0)}" x2="${X(0)}" y1="${pad.t}" y2="${Y(0)}" stroke="var(--ink)"/><line x1="${X(m)}" x2="${X(m)}" y1="${Y(dens(m, m))}" y2="${Y(0)}" stroke="var(--ink)" stroke-dasharray="3 3"/>
+        <line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/>${ax}
+        <text x="${X(m) + 6}" y="${pad.t + 12}" font-size="13" fill="var(--ink)">predicted</text>`;
+      $("fbO").innerHTML = `Orange: the favorite ends up ahead, <b>${pct(p)}</b> of outcomes. Grey: the underdog wins, <b>${pct(1 - p)}</b>. The curve's spread is about ${Math.round(SD_EQ)} points, set from how far real results landed from predictions.`;
+    };
+    $("fbR").addEventListener("input", draw); draw();
+  }
+  // --- figure 3: how a result moves ratings
+  {
+    const el = $("figMove"), W = Math.max(320, Math.min(640, (el.clientWidth || 640) - 34));
+    el.innerHTML = `<div class="sl2"><label class="sl">Predicted: <b id="fmPV"></b><input type="range" id="fmP" min="-30" max="30" step="1" value="-20" aria-label="Predicted margin for Team A"></label>
+      <label class="sl">Final: <b id="fmAV"></b><input type="range" id="fmA" min="-50" max="50" step="1" value="-6" aria-label="Final margin for Team A"></label>
+      <label class="sl">Point in season<select id="fmN"><option value="0">First game</option><option value="3" >Early (3 games in)</option><option value="12" selected>Mid-season or later</option></select></label></div>
+      <svg viewBox="0 0 ${W} 150" role="img" aria-label="Rating change for each team" id="fmS"></svg><p class="figo" id="fmO"></p>`;
+    const draw = () => {
+      const pm = +$("fmP").value, am = +$("fmA").value, n = +$("fmN").value, gap = pm * P.S;
+      const d = moveBy(gap, am, n), miss = am - pm, cm = Math.max(-P.cap, Math.min(P.cap, miss));
+      const t = m => m === 0 ? "a tie" : m > 0 ? `Team A by ${m}` : `Team B by ${-m}`;
+      $("fmPV").textContent = t(pm); $("fmAV").textContent = am === 0 ? "tie (set 1 either way)" : t(am);
+      const X = v => W / 2 + 20 + v / 200 * (W / 2 - 90), bar = (y, v, name) => `<text x="16" y="${y + 18}" font-size="15" font-weight="700" fill="var(--ink)">${name}</text>
+        <rect x="${Math.min(X(0), X(v))}" y="${y}" width="${Math.abs(X(v) - X(0))}" height="26" rx="4" fill="${v >= 0 ? "var(--band)" : "var(--mute)"}" opacity="${v >= 0 ? 1 : .55}"/>
+        <text x="${v >= 0 ? X(v) + 8 : X(0) + 8}" y="${y + 18}" font-size="15" text-anchor="start" fill="var(--ink)">${sgn(v)} rating pts</text>`;
+      $("fmS").innerHTML = `<line x1="${X(0)}" x2="${X(0)}" y1="8" y2="142" stroke="var(--line)" stroke-width="2"/>${bar(28, d, "Team A")}${bar(88, -d, "Team B")}`;
+      const won = am > 0 ? "won" : am < 0 ? "lost" : "tied";
+      $("fmO").innerHTML = `Team A ${won}${am ? ` by ${Math.abs(am)}` : ""} and was predicted ${pm > 0 ? `to win by ${pm}` : pm < 0 ? `to lose by ${-pm}` : "to tie"}: it did <b>${Math.abs(miss)} points ${miss >= 0 ? "better" : "worse"}</b> than expected${Math.abs(miss) > P.cap ? `, counted as ${P.cap} because of the cap` : ""}. So Team A's rating moves <b>${sgn(d)}</b> and Team B's <b>${sgn(-d)}</b>${am < 0 && d > 0 ? ". <b>A loss that raises a rating.</b>" : am > 0 && d < 0 ? ". <b>A win that lowers a rating.</b>" : "."} That's ${sgn(cm * KOF(n), 1)} points of predicted margin for next time.`;
+    };
+    for (const id of ["fmP", "fmA", "fmN"]) $(id).addEventListener("input", draw); draw();
+  }
+  // --- a real upset, step by step: Zeigler-Royalton over Pope County, Dec. 21
+  {
+    const x = PREALL.find(x => x.season === CUR && x.g.date === "2026-12-21" && new Set([x.g.home, x.g.away]).has("Zeigler-Royalton") && new Set([x.g.home, x.g.away]).has("Pope County"));
+    const el = $("abExample");
+    if (!x) el.innerHTML = `<p>The example game isn't in the data right now.</p>`;
+    else {
+      const g = x.g, hh = HISTALL[g.home].find(h => h.date === g.date && h.opp === g.away), ha = HISTALL[g.away].find(h => h.date === g.date && h.opp === g.home);
+      const rh0 = hh.r - hh.delta, ra0 = ha.r - ha.delta, homeCourt = g.site === "home" ? P.HCA : 0, gap = rh0 - ra0 + homeCourt;
+      const pm = gap / P.S, am = g.hs - g.as, miss = am - pm, fav = pm >= 0 ? g.home : g.away, dog = fav === g.home ? g.away : g.home;
+      const pfav = pm >= 0 ? x.p : 1 - x.p, won = am > 0 ? g.home : g.away, lost = won === g.home ? g.away : g.home;
+      const sw = t => `<i class="sw" style="background:${col(t)}"></i>`;
+      el.innerHTML = `<p class="exh">${sw(won)}<b>${esc(won)} ${Math.max(g.hs, g.as)}</b>, ${sw(lost)}${esc(lost)} ${Math.min(g.hs, g.as)} · ${esc(fmt(g.date))}, ${g.site === "home" ? `at ${esc(g.home)}` : "site not listed, so counted as neutral"} · <a href="#${gid(g.date, g.away, g.home)}">game page</a></p>
+        <ol class="steps">
+          <li><b>Ratings before the game.</b> ${esc(g.home)} ${Math.round(rh0)}, ${esc(g.away)} ${Math.round(ra0)}.</li>
+          <li><b>Rating gap.</b> ${Math.round(rh0)} − ${Math.round(ra0)}${homeCourt ? ` + ${homeCourt.toFixed(1)} home court` : ""} = <b>${sgn(gap)}</b> for ${esc(g.home)}.</li>
+          <li><b>Predicted margin.</b> ${sgn(gap)} ÷ ${P.S} = <b>${esc(fav)} by ${Math.abs(pm).toFixed(1)}</b>.</li>
+          <li><b>Win chance.</b> ${esc(fav)} ${pct(pfav)}, ${esc(dog)} ${pct(1 - pfav)}.</li>
+          <li><b>What happened.</b> ${esc(won)} won by ${Math.abs(am)}. From ${esc(g.home)}'s side, the final margin was ${sgn(am)} against a predicted ${sgn(pm, 1)}: a miss of <b>${sgn(miss, 1)} points</b>${Math.abs(miss) > P.cap ? ` (counted as ${P.cap})` : ""}.</li>
+          <li><b>Ratings after.</b> With ${(hh.delta / (Math.max(-P.cap, Math.min(P.cap, miss)) * P.S)).toFixed(2)} as the step size for these teams, ${esc(g.home)} moved <b>${sgn(hh.delta)}</b> to ${Math.round(hh.r)}, and ${esc(g.away)} <b>${sgn(ha.delta)}</b> to ${Math.round(ha.r)}.</li>
+        </ol>
+        <p class="note">${esc(won)} gained because it beat its predicted margin by ${Math.abs(miss).toFixed(1)} points, not just because it won.${Math.floor(Math.abs(pm) / 2) >= 1 ? ` Even a ${esc(fav)} win by ${Math.floor(Math.abs(pm) / 2)} would have lowered ${esc(fav)}'s rating, because it would still have fallen short of the predicted ${Math.abs(pm).toFixed(1)}.` : ""}</p>`;
+    }
+    // the latest loss that raised a rating, for the "after a game" section
+    const ex = PREALL.filter(x => x.season === CUR).reverse().find(x => {
+      const hh = (HISTALL[x.g.home] || []).find(h => h.date === x.g.date && h.opp === x.g.away); if (!hh) return false;
+      const homeLost = x.g.hs < x.g.as; return SIRR[x.g.home] || SIRR[x.g.away] ? (homeLost ? hh.delta > 3 : hh.delta < -3) : false;
+    });
+    if (ex) {
+      const g = ex.g, hh = HISTALL[g.home].find(h => h.date === g.date && h.opp === g.away), loser = g.hs < g.as ? g.home : g.away, winner = loser === g.home ? g.away : g.home;
+      const dl = loser === g.home ? hh.delta : -hh.delta, pm = (loser === g.home ? 1 : -1) * ex.gap / P.S;
+      $("abLossEx").innerHTML = `A recent example: on ${esc(fmt(g.date))}, ${esc(loser)} lost to ${esc(winner)} ${Math.min(g.hs, g.as)}-${Math.max(g.hs, g.as)}, but it was predicted to lose by ${Math.abs(pm).toFixed(0)}. Its rating went <b>up ${Math.round(dl)}</b>. <a href="#${gid(g.date, g.away, g.home)}">See the game</a>.`;
+    }
+  }
+  // --- calculator
+  {
+    const el = $("abCalc");
+    el.innerHTML = `<div class="calcf"><label>Team A<input id="cA" list="teamList" value="Marion" autocomplete="off"></label>
+      <label>Team B<input id="cB" list="teamList" value="Carterville" autocomplete="off"></label>
+      <label>Where<select id="cS"><option value="a">At Team A</option><option value="b">At Team B</option><option value="n">Neutral site</option></select></label></div>
+      <div id="cOut"></div>
+      <div class="calcf"><label>What if Team A scored<input id="cSA" type="number" min="0" max="150" inputmode="numeric" placeholder="e.g. 60"></label>
+      <label>and Team B scored<input id="cSB" type="number" min="0" max="150" inputmode="numeric" placeholder="e.g. 55"></label></div>
+      <div id="cWhat"></div>`;
+    const draw = () => {
+      const A = $("cA").value.trim(), B = $("cB").value.trim(), site = $("cS").value;
+      if (!(A in R) || !(B in R) || A === B) { $("cOut").innerHTML = `<p class="note">${A === B && A ? "Pick two different teams." : "Pick two teams from the list (start typing a school's name)."}</p>`; $("cWhat").innerHTML = ""; return; }
+      const home = site === "b" ? B : A, away = home === A ? B : A, neutral = site === "n";
+      const hc = neutral ? 0 : P.HCA, gapA = rating(A) - rating(B) + (site === "a" ? hc : site === "b" ? -hc : 0), mA = gapA / P.S, pA = winP(gapA);
+      const f = forecast(home, away, neutral ? "neutral" : "home"), mHome = home === A ? mA : -mA;
+      const sA = home === A ? f.hs_pred : f.as_pred, sB = home === A ? f.as_pred : f.hs_pred;
+      $("cOut").innerHTML = `<ol class="steps">
+        <li><b>Ratings.</b> ${esc(A)} ${Math.round(rating(A))}, ${esc(B)} ${Math.round(rating(B))}.</li>
+        <li><b>Home court.</b> ${neutral ? "Neutral site: none." : `${esc(home)} at home: +${hc.toFixed(1)} rating points (1 point).`}</li>
+        <li><b>Rating gap.</b> ${sgn(gapA)} for ${esc(A)}.</li>
+        <li><b>Predicted margin.</b> ${sgn(gapA)} ÷ ${P.S} = <b>${esc(byTxt(A, B, mA))}</b>.</li>
+        <li><b>Win chance.</b> <b>${esc(A)} ${pct(pA)}</b>, ${esc(B)} ${pct(1 - pA)}.</li>
+        <li><b>Middle 50%.</b> Half the time the final margin should land between ${esc(range50Txt(home, away, mHome))}.</li>
+        <li><b>Rough score.</b> ${esc(A)} ${sA}, ${esc(B)} ${sB}.</li></ol>`;
+      const a = $("cSA").value, b = $("cSB").value;
+      if (a === "" || b === "") { $("cWhat").innerHTML = `<p class="note">Enter both scores to see how the ratings would move.</p>`; return; }
+      const am = +a - +b, n = ((G[A] || 0) + (G[B] || 0)) / 2, d = moveBy(gapA, am, n), miss = am - mA;
+      $("cWhat").innerHTML = `<p>${esc(A)} ${am > 0 ? "wins" : am < 0 ? "loses" : "ties"}${am ? ` by ${Math.abs(am)}` : ""}, ${Math.abs(miss).toFixed(1)} points ${miss >= 0 ? "better" : "worse"} than predicted${Math.abs(miss) > P.cap ? ` (counted as ${P.cap})` : ""}. Ratings would move: <b>${esc(A)} ${sgn(d)}</b> to ${Math.round(rating(A) + d)}, <b>${esc(B)} ${sgn(-d)}</b> to ${Math.round(rating(B) - d)}${am < 0 && d > 0 ? ` — ${esc(A)} goes up despite losing` : am > 0 && d < 0 ? ` — ${esc(A)} goes down despite winning` : ""}. (Step size ${KOF(n).toFixed(2)}, from about ${Math.round(n)} games played.)</p>`;
+    };
+    for (const id of ["cA", "cB", "cS", "cSA", "cSB"]) $(id).addEventListener("input", draw); draw();
+  }
+  // --- seasons table, simulation test, live record
+  {
+    const rows = [["2022-23", D.prev3_games, "Through the Mar. 6 super-sectionals, from an archived copy of A Baseline View's text scoreboard"], ["2023-24", [], "Missing"],
+      ["2024-25", D.prev2_games, "Archived scoreboard through Jan. 24, plus River-to-River sheets to Feb. 21"], ["2025-26", D.prev_games, "Some dates and the playoffs missing"], ["2026-27", D.games, "This season, updated as scores come in"]];
+    $("abSeasons").tBodies[0].innerHTML = rows.map(([s, gs, note]) => { const ds = (gs || []).map(g => g.date).sort(); return `<tr><td>${s}</td><td class="n">${gs.length ? gs.length.toLocaleString() : "–"}</td><td>${ds.length ? `${fmt(ds[0])}, ${ds[0].slice(0, 4)}` : "–"}</td><td>${ds.length ? `${fmt(ds[ds.length - 1])}, ${ds[ds.length - 1].slice(0, 4)}` : "–"}</td><td>${esc(note)}</td></tr>`; }).join("");
+    $("abSimN").textContent = (D.sims?.n || 10000).toLocaleString();
+    const st = D.simtest;
+    if (st) $("abSimTest").textContent = `Across ${Array.isArray(st.titles.races) ? st.titles.races.length : st.titles.races} past title races, the simulations scored a Brier of ${st.titles.brier.model.toFixed(3)}, against ${st.titles.brier.leader.toFixed(3)} for "the current leader wins" and ${st.titles.brier.equal.toFixed(3)} for giving every team an equal chance; the favorite won ${st.titles.fav_won} of them. Projected win totals missed by ${st.wins.mae} wins on average.`;
+    const live = LIVE_EV || [];
+    $("abLive").innerHTML = live.length ? `So far this season the model has been graded on ${live.length} games it forecast ahead of time: its favorites won ${live.filter(x => (x.p >= .5) === !!x.res).length}. <a href="#record">Full report card →</a>` : `No forward-test games graded yet. <a href="#record">Model record →</a>`;
+  }
+}
+
 const start0 = start;
-start = async function () { await start0(); setupFilterButtons(); cardTables(); mChrome(); };
+start = async function () { await start0(); setupFilterButtons(); cardTables(); mChrome(); paintThemeBtn(); };
 
 start();
 }
@@ -2378,6 +2738,93 @@ start();
   #teambody .dsk{display:none}
   #games .g,.gcards .g{border-radius:14px}
 }
+</style>
+<style>
+/* ---------- shared pieces and the wide-screen app layout ---------- */
+.star{background:none;border:0;padding:0 4px;min-height:32px;min-width:32px;font-size:20px;line-height:1;color:var(--mute);cursor:pointer;vertical-align:middle}
+.star[aria-pressed=true]{color:var(--band)}
+.star:hover{color:var(--band)}
+.tgrid .tt{position:relative}
+.tgrid .tt a{padding-right:44px}
+.tgrid .tt .star{position:absolute;right:6px;top:50%;transform:translateY(-50%)}
+#teambody .dsk{display:none}
+body.inner header.band{display:none}
+#dbar{display:none}
+@media (min-width:701px){
+  #dbar{display:flex;align-items:center;gap:6px;position:sticky;top:0;z-index:40;background:var(--band);color:#fff;padding:0 max(16px,calc((100vw - 1160px)/2));height:54px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+  #dbar .brand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:800 21px/1 "Barlow Condensed",sans-serif;margin-right:10px;white-space:nowrap}
+  #dbar .brand img{border-radius:7px}
+  #dbar .dl{display:flex;flex-wrap:nowrap;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+  #dbar .dl::-webkit-scrollbar{display:none}
+  #dbar .dl a{flex:none;display:flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:7px 9px;border-radius:9px;white-space:nowrap;opacity:.9}
+  #dbar .dl a svg{width:17px;height:17px}
+  #dbar .dl a:hover{background:rgba(255,255,255,.14);opacity:1}
+  #dbar .dl a[aria-current=page]{background:var(--bg);color:var(--ink);opacity:1}
+  #dTheme{flex:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;font-weight:600;font-size:14px;border-radius:20px;min-height:36px;padding:0 12px;white-space:nowrap}
+  header .tabs{display:none}
+  header.band{padding-block:22px 24px}
+  header h1{font-size:14px;font-family:Barlow,system-ui,sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+  header #mTitle + p{display:none}
+}
+@media (min-width:701px) and (max-width:1420px){
+  #dbar .dl a svg{display:none}
+  #dbar .dl a{font-size:14px;padding:7px 8px}
+}
+@media (min-width:701px) and (max-width:960px){
+  #dbar .brand span,#dTheme .tl{display:none}
+}
+@media (min-width:701px){
+  #mTitle{display:block;font:800 clamp(40px,5vw,58px)/1.02 "Barlow Condensed",Impact,sans-serif;margin:4px 0 6px}
+  .mainpage > .wrap > h2:first-child{display:none}
+  .mfav{display:block;margin-bottom:18px}
+  .mfav h3{font-size:24px;margin-bottom:10px}
+  .mprompt{display:flex;gap:12px;align-items:center;padding:12px 16px;border-radius:12px;background:var(--soft);font-size:15px;max-width:640px}
+  .mprompt b{font-size:22px;color:var(--band)}
+  .mday{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;margin:0 0 14px;padding:6px 0;position:sticky;top:54px;z-index:5;background:var(--bg)}
+  .mday button{flex:none;display:flex;flex-direction:column;align-items:center;min-width:78px;min-height:52px;border-radius:12px;padding:4px 12px;line-height:1.15;border:1px solid var(--line);cursor:pointer}
+  .mday button small{font-size:12px;color:var(--mute)}
+  .mday button:hover{border-color:var(--ink)}
+  .mday button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.mday button[aria-pressed=true] small{color:var(--bg);opacity:.75}
+  #games .mdayh{grid-column:1/-1;font:700 22px/1.1 "Barlow Condensed",sans-serif;color:var(--mute);margin:2px 0 -2px}
+  #gCount,#gMore{display:none!important}
+  .g.fv{border-color:var(--band);box-shadow:inset 4px 0 0 var(--band)}
+  .tbanner{display:block;border-radius:16px;margin:0 0 22px;padding:22px 26px;color:var(--tbfg)}
+  .tbanner h2{font-size:44px;margin:0 0 2px;color:inherit}
+  .tbanner p{margin:0 0 14px;opacity:.85;font-size:17px}
+  .tbanner .tbf{display:flex;gap:34px;align-items:flex-end}
+  .tbanner .tbf div b{display:block;font:800 36px/1 "Barlow Condensed",sans-serif}
+  .tbanner .tbf div span{font-size:14px;opacity:.85}
+  .tbanner button{margin-left:auto;background:rgba(255,255,255,.18);border:1px solid currentColor;color:inherit;font-weight:700;border-radius:22px;padding:0 18px;min-height:42px;cursor:pointer}
+  .tbanner button[aria-pressed=true]{background:currentColor}.tbanner button[aria-pressed=true] span{color:var(--tbbg)}
+  html{scroll-padding-top:64px}
+}
+</style>
+<style>
+/* ---------- About page ---------- */
+#about .subtabs{margin:14px 0 18px}
+.abtoc{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 18px;font-size:15px}
+.abtoc a{color:var(--mute)}
+#about h3{font-size:26px;margin:28px 0 8px;scroll-margin-top:70px}
+#about .abp > p,#about .abp > ul{max-width:760px}
+.abfig,.abcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0 16px;background:var(--bg);max-width:820px}
+.abfig svg{width:100%;height:auto;display:block;margin:6px 0}
+.sl{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:15px}
+.sl input[type=range]{width:100%;accent-color:var(--band);min-height:32px}
+.sl select{max-width:260px}
+.sl2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 18px}
+.figo{margin:4px 0 0;font-size:16px}
+details.math{border-left:4px solid var(--band);background:var(--soft);border-radius:0 10px 10px 0;padding:8px 14px;margin:10px 0 14px;max-width:800px}
+details.math summary{cursor:pointer;font-weight:700}
+.qa details{border-bottom:1px solid var(--line);padding:10px 0;max-width:800px}
+.qa summary{cursor:pointer;font-weight:700;font-size:17px}
+.qa p{margin:8px 0 2px}
+.steps{margin:6px 0 10px;padding-left:22px;display:grid;gap:6px}
+.exh{font-size:18px;margin:0 0 8px}
+.calcf{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px 16px;margin:4px 0 12px}
+.calcf label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:15px}
+.ab2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;max-width:900px}
+.ab2 .abcard{margin:0}.ab2 h3{margin-top:0!important}
+#about code{background:var(--soft);padding:1px 5px;border-radius:5px;font-size:.92em}
 </style>
 </body>
 </html>
