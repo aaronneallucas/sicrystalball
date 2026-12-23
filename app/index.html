@@ -210,7 +210,7 @@ tr[hidden]{display:none!important}
 </style>
 <section class="band" id="record" hidden><div class="wrap">
   <h2>Model record</h2>
-  <p class="lede">Two report cards with the same grades. <b>Current</b> grades the forecasts saved before tip-off this season: through Dec. 22, 2026 they came from the original win/loss Elo, and from Dec. 23 on from the margin-based ratings. <b>Backtest</b> replays a season with the margin-based model; it was tuned on 2024-25 only, so 2025-26 and this season are a fair test.</p>
+  <p class="lede">Two report cards with the same grades. <b>Current</b> grades the forecasts saved before tip-off this season: through Dec. 18, 2026 they came from the original win/loss Elo. From Dec. 19 on, the forward test of the margin-based ratings: Dec. 19–22 games regraded from forecasts built only on earlier results, later ones saved before tip-off. <b>Backtest</b> replays a season with the margin-based model; its settings were tuned on games through Dec. 18, 2026, so the backtest flatters it a little.</p>
   <div class="subtabs" role="tablist" aria-label="Report card"><button role="tab" id="rtCur" aria-selected="true" data-rt="current">Current</button><button role="tab" id="rtBt" aria-selected="false" data-rt="backtest">Backtest</button></div>
   <div class="rec">
     <div class="panel">
@@ -407,9 +407,9 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
     <li>Scores come from A Baseline View's daily scoreboard images (abaselineview.com), transcribed into data, and home, away and tournament dates from its schedule pages: the River-to-River since the start, and since Dec. 19 the 11 other leagues and the independents on its standings page, from Dec. 19 on. A game both schools list on different days within 4 days counts once; when both list it as a home game (19 games), it's treated as neutral. Every team in those images is rated, not just conference teams.</li>
     <li>IHSA ScoreZone pages are fan-reported and are not used for scores. In 44 games that appeared in both, 7 IHSA scores differed from A Baseline View's. IHSA only fills in home and away (and tournament sites) for A Baseline View's games where A Baseline View doesn't say. When the two disagree on a score, the disagreement is listed in the data notes.</li>
     <li>The backtest on the Model record tab grades a game only when both teams had played at least one earlier game in the data. A school's first game is a coin flip at 1500 and tells you nothing about the model, and statewide pastes add many of those.</li>
-    <li>Rating model (since Dec. 22, 2026): margin-based. Ratings sit on the usual 1500 scale, where 15 rating points equal 1 point on the scoreboard. A game's expected margin is the rating gap divided by 15, plus 1 point for the home team. After the game both teams move by K × (actual margin − expected margin), with the miss capped at 25 points so running up the score earns nothing past that. A team that beats its expected margin goes up even in a loss. Win chance is 1 / (1 + 10^(−gap/400)). Before Dec. 22 the forecasts came from a win/loss Elo (60 points of home court; ratings moved by K × margin factor × (result − expected chance), so a loss always cost points); those saved forecasts are kept and graded as they were made.</li>
+    <li>Rating model (since Dec. 22, 2026): margin-based. Ratings sit on the usual 1500 scale, where 18.5 rating points equal 1 point on the scoreboard. A game's expected margin is the rating gap divided by 18.5, plus 1 point for the home team. After the game both teams move by K × (actual margin − expected margin), with the miss capped at 25 points so running up the score earns nothing past that. A team that beats its expected margin goes up even in a loss. Win chance is 1 / (1 + 10^(−gap/400)). Before Dec. 22 the forecasts came from a win/loss Elo (60 points of home court; ratings moved by K × margin factor × (result − expected chance), so a loss always cost points); those saved forecasts are kept and graded as they were made.</li>
     <li>Ratings carry over between seasons. The model starts with about 1,450 games from 2022-23 (Nov. 21 to the Mar. 6 super-sectionals, from an archived copy of A Baseline View's text scoreboard). There's no data for 2023-24, so ratings are pulled back toward 1500 twice across that gap (to 49% of their distance from 1500). Adding 2022-23 moved the Brier score on this season's games from 0.182 to 0.181, a change too small to be sure of. It then replays about 650 games from 2024-25 (Nov. 25 to Jan. 24, from an archived copy of A Baseline View's text scoreboard), carries them into about 1,200 games from 2025-26 (late November to Feb. 21; some dates and the playoffs are missing), then into this season. At each new season every team is pulled 30% of the way back to 1500 for roster turnover; teams new to the data start at 1500. Adding 2024-25 improved the Brier score on this season's games from 0.185 to 0.183 and on last season's first 300 games from 0.221 to 0.197.</li>
-    <li>K starts at 0.7 for a team's first games and eases toward 0.14 (a team that beats its expected margin by 10 late in the season gains about 1.4 points of margin, 21 rating points). At a new season ratings are pulled 20% back toward 1500. These settings were tuned on the 2024-25 season only, then frozen on Dec. 22, 2026; in backtests on 2025-26 and this season, which tuning never saw, the margin model picked 77.6–77.9% of winners against 74.9–75.6% for the win/loss Elo, with a better Brier score (0.154–0.155 against 0.164–0.165) and margin miss (11.5–13.0 against 12.4–13.8 points). From then on the settings don't change, so the live log is a fair test. Each time new results come in, every upcoming game gets a new saved forecast; earlier versions are kept, and each is graded once the game is played.</li>
+    <li>K starts at 0.77 for a team's first games and eases toward 0.11 (a team that beats its expected margin by 10 late in the season gains about 1.1 points of margin). At a new season ratings keep 95% of their distance from 1500. The margin model was first tuned on 2024-25 alone; in backtests on 2025-26 and this season, which that tuning never saw, it picked 77.6–77.9% of winners against 74.9–75.6% for the win/loss Elo, with a better Brier score (0.154–0.155 against 0.164–0.165) and margin miss (11.5–13.0 against 12.4–13.8 points). The final settings were then tuned on every game from 2024-25 through Dec. 18, 2026 and frozen on Dec. 22, 2026, so the forward test starts with the Dec. 19 games: those through Dec. 22 are regraded with forecasts built only from earlier results, and from then on every forecast is saved before tip-off. The Backtest tab grades games these settings were tuned on, so it flatters the model a little. Each time new results come in, every upcoming game gets a new saved forecast; earlier versions are kept, and each is graded once the game is played.</li>
     <li>Predicted margin: the rating gap times <span id="ppe2">–</span> points per 100 rating points (fixed by the model). This is what the app shows on cards, charts and hover text. In backtests it misses by 12 to 14 points on average, against 18 for guessing a tie and about 14 to 15 for averaging the two teams' typical margins so far.</li>
     <li>Rough score (game pages only): each team's expected points are the average of its own scoring and its opponent's points allowed this season, each padded with two games of the area average (<span id="ppg">–</span> points) so teams with few games don't swing wildly. Both scores are then shifted so their gap matches the predicted margin. Team scores miss by about 9 points each, only about 10% better than just using each team's averages, so they're shown as a rough guide.</li>
     <li>Other leagues and their divisions come from A Baseline View's standings page, and school colors from the banners on its schedule pages (the River-to-River colors were picked by hand). Teams outside those leagues show in grey.</li>
@@ -456,9 +456,9 @@ const col = t => (COLORS[t] || GREY)[0];
 
 // margin-based ratings, switched and frozen 2026-12-22 (same as elo.py, which writes the saved forecasts).
 // S rating points = 1 scoreboard point; after each game both teams move by K x (actual margin - expected), miss capped at +-cap
-const P = {model: "margin", K0: 0.7, K1: 0.14, tau: 4, HCA_pts: 1, cap: 25, carry: 0.8, carryGames: 3, S: 15};
+const P = {model: "margin", K0: 0.77, K1: 0.112, tau: 4, HCA_pts: 1, cap: 25, carry: 0.95, carryGames: 3, S: 18.5};
 P.HCA = P.HCA_pts * P.S;
-const SWITCHED = "2026-12-22";
+const SWITCHED = "2026-12-22", FWD = "2026-12-19";   // forward test of the margin model starts Dec. 19
 let D, R = {}, G = {}, HIST = {}, PRE = [], SIRR = {}, PPE = 0.06, PTS = {}, L = 54;
 
 // running stats for the walk-forward score backtest: only games already played feed each prediction
@@ -579,7 +579,12 @@ function card(s, f, opts = {}) {
 const gkey = f => `${f.date}|${f.home}|${f.away}`;
 function versions() {
   const m = new Map();
-  for (const f of D.forecasts || []) { if (!m.has(gkey(f))) m.set(gkey(f), []); m.get(gkey(f)).push(f); }
+  for (const f of D.forecasts || []) {
+    // from the forward-test start on, the site shows and grades the margin model's forecasts; the old
+    // win/loss Elo versions for those games stay in forecast_log.json
+    if (f.date >= FWD && f.model !== "margin") continue;
+    if (!m.has(gkey(f))) m.set(gkey(f), []); m.get(gkey(f)).push(f);
+  }
   for (const v of m.values()) v.sort((a, b) => a.data_through < b.data_through ? -1 : 1);
   return m;
 }
@@ -940,6 +945,7 @@ function renderRecord() {
   // a version is graded live only if it was saved before tip-off: built from earlier results, not flagged as
   // logged late, and either saved before game day or, for newer versions with a saved time, before noon on game day
   const beforeTip = v => {
+    if (v.retro) return true;   // forward-test regrade: built only from results before the game, settings tuned through Dec. 18
     if (v.late) return false;
     if (v.made < v.date) return true;
     if (v.made > v.date) return false;
@@ -969,7 +975,7 @@ function renderRecord() {
     return {season: CUR, g: {date: f.date, home: f.home, away: f.away, hs, as, ot: g.ot || "", site: f.neutral ? "neutral" : "home"}, p: f.p, res: homeWon, sp: {m: f.margin, hs: f.hs_pred, as: f.as_pred, hn, an}};
   }).sort((a, b) => byDate(a.g, b.g));
   const pendingGames = [...vmap.values()].filter(vs => vs[0].date > D.updated).length;
-  $("liveNote").textContent = `Forecasts for games through Dec. 22, 2026 came from the win/loss Elo (frozen Dec. 19); later games use the margin-based ratings (frozen ${fmt(D.model?.frozen || SWITCHED)}). Every update saves a new version of the forecast for each game not yet played, so a game can have several. ${nVers} versions saved for ${vmap.size} games; ${graded.length} game${graded.length === 1 ? "" : "s"} graded, ${pendingGames} still to be played. Versions are never edited; grades are recomputed from the latest scores, so a corrected or late-reported score updates its grade.`;
+  $("liveNote").textContent = `Games through Dec. 18, 2026 are graded on the win/loss Elo (frozen Dec. 19); from Dec. 19 on, on the margin-based ratings (frozen ${fmt(D.model?.frozen || SWITCHED)}; Dec. 19–22 regraded from earlier results only). Every update saves a new version of the forecast for each game not yet played, so a game can have several. ${nVers} versions saved for ${vmap.size} games; ${graded.length} game${graded.length === 1 ? "" : "s"} graded, ${pendingGames} still to be played. Versions are never edited; grades are recomputed from the latest scores, so a corrected or late-reported score updates its grade.`;
   if (!graded.length) {
     const next = [...vmap.values()].map(vs => vs[0]).filter(f => f.date > D.updated).sort(byDate)[0];
     $("live").innerHTML = `<div class="empty">No logged games have been played yet. The first ones tip off ${next ? fmt(next.date) : "soon"}. Once scores are in, each game is graded on its final pre-game forecast, and every earlier version is graded too, grouped by how far ahead it was made.</div>`;
@@ -1328,7 +1334,7 @@ function renderGame(id) {
   const VSHOW = 5, vlist = e.vs.map((v, i) => ({v, i})).reverse();
   // a version is the final pre-game one only once no later one can come: the game is played or it was built from results through the day before
   const dayBefore = (() => { const d = dt(e.date); d.setDate(d.getDate() - 1); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; })();
-  const status = v => v.data_through >= e.date ? "After tip-off; not graded" : v.late || v.made > e.date || (v.made === e.date && v.made_at && +new Intl.DateTimeFormat("en-US", {timeZone: "America/Chicago", hour: "numeric", hourCycle: "h23"}).format(new Date(v.made_at.replace("Z", ":00Z"))) >= 12) ? "Logged after tip-off; not graded" : v !== saved ? "Earlier" : (TIPPED(e) || v.data_through >= dayBefore) ? "Final pre-game" : "Latest so far";
+  const status = v => v.data_through >= e.date ? "After tip-off; not graded" : v.retro ? (v !== saved ? "Earlier" : "Final pre-game (margin model, regraded from earlier results)") : v.late || v.made > e.date || (v.made === e.date && v.made_at && +new Intl.DateTimeFormat("en-US", {timeZone: "America/Chicago", hour: "numeric", hourCycle: "h23"}).format(new Date(v.made_at.replace("Z", ":00Z"))) >= 12) ? "Logged after tip-off; not graded" : v !== saved ? "Earlier" : (TIPPED(e) || v.data_through >= dayBefore) ? "Final pre-game" : "Latest so far";
   const vrow = ({v, i}, k) => `<tr${k >= VSHOW ? ' class="vmore" hidden' : ""}><td>${i + 1}</td><td>${fmt(v.data_through)}</td><td class="n">${pct(v.p)}</td><td class="n">${esc(byTxt(e.home, e.away, v.margin))}</td><td>${status(v)}</td></tr>`;
   // mode "p": each team's win chance; mode "m": predicted margin (home side up, away side down)
   const vchart = mode => {

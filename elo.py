@@ -8,14 +8,16 @@ Run after build_data.py:  python3 elo.py YYYY-MM-DD   (date the forecasts are ma
 import json, math, os, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-# Margin-based ratings (switched on 2026-12-22; settings tuned on 2024-25 only and frozen that day).
+# Margin-based ratings (switched on 2026-12-22). Settings tuned on every game from 2024-25 through Dec. 18, 2026
+# (2022-23 as warm-up) and frozen Dec. 22; the forward test runs from Dec. 19 on.
 # Ratings are on the familiar 1500 scale: S rating points = 1 point on the scoreboard. A game's expected
 # margin is (rating gap incl. home court) / S; after it, both teams move by K x (actual margin - expected),
 # with the miss capped at +-cap points, so a team that beats its expected margin goes up even in a loss.
-P = {"model": "margin", "K0": 0.7, "K1": 0.14, "tau": 4, "HCA_pts": 1, "cap": 25, "carry": 0.8, "carryGames": 3, "S": 15}
+P = {"model": "margin", "K0": 0.77, "K1": 0.112, "tau": 4, "HCA_pts": 1, "cap": 25, "carry": 0.95, "carryGames": 3, "S": 18.5}
 P["HCA"] = P["HCA_pts"] * P["S"]          # home court in rating points
 FROZEN = "2026-12-22"
 SWITCHED = "2026-12-22"
+FWD = "2026-12-19"   # forward test start: games from here on are graded on the margin model's forecasts
 # the win/loss Elo used for saved forecasts before the switch (kept for the record)
 P_OLD = {"model": "elo", "K0": 130, "K1": 60, "tau": 8, "HCA": 60, "carry": 0.7, "carryGames": 3, "frozen": "2026-12-19"}
 
@@ -88,6 +90,9 @@ if __name__ == "__main__":
     through = data["updated"]
     logp = os.path.join(ROOT, "forecast_log.json")
     log = json.load(open(logp)) if os.path.exists(logp) else []
+    # forward-test regrade: margin-model forecasts for games from Dec. 19 through today, each built only from
+    # results dated before that game (the settings were tuned through Dec. 18). Made once, then kept as they are.
+    retro = [f for f in log if f.get("retro")]; log = [f for f in log if not f.get("retro")]
     for f in log: f.setdefault("data_through", "2026-12-18")   # first batch (made Dec. 19) used results through Dec. 18
     # rerunning with the same results replaces only that same version, so reruns don't stack duplicates
     # a game whose forecast comes out the same keeps the save date it first had
@@ -112,6 +117,20 @@ if __name__ == "__main__":
         new.append({**stamp, "data_through": through, "date": s["date"], "home": s["home"], "away": s["away"],
                     "conf": s["conf"], "neutral": bool(s.get("neutral")), "rated": s["home"] in R and s["away"] in R, "model": P["model"], **f})
     log = log + new
+    have = {(f["date"], f["home"], f["away"]) for f in retro}
+    want = sorted({(f["date"], f["home"], f["away"], f["conf"], f["neutral"]) for f in log
+                   if FWD <= f["date"] <= made and not f.get("void")})
+    for date, home, away, conf, neu in want:
+        if (date, home, away) in have: continue
+        before = dict(data, games=[g for g in data["games"] if g["date"] < date])
+        Rb, ppe_b = run(before)
+        ptsb, _ = points(before)
+        thr = max(g["date"] for g in before["games"])
+        f = forecast(Rb, ppe_b, ptsb, home, away, neutral=neu)
+        retro.append({"made": made, "made_at": datetime.now(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%MZ"), "data_through": thr,
+                      "date": date, "home": home, "away": away, "conf": conf, "neutral": neu,
+                      "rated": home in Rb and away in Rb, "model": P["model"], "retro": True, **f})
+    log = log + retro
     json.dump(log, open(logp, "w"), indent=1)
     data["forecasts"] = [v for v in log if not v.get("void")]  # games that were never played stay in the log, off the site
     data["model"] = {"settings": P, "frozen": FROZEN, "switched": SWITCHED, "old": P_OLD, "ppe": round(ppe, 5), "league_ppg": round(L, 2)}
