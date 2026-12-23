@@ -29,7 +29,7 @@ def season_inverse(data):
     fitp = elo.fit(games, prior)
     return {t: fitp.get(t, 0.0) for t in teams}, np.linalg.inv(M), ix
 
-def simulate(tr, base, Minv, gix, results, rng, N):
+def simulate(tr, base, Minv, gix, results, rng, N, coin=False):
     """Returns (team list, per game id: (A, B, W, L) index arrays over runs, placement dict)."""
     field = sorted({t for g in tr["games"] for t in (g["a"], g["b"]) if ":" not in t})
     k = len(field); loc = {t: i for i, t in enumerate(field)}
@@ -50,6 +50,8 @@ def simulate(tr, base, Minv, gix, results, rng, N):
         fixed = results.get(pair(g["date"], field[A[0]], field[Bs[0]])) if (A == A[0]).all() and (Bs == Bs[0]).all() else None
         if fixed:   # already played: it's in the fit; copy the result
             won = np.full(N, (fixed["hs"] > fixed["as"]) == (fixed["home"] == field[hc[0]]))
+        elif coin:   # every unplayed game a fair coin flip, ratings untouched
+            won = rng.random(N) < 0.5
         else:
             em = x[runs, hc] - x[runs, ac] + P["HCA_pts"] * home
             d = em + SD * rng.standard_normal(N); won = d > 0

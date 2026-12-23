@@ -1771,7 +1771,7 @@ async function setupDownloads() {
 
 // ---------- simulations ----------
 const titleName = t => t.div ? `${confName(t.conf)} ${t.conf === "SIRR" ? `${t.div} Division` : t.div}` : confName(t.conf);
-// a chance shown in a box: an outcome every run agrees on, because the games that decide it are already played, is a checkmark
+// a chance shown in a box: an outcome that is truly decided (games already played, or a title clinched) is a checkmark; the simulations mark anything merely very likely as 0.9999
 const p1t = x => x >= 0.995 && x < 1 ? ">99%" : x > 0 && x < 0.005 ? "<1%" : `${Math.round(x * 100)}%`;
 const p1 = x => x === 1 ? `<span class="lock" title="Locked in: already decided" aria-label="Locked in">✓</span>` : p1t(x);
 const shade = x => `background:color-mix(in srgb, var(--band) ${Math.round(Math.min(1, x) * 85)}%, transparent);color:${x > 0.75 ? "#fff" : "var(--ink)"};font-weight:${x > 0.3 ? 700 : 400}`;

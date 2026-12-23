@@ -126,6 +126,43 @@ def shootouts(canon):
         out.append(so)
     return sorted(out, key=lambda s: s["date"])
 
+def lock_check(real, coin):
+    """A chance shows as decided (exactly 1 or 0) only if it is also 1 or 0 when every unplayed game is a coin flip.
+    Otherwise a lopsided game that happened to go one way in all 10,000 runs would look settled. Those become
+    0.9999 or 0.0001, which the site shows as >99% and <1%."""
+    def key(x):
+        if isinstance(x, dict):
+            if "team" in x: return x["team"]
+            if "a" in x and "b" in x and "share" in x: return (x["a"], x["b"])
+            if "id" in x: return x["id"]
+        return None
+    def walk(r, c):
+        if isinstance(r, dict):
+            for k, v in r.items():
+                if k in ("now", "proj_w", "proj_l", "avg_place", "place") and not isinstance(v, list): continue   # counts, not chances
+                if k == "games" and not isinstance(v, list): continue
+                if isinstance(v, (int, float)) and not isinstance(v, bool):
+                    cv = c.get(k) if isinstance(c, dict) else None
+                    r[k] = fix(v, cv)
+                elif isinstance(v, (dict, list)):
+                    walk(v, c.get(k, {} if isinstance(v, dict) else []) if isinstance(c, dict) else ({} if isinstance(v, dict) else []))
+        elif isinstance(r, list):
+            if r and all(isinstance(v, dict) for v in r):
+                cm = {key(v): v for v in c if isinstance(v, dict)} if isinstance(c, list) else {}
+                for v in r: walk(v, cm.get(key(v), {}))
+            else:
+                for i, v in enumerate(r):
+                    if isinstance(v, (int, float)) and not isinstance(v, bool):
+                        r[i] = fix(v, c[i] if isinstance(c, list) and i < len(c) else None)
+    def fix(v, cv):
+        if v == 1 and (cv is None or cv < 1): return 0.9999
+        if v == 0 and cv is not None and cv > 0: return 0.0001
+        return v
+    walk(real.get("teams", []), coin.get("teams", []))
+    walk(real.get("games", []), coin.get("games", []))
+    if "shared" in real: real["shared"] = fix(real["shared"], coin.get("shared"))
+
+
 def main():
     data = json.load(open(os.path.join(ROOT, "app", "data.json")))
     R0, ppe = elo.run(data); G0 = elo.run.G
@@ -212,99 +249,111 @@ def main():
                     u["left"].append(f)
                     for t, w in ((h, won), (a, ~won)):
                         if t in u["sw"]: u["sw"][t] += w; u["sl"][t] += ~w
-    for tr in tours:
-        field, tg, place = tsim.simulate(tr, base, Minv, gix, results, trng, N)
-        gl = np.array([ix[t] for t in field])   # tournament-local index -> season-sim index
-        st = tstate[tr["slug"]]
-        if tr.get("kind") == "rr":
-            for g in tr["games"]:
-                A, Bs, Wn, Ln, hc, ac, won = tg[g["id"]]
-                rr_out[tr["slug"]].append((field[hc[0]], field[ac[0]], won))
-        else:
-            for gid, (A, Bs, Wn, Ln, hc, ac, won) in tg.items():
-                st["W"][gid], st["L"][gid] = gl[Wn], gl[Ln]
-                st.setdefault("pairs", {})[gid] = (gl[A], gl[Bs], gl[Wn])
-            for p_, v in place.items(): st["place"][p_] = gl[v]
     out = {"run": data["updated"], "n": N, "tournaments": [], "titles": [], "pending": []}
     for tr in all_tours:
         if tr.get("simulate", True): continue
         field = sorted({t for g in tr["games"] for t in (g["a"], g["b"])})
         out["pending"].append({k: v for k, v in tr.items() if k != "simulate"} | {"field": field})
-    # ---- round robins and pools: tournament records ----
-    for tr in rrs:
-        field = sorted({t for g in tr["games"] for t in (g["a"], g["b"])})
-        W = {t: np.zeros(N, dtype=np.int32) for t in field}; L = {t: np.zeros(N, dtype=np.int32) for t in field}
-        now = {t: [0, 0] for t in field}
-        for h, a, won in rr_out[tr["slug"]]:
-            W[h] += won; L[h] += ~won; W[a] += ~won; L[a] += won
-        for g in tr["games"]:
-            r = results.get(pair(g["date"], g["a"], g["b"]))
-            if r:
-                w, l = (r["home"], r["away"]) if r["hs"] > r["as"] else (r["away"], r["home"])
-                now[w][0] += 1; now[l][1] += 1
-        Wm = np.stack([W[t] for t in field]); Lm = np.stack([L[t] for t in field])
-        pct = Wm / np.maximum(Wm + Lm, 1)
-        top = np.isclose(pct, pct.max(axis=0)[None, :]); nt = top.sum(axis=0)
-        ngames = {t: sum(1 for g in tr["games"] if t in (g["a"], g["b"])) for t in field}
-        rows = []
-        for i, t in enumerate(field):
-            dist = [round(float(np.mean(W[t] == k)), 4) for k in range(ngames[t] + 1)]
-            rows.append({"team": t, "now": now[t], "games": ngames[t], "proj_w": round(float(W[t].mean()), 2),
-                         "best": round(float(top[i].mean()), 4), "outright": round(float((top[i] & (nt == 1)).mean()), 4), "wins": dist,
-                         "unbeaten": round(float(np.mean(L[t] == 0)), 4)})
-        rows.sort(key=lambda r: (-r["best"], -r["proj_w"]))
-        out["tournaments"].append({k: v for k, v in tr.items() if k != "simulate"} | {"teams": rows, "shared": round(float((nt > 1).mean()), 4)})
-    # ---- bracket tournaments ----
-    for tr in brackets:
-        st = tstate[tr["slug"]]
-        field = [t for g in tr["games"] for t in (g["a"], g["b"]) if ":" not in t]
-        rows = []
-        main_only = tr.get("main_only")
-        for t in field:
-            if main_only: rows.append({"team": t}); continue
-            pl = [float(np.mean(st["place"][k] == ix[t])) for k in range(1, len(field) + 1)]
-            rows.append({"team": t, "place": [round(x, 4) for x in pl],
-                         "avg_place": round(sum((k + 1) * x for k, x in enumerate(pl)), 2)})
-        # chance to reach each later game and how each game's matchup could look
-        games = []
-        for g in tr["games"]:
-            A, B, Wn = st["pairs"][g["id"]]
-            reach = {}
-            for t in field:
-                i = ix[t]; r = float(np.mean((A == i) | (B == i)))
-                if r > 0: reach[t] = {"in": round(r, 4), "win": round(float(np.mean(Wn == i)), 4)}
-            # most common pairings
-            key = np.minimum(A, B) * 10000 + np.maximum(A, B)
-            u, c = np.unique(key, return_counts=True)
-            top = sorted(zip(c, u), reverse=True)[:6]
-            mus = []
-            for cnt, kk in top:
-                x, y = teams[kk // 10000], teams[kk % 10000]
-                sel = key == kk
-                mus.append({"a": x, "b": y, "share": round(cnt / N, 4), "a_wins": round(float(np.mean(Wn[sel] == ix[x])), 4)})
-            games.append({**g, "reach": reach, "matchups": mus})
-        # chance to win each round of the main bracket
-        rounds = []
-        if tr.get("bracket"):
-            ids = [tr["bracket"]["order"]] + [rd["games"] for rd in tr["bracket"]["rounds"]]
-            names = ["First round"] + [rd["name"] for rd in tr["bracket"]["rounds"]]
-            for nm, gids in zip(names, ids): rounds.append({"name": nm, "games": gids})
-        gby = {g["id"]: g for g in games}
-        for r in rows:
-            t = r["team"]
-            r["round_wins"] = [round(sum(gby[g]["reach"].get(t, {}).get("win", 0) for g in rd["games"]), 4) for rd in rounds]
-            if main_only:
-                r["champ"] = r["round_wins"][-1] if rounds else 0
-                r["final"] = round(sum(gby[g]["reach"].get(t, {}).get("in", 0) for g in rounds[-1]["games"]), 4) if rounds else 0
-                r["semi"] = r["round_wins"][0]
-                r["avg_place"] = None
+    def build_tours(coin):
+        """Tournament outputs. coin=True plays every unplayed game as a coin flip: used to tell what is truly decided."""
+        tstate = {tr["slug"]: {"W": {}, "L": {}, "place": {}} for tr in tours}
+        rr_out = {tr["slug"]: [] for tr in rrs}
+        res = []
+        for tr in tours:
+            field, tg, place = tsim.simulate(tr, base, Minv, gix, results, trng, N, coin=coin)
+            gl = np.array([ix[t] for t in field])   # tournament-local index -> season-sim index
+            st = tstate[tr["slug"]]
+            if tr.get("kind") == "rr":
+                for g in tr["games"]:
+                    A, Bs, Wn, Ln, hc, ac, won = tg[g["id"]]
+                    rr_out[tr["slug"]].append((field[hc[0]], field[ac[0]], won))
             else:
-                r["final"] = round(r["place"][0] + r["place"][1], 4)
-                r["semi"] = round(sum(r["place"][:4]), 4)
-                r["champ"] = r["place"][0]
-        rows.sort(key=lambda r: (-r["champ"], -sum(r["round_wins"])))
-        tr = dict(tr); tr["rounds"] = [rd["name"] for rd in rounds]
-        out["tournaments"].append({k: v for k, v in tr.items() if k not in ("games", "simulate")} | {"teams": rows, "games": games})
+                for gid, (A, Bs, Wn, Ln, hc, ac, won) in tg.items():
+                    st["W"][gid], st["L"][gid] = gl[Wn], gl[Ln]
+                    st.setdefault("pairs", {})[gid] = (gl[A], gl[Bs], gl[Wn])
+                for p_, v in place.items(): st["place"][p_] = gl[v]
+        # ---- round robins and pools: tournament records ----
+        for tr in rrs:
+            field = sorted({t for g in tr["games"] for t in (g["a"], g["b"])})
+            W = {t: np.zeros(N, dtype=np.int32) for t in field}; L = {t: np.zeros(N, dtype=np.int32) for t in field}
+            now = {t: [0, 0] for t in field}
+            for h, a, won in rr_out[tr["slug"]]:
+                W[h] += won; L[h] += ~won; W[a] += ~won; L[a] += won
+            for g in tr["games"]:
+                r = results.get(pair(g["date"], g["a"], g["b"]))
+                if r:
+                    w, l = (r["home"], r["away"]) if r["hs"] > r["as"] else (r["away"], r["home"])
+                    now[w][0] += 1; now[l][1] += 1
+            Wm = np.stack([W[t] for t in field]); Lm = np.stack([L[t] for t in field])
+            pct = Wm / np.maximum(Wm + Lm, 1)
+            top = np.isclose(pct, pct.max(axis=0)[None, :]); nt = top.sum(axis=0)
+            ngames = {t: sum(1 for g in tr["games"] if t in (g["a"], g["b"])) for t in field}
+            rows = []
+            for i, t in enumerate(field):
+                dist = [round(float(np.mean(W[t] == k)), 4) for k in range(ngames[t] + 1)]
+                rows.append({"team": t, "now": now[t], "games": ngames[t], "proj_w": round(float(W[t].mean()), 2),
+                             "best": round(float(top[i].mean()), 4), "outright": round(float((top[i] & (nt == 1)).mean()), 4), "wins": dist,
+                             "unbeaten": round(float(np.mean(L[t] == 0)), 4)})
+            rows.sort(key=lambda r: (-r["best"], -r["proj_w"]))
+            res.append({k: v for k, v in tr.items() if k != "simulate"} | {"teams": rows, "shared": round(float((nt > 1).mean()), 4)})
+        # ---- bracket tournaments ----
+        for tr in brackets:
+            st = tstate[tr["slug"]]
+            field = [t for g in tr["games"] for t in (g["a"], g["b"]) if ":" not in t]
+            rows = []
+            main_only = tr.get("main_only")
+            for t in field:
+                if main_only: rows.append({"team": t}); continue
+                pl = [float(np.mean(st["place"][k] == ix[t])) for k in range(1, len(field) + 1)]
+                rows.append({"team": t, "place": [round(x, 4) for x in pl],
+                             "avg_place": round(sum((k + 1) * x for k, x in enumerate(pl)), 2)})
+            # chance to reach each later game and how each game's matchup could look
+            games = []
+            for g in tr["games"]:
+                A, B, Wn = st["pairs"][g["id"]]
+                reach = {}
+                for t in field:
+                    i = ix[t]; r = float(np.mean((A == i) | (B == i)))
+                    if r > 0: reach[t] = {"in": round(r, 4), "win": round(float(np.mean(Wn == i)), 4)}
+                # most common pairings
+                key = np.minimum(A, B) * 10000 + np.maximum(A, B)
+                u, c = np.unique(key, return_counts=True)
+                top = sorted(zip(c, u), reverse=True)[:6]
+                mus = []
+                for cnt, kk in top:
+                    x, y = teams[kk // 10000], teams[kk % 10000]
+                    sel = key == kk
+                    mus.append({"a": x, "b": y, "share": round(cnt / N, 4), "a_wins": round(float(np.mean(Wn[sel] == ix[x])), 4)})
+                games.append({**g, "reach": reach, "matchups": mus})
+            # chance to win each round of the main bracket
+            rounds = []
+            if tr.get("bracket"):
+                ids = [tr["bracket"]["order"]] + [rd["games"] for rd in tr["bracket"]["rounds"]]
+                names = ["First round"] + [rd["name"] for rd in tr["bracket"]["rounds"]]
+                for nm, gids in zip(names, ids): rounds.append({"name": nm, "games": gids})
+            gby = {g["id"]: g for g in games}
+            for r in rows:
+                t = r["team"]
+                r["round_wins"] = [round(sum(gby[g]["reach"].get(t, {}).get("win", 0) for g in rd["games"]), 4) for rd in rounds]
+                if main_only:
+                    r["champ"] = r["round_wins"][-1] if rounds else 0
+                    r["final"] = round(sum(gby[g]["reach"].get(t, {}).get("in", 0) for g in rounds[-1]["games"]), 4) if rounds else 0
+                    r["semi"] = r["round_wins"][0]
+                    r["avg_place"] = None
+                else:
+                    r["final"] = round(r["place"][0] + r["place"][1], 4)
+                    r["semi"] = round(sum(r["place"][:4]), 4)
+                    r["champ"] = r["place"][0]
+            rows.sort(key=lambda r: (-r["champ"], -sum(r["round_wins"])))
+            tr = dict(tr); tr["rounds"] = [rd["name"] for rd in rounds]
+            res.append({k: v for k, v in tr.items() if k not in ("games", "simulate")} | {"teams": rows, "games": games})
+
+        return res
+
+    real = build_tours(False)
+    coin = {t["slug"]: t for t in build_tours(True)}
+    for t in real: lock_check(t, coin[t["slug"]])
+    out["tournaments"] += real
     # ---- titles ----
     for u in units:
         ts = u["teams"]
@@ -325,6 +374,17 @@ def main():
                          "proj_w": round(float(W[i].mean()), 2), "proj_l": round(float(L[i].mean()), 2),
                          "title": round(float(top[i].mean()), 4), "outright": round(float((top[i] & (nt == 1)).mean()), 4),
                          "season_w": round(float(overall_w[t].mean()), 1), "season_l": round(float(overall_l[t].mean()), 1)})
+        # a title only shows as decided when it's clinched (or ruled out) on paper: even losing every game left, the team's
+        # record is at least as good as any rival's would be after winning all of theirs
+        def pc(w, l): return w / (w + l) if w + l else 0.0
+        lo = {r["team"]: pc(r["w"], r["l"] + r["left"]) for r in rows}; hi = {r["team"]: pc(r["w"] + r["left"], r["l"]) for r in rows}
+        for r in rows:
+            t = r["team"]; others = [o for o in lo if o != t]
+            clinch = all(lo[t] >= hi[o] for o in others); clinch_out = all(lo[t] > hi[o] for o in others)
+            out_ = any(lo[o] > hi[t] for o in others); out_o = any(lo[o] >= hi[t] for o in others)
+            for k, sure, gone in (("title", clinch, out_), ("outright", clinch_out, out_o)):
+                if r[k] == 1 and not sure: r[k] = 0.9999
+                elif r[k] == 0 and not gone: r[k] = 0.0001
         rows.sort(key=lambda r: (-r["title"], -r["proj_w"]))
         seen = set(); games_left = []
         for f in u["left"]:
