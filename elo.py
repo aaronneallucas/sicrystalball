@@ -8,8 +8,24 @@ Run after build_data.py:  python3 elo.py YYYY-MM-DD   (date the forecasts are ma
 import json, math, os, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-P = {"K0": 130, "K1": 60, "tau": 8, "HCA": 60, "carry": 0.7, "carryGames": 3}
-FROZEN = "2026-12-19"
+# Margin-based ratings (switched on 2026-12-22; settings tuned on 2024-25 only and frozen that day).
+# Ratings are on the familiar 1500 scale: S rating points = 1 point on the scoreboard. A game's expected
+# margin is (rating gap incl. home court) / S; after it, both teams move by K x (actual margin - expected),
+# with the miss capped at +-cap points, so a team that beats its expected margin goes up even in a loss.
+P = {"model": "margin", "K0": 0.7, "K1": 0.14, "tau": 4, "HCA_pts": 1, "cap": 25, "carry": 0.8, "carryGames": 3, "S": 15}
+P["HCA"] = P["HCA_pts"] * P["S"]          # home court in rating points
+FROZEN = "2026-12-22"
+SWITCHED = "2026-12-22"
+# the win/loss Elo used for saved forecasts before the switch (kept for the record)
+P_OLD = {"model": "elo", "K0": 130, "K1": 60, "tau": 8, "HCA": 60, "carry": 0.7, "carryGames": 3, "frozen": "2026-12-19"}
+
+def delta(gap, margin, gh, ga):
+    """Rating change for the home side. gap: home rating - away rating (+ home court); margin: home - away points.
+    Works on numbers or numpy arrays."""
+    import numpy as np
+    k = P["K1"] + (P["K0"] - P["K1"]) * np.exp(-((gh + ga) / 2) / P["tau"])
+    miss = np.clip(margin - gap / P["S"], -P["cap"], P["cap"])
+    return k * miss * P["S"]
 
 def win_p(gap): return 1 / (1 + 10 ** (-gap / 400))
 
@@ -17,10 +33,7 @@ def run(data):
     R, G = {}, {}
     def update(g):
         gap = R[g["home"]] + (P["HCA"] if g["site"] == "home" else 0) - R[g["away"]]
-        p, res, mov = win_p(gap), (1 if g["hs"] > g["as"] else 0), abs(g["hs"] - g["as"])
-        wgap = gap if res else -gap
-        k = P["K1"] + (P["K0"] - P["K1"]) * math.exp(-((G[g["home"]] + G[g["away"]]) / 2) / P["tau"])
-        d = k * ((mov + 3) ** 0.8) / (7.5 + 0.006 * wgap) * (res - p)
+        d = float(delta(gap, g["hs"] - g["as"], G[g["home"]], G[g["away"]]))
         R[g["home"]] += d; R[g["away"]] -= d; G[g["home"]] += 1; G[g["away"]] += 1
         return gap
     # oldest season first; "gap" = seasons since the one before it (2023-24 is missing, so 2022-23 -> 2024-25 is 2)
@@ -44,7 +57,7 @@ def run(data):
         gap = update(g)
         sxy += gap * (g["hs"] - g["as"]); sxx += gap * gap
     run.G = G   # games-played counts, for the simulations
-    return R, sxy / sxx
+    return R, 1 / P["S"]   # points per rating point is fixed by the model
 
 def points(data):
     pf, pa, n = {}, {}, {}
@@ -97,11 +110,11 @@ if __name__ == "__main__":
         stamp = {"made": old["made"], "made_at": old.get("made_at")} if same else {"made": made, "made_at": datetime.now(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%MZ")}
         if not stamp["made_at"]: stamp.pop("made_at")
         new.append({**stamp, "data_through": through, "date": s["date"], "home": s["home"], "away": s["away"],
-                    "conf": s["conf"], "neutral": bool(s.get("neutral")), "rated": s["home"] in R and s["away"] in R, **f})
+                    "conf": s["conf"], "neutral": bool(s.get("neutral")), "rated": s["home"] in R and s["away"] in R, "model": P["model"], **f})
     log = log + new
     json.dump(log, open(logp, "w"), indent=1)
     data["forecasts"] = [v for v in log if not v.get("void")]  # games that were never played stay in the log, off the site
-    data["model"] = {"settings": P, "frozen": FROZEN, "ppe": round(ppe, 5), "league_ppg": round(L, 2)}
+    data["model"] = {"settings": P, "frozen": FROZEN, "switched": SWITCHED, "old": P_OLD, "ppe": round(ppe, 5), "league_ppg": round(L, 2)}
     json.dump(data, open(path, "w"), indent=1)
     games = {(f["date"], f["home"], f["away"]) for f in log}
     print(f"{len(log)} versions for {len(games)} games; {len(new)} added with results through {through}")

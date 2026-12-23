@@ -35,14 +35,12 @@ def ratings_at(data, season, cutoff):
             if name == season and g["date"] >= cutoff: break
             for t in (g["home"], g["away"]): R.setdefault(t, 1500.0); G.setdefault(t, 0)
             gp = R[g["home"]] + (P["HCA"] if g["site"] == "home" else 0) - R[g["away"]]
-            p, res, mov = elo.win_p(gp), (1 if g["hs"] > g["as"] else 0), abs(g["hs"] - g["as"])
-            k = P["K1"] + (P["K0"] - P["K1"]) * math.exp(-((G[g["home"]] + G[g["away"]]) / 2) / P["tau"])
-            d = k * ((mov + 3) ** 0.8) / (7.5 + 0.006 * (gp if res else -gp)) * (res - p)
+            d = float(elo.delta(gp, g["hs"] - g["as"], G[g["home"]], G[g["away"]]))
             R[g["home"]] += d; R[g["away"]] -= d; G[g["home"]] += 1; G[g["away"]] += 1
             sxy += gp * (g["hs"] - g["as"]); sxx += gp * gp
         started = True
         if name == season: break
-    return R, G, (sxy / sxx if sxx else 0.03)
+    return R, G, 1 / P["S"]
 
 def inv_norm(p):
     a = [-3.969683028665376e+01, 2.209460984245205e+02, -2.759285104469687e+02, 1.383577518672690e+02, -3.066479806614716e+01, 2.506628277459239e+00]
@@ -70,9 +68,8 @@ def simulate(R0, G0, ppe, games):
         p = 1 / (1 + 10 ** (-gap / 400)); m = gap * ppe; z = inv_norm(p)
         sd = np.where(np.abs(z) > 0.05, np.clip(np.abs(m) / np.maximum(np.abs(z), 1e-9), 8.0, 25.0), 14.0)
         d = m + sd * rng.standard_normal(N); won = d > 0
-        mov = np.maximum(1.0, np.abs(np.round(d)))
-        k = P["K1"] + (P["K0"] - P["K1"]) * np.exp(-((G[h] + G[a]) / 2) / P["tau"])
-        delta = k * ((mov + 3) ** 0.8) / (7.5 + 0.006 * np.where(won, gap, -gap)) * (won.astype(float) - p)
+        d = np.where(won, np.maximum(1.0, np.round(d)), np.minimum(-1.0, np.round(d)))
+        delta = elo.delta(gap, d, G[h], G[a])
         R[h] += delta; R[a] -= delta; G[h] += 1; G[a] += 1
         out.append(won)
     return out

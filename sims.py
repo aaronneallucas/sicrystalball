@@ -183,10 +183,8 @@ def main():
         sd = np.where(np.abs(z) > 0.05, np.clip(np.abs(m) / np.maximum(np.abs(z), 1e-9), SD_FLOOR, SD_CAP), SD_EVEN)
         d = m + sd * rng.standard_normal(N)
         won = d > 0
-        mov = np.maximum(1.0, np.abs(np.round(d)))
-        wgap = np.where(won, gap, -gap)
-        k = P["K1"] + (P["K0"] - P["K1"]) * np.exp(-((G[h, cols] + G[a, cols]) / 2) / P["tau"])
-        delta = k * ((mov + 3) ** 0.8) / (7.5 + 0.006 * wgap) * (won.astype(float) - p)
+        d = np.where(won, np.maximum(1.0, np.round(d)), np.minimum(-1.0, np.round(d)))
+        delta = elo.delta(gap, d, G[h, cols], G[a, cols])
         R[h, cols] += delta; R[a, cols] -= delta
         G[h, cols] += 1; G[a, cols] += 1
         return won
@@ -264,9 +262,8 @@ def main():
             if fixed:   # already played: use the real result (ratings already include it)
                 won = np.full(N, (fixed["hs"] > fixed["as"]) == (fixed["home"] == teams[hcol[0]]))
                 d = np.where(won, 1.0, -1.0) * abs(fixed["hs"] - fixed["as"])
-            mov = np.maximum(1.0, np.abs(np.round(d))); wgap = np.where(won, gap, -gap)
-            k = P["K1"] + (P["K0"] - P["K1"]) * np.exp(-((G[hcol, cols] + G[acol, cols]) / 2) / P["tau"])
-            delta = k * ((mov + 3) ** 0.8) / (7.5 + 0.006 * wgap) * (won.astype(float) - p)
+            d = np.where(won, np.maximum(1.0, np.round(d)), np.minimum(-1.0, np.round(d)))
+            delta = elo.delta(gap, d, G[hcol, cols], G[acol, cols])
             if fixed: delta = np.zeros(N)
             np.add.at(R, (hcol, cols), delta); np.add.at(R, (acol, cols), -delta)
             np.add.at(G, (hcol, cols), 1); np.add.at(G, (acol, cols), 1)
