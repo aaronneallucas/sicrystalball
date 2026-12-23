@@ -934,8 +934,32 @@ function showTip(el, x, y) {
   tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, x + 14)) + "px";
   tip.style.top = (y + h + 22 > innerHeight ? y - h - 12 : y + 16) + "px";
 }
+// line charts: with a mouse, the values ride along the lines at the pointer instead of a pop-up
+// (a column with data-trace = {x, head, top, bot, pts: [{y, t, s, c}]} in the chart's own coordinates)
+const trAttr = (x, head, pts, top, bot) => ` data-trace="${esc(JSON.stringify({x: +x.toFixed(1), head, top, bot, pts: pts.map(p => ({...p, y: +(+p.y).toFixed(1)}))}))}"`;
+function clearTrace() { for (const g of document.querySelectorAll("g.trace")) g.remove(); }
+function drawTrace(el) {
+  const svg = el.ownerSVGElement; if (!svg) return;
+  const d = JSON.parse(el.dataset.trace), W = svg.viewBox.baseVal.width || svg.clientWidth, right = d.x > W * 0.62;
+  clearTrace();
+  const ns = "http://www.w3.org/2000/svg", g = document.createElementNS(ns, "g"); g.setAttribute("class", "trace"); g.setAttribute("pointer-events", "none");
+  let h = `<line x1="${d.x}" x2="${d.x}" y1="${d.top}" y2="${d.bot}" stroke="var(--ink)" stroke-opacity=".35" stroke-dasharray="3 3"/>`;
+  if (d.head) h += `<text x="${d.x + (right ? -6 : 6)}" y="${d.top + 12}" font-size="12" font-weight="600" text-anchor="${right ? "end" : "start"}" fill="var(--mute)" class="halo">${esc(d.head)}</text>`;
+  // spread labels that would overlap
+  const pts = [...d.pts].sort((a, b) => a.y - b.y), gap = 30;
+  pts.forEach((p, i) => { p.ly = p.y; if (i && p.ly - pts[i - 1].ly < gap) p.ly = pts[i - 1].ly + gap; });
+  for (const p of pts) {
+    h += `<circle cx="${d.x}" cy="${p.y}" r="6" fill="${p.c || "var(--band)"}" stroke="var(--bg)" stroke-width="2"/>`;
+    const tx = d.x + (right ? -12 : 12), anc = right ? "end" : "start";
+    h += `<text x="${tx}" y="${p.ly - (p.s ? 3 : -5)}" font-size="15" font-weight="700" text-anchor="${anc}" fill="${p.c || "var(--ink)"}" class="halo">${esc(p.t)}</text>`;
+    if (p.s) h += `<text x="${tx}" y="${p.ly + 13}" font-size="12" text-anchor="${anc}" fill="var(--mute)" class="halo">${esc(p.s)}</text>`;
+  }
+  g.innerHTML = h; svg.appendChild(g);
+}
 for (const ev of ["pointermove", "pointerdown"]) document.addEventListener(ev, e => {
   const el = e.target.closest?.("[data-tip]");
+  if (el && el.dataset.trace && e.pointerType === "mouse") { tip.hidden = true; drawTrace(el); return; }
+  clearTrace();
   if (el) showTip(el, e.clientX, e.clientY); else if (ev === "pointermove" || !e.target.closest?.("#tip")) tip.hidden = true;
 });
 document.addEventListener("focusin", e => {
@@ -1027,13 +1051,14 @@ function drawChart(o = {}) {
   const cols = [{date: null}, ...dates.map(date => ({date}))], xs = cols.map(c => X(c.date ? dt(c.date).getTime() : t0));
   g += cols.map((c, i) => {
     const a = i ? (xs[i - 1] + xs[i]) / 2 : pad.l, b = i < cols.length - 1 ? (xs[i] + xs[i + 1]) / 2 : W - pad.r;
-    let tipS;
-    if (!all) { const p = ser[0].pts.find(p => p.date === c.date) || (c.date ? null : ser[0].pts[0]); tipS = p ? dayTip(ser[0].t, p) : ""; }
+    let tipS, trace = "";
+    if (!all) { const p = ser[0].pts.find(p => p.date === c.date) || (c.date ? null : ser[0].pts[0]); tipS = p ? dayTip(ser[0].t, p) : "";
+      if (p) trace = trAttr(xs[i], p.start ? "Start of the season" : short(p.date), [{y: Y(p.r), t: `${Math.round(p.r)}${p.start ? "" : ` (${sgnR(p.ch)})`}`, s: p.start ? "" : p.games.length ? `own game ${sgnR(p.own)}, refit ${sgnR(p.refit)}${p.games.length ? ` · ${p.games.map(h => `${h.my > h.th ? "W" : "L"} ${h.my}-${h.th} vs ${h.opp}`).join(", ")}` : ""}` : `no game · refit ${sgnR(p.refit)}`, c: col(ser[0].t)}], pad.t, H - pad.b); }
     else {
       const rows = ser.map(s => ({t: s.t, p: c.date ? [...s.pts].reverse().find(p => p.date && p.date <= c.date) || s.pts[0] : s.pts[0]})).sort((x, y) => y.p.r - x.p.r);
       tipS = tipText(c.date ? fmt(c.date) : "Start of the season", ...rows.map(({t, p}) => `${t} ${Math.round(p.r)}${p.date === c.date && c.date ? ` (${sgnR(p.ch)}${p.games.length ? `, played` : ""})` : ""}`));
     }
-    return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - 8}" fill="transparent" tabindex="0" data-tip="${esc(tipS)}"/><line class="vguide" x1="${xs[i].toFixed(1)}" x2="${xs[i].toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`;
+    return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - 8}" fill="transparent" tabindex="0"${trace} data-tip="${esc(tipS)}"/><line class="vguide" x1="${xs[i].toFixed(1)}" x2="${xs[i].toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`;
   }).join("");
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.innerHTML = g;
@@ -1064,7 +1089,8 @@ function drawHistChart(svg, t, leg = $("legend")) {
   g += pts.map((p, i) => `<circle cx="${X(i)}" cy="${Y(p.r)}" r="${p.date ? 3.5 : 5}" fill="${p.date ? c : "var(--bg)"}" stroke="${c}" stroke-width="2" pointer-events="none"/>`).join("");
   // hover anywhere: each game owns a column out to halfway to its neighbors
   g += pts.map((p, i) => { const a = i ? (X(i - 1) + X(i)) / 2 : pad.l, b = i < pts.length - 1 ? (X(i) + X(i + 1)) / 2 : W - pad.r;
-    return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0" data-tip="${esc(pointTip(t, p, pts[i - 1]))}"/><line class="vguide" x1="${X(i).toFixed(1)}" x2="${X(i).toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`; }).join("");
+    const tr = trAttr(X(i), p.date ? `${short(p.date)}, ${p.date.slice(0, 4)}` : `Start of ${p.season}`, [{y: Y(p.r), t: `${Math.round(p.r)}`, s: p.date ? `${p.my > p.th ? "W" : "L"} ${p.my}-${p.th} vs ${p.opp}` : "", c}], pad.t, H - pad.b);
+    return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0"${tr} data-tip="${esc(pointTip(t, p, pts[i - 1]))}"/><line class="vguide" x1="${X(i).toFixed(1)}" x2="${X(i).toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`; }).join("");
   leg.innerHTML = `<p class="note" style="margin:2px 0 0">One point per game; between games, the refit also moves ratings as other teams play. Hover or tap anywhere on the chart.</p>`;
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.innerHTML = g;
@@ -1359,7 +1385,9 @@ function drawConv() {
   let g = "";
   for (let v = 0; v <= hi; v += 50) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" font-size="12" text-anchor="end" fill="var(--mute)">${v}</text>`;
   g += `<path d="${CONV.map((c, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(c.mad).toFixed(1)}`).join("")}" fill="none" stroke="var(--band)" stroke-width="3"/>`;
-  g += CONV.map((c, i) => `<circle cx="${X(i)}" cy="${Y(c.mad)}" r="5" fill="var(--band)" stroke="var(--bg)" stroke-width="1.5" tabindex="0" data-tip="${esc(tipText(`Week of ${fmt(c.date)}, 2025-26`, `Ratings averaged ${Math.round(c.mad)} points from where teams finished.`, `That's about ${Math.round((winP(c.mad) - 0.5) * 100)} percentage points on a toss-up game.`))}"/>`).join("");
+  g += CONV.map((c, i) => `<circle cx="${X(i)}" cy="${Y(c.mad)}" r="4" fill="var(--band)" stroke="var(--bg)" stroke-width="1.5" pointer-events="none"/>`).join("");
+  const hw = (W - pad.l - pad.r) / Math.max(1, CONV.length - 1) / 2;
+  g += CONV.map((c, i) => `<rect class="vcol" x="${(X(i) - hw).toFixed(1)}" y="${pad.t}" width="${(2 * hw).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0"${trAttr(X(i), `Week of ${short(c.date)}`, [{y: Y(c.mad), t: `${Math.round(c.mad)} points off`, s: `≈${Math.round((winP(c.mad) - 0.5) * 100)} pts on a toss-up`}], pad.t, H - pad.b)} data-tip="${esc(tipText(`Week of ${fmt(c.date)}, 2025-26`, `Ratings averaged ${Math.round(c.mad)} points from where teams finished.`, `That's about ${Math.round((winP(c.mad) - 0.5) * 100)} percentage points on a toss-up game.`))}"/>`).join("");
   const step = Math.max(1, Math.ceil(CONV.length / 6));
   CONV.forEach((c, i) => { if (i % step === 0) g += `<text x="${X(i)}" y="${H - 8}" font-size="12" text-anchor="middle" fill="var(--mute)">${short(c.date)}</text>`; });
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
@@ -1404,7 +1432,7 @@ function drawLead() {
   g += LEAD.map(x => `<circle cx="${X(x.d)}" cy="${Y(x.b)}" r="5" fill="var(--band)" stroke="var(--bg)" stroke-width="1.5" pointer-events="none"/>`).join("");
   // hover anywhere: each day owns a column out to halfway to its neighbors
   const step = (W - pad.l - pad.r) / Math.max(1, maxD - 1) / 2;
-  g += LEAD.map(x => `<rect class="vcol" x="${(X(x.d) - step).toFixed(1)}" y="${pad.t}" width="${(2 * step).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0" data-tip="${esc(tipText(`${x.d} day${x.d === 1 ? "" : "s"} before tip-off`, `*Brier ${x.b.toFixed(3)}`, `Favorites picked right: ${x.right} of ${x.n} (${pct(x.right / x.n)})`, x.d === 1 ? "Built from every result reported before game day." : `Built from results reported at least ${x.d} days before each game.`))}"/><line class="vguide" x1="${X(x.d).toFixed(1)}" x2="${X(x.d).toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`).join("");
+  g += LEAD.map(x => `<rect class="vcol" x="${(X(x.d) - step).toFixed(1)}" y="${pad.t}" width="${(2 * step).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0"${trAttr(X(x.d), `${x.d} day${x.d === 1 ? "" : "s"} before`, [{y: Y(x.b), t: `Brier ${x.b.toFixed(3)}`, s: `${pct(x.right / x.n)} of favorites won`}], pad.t, H - pad.b)} data-tip="${esc(tipText(`${x.d} day${x.d === 1 ? "" : "s"} before tip-off`, `*Brier ${x.b.toFixed(3)}`, `Favorites picked right: ${x.right} of ${x.n} (${pct(x.right / x.n)})`, x.d === 1 ? "Built from every result reported before game day." : `Built from results reported at least ${x.d} days before each game.`))}"/><line class="vguide" x1="${X(x.d).toFixed(1)}" x2="${X(x.d).toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`).join("");
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.innerHTML = g;
 }
@@ -1594,7 +1622,7 @@ function renderGame(id) {
     const X = d => pad.l + (W - pad.l - pad.r) * (ms(d) - t0) / Math.max(864e5, t1 - t0);
     const mMax = Math.max(10, Math.ceil(Math.max(...vs.flatMap(v => [v.margin, ...range50(v.margin)].map(Math.abs))) / 5) * 5 + 5);
     const lo = mode === "m" ? -mMax : 0, hi = mode === "m" ? mMax : 1, mid = mode === "m" ? 0 : 0.5;
-    const Y = v => pad.t + (H - pad.t - pad.b) * (1 - (v - lo) / (hi - lo));
+    const Y = v => pad.t + (H - pad.t - pad.b) * (1 - (v - lo) / (hi - lo)), cl0 = v => Math.max(lo, Math.min(hi, v));
     const tickLab = v => mode === "m" ? (v === 0 ? "Even" : `${v > 0 ? "+" : "−"}${Math.abs(v)}`) : `${Math.round(v * 100)}%`;
     const ticks = mode === "m" ? [-mMax, -mMax / 2, 0, mMax / 2, mMax] : [0, 0.25, 0.5, 0.75, 1];
     let g = "";
@@ -1603,7 +1631,7 @@ function renderGame(id) {
     g += `<text x="${X(vs[0].at)}" y="${H - pad.b + 16}" font-size="12" fill="var(--mute)">${short(vs[0].at)}</text>`;
     const label = (t, c, x, y, up) => { const nearEnd = x > W - pad.r - 140;
       return `<text x="${nearEnd ? x - 10 : x + 10}" y="${y + (nearEnd ? (up ? -10 : 18) : 4)}" font-size="12" font-weight="600" text-anchor="${nearEnd ? "end" : "start"}" fill="${c}">${esc(t)}</text>`; };
-    const last = vs[vs.length - 1], lx = X(last.at), dotted = vs.filter(v => v.saved || v.tipday);
+    const last = vs[vs.length - 1], lx = X(last.at), dotted = vs.filter(v => v.tipday);
     if (mode === "p") {
       // one line per team, in its color; the two always add to 100%. Dots mark saved forecasts.
       for (const [t, c, pf] of [[e.away, ca, v => 1 - v.p], [e.home, ch, v => v.p]]) {
@@ -1626,9 +1654,11 @@ function renderGame(id) {
     g += vs.map((v, i) => {
       const a = i ? (xs[i - 1] + xs[i]) / 2 : pad.l, b = i < vs.length - 1 ? (xs[i] + xs[i + 1]) / 2 : W - pad.r;
       const head = v.tipday ? `Tip-off, ${fmt(e.date)}` : `Results through ${fmt(v.at)}`;
+      const trace = mode === "m" ? trAttr(xs[i], v.tipday ? `Tip-off ${short(e.date)} (saved)` : short(v.at), [{y: Y(cl0(v.margin)), t: byTxt(e.home, e.away, v.margin), s: `middle 50%: ${range50Txt(e.home, e.away, v.margin)}`, c: v.margin >= 0 ? ch : ca}], pad.t, H - pad.b)
+        : trAttr(xs[i], v.tipday ? `Tip-off ${short(e.date)} (saved)` : short(v.at), [{y: Y(1 - v.p), t: `${e.away} ${pct(1 - v.p)}`, c: ca}, {y: Y(v.p), t: `${e.home} ${pct(v.p)}`, c: ch}], pad.t, H - pad.b);
       const note = v.tipday ? (v.sv ? `The saved pre-game forecast (results through ${fmt(v.sv.data_through)}); this is the one graded.` : "The forecast from every result before game day.")
         : v.saved ? "A forecast was saved this day." : "From that day's refit; no forecast was saved this day.";
-      return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0" data-tip="${esc(tipText(head, ...(mode === "m" ? [`*${byTxt(e.home, e.away, v.margin)}`, `*Middle 50%: ${range50Txt(e.home, e.away, v.margin)}`] : [`*${e.home} ${pct(v.p)}`, `*${e.away} ${pct(1 - v.p)}`]), note))}"/><line class="vguide" x1="${xs[i].toFixed(1)}" x2="${xs[i].toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`;
+      return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0"${trace} data-tip="${esc(tipText(head, ...(mode === "m" ? [`*${byTxt(e.home, e.away, v.margin)}`, `*Middle 50%: ${range50Txt(e.home, e.away, v.margin)}`] : [`*${e.home} ${pct(v.p)}`, `*${e.away} ${pct(1 - v.p)}`]), note))}"/><line class="vguide" x1="${xs[i].toFixed(1)}" x2="${xs[i].toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`;
     }).join("");
     return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:${W}px;height:auto;display:block;margin:6px 0 10px" role="img" aria-label="${mode === "m" ? "Predicted margin" : "Each team's chance"} on each day before the game">${g}</svg>`;
   };
@@ -1656,7 +1686,7 @@ function renderGame(id) {
       <p class="note">Chance of each final margin, using the predicted margin and the typical miss of ${ERR.msd.toFixed(1)} points. Full-color bars are the middle 50% (${esc(byTxt(e.home, e.away, hLo))} to ${esc(byTxt(e.home, e.away, hHi))}); faded bars are less likely. This spread comes from the score model, so its odds can differ a little from the win chance above.${r ? " The outlined bar is where the game actually ended." : ""}</p>
       ${dist}
       <div class="outs">${outs.map(([n, v]) => `<div><b>${pct(v)}</b><span>${esc(n)}</span></div>`).join("")}</div></div>
-    <div class="panel" style="margin-top:18px"><h3>Forecast history</h3><p class="note">The forecast as it stood on each day of the season, using only the results reported by then. ${e.vs.length ? "Dots mark the days a forecast was saved; the ring at tip-off is the saved pre-game forecast, the one that's graded." : "No forecasts were saved for this game (it's from before the forecast log began); the ring at tip-off is the forecast from every result before game day."} Hover or tap anywhere on the chart.</p>${vrows}</div>
+    <div class="panel" style="margin-top:18px"><h3>Forecast history</h3><p class="note">The forecast as it stood on each day of the season, using only the results reported by then. ${e.vs.length ? "The ring at tip-off is the saved pre-game forecast, the one that's graded." : "No forecasts were saved for this game (it's from before the forecast log began); the ring at tip-off is the forecast from every result before game day."} Hover or tap anywhere on the chart.</p>${vrows}</div>
     <h3 style="font-size:26px;margin:24px 0 10px">The teams coming in</h3>
     <div class="teams2">${teamPanel(e.away, ca)}${teamPanel(e.home, ch)}</div>`;
   for (const btn of body.querySelectorAll("[data-vc]")) btn.addEventListener("click", () => {
@@ -2931,6 +2961,8 @@ details.math summary{cursor:pointer;font-weight:700}
 #about code{background:var(--soft);padding:1px 5px;border-radius:5px;font-size:.92em}
 #rtab tr.on td{background:var(--soft)}#rtab tr.on .tm{text-decoration-color:var(--band)}
 .tpl{font-size:13px;color:var(--mute);margin-left:6px;white-space:nowrap}
+text.halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.vcol[data-trace]{cursor:crosshair}.vcol[data-trace]:hover+.vguide{stroke-opacity:0!important}
 </style>
 </body>
 </html>
