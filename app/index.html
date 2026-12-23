@@ -252,6 +252,11 @@ tr[hidden]{display:none!important}
       </div>
     </div>
   </div>
+  <div class="panel" style="margin-top:clamp(20px,4vw,40px)">
+    <h3>By how far ahead the forecast was made</h3>
+    <p class="note" id="leadNote" style="margin:2px 0 4px"></p>
+    <svg id="leadChart" role="img" aria-label="Brier score by days ahead of tip-off" style="width:100%;height:240px;display:block"></svg>
+  </div>
   <div class="panel" id="liveMore" style="margin-top:clamp(20px,4vw,40px)">
     <h3>Every saved version</h3>
     <p class="note" id="liveNote"></p>
@@ -1210,24 +1215,10 @@ function renderRecord() {
     const bFirst = mean(graded.map(x => B(x.first.p, x.homeWon)));
     const all = graded.flatMap(x => x.vs.map(v => ({lead: days(v.data_through, v.date), b: B(v.p, x.homeWon), ok: (v.p >= 0.5) === (x.homeWon === 1)})));
     const bAll = mean(all.map(a => a.b));
-    // one point per day of lead time; the chart fills in as forecasts made further ahead get graded
-    LEAD = [...new Set(all.map(a => a.lead))].sort((a, b) => a - b).map(d => {
-      const xs = all.filter(a => a.lead === d);
-      return {d, b: mean(xs.map(a => a.b)), n: xs.length, right: xs.filter(a => a.ok).length};
-    });
     $("live").innerHTML = `<h3 style="font-size:20px;margin-top:6px">First forecast or final one?</h3>
       <div class="brier">${[["Coin flip", 0.25, ""], ["First forecast", bFirst, ""], ["Every version", bAll, ""], ["Final forecast", bFinal, "me"]].map(([n, v, c]) => `<div class="r ${c}"><span>${n}</span><div class="t"><i style="width:${v / 0.25 * 100}%"></i></div><span>${v.toFixed(3)}</span></div>`).join("")}
         <div style="font-size:14px;color:var(--mute)">Same ${graded.length} game${graded.length === 1 ? "" : "s"} each time. If updates help, the final forecast should score lowest.</div></div>
-      <h3 style="font-size:20px;margin-top:6px">By how far ahead the forecast was made</h3>
-      <p class="note" style="margin:2px 0 4px">Brier score of every graded version, by days between the results it was built from and tip-off. Game day is on the right. The line fills in as forecasts made further ahead get graded; if the model learns from new results, it should slope down toward game day. Dot size shows how many forecasts.</p>
-      <svg id="leadChart" role="img" aria-label="Brier score by days ahead the forecast was made" style="width:100%;height:240px;display:block"></svg>
-      <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Game</th><th>Forecasts, first to final</th><th>Final</th><th></th></tr></thead><tbody>
-      ${graded.sort((a, b) => byDate(b.final, a.final)).map(({vs, final: f, g, homeWon}) => {
-        const fav = f.p >= 0.5 ? f.home : f.away, fp = Math.max(f.p, 1 - f.p), ok = (f.p >= 0.5) === (homeWon === 1);
-        const hs = g.home === f.home ? g.hs : g.as, as = g.home === f.home ? g.as : g.hs;
-        const path = vs.map(v => pct(v.p)).join(" → ");
-        return `<tr><td>${short(f.date)}</td><td><a href="#${gid(f.date, f.away, f.home)}">${esc(f.away)} @ ${esc(f.home)}</a></td><td>${esc(f.home)}: ${path}<br><span style="color:var(--mute)">final pick ${esc(fav)} ${pct(fp)}, ${esc(byTxt(f.home, f.away, f.margin))}</span></td><td>${esc(byTxt(f.home, f.away, hs - as))}<br><span style="color:var(--mute)">${as}-${hs}</span></td><td class="${ok ? "w" : "l"}">${ok ? "Hit" : "Miss"}</td></tr>`;
-      }).join("")}</tbody></table></div>`;
+`;
   }
 
   setRecTab(REC_TAB);
@@ -1290,6 +1281,9 @@ function renderScores() {
   const sd = a => Math.sqrt(mean(a.map(v => v * v)) - mean(a) ** 2);
   computeERR();
   const ev = recEv(), cur = REC_TAB === "current";
+  LEAD = computeLead(ev);
+  $("leadNote").textContent = `Each of the same ${ev.length.toLocaleString()} games, forecast as it would have stood 1 to ${LEADMAX} days before tip-off, using only the results reported by then. Game day is on the right. If new results teach the model something, the line should slope down toward game day.${cur ? " With few games graded so far, expect it to be bumpy." : ""}`;
+  drawLead();
   $("sNote").textContent = cur ? "The saved forecasts' predicted margins and scores for the same graded games, compared with a know-nothing guess of a tie at the area average and with a guess from each team's average margin so far." : "The same walk-forward replay for the scoreboard, for the season picked: each predicted score uses only games played before it that season. Compared with a know-nothing guess of a tie at the area average.";
   $("sBody").hidden = !ev.length;
   if (!ev.length) return;
@@ -1373,19 +1367,44 @@ function drawConv() {
 }
 
 let CAL = [], PICKS = [], LEAD = [];
+// rating of team t after the refit on the last game day on or before `cut`, in season `se` (before then: its starting point)
+function ratingAsOf(se, t, cut) {
+  const H = D.hind?.[se]; if (!H) return 1500;
+  let lo = 0, hi = H.days.length - 1, idx = -1;
+  while (lo <= hi) { const m = (lo + hi) >> 1; if (H.days[m] <= cut) { idx = m; lo = m + 1; } else hi = m - 1; }
+  const v = H.daily[t];
+  return v && idx >= v[0] ? v[1 + idx - v[0]] : (H.prior[t] ?? 1500);
+}
+const LEADMAX = 14;
+function computeLead(ev) {
+  const out = Array.from({length: LEADMAX}, (_, i) => ({d: i + 1, s: 0, n: 0, right: 0}));
+  for (const x of ev) {
+    const g = x.g, y = g.hs > g.as ? 1 : 0, hc = g.site === "home" ? P.HCA : 0;
+    for (const o of out) {
+      const c = dt(g.date); c.setDate(c.getDate() - o.d);
+      const cut = `${c.getFullYear()}-${String(c.getMonth() + 1).padStart(2, "0")}-${String(c.getDate()).padStart(2, "0")}`;
+      const p = winP(ratingAsOf(x.season, g.home, cut) - ratingAsOf(x.season, g.away, cut) + hc);
+      o.s += (p - y) ** 2; o.n++; if ((p >= 0.5) === (y === 1)) o.right++;
+    }
+  }
+  return out.filter(o => o.n).map(o => ({d: o.d, b: o.s / o.n, n: o.n, right: o.right}));
+}
 function drawLead() {
   const svg = $("leadChart"); if (!svg || !LEAD.length) return;
-  const W = svg.clientWidth || 600, H = 240, pad = {l: 52, r: 22, t: 22, b: 40};
-  const maxD = Math.max(7, ...LEAD.map(x => x.d)), hiB = Math.max(0.25, ...LEAD.map(x => x.b));
-  const X = d => pad.l + (W - pad.l - pad.r) * (maxD - d) / (maxD - 1), Y = v => pad.t + (H - pad.t - pad.b) * (1 - v / hiB);
+  const W = svg.clientWidth || 600, H = 240, pad = {l: 52, r: 22, t: 18, b: 40};
+  const maxD = Math.max(...LEAD.map(x => x.d)), bs = LEAD.map(x => x.b);
+  const lo = Math.max(0, Math.floor((Math.min(...bs) - 0.005) * 100) / 100), hi = Math.ceil((Math.max(...bs) + 0.005) * 100) / 100;   // zoomed in: the differences are small
+  const X = d => pad.l + (W - pad.l - pad.r) * (maxD - d) / Math.max(1, maxD - 1), Y = v => pad.t + (H - pad.t - pad.b) * (1 - (v - lo) / (hi - lo));
+  const st = hi - lo > 0.06 ? 0.02 : 0.01;
   let g = "";
-  for (const v of [0, 0.05, 0.1, 0.15, 0.2, 0.25].filter(v => v <= hiB)) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" font-size="12" text-anchor="end" fill="var(--mute)">${v.toFixed(2)}</text>`;
-  g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(0.25)}" y2="${Y(0.25)}" stroke="var(--mute)" stroke-dasharray="5 5"/><text x="${W - pad.r}" y="${Y(0.25) - 5}" font-size="12" text-anchor="end" fill="var(--mute)">Coin flip</text>`;
-  const step = maxD <= 10 ? 1 : maxD <= 21 ? 2 : 7;
-  for (let d = 1; d <= maxD; d++) if (d === 1 || d % step === 0) g += `<text x="${X(d)}" y="${H - pad.b + 16}" font-size="12" text-anchor="middle" fill="var(--mute)">${d}</text>`;
-  g += `<text x="${(pad.l + W - pad.r) / 2}" y="${H - 6}" font-size="13" text-anchor="middle" fill="var(--mute)">Days ahead of tip-off</text>`;
-  if (LEAD.length > 1) g += `<path d="${LEAD.map((x, i) => `${i ? "L" : "M"}${X(x.d).toFixed(1)},${Y(x.b).toFixed(1)}`).join("")}" fill="none" stroke="var(--band)" stroke-width="3"/>`;
-  g += LEAD.map(x => `<circle cx="${X(x.d)}" cy="${Y(x.b)}" r="${(4 + Math.sqrt(x.n) * 0.9).toFixed(1)}" fill="var(--band)" stroke="var(--bg)" stroke-width="1.5" tabindex="0" data-tip="${esc(tipText(`Made ${x.d} day${x.d === 1 ? "" : "s"} ahead`, `${x.n} forecast${x.n === 1 ? "" : "s"} graded; favorites went ${x.right}-${x.n - x.right}.`, `Brier score ${x.b.toFixed(3)} (coin flip 0.250).`))}"/>`).join("");
+  for (let v = lo; v <= hi + 1e-9; v += st) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" font-size="12" text-anchor="end" fill="var(--mute)">${v.toFixed(2)}</text>`;
+  for (const x of LEAD) if (x.d === 1 || x.d % 2 === 0) g += `<text x="${X(x.d)}" y="${H - pad.b + 16}" font-size="12" text-anchor="middle" fill="var(--mute)">${x.d}</text>`;
+  g += `<text x="${(pad.l + W - pad.r) / 2}" y="${H - 6}" font-size="13" text-anchor="middle" fill="var(--mute)">Days before tip-off (lower Brier is better)</text>`;
+  g += `<path d="${LEAD.map((x, i) => `${i ? "L" : "M"}${X(x.d).toFixed(1)},${Y(x.b).toFixed(1)}`).join("")}" fill="none" stroke="var(--band)" stroke-width="3"/>`;
+  g += LEAD.map(x => `<circle cx="${X(x.d)}" cy="${Y(x.b)}" r="5" fill="var(--band)" stroke="var(--bg)" stroke-width="1.5" pointer-events="none"/>`).join("");
+  // hover anywhere: each day owns a column out to halfway to its neighbors
+  const step = (W - pad.l - pad.r) / Math.max(1, maxD - 1) / 2;
+  g += LEAD.map(x => `<rect class="vcol" x="${(X(x.d) - step).toFixed(1)}" y="${pad.t}" width="${(2 * step).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0" data-tip="${esc(tipText(`${x.d} day${x.d === 1 ? "" : "s"} before tip-off`, `*Brier ${x.b.toFixed(3)}`, `Favorites picked right: ${x.right} of ${x.n} (${pct(x.right / x.n)})`, x.d === 1 ? "Built from every result reported before game day." : `Built from results reported at least ${x.d} days before each game.`))}"/><line class="vguide" x1="${X(x.d).toFixed(1)}" x2="${X(x.d).toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`).join("");
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.innerHTML = g;
 }
