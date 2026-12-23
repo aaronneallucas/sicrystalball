@@ -79,36 +79,53 @@ def sim_step(gap, margin, gh, ga):
     return k * np.clip(margin - gap / P["S"], -SIM["cap"], SIM["cap"]) * P["S"]
 
 def walk(data):
-    """Walk-forward table for every season: for each game, the rating gap before it (built only from games on
-    earlier days) and both teams' ratings just before and just after that day's refit. Ratings shown for past
-    games never change afterward unless an earlier score itself is corrected."""
+    """Walk-forward table for every season. For each game: the rating gap before it (built only from games on earlier
+    days), both teams' ratings just before and just after that day's refit, and how much of each team's change came
+    from that game itself (the rest of a day's change is the refit learning from other teams' games). Also every
+    team's rating after each day's refit, for the rating charts. Past values never change unless an earlier score
+    itself is corrected."""
     out = {}
     for key, name, gap in CHAIN:
         games = sorted(data.get(key, []), key=lambda g: g["date"])
         if not games: continue
         prior = chain_priors(data, key)
+        teams = sorted({t for g in games for t in (g["home"], g["away"])} | set(prior))
+        ix = {t: i for i, t in enumerate(teams)}; n = len(teams)
+        p = np.array([prior.get(t, 0.0) for t in teams])
+        M = P["lam"] * np.eye(n); b = P["lam"] * p.copy()
+        resid = lambda g: float(np.clip(g["hs"] - g["as"], -P["cap"], P["cap"]) - (P["HCA_pts"] if g["site"] == "home" else 0))
         dates = sorted({g["date"] for g in games}); rows = []; k = 0
-        before = to_rating(fit([], prior))
-        snaps = {}
-        for D in dates:
+        x = p.copy(); first = {}; daily = {}
+        for di, D in enumerate(dates):
             j = k
             while j < len(games) and games[j]["date"] == D: j += 1
-            after = to_rating(fit(games[:j], prior))
+            Minv = np.linalg.inv(M)
             for g in games[k:j]:
-                h, a = g["home"], g["away"]
-                rb_h, rb_a = before.get(h, 1500 + P["S"] * prior.get(h, 0)), before.get(a, 1500 + P["S"] * prior.get(a, 0))
-                gp = rb_h - rb_a + (P["HCA"] if g["site"] == "home" else 0)
-                rows.append([g["date"], h, a, round(gp, 1), round(rb_h, 1), round(rb_a, 1), round(after[h], 1), round(after[a], 1)])
-            snaps[D] = after; before = after; k = j
+                h, a = ix[g["home"]], ix[g["away"]]
+                z = Minv[:, h] - Minv[:, a]; dx = z * (resid(g) - (x[h] - x[a])) / (1 + z[h] - z[a])   # this game alone
+                g["_own"] = (dx[h] * P["S"], dx[a] * P["S"])
+            for g in games[k:j]:
+                h, a = ix[g["home"]], ix[g["away"]]; r = resid(g)
+                M[h, h] += 1; M[a, a] += 1; M[h, a] -= 1; M[a, h] -= 1; b[h] += r; b[a] -= r
+            xa = np.linalg.solve(M, b)
+            for g in games[k:j]:
+                h, a = ix[g["home"]], ix[g["away"]]
+                gp = (x[h] - x[a]) * P["S"] + (P["HCA"] if g["site"] == "home" else 0)
+                oh, oa = g.pop("_own")
+                rows.append([g["date"], g["home"], g["away"], round(gp, 1), round(1500 + P["S"] * x[h], 1), round(1500 + P["S"] * x[a], 1),
+                             round(1500 + P["S"] * xa[h], 1), round(1500 + P["S"] * xa[a], 1), round(oh, 1), round(oa, 1)])
+                for t in (g["home"], g["away"]): first.setdefault(t, di)
+            for t, i0 in first.items(): daily.setdefault(t, [i0]).append(round(1500 + P["S"] * xa[ix[t]]))
+            x = xa; k = j
         out[name] = {"prior": {t: round(1500 + P["S"] * v, 1) for t, v in prior.items()}, "games": rows,
-                     "final": {t: round(v, 1) for t, v in before.items()}}
+                     "final": {t: round(1500 + P["S"] * x[ix[t]], 1) for t in teams}, "days": dates, "daily": daily}
         if name == "2025-26":   # weekly snapshots last season, for the "how settled" check
             from datetime import date, timedelta
             weekly, d0 = [], date.fromisoformat(dates[0])
             while d0.isoformat() <= dates[-1]:
-                prev = [x for x in dates if x < d0.isoformat()]
-                r = snaps[prev[-1]] if prev else to_rating(fit([], prior))
-                weekly.append({"date": d0.isoformat(), "r": {t: round(v, 1) for t, v in r.items()}}); d0 += timedelta(days=7)
+                idx = max([i for i, x_ in enumerate(dates) if x_ < d0.isoformat()], default=-1)
+                r = {t: (v[idx - v[0] + 1] if idx >= v[0] else 1500 + P["S"] * prior.get(t, 0)) for t, v in daily.items()}
+                weekly.append({"date": d0.isoformat(), "r": r}); d0 += timedelta(days=7)
             out["snap_2025_26"] = weekly
     return out
 
@@ -165,6 +182,6 @@ if __name__ == "__main__":
     data["hind"] = walk(data)
     data["ratings"] = {t: round(v, 1) for t, v in R.items()}
     data["model"] = {"settings": P, "frozen": FROZEN, "tuned_through": TUNED_THROUGH, "sim": SIM, "ppe": round(ppe, 5), "league_ppg": round(L, 2)}
-    json.dump(data, open(path, "w"), indent=1)
+    json.dump(data, open(path, "w"), separators=(",", ":"))
     games = {(f["date"], f["home"], f["away"]) for f in log}
     print(f"{len(log)} versions for {len(games)} games; {len(new)} added with results through {through}")

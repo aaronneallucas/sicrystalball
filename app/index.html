@@ -436,7 +436,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
     <div class="abfig" id="figMove"></div>
     <h3 id="ab-between">Ratings move between games too</h3>
     <p>This is the hindsight part. Say your team beat a team in December that looked average then. If that opponent goes on to win everything in January, the fit now knows your December win came against a strong team, and your rating rises even on nights you don't play. The reverse happens too: a win over a team that collapses later counts for less.</p>
-    <p>What doesn't change is history. A game page always shows the forecast saved before the game, and each team's rating history shows the rating as it stood on that day, built only from games up to then. New results move today's ratings, never the old ones.</p>
+    <p>What doesn't change is history. A game page always shows the forecast saved before the game, and each team's rating history shows the rating as it stood on that day, built only from games up to then. New results move today's ratings, never the old ones. Team rating charts show every day's rating, with bars that split each day's change into the team's own game and the refit from other teams' games.</p>
     <p>Two safeguards keep the fit sensible:</p>
     <ul>
       <li><b>Blowouts are capped.</b> Margins over 50 points count as 50, so a 70-point game doesn't drag the fit around.</li>
@@ -658,7 +658,7 @@ function update(g, season, row) {
   R[g.home] = rah; R[g.away] = raa; G[g.home]++; G[g.away]++;
   return {p, dh: rah - rbh, da: raa - rba};
 }
-let SNAP = [], PREVFINAL = {}, PREVG = {};
+let SNAP = [], PREVFINAL = {}, PREVG = {}, DAILY = {};
 function runElo() {
   // [season, games, seasons since the one before]: 2023-24 is missing, so 2022-23 -> 2024-25 pulls back twice
   const seasons = [["2022-23", D.prev3_games || [], 0], ["2024-25", D.prev2_games || [], 2], ["2025-26", D.prev_games || [], 1], [CUR, D.games, 1]];
@@ -678,9 +678,11 @@ function runElo() {
       NS[g.home] = (NS[g.home] || 0) + 1; NS[g.away] = (NS[g.away] || 0) + 1;
       for (const [t, o, home] of [[g.home, g.away, true], [g.away, g.home, false]]) {
         const my = home ? g.hs : g.as, th = home ? g.as : g.hs;
-        HISTALL[t].push({season: key, date: g.date, r: R[t], opp: o, home, site: g.site, my, th, ot: g.ot, pre: home ? u.p : 1 - u.p, delta: home ? u.dh : u.da});
+        HISTALL[t].push({season: key, date: g.date, r: R[t], opp: o, home, site: g.site, my, th, ot: g.ot, pre: home ? u.p : 1 - u.p, delta: home ? u.dh : u.da, own: home ? row[8] : row[9]});
       }
     }
+    DAILY[key] = {};   // every team's rating after each day's refit, from its first game on
+    for (const [t, v] of Object.entries(H.daily || {})) DAILY[key][t] = v.slice(1).map((r, i) => ({date: H.days[v[0] + i], r}));
     if (key === "2025-26") { PREVFINAL = {...H.final}; PREVG = {...G}; SNAP = (D.hind.snap_2025_26 || []).map(s => ({date: s.date, r: s.r})); }
     if (key === CUR) Object.assign(R, D.ratings || {});   // today's ratings: the refit on every game so far
   });
@@ -934,7 +936,7 @@ document.addEventListener("focusin", e => {
 document.addEventListener("focusout", () => { tip.hidden = true; });
 addEventListener("scroll", () => { tip.hidden = true; }, {passive: true});
 
-function pointTip(t, h) {
+function pointTip(t, h, prev) {
   if (!h.date) return h.first ? tipText(`${t}: first appears in ${h.season}`, "Teams new to the data start at 1500.")
     : tipText(`${t}: start of ${h.season}, ${Math.round(h.r)}`, h.season === "2024-25" ? "2022-23 finish, pulled back toward 1500 twice (no 2023-24 data)." : "Previous season's final rating, kept at 95% of its distance from 1500.");
   const won = h.my > h.th, where = h.site === "home" ? (h.home ? "vs" : "at") : "vs";
@@ -944,39 +946,91 @@ function pointTip(t, h) {
   return tipText(`${t}, ${fmt(h.date)}`,
     `${won ? "Beat" : "Lost to"} ${h.opp} ${h.my}-${h.th}${h.ot ? " (" + h.ot + ")" : ""}, ${where === "at" ? "on the road" : where === "vs" && h.site === "home" ? "at home" : "neutral or unknown site"}.`,
     `Chance before the game: ${pct(h.pre)}, so this was ${how}.`,
-    `That day's refit: rating ${d >= 0 ? "+" : "−"}${Math.abs(d)}, to ${Math.round(h.r)}.`);
+    `Rating ${Math.round(h.r)}: ${sgnR(h.own || 0)} from this game itself, ${sgnR(h.delta - (h.own || 0))} from that day's refit on other games.`,
+    ...(prev && prev.season === h.season && Math.abs(h.r - h.delta - prev.r) >= 1 ? [`Between its previous game and this one, the refit moved it ${sgnR(h.r - h.delta - prev.r)}.`] : []));
 }
 
+// a team's season, one point per day: its rating after each day's refit, split into its own games and the refit
+function seasonDays(t) {
+  const h = HIST[t] || [], start = h.find(p => !p.date), days = DAILY[CUR]?.[t] || [];
+  const games = new Map(); for (const p of h) if (p.date) { if (!games.has(p.date)) games.set(p.date, []); games.get(p.date).push(p); }
+  let prev = start ? start.r : days[0]?.r ?? rating(t);
+  const out = [{date: null, r: prev, start: true}];
+  for (const d of days) {
+    const gs = games.get(d.date) || [], own = gs.reduce((s, p) => s + (p.own || 0), 0), ch = d.r - prev;
+    out.push({date: d.date, r: d.r, ch, own, refit: ch - own, games: gs}); prev = d.r;
+  }
+  return out;
+}
+function dayTip(t, p) {
+  if (p.start) { const s = (HIST[t] || []).find(x => !x.date); return s ? pointTip(t, s) : tipText(t, "Start of the season"); }
+  const gl = p.games.map(h => `${h.my > h.th ? "Beat" : "Lost to"} ${h.opp} ${h.my}-${h.th}${h.ot ? " (" + h.ot + ")" : ""}${h.site === "home" ? (h.home ? " at home" : " on the road") : ""}: ${sgnR(h.own)} from the game itself`);
+  return tipText(`${t}, ${fmt(p.date)}`, `*Rating ${Math.round(p.r)} (${sgnR(p.ch)} that day)`,
+    ...(gl.length ? gl : ["No game that day."]), `${sgnR(p.refit)} from the refit: what other teams' games that day showed about ${gl.length ? "its opponents" : "teams it has played"}.`);
+}
+const sgnR = x => `${Math.round(x) >= 0 ? "+" : "−"}${Math.abs(Math.round(x))}`;
 function drawChart(o = {}) {
   const svg = o.svg || $("chart"), mode = o.mode || $("tView").value, all = mode === "all", sel = o.team || $("tSel").value, leg = o.legend || $("legend");
   if (mode === "hist") return drawHistChart(svg, sel, leg);
   const teams = all ? Object.keys(SIRR).sort((a, b) => rating(b) - rating(a)) : [sel];
-  const W = svg.clientWidth || 600, H = 300, pad = {l: 44, r: 12, t: 12, b: 28};
-  const ser = teams.map(t => ({t, pts: HIST[t] || []})).filter(s => s.pts.length);
-  if (!ser.length) { svg.innerHTML = ""; return; }
-  const dates = ser.flatMap(s => s.pts.filter(p => p.date).map(p => dt(p.date).getTime()));
-  const d1 = Math.max(...dates), d0 = Math.min(...dates) - 4 * 864e5;   // season-start dot sits 4 days before the first game
-  const tx = p => p.date ? dt(p.date).getTime() : d0;
-  const vals = ser.flatMap(s => s.pts.map(p => p.r)).concat([1500]);
-  const lo = Math.floor((Math.min(...vals) - 20) / 50) * 50, hi = Math.ceil((Math.max(...vals) + 20) / 50) * 50;
-  const X = v => pad.l + (W - pad.l - pad.r) * (d1 > d0 ? (v - d0) / (d1 - d0) : 0.5);
+  const ser = teams.map(t => ({t, pts: seasonDays(t)})).filter(s => s.pts.length > 1 || (!all && s.pts.length));
+  if (!ser.length) { svg.innerHTML = ""; leg.innerHTML = ""; return; }
+  const W = svg.clientWidth || 600, bars = !all, H = bars ? 390 : 300, pad = {l: 44, r: 12, t: 12, b: bars ? 118 : 28}, BH = 56;
+  const dates = [...new Set(ser.flatMap(s => s.pts.filter(p => p.date).map(p => p.date)))].sort();
+  const t1 = dates.length ? dt(dates[dates.length - 1]).getTime() : Date.now(), t0 = (dates.length ? dt(dates[0]).getTime() : t1) - 4 * 864e5;   // season-start point sits 4 days before the first game
+  const tx = p => p.date ? dt(p.date).getTime() : t0;
+  const raw = ser.flatMap(s => s.pts.map(p => p.r)), near = Math.min(...raw) - 150 < 1500 && Math.max(...raw) + 150 > 1500;
+  const vals = near ? raw.concat([1500]) : raw;   // show the 1500 average line only when it's close to the team's range
+  const lo = Math.floor((Math.min(...vals) - 20) / 50) * 50, hi = Math.ceil((Math.max(...vals) + 20) / 50) * 50, step = hi - lo > 600 ? 100 : hi - lo > 250 ? 50 : 25;
+  const X = v => pad.l + (W - pad.l - pad.r) * (t1 > t0 ? (v - t0) / (t1 - t0) : 0.5);
   const Y = r => pad.t + (H - pad.t - pad.b) * (1 - (r - lo) / (hi - lo));
   let g = "";
-  for (let v = lo; v <= hi; v += 50) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="12" fill="var(--mute)">${v}</text>`;
-  g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(1500)}" y2="${Y(1500)}" stroke="var(--mute)" stroke-dasharray="4 4"/>`;
+  for (let v = lo; v <= hi; v += step) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="12" fill="var(--mute)">${v}</text>`;
+  if (near) g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(1500)}" y2="${Y(1500)}" stroke="var(--mute)" stroke-dasharray="4 4"/>`;
   for (const s of ser) {
     const c = col(s.t), path = s.pts.map((p, i) => `${i ? "L" : "M"}${X(tx(p)).toFixed(1)},${Y(p.r).toFixed(1)}`).join("");
     g += `<g class="ln" data-team="${esc(s.t)}"><path d="${path}" fill="none" stroke="${c}" stroke-width="${all ? 2.5 : 3}" stroke-linejoin="round"/>`;
-    g += s.pts.map(p => `<circle cx="${X(tx(p))}" cy="${Y(p.r)}" r="${all ? 3.5 : 5}" fill="${c}" stroke="var(--bg)" stroke-width="1.5" tabindex="0" data-tip="${esc(pointTip(s.t, p))}"/>`).join("");
+    // dots on game days (and the season start); refit-only days are just the line
+    g += s.pts.filter(p => p.start || p.games.length).map(p => `<circle cx="${X(tx(p))}" cy="${Y(p.r)}" r="${all ? 3.5 : 5}" fill="${p.start ? "var(--bg)" : c}" stroke="${p.start ? c : "var(--bg)"}" stroke-width="${p.start ? 2 : 1.5}" pointer-events="none"/>`).join("");
     g += `</g>`;
   }
+  // under the line, one team only: each day's change, split into its own games and the refit
+  if (bars) {
+    const s = ser[0], c = col(s.t), by = H - pad.b + 50, mx = Math.max(10, ...s.pts.filter(p => !p.start).flatMap(p => [Math.abs(p.own), Math.abs(p.refit), Math.abs(p.ch)]));
+    const BY = v => by + BH / 2 - v / mx * (BH / 2), bw = Math.max(2, Math.min(10, (W - pad.l - pad.r) / Math.max(1, dates.length) * 0.35));
+    g += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${BY(0)}" y2="${BY(0)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${BY(0) + 4}" text-anchor="end" font-size="11" fill="var(--mute)">0</text>`;
+    g += `<text x="${pad.l}" y="${by - 6}" font-size="12" fill="var(--mute)">Each day's change: <tspan fill="${c}" font-weight="700">■</tspan> its own games   <tspan fill="var(--ink)" font-weight="700">□</tspan> the refit, from other teams' games</text>`;
+    for (const p of s.pts) {
+      if (p.start) continue;
+      const x = X(tx(p));
+      if (Math.abs(p.own) >= 0.5) g += `<rect x="${(x - bw - 0.5).toFixed(1)}" y="${Math.min(BY(0), BY(p.own)).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.abs(BY(p.own) - BY(0)).toFixed(1)}" fill="${c}" pointer-events="none"/>`;
+      if (Math.abs(p.refit) >= 0.5) g += `<rect x="${(x + 0.5).toFixed(1)}" y="${Math.min(BY(0), BY(p.refit)).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.abs(BY(p.refit) - BY(0)).toFixed(1)}" fill="none" stroke="var(--ink)" stroke-width="1.5" pointer-events="none"/>`;
+    }
+  }
   const mons = [];
-  for (let d = new Date(d0); d.getTime() <= d1; d.setDate(d.getDate() + 1)) if (d.getDate() === 1 || mons.length === 0) mons.push(new Date(d));
+  for (let d = new Date(t0); d.getTime() <= t1; d.setDate(d.getDate() + 1)) if (d.getDate() === 1 || mons.length === 0) mons.push(new Date(d));
   if (mons.length > 1 && X(mons[1].getTime()) - X(mons[0].getTime()) < 50) mons.shift();   // first label would collide with the next
-  g += mons.map(d => `<text x="${X(d.getTime())}" y="${H - 8}" font-size="12" fill="var(--mute)" text-anchor="${d.getTime() === mons[0].getTime() ? "start" : "middle"}">${MON[d.getMonth()]} ${d.getDate()}</text>`).join("");
+  const ly = bars ? H - pad.b + 16 : H - 8;
+  g += mons.map(d => `<text x="${X(d.getTime())}" y="${ly}" font-size="12" fill="var(--mute)" text-anchor="${d.getTime() === mons[0].getTime() ? "start" : "middle"}">${MON[d.getMonth()]} ${d.getDate()}</text>`).join("");
+  // hover anywhere: every day owns a full-height column out to halfway to its neighbors
+  const cols = [{date: null}, ...dates.map(date => ({date}))], xs = cols.map(c => X(c.date ? dt(c.date).getTime() : t0));
+  g += cols.map((c, i) => {
+    const a = i ? (xs[i - 1] + xs[i]) / 2 : pad.l, b = i < cols.length - 1 ? (xs[i] + xs[i + 1]) / 2 : W - pad.r;
+    let tipS;
+    if (!all) { const p = ser[0].pts.find(p => p.date === c.date) || (c.date ? null : ser[0].pts[0]); tipS = p ? dayTip(ser[0].t, p) : ""; }
+    else {
+      const rows = ser.map(s => ({t: s.t, p: c.date ? [...s.pts].reverse().find(p => p.date && p.date <= c.date) || s.pts[0] : s.pts[0]})).sort((x, y) => y.p.r - x.p.r);
+      tipS = tipText(c.date ? fmt(c.date) : "Start of the season", ...rows.map(({t, p}) => `${t} ${Math.round(p.r)}${p.date === c.date && c.date ? ` (${sgnR(p.ch)}${p.games.length ? `, played` : ""})` : ""}`));
+    }
+    return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - 8}" fill="transparent" tabindex="0" data-tip="${esc(tipS)}"/><line class="vguide" x1="${xs[i].toFixed(1)}" x2="${xs[i].toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`;
+  }).join("");
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.innerHTML = g;
-  leg.innerHTML = all ? ser.map(s => `<button data-pick="${esc(s.t)}" aria-label="Show ${esc(s.t)} alone"><i class="sw" style="background:${col(s.t)}"></i>${esc(s.t)} ${Math.round(rating(s.t))}</button>`).join("") : "";
+  if (all) leg.innerHTML = ser.map(s => `<button data-pick="${esc(s.t)}" aria-label="Show ${esc(s.t)} alone"><i class="sw" style="background:${col(s.t)}"></i>${esc(s.t)} ${Math.round(rating(s.t))}</button>`).join("");
+  else {
+    const p = ser[0].pts, tot = p[p.length - 1].r - p[0].r, own = p.reduce((s, x) => s + (x.own || 0), 0);
+    leg.innerHTML = p.length > 1 ? `<p class="note" style="margin:2px 0 0">This season: <b>${sgnR(tot)}</b> since the start (${Math.round(p[0].r)} to ${Math.round(p[p.length - 1].r)}): <b>${sgnR(own)}</b> from its own games and <b>${sgnR(tot - own)}</b> from the refit, as other teams' results showed how strong its opponents really were. Hover or tap anywhere on the chart for any day.</p>` : "";
+  }
 }
 // one team across every season: games evenly spaced, seasons marked
 function drawHistChart(svg, t, leg = $("legend")) {
@@ -996,7 +1050,11 @@ function drawHistChart(svg, t, leg = $("legend")) {
   let path = "";
   pts.forEach((p, i) => { path += `${i === 0 || (!p.date && p.carried) ? "M" : "L"}${X(i).toFixed(1)},${Y(p.r).toFixed(1)}`; });
   g += `<path d="${path}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round"/>`;
-  g += pts.map((p, i) => `<circle cx="${X(i)}" cy="${Y(p.r)}" r="${p.date ? 3.5 : 5}" fill="${p.date ? c : "var(--bg)"}" stroke="${c}" stroke-width="2" tabindex="0" data-tip="${esc(pointTip(t, p))}"/>`).join("");
+  g += pts.map((p, i) => `<circle cx="${X(i)}" cy="${Y(p.r)}" r="${p.date ? 3.5 : 5}" fill="${p.date ? c : "var(--bg)"}" stroke="${c}" stroke-width="2" pointer-events="none"/>`).join("");
+  // hover anywhere: each game owns a column out to halfway to its neighbors
+  g += pts.map((p, i) => { const a = i ? (X(i - 1) + X(i)) / 2 : pad.l, b = i < pts.length - 1 ? (X(i) + X(i + 1)) / 2 : W - pad.r;
+    return `<rect class="vcol" x="${a.toFixed(1)}" y="${pad.t}" width="${Math.max(1, b - a).toFixed(1)}" height="${H - pad.t - pad.b}" fill="transparent" tabindex="0" data-tip="${esc(pointTip(t, p, pts[i - 1]))}"/><line class="vguide" x1="${X(i).toFixed(1)}" x2="${X(i).toFixed(1)}" y1="${pad.t}" y2="${H - pad.b}" stroke="var(--ink)" stroke-opacity="0" pointer-events="none"/>`; }).join("");
+  leg.innerHTML = `<p class="note" style="margin:2px 0 0">One point per game; between games, the refit also moves ratings as other teams play. Hover or tap anywhere on the chart.</p>`;
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.innerHTML = g;
 }
