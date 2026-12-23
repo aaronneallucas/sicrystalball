@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <script>try{const t=JSON.parse(localStorage.getItem("cb:theme")||'"auto"');if(t!=="auto")document.documentElement.dataset.theme=t}catch(e){}</script>
 <title>Aaron's Crystal Ball</title>
-<meta name="claude:search" content="A forecast app for boys basketball in the Southern Illinois River-to-River Conference. An Elo model rates every team and gives a win probability, and predicted margin for each upcoming game, drawn in each school's colors. Tabs cover next games, standings, ratings, standings for every area conference, team pages, the model's record with a log of forecasts saved before each game, and a searchable history of every game across four seasons with CSV downloads.">
+<meta name="claude:search" content="A forecast app for boys basketball in the Southern Illinois River-to-River Conference. A hindsight rating model, refit each day from every game this season, rates every team and gives a win probability, and predicted margin for each upcoming game, drawn in each school's colors. Tabs cover next games, standings, ratings, standings for every area conference, team pages, the model's record with a log of forecasts saved before each game, and a searchable history of every game across four seasons with CSV downloads.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -128,7 +128,7 @@ header p{margin:8px 0 14px;font-size:17px;opacity:.95}
 </style>
 <section class="band" id="ratings" hidden><div class="wrap">
   <h2>Ratings</h2>
-  <p class="lede">Ratings start from last season's finish, pulled partway back to 1500, and move after every game by how much a team beat or fell short of its expected margin, so a close loss to a strong team can raise a rating. A 100-point edge is worth about <span id="ppe">–</span> points on the scoreboard.</p>
+  <p class="lede">Every day, each team's rating is refit from all of this season's games at once, so every result is judged against what we now know about the opponent. Last season's rating is the starting point. A 100-point edge is worth <span id="ppe">–</span> points on the scoreboard.</p>
   <div class="rgrid">
     <div>
       <div class="mu" style="margin-bottom:8px">
@@ -210,7 +210,7 @@ tr[hidden]{display:none!important}
 </style>
 <section class="band" id="record" hidden><div class="wrap">
   <h2>Model record</h2>
-  <p class="lede">Two report cards with the same grades. <b>Current</b> grades the forecasts saved before tip-off this season: through Dec. 18, 2026 they came from the original win/loss Elo. From Dec. 19 on, the forward test of the margin-based ratings: Dec. 19–22 games regraded from forecasts built only on earlier results, later ones saved before tip-off. <b>Backtest</b> replays a season with the margin-based model; its settings were tuned on games through Dec. 18, 2026, so the backtest flatters it a little.</p>
+  <p class="lede">Two report cards with the same grades. <b>Current</b> is the forward test: every game from Dec. 19, 2026 on, each graded on a forecast built only from results reported before it (the settings were tuned on games through Dec. 18). <b>Backtest</b> replays whole seasons the same way, one day at a time; since the settings were tuned on those games, it flatters the model a little.</p>
   <div class="subtabs" role="tablist" aria-label="Report card"><button role="tab" id="rtCur" aria-selected="true" data-rt="current">Current</button><button role="tab" id="rtBt" aria-selected="false" data-rt="backtest">Backtest</button></div>
   <div class="rec">
     <div class="panel">
@@ -403,7 +403,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 <section class="band" id="sim" hidden><div class="wrap" id="simbody"></div></section>
 <section class="band" id="about" hidden><div class="wrap">
   <h2>How it works</h2>
-  <p class="lede">Crystal Ball gives every team one number, a rating. The gap between two teams' ratings becomes a predicted margin, and the margin becomes a chance to win. After each game, both ratings move by how much the result beat or fell short of that prediction.</p>
+  <p class="lede">Crystal Ball gives every team one number, a rating. The gap between two teams' ratings becomes a predicted margin, and the margin becomes a chance to win. Every day, all the ratings are refit from the whole season so far, so each result is judged against what we now know about both teams.</p>
   <div class="subtabs" role="tablist" aria-label="About">
     <button type="button" role="tab" data-ab="how" aria-selected="true">How it works</button>
     <button type="button" role="tab" data-ab="data" aria-selected="false">The data</button>
@@ -413,11 +413,11 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 
   <!-- ===================== HOW IT WORKS ===================== -->
   <div class="abp" data-ap="how">
-    <nav class="abtoc" aria-label="On this tab"><a href="#ab-ratings">Ratings</a><a href="#ab-chance">Win chances</a><a href="#ab-move">After a game</a><a href="#ab-example">A real upset</a><a href="#ab-calc">Try it</a><a href="#ab-seasons">Season to season</a><a href="#ab-sims">Simulations</a><a href="#ab-score">Rough scores</a><a href="#ab-old">The old model</a><a href="#ab-qa1">Questions</a></nav>
+    <nav class="abtoc" aria-label="On this tab"><a href="#ab-ratings">Ratings</a><a href="#ab-chance">Win chances</a><a href="#ab-move">How ratings are fit</a><a href="#ab-example">A real upset</a><a href="#ab-calc">Try it</a><a href="#ab-seasons">Season to season</a><a href="#ab-sims">Simulations</a><a href="#ab-score">Rough scores</a><a href="#ab-qa1">Questions</a></nav>
 
     <h3 id="ab-ratings">Ratings: one number per team</h3>
-    <p>An average team is rated 1500. Every <b>18.5 rating points</b> is worth one point on the scoreboard, so a 1685 team should beat a 1500 team by about 10 on a neutral floor. Playing at home adds about <b>1 point</b>. That's smaller than most people expect, but it's what past Southern Illinois results support. A big part of it is that many games' sites aren't known and count as neutral.</p>
-    <p>The predicted margin is just the rating gap divided by 18.5, plus home court. Drag the slider to see how a rating gap turns into a margin and a chance to win.</p>
+    <p>An average team is rated 1500. Every <b>20 rating points</b> is worth one point on the scoreboard, so a 1700 team should beat a 1500 team by about 10 on a neutral floor. Playing at home adds about <b>1 point</b>. That's smaller than most people expect, but it's what past Southern Illinois results support. A big part of it is that many games' sites aren't known and count as neutral.</p>
+    <p>The predicted margin is just the rating gap divided by 20, plus home court. Drag the slider to see how a rating gap turns into a margin and a chance to win.</p>
     <div class="abfig" id="figGap"></div>
 
     <h3 id="ab-chance">Where win chances come from</h3>
@@ -426,22 +426,26 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
     <div class="abfig" id="figBell"></div>
     <p>How wide the curve should be wasn't guessed. It was set so the stated chances match how often teams actually won in past seasons: games called 70% should be won about 70% of the time. The Model record tab checks exactly that, under "Did 70% mean 70%?"</p>
     <details class="math"><summary>The math</summary>
-      <p>Win chance = 1 / (1 + 10<sup>−gap/400</sup>), where gap = home rating − away rating + 18.5 for a home game (0 at a neutral site). With 18.5 rating points per scoreboard point, this works out almost exactly to a normal (bell) curve with a spread (standard deviation) of about 16 points around the predicted margin. The 18.5 scale was fit by maximizing log likelihood on every game from 2024-25 through Dec. 18, 2026.</p>
+      <p>Win chance = 1 / (1 + 10<sup>−gap/400</sup>), where gap = home rating − away rating + 20 for a home game (0 at a neutral site). With 20 rating points per scoreboard point, this works out almost exactly to a normal (bell) curve with a spread (standard deviation) of about 15 points around the predicted margin. The scale was fit by maximizing log likelihood on every game from 2024-25 through Dec. 18, 2026.</p>
       <p>The "middle 50%" range on game pages comes from the backtest: the 25th and 75th percentiles of how far real margins landed from predictions this season, applied around each prediction.</p>
     </details>
 
-    <h3 id="ab-move">After a game: why a loss can raise a rating</h3>
-    <p>After every game, the model compares the real margin with the predicted one. The difference is the <b>miss</b>. The team that did better than predicted gains rating, and its opponent loses the same amount. Winning and losing don't matter by themselves. Only the margin does.</p>
-    <p>That's why a loss can raise a rating. If a team was supposed to lose by 20 and lost by 6, it played 14 points better than expected, and its rating goes up. The team that won still drops, because it was expected to win by more. Try it below: set a predicted margin and a final margin.</p>
+    <h3 id="ab-move">How ratings are fit, and why a loss can raise a rating</h3>
+    <p>Ratings aren't nudged one game at a time. Each day, the model looks at every game played this season and finds the one set of ratings that explains all of those margins best at once. For every game, "home rating − away rating + home court" should come as close as possible to the real final margin. Last season's rating is the starting point the fit leans toward, worth a little over half a game. After a few games, this season's results do almost all the talking.</p>
+    <p>Because every game is judged against everything we know, only margins matter, not wins and losses. A team that loses by 6 to an opponent the season shows is 20 points better did 14 points better than expected, and its rating goes up. Drag the sliders to see roughly how one new result moves two teams.</p>
     <div class="abfig" id="figMove"></div>
-    <p>Two safeguards keep this sensible:</p>
+    <h3 id="ab-between">Ratings move between games too</h3>
+    <p>This is the hindsight part. Say your team beat a team in December that looked average then. If that opponent goes on to win everything in January, the fit now knows your December win came against a strong team, and your rating rises even on nights you don't play. The reverse happens too: a win over a team that collapses later counts for less.</p>
+    <p>What doesn't change is history. A game page always shows the forecast saved before the game, and each team's rating history shows the rating as it stood on that day, built only from games up to then. New results move today's ratings, never the old ones.</p>
+    <p>Two safeguards keep the fit sensible:</p>
     <ul>
-      <li><b>Blowouts are capped.</b> A miss counts for at most 25 points. Winning by 60 when you were picked by 20 counts the same as winning by 45, so running up the score earns nothing past that.</li>
-      <li><b>Early games count more.</b> In a team's first few games of a season the model knows little, so each result moves the rating a lot. The step size eases down over about the first 8 games, to about a seventh of where it started.</li>
+      <li><b>Blowouts are capped.</b> Margins over 50 points count as 50, so a 70-point game doesn't drag the fit around.</li>
+      <li><b>Every game counts the same.</b> We tested giving recent games more weight; it predicted worse at every setting tried, so a November game counts as much as a February one.</li>
     </ul>
     <p id="abLossEx"></p>
     <details class="math"><summary>The math</summary>
-      <p>miss = (actual home margin) − (gap / 18.5), capped at ±25 points. Both teams move by K × miss × 18.5 rating points, the home team up and the away team down (or the reverse when the miss is negative). K = 0.112 + (0.77 − 0.112) × e<sup>−n/4</sup>, where n is the average number of games the two teams have played (counting a new season as 3 games in for teams carried over). So late in the season, beating your predicted margin by 10 adds about 1.1 points of margin, or 21 rating points.</p>
+      <p>Each day the ratings r (in scoreboard points, 0 = average) minimize Σ over this season's games of (capped margin − (r<sub>home</sub> − r<sub>away</sub> + 1 point at a home site))² + 0.6 × Σ over teams of (r − prior)². The prior is last season's final rating times 0.95 (times 0.95 twice across the missing 2023-24 season); a team new to the data has prior 0. Margins are capped at ±50. The shown rating is 1500 + 20 × r. This is a ridge-regression version of the classic least-squares rating method.</p>
+      <p>The settings (prior weight 0.6, cap 50, home court 1 point, carry-over 95%, equal weights) were tuned on every game from 2024-25 through Dec. 18, 2026, using 2022-23 as warm-up, and are frozen. The slider above uses a shortcut: each team moves about miss ÷ (its games + 1.6). The real fit also nudges other teams through shared opponents.</p>
       <p>Overtime games count with their final margin. A forfeit or a game with no score isn't in the data.</p>
     </details>
 
@@ -449,15 +453,16 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
     <div id="abExample" class="abcard"></div>
 
     <h3 id="ab-calc">Try it: any two teams</h3>
-    <p>Pick two teams and where they play. The calculator uses today's ratings, the same ones behind every forecast on the site. Type a final score to see how both ratings would move.</p>
+    <p>Pick two teams and where they play. The calculator uses today's ratings, the same ones behind every forecast on the site. Type a final score and it refits the whole season with that game added, so you see how both ratings would really move.</p>
     <div id="abCalc" class="abcard"></div>
 
     <h3 id="ab-seasons">Season to season</h3>
     <p>Ratings carry over between seasons. Each team keeps 95% of its distance from 1500, so a 1700 team starts the next season at 1690. The data says programs change less from year to year than you might think: rosters turn over, but strong programs tend to stay strong. Early-season games then count extra, so a team that really did change gets corrected within a few weeks.</p>
-    <p>The data starts with 2022-23. There's no data for 2023-24, so across that gap ratings are pulled back twice (to 90% of their distance from 1500). A school that first appears in the data starts at 1500.</p>
+    <p>The data starts with 2022-23. There's no data for 2023-24, so across that gap the starting points are pulled back twice (to 90% of their distance from 1500). A school that first appears in the data starts at 1500.</p>
 
     <h3 id="ab-sims">Simulations</h3>
-    <p>The Simulations tab plays out the rest of the season <b id="abSimN">10,000</b> times. In each run, every remaining game gets a random final margin drawn from that game's bell curve: usually close to the prediction, sometimes far from it. Then ratings update inside that run, exactly as they would for a real result. So a team that gets hot in one simulated season stays stronger for the rest of that run, which is how streaks and slumps happen in real life too.</p>
+    <p>The Simulations tab plays out the rest of the season <b id="abSimN">10,000</b> times. Each run starts from today's ratings. Every remaining game gets a random final margin drawn from that game's bell curve: usually close to the prediction, sometimes far from it. Then ratings move inside that run, so a team that gets hot in one simulated season stays stronger for the rest of that run, which is how streaks and slumps happen in real life too.</p>
+    <p><b>One limitation.</b> Refitting every team after every simulated game, 10,000 times over, would take far too long. So inside a simulated season, ratings move by a simpler step after each game: about the miss times a step size that shrinks as teams play more games, with misses capped at 25 points. That step rule predicts less well than the full refit (in backtests its margins missed by about 0.8 more points per game), so the farther ahead a simulation looks, the more it leans on the weaker rule. Today's ratings, the starting point of every run, come from the full refit.</p>
     <p>Tournaments are played round by round in the bracket order, with each simulated winner moving on. Pool play and round robins count every game. Title races count each run's final records. "Best record (incl. ties)" counts a share of first, so those chances can add up to more than 100%. Games already played count as they finished.</p>
     <p>A Brier score on one title race says little, so the simulations are tested differently: stop the clock partway through a past season, simulate the rest, and compare with what happened. <span id="abSimTest"></span> Details are on Simulations → Track record.</p>
 
@@ -465,17 +470,14 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
     <p>Game pages also show a rough final score. Each team's expected points are the average of its own scoring and its opponent's points allowed this season. Both are padded with two games of the area average (<span id="ppg">–</span> points per team), so teams with few games don't swing wildly. Then both scores are shifted so their gap matches the predicted margin. Individual scores miss by about 9 points each, only a little better than guessing each team's averages, so treat them as a rough guide.</p>
     <p>One rating point is worth <span id="ppe2">–</span> points of margin per 100 rating points.</p>
 
-    <h3 id="ab-old">The old model, and why it changed</h3>
-    <p>Until Dec. 22, 2026 the forecasts came from a standard <b>win/loss Elo</b>: ratings moved by how surprising a win or loss was, scaled up a little for bigger margins, so a loss always cost a team rating. A close loss to a powerhouse cost little, but it never helped.</p>
-    <p>On Dec. 22 we tested the margin-based model against it. To keep the test fair, the margin model was tuned on 2024-25 only, then both models replayed 2025-26 and this season, which that tuning never saw. The margin model picked 2 to 3 more winners per 100 games, missed margins by almost a point less, and had better-calibrated win chances (results are on the Testing tab). So the site switched. The final settings were then tuned on every game through Dec. 18, and the live test of the new model starts with the Dec. 19 games.</p>
-
     <h3 id="ab-qa1">Questions</h3>
     <div class="qa">
-      <details><summary>Does winning by 40 help more than winning by 10?</summary><p>Only if it beats the prediction. If a team was picked to win by 35, winning by 40 adds a little. Winning by 10 would actually lower its rating. Past a 25-point miss, extra points don't count.</p></details>
-      <details><summary>Why did my team's rating go down after a win?</summary><p>It won by less than predicted. The model judges every game against expectations, so a 3-point win over a team it should have beaten by 20 counts as a 17-point underperformance.</p></details>
-      <details><summary>Why isn't home court worth more?</summary><p>That's what the results show once team strength is accounted for. Many games' sites aren't known and count as neutral, which also keeps the measured edge small. The setting was chosen by testing values from 0 to 4 points on past seasons; around 1 point predicted best.</p></details>
-      <details><summary>Does it care who a team beat?</summary><p>Yes, through the prediction. Beating a strong team by 5 can beat expectations by a lot, while beating a weak team by 5 might fall short. Strength of schedule is built in rather than added on.</p></details>
-      <details><summary>Why do a team's first games move its rating so much?</summary><p>At the start of a season, last year's rating is only a rough guess. Big early steps let the model catch up fast when a team is much better or worse than last season.</p></details>
+      <details><summary>Does winning by 40 help more than winning by 10?</summary><p>Only if it's more than the fit expected. If a team was picked to win by 35, winning by 40 helps a little; winning by 10 would lower its rating. Margins past 50 count as 50.</p></details>
+      <details><summary>Why did my team's rating go down after a win?</summary><p>Either it won by less than predicted, or games elsewhere that day showed one of its earlier opponents was weaker than thought. The fit judges every game against everything it knows.</p></details>
+      <details><summary>Why did a rating change on a day the team didn't play?</summary><p>Its opponents played. When a team you beat keeps winning, your win looks better in hindsight, and the refit gives you credit. That's the point of refitting every day.</p></details>
+      <details><summary>Why isn't home court worth more?</summary><p>That's what the results show once team strength is accounted for. Many games' sites aren't known and count as neutral, which also keeps the measured edge small. Values from 0 to 4 points were tested; about 1 point predicted best.</p></details>
+      <details><summary>Does it care who a team beat?</summary><p>Completely. A result means nothing on its own; it's always read against the opponent's strength, and that strength keeps being re-estimated as the season goes. Strength of schedule is built in.</p></details>
+      <details><summary>Why are ratings so jumpy in November?</summary><p>With only a game or two, the fit has little to go on besides last season. Each early result moves a rating a lot until enough games pile up.</p></details>
     </div>
   </div>
 
@@ -519,21 +521,18 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
       <li><b>Every forecast is saved before the game.</b> Each time new results come in, every upcoming game gets a new saved version of its forecast. Versions are never edited or deleted; a game can have several.</li>
       <li><b>Only forecasts saved before tip-off are graded.</b> A version counts if it was saved before game day, or before noon on game day. Anything saved later is marked as logged late and isn't graded.</li>
       <li><b>A game's forecast stops changing on game day.</b> Even if older scores are added later and the model is rerun, a game's saved forecast is never rewritten once its day arrives.</li>
-      <li><b>Settings are frozen.</b> The model's settings were frozen on Dec. 22, 2026, after being tuned on games through Dec. 18. The live test of this model starts with the Dec. 19 games. Dec. 19–22 were regraded with forecasts built only from results before each game; from then on, every forecast is saved ahead of time.</li>
+      <li><b>Settings are frozen.</b> The settings were tuned on games through Dec. 18, 2026 and frozen on Dec. 23. The forward test starts with the Dec. 19 games. Forecasts for Dec. 19–22 were built from only the results reported before each game; from Dec. 23 on, every forecast is saved before tip-off.</li>
       <li><b>Canceled games are marked void,</b> not deleted, so the log still shows what was forecast.</li>
       <li><b>Live and backtest are kept apart.</b> The Model record tab has a Current card, the saved forecasts, and a Backtest card that replays seasons with today's settings. Since the settings were tuned on those seasons, the backtest flatters the model a little; the live record is the real test.</li>
     </ul>
-    <h3>Margin model vs. the old win/loss Elo</h3>
-    <p>The test that decided the switch. The margin model was tuned on 2024-25 only, so 2025-26 and this season through Dec. 21 were games its tuning never saw.</p>
-    <div class="scroll"><table><thead><tr><th>Season</th><th>Model</th><th class="n">Picked winner</th><th class="n">Brier</th><th class="n">Margin miss</th></tr></thead><tbody>
-      <tr><td>2024-25 (tuning season)</td><td>Win/loss Elo</td><td class="n">68.6%</td><td class="n">0.198</td><td class="n">14.2</td></tr>
-      <tr><td></td><td>Margin model</td><td class="n">70.7%</td><td class="n">0.187</td><td class="n">13.6</td></tr>
-      <tr><td>2025-26 (unseen)</td><td>Win/loss Elo</td><td class="n">74.9%</td><td class="n">0.164</td><td class="n">12.4</td></tr>
-      <tr><td></td><td>Margin model</td><td class="n"><b>77.9%</b></td><td class="n"><b>0.154</b></td><td class="n"><b>11.5</b></td></tr>
-      <tr><td>2026-27 so far (unseen)</td><td>Win/loss Elo</td><td class="n">75.6%</td><td class="n">0.165</td><td class="n">13.8</td></tr>
-      <tr><td></td><td>Margin model</td><td class="n"><b>77.6%</b></td><td class="n"><b>0.155</b></td><td class="n"><b>13.0</b></td></tr>
+    <h3>Backtest results</h3>
+    <p>The strictest test: tune the settings on 2024-25 alone, then replay seasons the tuning never saw, one day at a time, forecasting each day's games from only earlier results.</p>
+    <div class="scroll"><table><thead><tr><th>Season</th><th class="n">Games</th><th class="n">Picked winner</th><th class="n">Brier</th><th class="n">Margin miss</th></tr></thead><tbody>
+      <tr><td>2024-25 (tuning season)</td><td class="n">645</td><td class="n">73.6%</td><td class="n">0.169</td><td class="n">12.1</td></tr>
+      <tr><td>2025-26 (unseen)</td><td class="n">1,192</td><td class="n">80.0%</td><td class="n">0.140</td><td class="n">10.6</td></tr>
+      <tr><td>2026-27 through Dec. 21 (unseen)</td><td class="n">640</td><td class="n">80.6%</td><td class="n">0.139</td><td class="n">12.1</td></tr>
     </tbody></table></div>
-    <p class="note">Brier score: the average squared miss of the win chances; lower is better, and a coin flip scores 0.250. Margin miss: average points between predicted and final margin.</p>
+    <p class="note">Games where both teams had played before in the data. Brier score: the average squared miss of the win chances; lower is better, and a coin flip scores 0.250. Margin miss: average points between predicted and final margin. With the final settings (tuned on all games through Dec. 18) the numbers are within a few hundredths of these; the Backtest card on the Model record tab shows them in full.</p>
     <h3>Against simple rules</h3>
     <p>The Model record tab also grades every game against rules anyone could follow: pick the better record, pick the home team, a coin flip, and averaging the two teams' margins so far, season by season. <a href="#record">See the Model record →</a></p>
     <h3>Live record</h3>
@@ -583,7 +582,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
     <ul>
       <li>Girls' basketball and junior-varsity games aren't included.</li>
       <li>Overtime counts with its final margin, the same as a regular game.</li>
-      <li>Simulations assume schedules happen as listed; postponements and added games change the picture.</li>
+      <li>Simulations assume schedules happen as listed; postponements and added games change the picture. Inside a simulated season, ratings move by a simpler step than the daily refit, which predicts a little less well (see How it works → Simulations).</li>
     </ul>
     <h3>Questions</h3>
     <div class="qa">
@@ -628,11 +627,11 @@ function pair(away, home) {
 }
 const col = t => (COLORS[t] || GREY)[0];
 
-// margin-based ratings, switched and frozen 2026-12-22 (same as elo.py, which writes the saved forecasts).
-// S rating points = 1 scoreboard point; after each game both teams move by K x (actual margin - expected), miss capped at +-cap
-const P = {model: "margin", K0: 0.77, K1: 0.112, tau: 4, HCA_pts: 1, cap: 25, carry: 0.95, carryGames: 3, S: 18.5};
+// hindsight ratings (same as elo.py, which writes the saved forecasts and the walk-forward table this page reads):
+// each day every team is refit from all of this season's games before it; S rating points = 1 scoreboard point
+const P = {model: "hindsight", lam: 0.6, HCA_pts: 1, cap: 50, carry: 0.95, S: 20};
 P.HCA = P.HCA_pts * P.S;
-const SWITCHED = "2026-12-22", FWD = "2026-12-19";   // forward test of the margin model starts Dec. 19
+const FWD = "2026-12-19";   // the settings were tuned on games through Dec. 18; the forward test starts Dec. 19
 let D, R = {}, G = {}, HIST = {}, PRE = [], SIRR = {}, PPE = 0.06, PTS = {}, L = 54;
 
 // running stats for the walk-forward score backtest: only games already played feed each prediction
@@ -645,55 +644,45 @@ function runScore(home, away, gap) {
 }
 let PREALL = [], HISTALL = {}, NS = {};   // NS: games each team has played so far in the season being replayed
 const CUR = "2026-27";
-function update(g, season) {
-  const gap = R[g.home] + (g.site === "home" ? P.HCA : 0) - R[g.away];
+function update(g, season, row) {
+  // row (from elo.py's walk-forward table): rating gap before the game, both ratings just before and just after that day's refit
+  const [, , , gap, rbh, rba, rah, raa] = row;
   const p = winP(gap), res = g.hs > g.as ? 1 : 0;
-  {
-    const x = {g, p, gap, res, season, n: Math.min(NS[g.home] || 0, NS[g.away] || 0), cold: !G[g.home] || !G[g.away], sp: runScore(g.home, g.away, gap)};
-    PREALL.push(x);
-    if (season === CUR) PRE.push(x);
-    for (const [t, f, a] of [[g.home, g.hs, g.as], [g.away, g.as, g.hs]]) {
-      RUN.pf[t] = (RUN.pf[t] || 0) + f; RUN.pa[t] = (RUN.pa[t] || 0) + a; RUN.n[t] = (RUN.n[t] || 0) + 1;
-    }
-    RUN.tot += g.hs + g.as; RUN.cnt += 2;
+  const x = {g, p, gap, res, season, n: Math.min(NS[g.home] || 0, NS[g.away] || 0), cold: !G[g.home] || !G[g.away], sp: runScore(g.home, g.away, gap)};
+  PREALL.push(x);
+  if (season === CUR) PRE.push(x);
+  for (const [t, f, a] of [[g.home, g.hs, g.as], [g.away, g.as, g.hs]]) {
+    RUN.pf[t] = (RUN.pf[t] || 0) + f; RUN.pa[t] = (RUN.pa[t] || 0) + a; RUN.n[t] = (RUN.n[t] || 0) + 1;
   }
-  RUN.sxy += gap * (g.hs - g.as); RUN.sxx += gap * gap;   // points-per-Elo learned from both seasons, after the prediction
-  const k = P.K1 + (P.K0 - P.K1) * Math.exp(-((G[g.home] + G[g.away]) / 2) / P.tau);
-  const miss = Math.max(-P.cap, Math.min(P.cap, (g.hs - g.as) - gap / P.S));   // beat the expected margin -> up, even in a loss
-  const delta = k * miss * P.S;
-  R[g.home] += delta; R[g.away] -= delta; G[g.home]++; G[g.away]++;
-  return {p, delta};
+  RUN.tot += g.hs + g.as; RUN.cnt += 2;
+  R[g.home] = rah; R[g.away] = raa; G[g.home]++; G[g.away]++;
+  return {p, dh: rah - rbh, da: raa - rba};
 }
 let SNAP = [], PREVFINAL = {}, PREVG = {};
 function runElo() {
   // [season, games, seasons since the one before]: 2023-24 is missing, so 2022-23 -> 2024-25 pulls back twice
   const seasons = [["2022-23", D.prev3_games || [], 0], ["2024-25", D.prev2_games || [], 2], ["2025-26", D.prev_games || [], 1], [CUR, D.games, 1]];
   seasons.forEach(([key, games, gapS], si) => {
-    if (si > 0) for (const t in R) {   // new season: pull every team 30% back to 1500 (twice across a missing season)
-      R[t] = 1500 + P.carry ** gapS * (R[t] - 1500); G[t] = P.carryGames;
+    const H = D.hind?.[key]; if (!H) return;
+    const rows = new Map(H.games.map(r => [pair2(r[0], r[1], r[2]), r]));
+    if (si > 0) for (const t in R) {   // new season: start from last season's final rating, kept at 95% of its distance from 1500
+      R[t] = H.prior[t] ?? 1500; G[t] = 3;
       HISTALL[t].push({season: key, date: null, r: R[t], carried: true});
     }
     Object.assign(RUN, {pf: {}, pa: {}, n: {}, tot: 0, cnt: 0});   // points stats restart each season
     NS = {};
-    let nextSnap = null;
     for (const g of [...games].sort(byDate)) {
-      if (key === "2025-26") {   // weekly snapshots last season, for the "how settled" check
-        if (nextSnap === null) nextSnap = g.date;
-        while (g.date >= nextSnap) {
-          SNAP.push({date: nextSnap, r: {...R}});
-          const d = dt(nextSnap); d.setDate(d.getDate() + 7);
-          nextSnap = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-        }
-      }
-      for (const t of [g.home, g.away]) if (!(t in R)) { R[t] = 1500; G[t] = 0; HISTALL[t] = [{season: key, date: null, r: 1500, first: true}]; }
-      const u = update(g, key);
+      const row = rows.get(pair2(g.date, g.home, g.away)); if (!row) continue;
+      for (const t of [g.home, g.away]) if (!(t in R)) { R[t] = H.prior[t] ?? 1500; G[t] = 0; HISTALL[t] = [{season: key, date: null, r: R[t], first: true}]; }
+      const u = update(g, key, row);
       NS[g.home] = (NS[g.home] || 0) + 1; NS[g.away] = (NS[g.away] || 0) + 1;
       for (const [t, o, home] of [[g.home, g.away, true], [g.away, g.home, false]]) {
         const my = home ? g.hs : g.as, th = home ? g.as : g.hs;
-        HISTALL[t].push({season: key, date: g.date, r: R[t], opp: o, home, site: g.site, my, th, ot: g.ot, pre: home ? u.p : 1 - u.p, delta: home ? u.delta : -u.delta});
+        HISTALL[t].push({season: key, date: g.date, r: R[t], opp: o, home, site: g.site, my, th, ot: g.ot, pre: home ? u.p : 1 - u.p, delta: home ? u.dh : u.da});
       }
     }
-    if (key === "2025-26") { PREVFINAL = {...R}; PREVG = {...G}; }
+    if (key === "2025-26") { PREVFINAL = {...H.final}; PREVG = {...G}; SNAP = (D.hind.snap_2025_26 || []).map(s => ({date: s.date, r: s.r})); }
+    if (key === CUR) Object.assign(R, D.ratings || {});   // today's ratings: the refit on every game so far
   });
   // this season's view, starting from the carried-over (or first) rating
   for (const t in HISTALL) {
@@ -754,9 +743,6 @@ const gkey = f => `${f.date}|${f.home}|${f.away}`;
 function versions() {
   const m = new Map();
   for (const f of D.forecasts || []) {
-    // from the forward-test start on, the site shows and grades the margin model's forecasts; the old
-    // win/loss Elo versions for those games stay in forecast_log.json
-    if (f.date >= FWD && f.model !== "margin") continue;
     if (!m.has(gkey(f))) m.set(gkey(f), []); m.get(gkey(f)).push(f);
   }
   for (const v of m.values()) v.sort((a, b) => a.data_through < b.data_through ? -1 : 1);
@@ -950,7 +936,7 @@ addEventListener("scroll", () => { tip.hidden = true; }, {passive: true});
 
 function pointTip(t, h) {
   if (!h.date) return h.first ? tipText(`${t}: first appears in ${h.season}`, "Teams new to the data start at 1500.")
-    : tipText(`${t}: start of ${h.season}, ${Math.round(h.r)}`, h.season === "2024-25" ? "2022-23 finish, pulled back toward 1500 twice (no 2023-24 data)." : "Previous season's finish, pulled 30% of the way back to 1500.");
+    : tipText(`${t}: start of ${h.season}, ${Math.round(h.r)}`, h.season === "2024-25" ? "2022-23 finish, pulled back toward 1500 twice (no 2023-24 data)." : "Previous season's final rating, kept at 95% of its distance from 1500.");
   const won = h.my > h.th, where = h.site === "home" ? (h.home ? "vs" : "at") : "vs";
   const upset = won ? h.pre < 0.5 : h.pre >= 0.5;
   const how = upset ? (won ? "an upset win" : "an upset loss") : (won ? "an expected win" : "an expected loss");
@@ -958,7 +944,7 @@ function pointTip(t, h) {
   return tipText(`${t}, ${fmt(h.date)}`,
     `${won ? "Beat" : "Lost to"} ${h.opp} ${h.my}-${h.th}${h.ot ? " (" + h.ot + ")" : ""}, ${where === "at" ? "on the road" : where === "vs" && h.site === "home" ? "at home" : "neutral or unknown site"}.`,
     `Chance before the game: ${pct(h.pre)}, so this was ${how}.`,
-    `Rating ${d >= 0 ? "+" : "−"}${Math.abs(d)}, to ${Math.round(h.r)}.`);
+    `That day's refit: rating ${d >= 0 ? "+" : "−"}${Math.abs(d)}, to ${Math.round(h.r)}.`);
 }
 
 function drawChart(o = {}) {
@@ -1149,7 +1135,7 @@ function renderRecord() {
     return {season: CUR, g: {date: f.date, home: f.home, away: f.away, hs, as, ot: g.ot || "", site: f.neutral ? "neutral" : "home"}, p: f.p, res: homeWon, sp: {m: f.margin, hs: f.hs_pred, as: f.as_pred, hn, an}};
   }).sort((a, b) => byDate(a.g, b.g));
   const pendingGames = [...vmap.values()].filter(vs => vs[0].date > D.updated).length;
-  $("liveNote").textContent = `Games through Dec. 18, 2026 are graded on the win/loss Elo (frozen Dec. 19); from Dec. 19 on, on the margin-based ratings (frozen ${fmt(D.model?.frozen || SWITCHED)}; Dec. 19–22 regraded from earlier results only). Every update saves a new version of the forecast for each game not yet played, so a game can have several. ${nVers} versions saved for ${vmap.size} games; ${graded.length} game${graded.length === 1 ? "" : "s"} graded, ${pendingGames} still to be played. Versions are never edited; grades are recomputed from the latest scores, so a corrected or late-reported score updates its grade.`;
+  $("liveNote").textContent = `Settings tuned on games through Dec. 18, 2026 and frozen ${fmt(D.model?.frozen || "2026-12-23")}; the forward test starts with the Dec. 19 games. Every update saves a new version of the forecast for each game not yet played, so a game can have several. ${nVers} versions saved for ${vmap.size} games; ${graded.length} game${graded.length === 1 ? "" : "s"} graded, ${pendingGames} still to be played. Versions are never edited; grades are recomputed from the latest scores, so a corrected or late-reported score updates its grade.`;
   if (!graded.length) {
     const next = [...vmap.values()].map(vs => vs[0]).filter(f => f.date > D.updated).sort(byDate)[0];
     $("live").innerHTML = `<div class="empty">No logged games have been played yet. The first ones tip off ${next ? fmt(next.date) : "soon"}. Once scores are in, each game is graded on its final pre-game forecast, and every earlier version is graded too, grouped by how far ahead it was made.</div>`;
@@ -1508,7 +1494,7 @@ function renderGame(id) {
   const VSHOW = 5, vlist = e.vs.map((v, i) => ({v, i})).reverse();
   // a version is the final pre-game one only once no later one can come: the game is played or it was built from results through the day before
   const dayBefore = (() => { const d = dt(e.date); d.setDate(d.getDate() - 1); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; })();
-  const status = v => v.data_through >= e.date ? "After tip-off; not graded" : v.retro ? (v !== saved ? "Earlier" : "Final pre-game (margin model, regraded from earlier results)") : v.late || v.made > e.date || (v.made === e.date && v.made_at && +new Intl.DateTimeFormat("en-US", {timeZone: "America/Chicago", hour: "numeric", hourCycle: "h23"}).format(new Date(v.made_at.replace("Z", ":00Z"))) >= 12) ? "Logged after tip-off; not graded" : v !== saved ? "Earlier" : (TIPPED(e) || v.data_through >= dayBefore) ? "Final pre-game" : "Latest so far";
+  const status = v => v.data_through >= e.date ? "After tip-off; not graded" : v.retro ? (v !== saved ? "Earlier" : "Final pre-game (built from earlier results)") : v.late || v.made > e.date || (v.made === e.date && v.made_at && +new Intl.DateTimeFormat("en-US", {timeZone: "America/Chicago", hour: "numeric", hourCycle: "h23"}).format(new Date(v.made_at.replace("Z", ":00Z"))) >= 12) ? "Logged after tip-off; not graded" : v !== saved ? "Earlier" : (TIPPED(e) || v.data_through >= dayBefore) ? "Final pre-game" : "Latest so far";
   const vrow = ({v, i}, k) => `<tr${k >= VSHOW ? ' class="vmore" hidden' : ""}><td>${i + 1}</td><td>${fmt(v.data_through)}</td><td class="n">${pct(v.p)}</td><td class="n">${esc(byTxt(e.home, e.away, v.margin))}</td><td>${status(v)}</td></tr>`;
   // mode "p": each team's win chance; mode "m": predicted margin (home side up, away side down)
   const vchart = mode => {
@@ -1670,7 +1656,7 @@ const shade = x => `background:color-mix(in srgb, var(--band) ${Math.round(Math.
 function renderSims() {
   const S = D.sims;
   if (!S) { $("simLede").textContent = "No simulations have been run yet."; return; }
-  $("simLede").innerHTML = `Each page plays out the rest of the season ${S.n.toLocaleString()} times with the model, using results through ${fmt(S.run)}. Ratings move inside each simulated season, so a team that starts hot in a run stays stronger in that run. These are the model's odds, not a prediction that any one result will happen.`;
+  $("simLede").innerHTML = `Each page plays out the rest of the season ${S.n.toLocaleString()} times with the model, using results through ${fmt(S.run)}. Each run starts from today's ratings, and ratings move inside each simulated season, so a team that starts hot in a run stays stronger in that run. Inside a run they move by a simpler step than the daily refit, which predicts a little less well, so odds far down the road are a bit rougher (<a href="#about">How it works</a>). These are the model's odds, not a prediction that any one result will happen.`;
   const firstDay = t => (t.games || []).reduce((m, g) => g.date < m ? g.date : m, "9999");
   const lastDay = t => t.end || (t.games || []).reduce((m, g) => g.date > m ? g.date : m, "0000");
   const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
@@ -2466,8 +2452,27 @@ document.addEventListener("click", e => {
   for (const x of document.querySelectorAll("[data-ab]")) x.setAttribute("aria-selected", String(x === b));
   for (const p of document.querySelectorAll("[data-ap]")) p.hidden = p.dataset.ap !== b.dataset.ab;
 });
-const KOF = n => P.K1 + (P.K0 - P.K1) * Math.exp(-n / P.tau);
-const moveBy = (gap, margin, n) => KOF(n) * Math.max(-P.cap, Math.min(P.cap, margin - gap / P.S)) * P.S;   // home side, rating points
+// refit this season with one extra (made-up) game: ridge least squares, same as elo.py's fit()
+function refitWith(extra) {
+  const H = D.hind?.[CUR]; if (!H) return null;
+  const games = [...D.games, ...extra], prior = t => ((H.prior[t] ?? 1500) - 1500) / P.S;
+  const teams = [...new Set([...Object.keys(H.prior), ...games.flatMap(g => [g.home, g.away])])], ix = new Map(teams.map((t, i) => [t, i])), n = teams.length;
+  const M = new Float64Array(n * n), b = new Float64Array(n);
+  for (let i = 0; i < n; i++) { M[i * n + i] = P.lam; b[i] = P.lam * prior(teams[i]); }
+  for (const g of games) {
+    const h = ix.get(g.home), a = ix.get(g.away), r = Math.max(-P.cap, Math.min(P.cap, g.hs - g.as)) - (g.site === "home" ? P.HCA_pts : 0);
+    M[h * n + h] += 1; M[a * n + a] += 1; M[h * n + a] -= 1; M[a * n + h] -= 1; b[h] += r; b[a] -= r;
+  }
+  // Cholesky solve (the matrix is symmetric positive definite)
+  for (let j = 0; j < n; j++) {
+    let s = M[j * n + j]; for (let k = 0; k < j; k++) s -= M[j * n + k] ** 2; const d = Math.sqrt(s); M[j * n + j] = d;
+    for (let i = j + 1; i < n; i++) { let v = M[i * n + j]; for (let k = 0; k < j; k++) v -= M[i * n + k] * M[j * n + k]; M[i * n + j] = v / d; }
+  }
+  const y = new Float64Array(n);
+  for (let i = 0; i < n; i++) { let v = b[i]; for (let k = 0; k < i; k++) v -= M[i * n + k] * y[k]; y[i] = v / M[i * n + i]; }
+  for (let i = n - 1; i >= 0; i--) { let v = y[i]; for (let k = i + 1; k < n; k++) v -= M[k * n + i] * y[k]; y[i] = v / M[i * n + i]; }
+  return t => 1500 + P.S * y[ix.get(t)];
+}
 const SD_EQ = 1.702 * 400 / (Math.LN10 * P.S);   // bell-curve spread that matches the win-chance formula (about 16 points)
 const sgn = (x, d = 0) => (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x).toFixed(d);
 let ABOUT_DONE = false;
@@ -2475,13 +2480,13 @@ function renderAbout() {
   if (ABOUT_DONE || !D) return; ABOUT_DONE = true;
   // --- figure 1: rating gap -> margin -> win chance
   {
-    const el = $("figGap"), W = Math.max(320, Math.min(640, (el.clientWidth || 640) - 34)), H = 230, pad = {l: 46, r: 16, t: 14, b: 40};
+    const el = $("figGap"), W = 640, H = 230, pad = {l: 46, r: 16, t: 14, b: 40};
     el.innerHTML = `<label class="sl">Rating gap: <b id="fgV"></b><input type="range" id="fgR" min="-500" max="500" step="5" value="185" aria-label="Rating gap"></label>
       <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Win chance by rating gap" id="fgS"></svg><p class="figo" id="fgO"></p>`;
     const X = g => pad.l + (g + 500) / 1000 * (W - pad.l - pad.r), Y = p => pad.t + (1 - p) * (H - pad.t - pad.b);
     let base = "";
     for (const p of [0, .25, .5, .75, 1]) base += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(p)}" y2="${Y(p)}" stroke="var(--line)"/><text x="${pad.l - 6}" y="${Y(p) + 4}" text-anchor="end" font-size="12" fill="var(--mute)">${p * 100}%</text>`;
-    for (const g of W < 500 ? [-400, 0, 400] : [-400, -200, 0, 200, 400]) base += `<text x="${X(g)}" y="${H - pad.b + 16}" text-anchor="middle" font-size="12" fill="var(--mute)">${g > 0 ? "+" : ""}${g}</text><text x="${X(g)}" y="${H - pad.b + 30}" text-anchor="middle" font-size="11" fill="var(--mute)">${g ? `${g > 0 ? "+" : "−"}${Math.round(Math.abs(g) / P.S)} pts` : "even"}</text>`;
+    for (const g of [-400, -200, 0, 200, 400]) base += `<text x="${X(g)}" y="${H - pad.b + 16}" text-anchor="middle" font-size="12" fill="var(--mute)">${g > 0 ? "+" : ""}${g}</text><text x="${X(g)}" y="${H - pad.b + 30}" text-anchor="middle" font-size="11" fill="var(--mute)">${g ? `${g > 0 ? "+" : "−"}${Math.round(Math.abs(g) / P.S)} pts` : "even"}</text>`;
     let d = ""; for (let g = -500; g <= 500; g += 10) d += `${g === -500 ? "M" : "L"}${X(g).toFixed(1)},${Y(winP(g)).toFixed(1)}`;
     base += `<path d="${d}" fill="none" stroke="var(--band)" stroke-width="3"/>`;
     const draw = () => {
@@ -2494,7 +2499,7 @@ function renderAbout() {
   }
   // --- figure 2: bell curve of outcomes; the part above zero is the win chance
   {
-    const el = $("figBell"), W = Math.max(320, Math.min(640, (el.clientWidth || 640) - 34)), H = 220, pad = {l: 16, r: 16, t: 14, b: 34}, lo = -50, hi = 60;
+    const el = $("figBell"), W = 640, H = 220, pad = {l: 16, r: 16, t: 14, b: 34}, lo = -50, hi = 60;
     el.innerHTML = `<label class="sl">Predicted margin: <b id="fbV"></b><input type="range" id="fbR" min="0" max="30" step="0.5" value="5" aria-label="Predicted margin"></label>
       <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Likely final margins" id="fbS"></svg><p class="figo" id="fbO"></p>`;
     const X = x => pad.l + (x - lo) / (hi - lo) * (W - pad.l - pad.r), pk = 1 / (SD_EQ * Math.sqrt(2 * Math.PI));
@@ -2506,7 +2511,7 @@ function renderAbout() {
       let lose = `M${X(lo)},${Y(0)}`, win = `M${X(0)},${Y(0)}`, line = "";
       for (let x = lo; x <= hi; x += 0.5) { const y = Y(dens(x, m)); if (x <= 0) lose += `L${X(x).toFixed(1)},${y.toFixed(1)}`; if (x >= 0) win += `L${X(x).toFixed(1)},${y.toFixed(1)}`; line += `${x === lo ? "M" : "L"}${X(x).toFixed(1)},${y.toFixed(1)}`; }
       lose += `L${X(0)},${Y(0)}Z`; win += `L${X(hi)},${Y(0)}Z`;
-      let ax = ""; for (const x of W < 500 ? [-40, 0, 40] : [-40, -20, 0, 20, 40, 60]) ax += `<text x="${X(x)}" y="${H - pad.b + 18}" text-anchor="middle" font-size="12" fill="var(--mute)">${x === 0 ? "tie" : x > 0 ? `wins by ${x}` : `loses by ${-x}`}</text>`;
+      let ax = ""; for (const x of [-40, -20, 0, 20, 40, 60]) ax += `<text x="${X(x)}" y="${H - pad.b + 18}" text-anchor="middle" font-size="12" fill="var(--mute)">${x === 0 ? "tie" : x > 0 ? `wins by ${x}` : `loses by ${-x}`}</text>`;
       $("fbS").innerHTML = `<path d="${lose}" fill="var(--mute)" opacity=".25"/><path d="${win}" fill="var(--band)" opacity=".55"/><path d="${line}" fill="none" stroke="var(--ink)" stroke-width="2"/>
         <line x1="${X(0)}" x2="${X(0)}" y1="${pad.t}" y2="${Y(0)}" stroke="var(--ink)"/><line x1="${X(m)}" x2="${X(m)}" y1="${Y(dens(m, m))}" y2="${Y(0)}" stroke="var(--ink)" stroke-dasharray="3 3"/>
         <line x1="${pad.l}" x2="${W - pad.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/>${ax}
@@ -2515,24 +2520,24 @@ function renderAbout() {
     };
     $("fbR").addEventListener("input", draw); draw();
   }
-  // --- figure 3: how a result moves ratings
+  // --- figure 3: roughly how one new result moves two teams (shortcut: each moves about miss / (games + 1 + 0.6))
   {
     const el = $("figMove"), W = Math.max(320, Math.min(640, (el.clientWidth || 640) - 34));
     el.innerHTML = `<div class="sl2"><label class="sl">Predicted: <b id="fmPV"></b><input type="range" id="fmP" min="-30" max="30" step="1" value="-20" aria-label="Predicted margin for Team A"></label>
-      <label class="sl">Final: <b id="fmAV"></b><input type="range" id="fmA" min="-50" max="50" step="1" value="-6" aria-label="Final margin for Team A"></label>
-      <label class="sl">Point in season<select id="fmN"><option value="0">First game</option><option value="3" >Early (3 games in)</option><option value="12" selected>Mid-season or later</option></select></label></div>
+      <label class="sl">Final: <b id="fmAV"></b><input type="range" id="fmA" min="-60" max="60" step="1" value="-6" aria-label="Final margin for Team A"></label>
+      <label class="sl">Games each team has played<select id="fmN"><option value="0">None yet</option><option value="3">3</option><option value="8" selected>8</option><option value="20">20</option></select></label></div>
       <svg viewBox="0 0 ${W} 150" role="img" aria-label="Rating change for each team" id="fmS"></svg><p class="figo" id="fmO"></p>`;
     const draw = () => {
-      const pm = +$("fmP").value, am = +$("fmA").value, n = +$("fmN").value, gap = pm * P.S;
-      const d = moveBy(gap, am, n), miss = am - pm, cm = Math.max(-P.cap, Math.min(P.cap, miss));
+      const pm = +$("fmP").value, am = +$("fmA").value, n = +$("fmN").value;
+      const miss = Math.max(-P.cap, Math.min(P.cap, am) ) - pm, d = miss / (n + 1 + P.lam) * P.S;
       const t = m => m === 0 ? "a tie" : m > 0 ? `Team A by ${m}` : `Team B by ${-m}`;
       $("fmPV").textContent = t(pm); $("fmAV").textContent = am === 0 ? "tie (set 1 either way)" : t(am);
-      const X = v => W / 2 + 20 + v / 200 * (W / 2 - 90), bar = (y, v, name) => `<text x="16" y="${y + 18}" font-size="15" font-weight="700" fill="var(--ink)">${name}</text>
+      const X = v => W / 2 + 20 + v / 250 * (W / 2 - 90), bar = (y, v, name) => `<text x="16" y="${y + 18}" font-size="15" font-weight="700" fill="var(--ink)">${name}</text>
         <rect x="${Math.min(X(0), X(v))}" y="${y}" width="${Math.abs(X(v) - X(0))}" height="26" rx="4" fill="${v >= 0 ? "var(--band)" : "var(--mute)"}" opacity="${v >= 0 ? 1 : .55}"/>
         <text x="${v >= 0 ? X(v) + 8 : X(0) + 8}" y="${y + 18}" font-size="15" text-anchor="start" fill="var(--ink)">${sgn(v)} rating pts</text>`;
       $("fmS").innerHTML = `<line x1="${X(0)}" x2="${X(0)}" y1="8" y2="142" stroke="var(--line)" stroke-width="2"/>${bar(28, d, "Team A")}${bar(88, -d, "Team B")}`;
       const won = am > 0 ? "won" : am < 0 ? "lost" : "tied";
-      $("fmO").innerHTML = `Team A ${won}${am ? ` by ${Math.abs(am)}` : ""} and was predicted ${pm > 0 ? `to win by ${pm}` : pm < 0 ? `to lose by ${-pm}` : "to tie"}: it did <b>${Math.abs(miss)} points ${miss >= 0 ? "better" : "worse"}</b> than expected${Math.abs(miss) > P.cap ? `, counted as ${P.cap} because of the cap` : ""}. So Team A's rating moves <b>${sgn(d)}</b> and Team B's <b>${sgn(-d)}</b>${am < 0 && d > 0 ? ". <b>A loss that raises a rating.</b>" : am > 0 && d < 0 ? ". <b>A win that lowers a rating.</b>" : "."} That's ${sgn(cm * KOF(n), 1)} points of predicted margin for next time.`;
+      $("fmO").innerHTML = `Team A ${won}${am ? ` by ${Math.abs(am)}` : ""} and was predicted ${pm > 0 ? `to win by ${pm}` : pm < 0 ? `to lose by ${-pm}` : "to tie"}: it did <b>${Math.abs(miss)} points ${miss >= 0 ? "better" : "worse"}</b> than expected${Math.abs(am) > P.cap ? ` (margins past ${P.cap} count as ${P.cap})` : ""}. With ${n} game${n === 1 ? "" : "s"} already in, Team A moves about <b>${sgn(d)}</b> and Team B about <b>${sgn(-d)}</b>${am < 0 && d > 0 ? ". <b>A loss that raises a rating.</b>" : am > 0 && d < 0 ? ". <b>A win that lowers a rating.</b>" : "."} The more games a team has, the less any one game moves it.`;
     };
     for (const id of ["fmP", "fmA", "fmN"]) $(id).addEventListener("input", draw); draw();
   }
@@ -2554,9 +2559,9 @@ function renderAbout() {
           <li><b>Predicted margin.</b> ${sgn(gap)} ÷ ${P.S} = <b>${esc(fav)} by ${Math.abs(pm).toFixed(1)}</b>.</li>
           <li><b>Win chance.</b> ${esc(fav)} ${pct(pfav)}, ${esc(dog)} ${pct(1 - pfav)}.</li>
           <li><b>What happened.</b> ${esc(won)} won by ${Math.abs(am)}. From ${esc(g.home)}'s side, the final margin was ${sgn(am)} against a predicted ${sgn(pm, 1)}: a miss of <b>${sgn(miss, 1)} points</b>${Math.abs(miss) > P.cap ? ` (counted as ${P.cap})` : ""}.</li>
-          <li><b>Ratings after.</b> With ${(hh.delta / (Math.max(-P.cap, Math.min(P.cap, miss)) * P.S)).toFixed(2)} as the step size for these teams, ${esc(g.home)} moved <b>${sgn(hh.delta)}</b> to ${Math.round(hh.r)}, and ${esc(g.away)} <b>${sgn(ha.delta)}</b> to ${Math.round(ha.r)}.</li>
+          <li><b>Ratings after.</b> That night's refit, with this game and every other game that day added, moved ${esc(g.home)} <b>${sgn(hh.delta)}</b> to ${Math.round(hh.r)} and ${esc(g.away)} <b>${sgn(ha.delta)}</b> to ${Math.round(ha.r)}. Today they're rated ${Math.round(rating(g.home))} and ${Math.round(rating(g.away))}, after everything since.</li>
         </ol>
-        <p class="note">${esc(won)} gained because it beat its predicted margin by ${Math.abs(miss).toFixed(1)} points, not just because it won.${Math.floor(Math.abs(pm) / 2) >= 1 ? ` Even a ${esc(fav)} win by ${Math.floor(Math.abs(pm) / 2)} would have lowered ${esc(fav)}'s rating, because it would still have fallen short of the predicted ${Math.abs(pm).toFixed(1)}.` : ""}</p>`;
+        <p class="note">${esc(won)} gained because it beat its predicted margin by ${Math.abs(miss).toFixed(1)} points, not just because it won.${Math.floor(Math.abs(pm) / 2) >= 1 ? ` Even a ${esc(fav)} win by ${Math.floor(Math.abs(pm) / 2)} would have counted against ${esc(fav)}, because it would still have fallen short of the predicted ${Math.abs(pm).toFixed(1)}.` : ""}</p>`;
     }
     // the latest loss that raised a rating, for the "after a game" section
     const ex = PREALL.filter(x => x.season === CUR).reverse().find(x => {
@@ -2596,10 +2601,15 @@ function renderAbout() {
         <li><b>Rough score.</b> ${esc(A)} ${sA}, ${esc(B)} ${sB}.</li></ol>`;
       const a = $("cSA").value, b = $("cSB").value;
       if (a === "" || b === "") { $("cWhat").innerHTML = `<p class="note">Enter both scores to see how the ratings would move.</p>`; return; }
-      const am = +a - +b, n = ((G[A] || 0) + (G[B] || 0)) / 2, d = moveBy(gapA, am, n), miss = am - mA;
-      $("cWhat").innerHTML = `<p>${esc(A)} ${am > 0 ? "wins" : am < 0 ? "loses" : "ties"}${am ? ` by ${Math.abs(am)}` : ""}, ${Math.abs(miss).toFixed(1)} points ${miss >= 0 ? "better" : "worse"} than predicted${Math.abs(miss) > P.cap ? ` (counted as ${P.cap})` : ""}. Ratings would move: <b>${esc(A)} ${sgn(d)}</b> to ${Math.round(rating(A) + d)}, <b>${esc(B)} ${sgn(-d)}</b> to ${Math.round(rating(B) - d)}${am < 0 && d > 0 ? ` — ${esc(A)} goes up despite losing` : am > 0 && d < 0 ? ` — ${esc(A)} goes down despite winning` : ""}. (Step size ${KOF(n).toFixed(2)}, from about ${Math.round(n)} games played.)</p>`;
+      const am = +a - +b, miss = am - mA;
+      const rf = refitWith([{date: D.updated, home, away, hs: home === A ? +a : +b, as: home === A ? +b : +a, site: neutral ? "neutral" : "home"}]);
+      if (!rf) { $("cWhat").innerHTML = ""; return; }
+      const dA = rf(A) - rating(A), dB = rf(B) - rating(B);
+      $("cWhat").innerHTML = `<p>${esc(A)} ${am > 0 ? "wins" : am < 0 ? "loses" : "ties"}${am ? ` by ${Math.abs(am)}` : ""}, ${Math.abs(miss).toFixed(1)} points ${miss >= 0 ? "better" : "worse"} than predicted${Math.abs(am) > P.cap ? ` (margins past ${P.cap} count as ${P.cap})` : ""}. Refitting the season with this game added: <b>${esc(A)} ${sgn(dA)}</b> to ${Math.round(rf(A))}, <b>${esc(B)} ${sgn(dB)}</b> to ${Math.round(rf(B))}${am < 0 && dA > 0 ? ` — ${esc(A)} goes up despite losing` : am > 0 && dA < 0 ? ` — ${esc(A)} goes down despite winning` : ""}. Teams they've played move a little too.</p>`;
     };
-    for (const id of ["cA", "cB", "cS", "cSA", "cSB"]) $(id).addEventListener("input", draw); draw();
+    for (const id of ["cA", "cB", "cS"]) $(id).addEventListener("input", draw);
+    for (const id of ["cSA", "cSB"]) $(id).addEventListener("change", draw);   // the refit takes a moment, so it runs when a score is entered
+    draw();
   }
   // --- seasons table, simulation test, live record
   {
@@ -2608,9 +2618,9 @@ function renderAbout() {
     $("abSeasons").tBodies[0].innerHTML = rows.map(([s, gs, note]) => { const ds = (gs || []).map(g => g.date).sort(); return `<tr><td>${s}</td><td class="n">${gs.length ? gs.length.toLocaleString() : "–"}</td><td>${ds.length ? `${fmt(ds[0])}, ${ds[0].slice(0, 4)}` : "–"}</td><td>${ds.length ? `${fmt(ds[ds.length - 1])}, ${ds[ds.length - 1].slice(0, 4)}` : "–"}</td><td>${esc(note)}</td></tr>`; }).join("");
     $("abSimN").textContent = (D.sims?.n || 10000).toLocaleString();
     const st = D.simtest;
-    if (st) $("abSimTest").textContent = `Across ${Array.isArray(st.titles.races) ? st.titles.races.length : st.titles.races} past title races, the simulations scored a Brier of ${st.titles.brier.model.toFixed(3)}, against ${st.titles.brier.leader.toFixed(3)} for "the current leader wins" and ${st.titles.brier.equal.toFixed(3)} for giving every team an equal chance; the favorite won ${st.titles.fav_won} of them. Projected win totals missed by ${st.wins.mae} wins on average.`;
+    if (st) $("abSimTest").textContent = `Across ${st.titles.races} past title races, the simulations scored a Brier of ${st.titles.brier.model.toFixed(3)}, against ${st.titles.brier.leader.toFixed(3)} for "the current leader wins" and ${st.titles.brier.equal.toFixed(3)} for giving every team an equal chance; the favorite won ${st.titles.fav_won} of them. Projected win totals missed by ${st.wins.mae} wins on average.`;
     const live = LIVE_EV || [];
-    $("abLive").innerHTML = live.length ? `So far this season the model has been graded on ${live.length} games it forecast ahead of time: its favorites won ${live.filter(x => (x.p >= .5) === !!x.res).length}. <a href="#record">Full report card →</a>` : `No forward-test games graded yet. <a href="#record">Model record →</a>`;
+    $("abLive").innerHTML = live.length ? `So far this season the model has been graded on ${live.length} games, each forecast only from results reported before it: its favorites won ${live.filter(x => (x.p >= .5) === !!x.res).length}. <a href="#record">Full report card →</a>` : `No forward-test games graded yet. <a href="#record">Model record →</a>`;
   }
 }
 

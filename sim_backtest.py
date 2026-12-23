@@ -22,24 +22,9 @@ CHECKS = {"2022-23": ["2022-12-20", "2023-01-10", "2023-01-31"],
 TITLE_SEASONS = {"2022-23", "2025-26"}   # seasons whose regular season is complete in the data
 
 def ratings_at(data, season, cutoff):
-    """Replay every season up to `cutoff` in the target season, exactly like elo.run()."""
-    R, G = {}, {}
-    sxy = sxx = 0.0
-    started = False
-    for key, name, gap in SEASONS:
-        games = sorted(data.get(key, []), key=lambda g: g["date"])
-        if not games: continue
-        if started:
-            for t in R: R[t] = 1500 + P["carry"] ** gap * (R[t] - 1500); G[t] = P["carryGames"]
-        for g in games:
-            if name == season and g["date"] >= cutoff: break
-            for t in (g["home"], g["away"]): R.setdefault(t, 1500.0); G.setdefault(t, 0)
-            gp = R[g["home"]] + (P["HCA"] if g["site"] == "home" else 0) - R[g["away"]]
-            d = float(elo.delta(gp, g["hs"] - g["as"], G[g["home"]], G[g["away"]]))
-            R[g["home"]] += d; R[g["away"]] -= d; G[g["home"]] += 1; G[g["away"]] += 1
-            sxy += gp * (g["hs"] - g["as"]); sxx += gp * gp
-        started = True
-        if name == season: break
+    """Ratings from only the games before `cutoff` in the target season (earlier seasons as the prior), like elo.run()."""
+    key = next(k for k, name, _ in SEASONS if name == season)
+    R, G = elo.ratings_before(data, key, cutoff)
     return R, G, 1 / P["S"]
 
 def inv_norm(p):
@@ -69,7 +54,7 @@ def simulate(R0, G0, ppe, games):
         sd = np.where(np.abs(z) > 0.05, np.clip(np.abs(m) / np.maximum(np.abs(z), 1e-9), 8.0, 25.0), 14.0)
         d = m + sd * rng.standard_normal(N); won = d > 0
         d = np.where(won, np.maximum(1.0, np.round(d)), np.minimum(-1.0, np.round(d)))
-        delta = elo.delta(gap, d, G[h], G[a])
+        delta = elo.sim_step(gap, d, G[h], G[a])
         R[h] += delta; R[a] -= delta; G[h] += 1; G[a] += 1
         out.append(won)
     return out

@@ -1,6 +1,6 @@
 # Aaron's Crystal Ball
 
-Southern Illinois boys basketball forecasts: margin-based ratings with frozen settings (switched from a win/loss Elo on Dec. 22, 2026; tuned on games through Dec. 18, forward test from Dec. 19),
+Southern Illinois boys basketball forecasts: hindsight ratings refit each day from every game this season (settings tuned on games through Dec. 18, 2026 and frozen; forward test from Dec. 19),
 a versioned forecast log, backtests, and season simulations for league titles and holiday tournaments.
 
 Scores and schedules come from [A Baseline View](https://abaselineview.com).

@@ -184,7 +184,7 @@ def main():
         d = m + sd * rng.standard_normal(N)
         won = d > 0
         d = np.where(won, np.maximum(1.0, np.round(d)), np.minimum(-1.0, np.round(d)))
-        delta = elo.delta(gap, d, G[h, cols], G[a, cols])
+        delta = elo.sim_step(gap, d, G[h, cols], G[a, cols])
         R[h, cols] += delta; R[a, cols] -= delta
         G[h, cols] += 1; G[a, cols] += 1
         return won
@@ -263,7 +263,7 @@ def main():
                 won = np.full(N, (fixed["hs"] > fixed["as"]) == (fixed["home"] == teams[hcol[0]]))
                 d = np.where(won, 1.0, -1.0) * abs(fixed["hs"] - fixed["as"])
             d = np.where(won, np.maximum(1.0, np.round(d)), np.minimum(-1.0, np.round(d)))
-            delta = elo.delta(gap, d, G[hcol, cols], G[acol, cols])
+            delta = elo.sim_step(gap, d, G[hcol, cols], G[acol, cols])
             if fixed: delta = np.zeros(N)
             np.add.at(R, (hcol, cols), delta); np.add.at(R, (acol, cols), -delta)
             np.add.at(G, (hcol, cols), 1); np.add.at(G, (acol, cols), 1)
