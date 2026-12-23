@@ -220,12 +220,11 @@ def main():
 
     # ---- events in date order: scheduled games, then each tournament game on its date ----
     events = [(f["date"], 0, "game", f) for f in remaining]
-    for tr in brackets:
-        for i, g in enumerate(tr["games"]): events.append((g["date"], 1 + i, "tour", (tr, g)))
-    for tr in rrs:   # games already played count as they finished
-        for g in tr["games"]:
-            r = results.get(pair(g["date"], g["a"], g["b"]))
-            if r: rr_out[tr["slug"]].append((r["home"], r["away"], np.full(N, r["hs"] > r["as"])))
+    # tournaments are simulated afterward with the exact refit (tsim.py), starting from today's fit
+    # ---- tournaments: exact refit after every simulated game (tsim.py) ----
+    import tsim
+    base, Minv, gix = tsim.season_inverse(data)
+    trng = np.random.default_rng(20261224)
     events.sort(key=lambda e: (e[0], e[1]))
     tstate = {tr["slug"]: {"W": {}, "L": {}, "place": {}} for tr in tours}
 
@@ -235,7 +234,7 @@ def main():
             if h not in ix or a not in ix: continue
             won = play_fast(ix[h], ix[a], f.get("neutral", False))
             k_ = pair(f["date"], h, a)
-            if k_ in rr_key: rr_out[rr_key[k_]].append((h, a, won.copy()))
+            pass
             overall_w[h] += won; overall_l[h] += ~won; overall_w[a] += ~won; overall_l[a] += won
             for u in units:
                 if counts_for(u, h, a, f.get("neutral", False)):
@@ -273,6 +272,19 @@ def main():
             st.setdefault("pairs", {})[g["id"]] = (A, B, np.where(won == (hcol == A), A, B))
             if "place" in g: st["place"][g["place"]] = W; st["place"][g["place"] + 1] = L
 
+    for tr in tours:
+        field, tg, place = tsim.simulate(tr, base, Minv, gix, results, trng, N)
+        gl = np.array([ix[t] for t in field])   # tournament-local index -> season-sim index
+        st = tstate[tr["slug"]]
+        if tr.get("kind") == "rr":
+            for g in tr["games"]:
+                A, Bs, Wn, Ln, hc, ac, won = tg[g["id"]]
+                rr_out[tr["slug"]].append((field[hc[0]], field[ac[0]], won))
+        else:
+            for gid, (A, Bs, Wn, Ln, hc, ac, won) in tg.items():
+                st["W"][gid], st["L"][gid] = gl[Wn], gl[Ln]
+                st.setdefault("pairs", {})[gid] = (gl[A], gl[Bs], gl[Wn])
+            for p_, v in place.items(): st["place"][p_] = gl[v]
     out = {"run": data["updated"], "n": N, "tournaments": [], "titles": [], "pending": []}
     for tr in all_tours:
         if tr.get("simulate", True): continue

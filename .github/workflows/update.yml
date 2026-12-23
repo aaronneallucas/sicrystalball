@@ -17,6 +17,7 @@ on:
       - "elo.py"
       - "sims.py"
       - "sim_backtest.py"
+      - "tsim.py"
       - "app/index.html"
   workflow_dispatch:
 
