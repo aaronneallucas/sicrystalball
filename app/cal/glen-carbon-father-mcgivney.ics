@@ -1,0 +1,373 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Glen Carbon Father McGivney basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-glen-carbon-father-mcgivney-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Carbondale 71\, Glen Carbon Father McGivney 39
+DESCRIPTION:Glen Carbon Father McGivney vs. Carbondale https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-23-glen-carbon-father-mcgivne
+ y-at-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-gle
+ n-carbon-father-mcgivney-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-glen-carbon-father-mcgivney-at-granite-city@sicrystalba
+ ll
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Granite City 88\, Glen Carbon Father McGivney 44
+DESCRIPTION:Glen Carbon Father McGivney vs. Granite City https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-24-glen-carbon-father-mcgiv
+ ney-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-gle
+ n-carbon-father-mcgivney-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-glen-carbon-father-mcgivney-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Highland 63\, Glen Carbon Father McGivney 53
+DESCRIPTION:Glen Carbon Father McGivney vs. Highland https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-11-27-glen-carbon-father-mcgivney-
+ at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-gle
+ n-carbon-father-mcgivney-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-glen-carbon-father-mcgivney-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: New Athens 60\, Glen Carbon Father McGivney 42
+DESCRIPTION:Glen Carbon Father McGivney at New Athens https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-01-glen-carbon-father-mcgivney
+ -at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gle
+ n-carbon-father-mcgivney-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-glen-carbon-father-mcgivney-at-belleville-althoff@sicry
+ stalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Belleville Althoff 74\, Glen Carbon Father McGivney 41
+DESCRIPTION:Glen Carbon Father McGivney at Belleville Althoff https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2026-12-08-glen-carbon-father-
+ mcgivney-at-belleville-althoff
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-gle
+ n-carbon-father-mcgivney-at-belleville-althoff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-edwardsville-metro-east-lutheran-at-glen-carbon-father-
+ mcgivney@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Glen Carbon Father McGivney 89\, Edwardsville Metro-East Lut
+ heran 51
+DESCRIPTION:Edwardsville Metro-East Lutheran at Glen Carbon Father McGivney
+  https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-edwar
+ dsville-metro-east-lutheran-at-glen-carbon-father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-edw
+ ardsville-metro-east-lutheran-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-mulberry-grove-at-glen-carbon-father-mcgivney@sicrystal
+ ball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Glen Carbon Father McGivney 75\, Mulberry Grove 21
+DESCRIPTION:Mulberry Grove at Glen Carbon Father McGivney https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-11-mulberry-grove-at-glen-
+ carbon-father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mul
+ berry-grove-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-glen-carbon-father-mcgivney-at-alton-marquette@sicrysta
+ lball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Alton Marquette 74\, Glen Carbon Father McGivney 32
+DESCRIPTION:Glen Carbon Father McGivney at Alton Marquette https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-15-glen-carbon-father-mcg
+ ivney-at-alton-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-gle
+ n-carbon-father-mcgivney-at-alton-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-centralia-corl-at-glen-carbon-father-mcgivney@sicrystal
+ ball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Glen Carbon Father McGivney 52\, Centralia CORL 48
+DESCRIPTION:Centralia CORL at Glen Carbon Father McGivney https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-18-centralia-corl-at-glen-
+ carbon-father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-cen
+ tralia-corl-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-waterloo-gibault-at-glen-carbon-father-mcgivney@sicryst
+ alball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Waterloo Gibault 46\, Glen Carbon Father McGivney 40
+DESCRIPTION:Waterloo Gibault at Glen Carbon Father McGivney https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-19-waterloo-gibault-at-g
+ len-carbon-father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-wat
+ erloo-gibault-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-glen-carbon-father-mcgivney-at-breese-mater-dei@sicryst
+ alball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Glen Carbon Father McGivney at Breese Mater Dei
+DESCRIPTION:Forecast: Breese Mater Dei 95% to win\, by about 26 (projected 
+ Breese Mater Dei 68\, Glen Carbon Father McGivney 43). Ratings through Dec
+ . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-
+ glen-carbon-father-mcgivney-at-breese-mater-dei
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gle
+ n-carbon-father-mcgivney-at-breese-mater-dei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-glen-carbon-father-mcgivney-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Glen Carbon Father McGivney vs. Wesclin
+DESCRIPTION:Forecast: Wesclin 98% to win\, by about 35 (projected Wesclin 7
+ 3\, Glen Carbon Father McGivney 39). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-12-26-glen-carbon-father
+ -mcgivney-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gle
+ n-carbon-father-mcgivney-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-04-north-greene-at-glen-carbon-father-mcgivney@sicrystalba
+ ll
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:North Greene at Glen Carbon Father McGivney
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 81% to win\, by about 12 
+ (projected Glen Carbon Father McGivney 58\, North Greene 45). Ratings thro
+ ugh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027
+ -01-04-north-greene-at-glen-carbon-father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-nor
+ th-greene-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-07-glen-carbon-father-mcgivney-at-maryville-christian@sicr
+ ystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Glen Carbon Father McGivney at Maryville Christian
+DESCRIPTION:Forecast: Maryville Christian 91% to win\, by about 20 (project
+ ed Maryville Christian 63\, Glen Carbon Father McGivney 43). Ratings throu
+ gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
+ 01-07-glen-carbon-father-mcgivney-at-maryville-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-gle
+ n-carbon-father-mcgivney-at-maryville-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-glen-carbon-father-mcgivney-at-valmeyer@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Glen Carbon Father McGivney at Valmeyer
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 70% to win\, by about 7 (
+ projected Valmeyer 50\, Glen Carbon Father McGivney 58). Ratings through D
+ ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-0
+ 9-glen-carbon-father-mcgivney-at-valmeyer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-gle
+ n-carbon-father-mcgivney-at-valmeyer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-glen-carbon-father-mcgivney-at-belleville-althoff@sicry
+ stalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Glen Carbon Father McGivney at Belleville Althoff
+DESCRIPTION:Forecast: Belleville Althoff 97% to win\, by about 30 (projecte
+ d Belleville Althoff 70\, Glen Carbon Father McGivney 40). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+ -15-glen-carbon-father-mcgivney-at-belleville-althoff
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-gle
+ n-carbon-father-mcgivney-at-belleville-althoff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-25-glen-carbon-father-mcgivney-at-piasa-southwestern@sicry
+ stalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Glen Carbon Father McGivney at Piasa Southwestern
+DESCRIPTION:Forecast: Piasa Southwestern 94% to win\, by about 23 (projecte
+ d Piasa Southwestern 63\, Glen Carbon Father McGivney 39). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+ -25-glen-carbon-father-mcgivney-at-piasa-southwestern
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-25-gle
+ n-carbon-father-mcgivney-at-piasa-southwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-28-gillespie-at-glen-carbon-father-mcgivney@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Gillespie at Glen Carbon Father McGivney
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 93% to win\, by about 22 
+ (projected Glen Carbon Father McGivney 62\, Gillespie 40). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+ -28-gillespie-at-glen-carbon-father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-gil
+ lespie-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-edwardsville-metro-east-lutheran-at-glen-carbon-father-
+ mcgivney@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Edwardsville Metro-East Lutheran at Glen Carbon Father McGivney
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 86% to win\, by about 16 
+ (projected Glen Carbon Father McGivney 64\, Edwardsville Metro-East Luther
+ an 48). Ratings through Dec. 22. https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2027-02-02-edwardsville-metro-east-lutheran-at-glen-carbon
+ -father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-edw
+ ardsville-metro-east-lutheran-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-glen-carbon-father-mcgivney-at-alton-marquette@sicrysta
+ lball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Glen Carbon Father McGivney at Alton Marquette
+DESCRIPTION:Forecast: Alton Marquette 97% to win\, by about 31 (projected A
+ lton Marquette 70\, Glen Carbon Father McGivney 39). Ratings through Dec. 
+ 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-gl
+ en-carbon-father-mcgivney-at-alton-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-gle
+ n-carbon-father-mcgivney-at-alton-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-glen-carbon-father-mcgivney-at-centralia-corl@sicrystal
+ ball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Glen Carbon Father McGivney at Centralia CORL
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 60% to win\, by about 4 (
+ projected Centralia CORL 50\, Glen Carbon Father McGivney 54). Ratings thr
+ ough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-202
+ 7-02-09-glen-carbon-father-mcgivney-at-centralia-corl
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-gle
+ n-carbon-father-mcgivney-at-centralia-corl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-maryville-christian-at-glen-carbon-father-mcgivney@sicr
+ ystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Maryville Christian at Glen Carbon Father McGivney
+DESCRIPTION:Forecast: Maryville Christian 89% to win\, by about 18 (project
+ ed Glen Carbon Father McGivney 44\, Maryville Christian 62). Ratings throu
+ gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
+ 02-12-maryville-christian-at-glen-carbon-father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
+ yville-christian-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-jerseyville-at-glen-carbon-father-mcgivney@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Jerseyville at Glen Carbon Father McGivney
+DESCRIPTION:Forecast: Jerseyville 50% to win\, by about 0 (projected Glen C
+ arbon Father McGivney 53\, Jerseyville 53). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-jerseyville
+ -at-glen-carbon-father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-jer
+ seyville-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-18-marissa-coulterville-at-glen-carbon-father-mcgivney@sic
+ rystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Marissa/Coulterville at Glen Carbon Father McGivney
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 61% to win\, by about 4 (
+ projected Glen Carbon Father McGivney 56\, Marissa/Coulterville 52). Ratin
+ gs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#ga
+ me-2027-02-18-marissa-coulterville-at-glen-carbon-father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-mar
+ issa-coulterville-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

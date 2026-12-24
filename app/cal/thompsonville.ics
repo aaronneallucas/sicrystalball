@@ -1,0 +1,279 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Thompsonville basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-pope-county-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Thompsonville 59\, Pope County 42
+DESCRIPTION:Pope County at Thompsonville https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-01-pope-county-at-thompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-pop
+ e-county-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-carrier-mills-stonefort-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Thompsonville 59\, Carrier Mills-Stonefort 20
+DESCRIPTION:Carrier Mills-Stonefort at Thompsonville https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-08-carrier-mills-stonefort-at-t
+ hompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-car
+ rier-mills-stonefort-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-thompsonville-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Hardin County 58\, Thompsonville 44
+DESCRIPTION:Thompsonville at Hardin County https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-09-thompsonville-at-hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-tho
+ mpsonville-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-thompsonville-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Gallatin County 65\, Thompsonville 57
+DESCRIPTION:Thompsonville at Gallatin County https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-11-thompsonville-at-gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-tho
+ mpsonville-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-crab-orchard-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Thompsonville 62\, Crab Orchard 55
+DESCRIPTION:Crab Orchard at Thompsonville https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-15-crab-orchard-at-thompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-cra
+ b-orchard-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-thompsonville-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Ullin Century 55\, Thompsonville 39
+DESCRIPTION:Thompsonville at Ullin Century https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-16-thompsonville-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-tho
+ mpsonville-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-sandoval-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Sandoval vs. Thompsonville
+DESCRIPTION:Forecast: Thompsonville 82% to win\, by about 13 (projected Tho
+ mpsonville 62\, Sandoval 49). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-28-sandoval-at-thompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-san
+ doval-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-norris-city-omaha-enfield-at-thompsonville@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Norris City-Omaha-Enfield at Thompsonville
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 86% to win\, by about 16 (p
+ rojected Thompsonville 46\, Norris City-Omaha-Enfield 62). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+ -05-norris-city-omaha-enfield-at-thompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-nor
+ ris-city-omaha-enfield-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-06-thompsonville-at-galatia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Thompsonville at Galatia
+DESCRIPTION:Forecast: Thompsonville 70% to win\, by about 8 (projected Gala
+ tia 50\, Thompsonville 57). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-06-thompsonville-at-galatia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-tho
+ mpsonville-at-galatia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-07-zeigler-royalton-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Zeigler-Royalton at Thompsonville
+DESCRIPTION:Forecast: Thompsonville 81% to win\, by about 12 (projected Tho
+ mpsonville 58\, Zeigler-Royalton 46). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-01-07-zeigler-royalton-
+ at-thompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-zei
+ gler-royalton-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-hardin-county-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Hardin County at Thompsonville
+DESCRIPTION:Forecast: Hardin County 74% to win\, by about 9 (projected Thom
+ psonville 49\, Hardin County 58). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-08-hardin-county-at-thom
+ psonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-har
+ din-county-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-11-cobden-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Cobden at Thompsonville
+DESCRIPTION:Forecast: Thompsonville 72% to win\, by about 8 (projected Thom
+ psonville 55\, Cobden 47). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-11-cobden-at-thompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-cob
+ den-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-crab-orchard-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Crab Orchard at Thompsonville
+DESCRIPTION:Forecast: Crab Orchard 50% to win\, by about 0 (projected Thomp
+ sonville 54\, Crab Orchard 54). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-02-crab-orchard-at-thompso
+ nville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cra
+ b-orchard-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-03-thompsonville-at-pope-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Thompsonville at Pope County
+DESCRIPTION:Forecast: Thompsonville 74% to win\, by about 9 (projected Pope
+  County 45\, Thompsonville 55). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-03-thompsonville-at-pope-c
+ ounty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-tho
+ mpsonville-at-pope-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-04-carrier-mills-stonefort-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Carrier Mills-Stonefort at Thompsonville
+DESCRIPTION:Forecast: Thompsonville 99% to win\, by about 41 (projected Tho
+ mpsonville 70\, Carrier Mills-Stonefort 29). Ratings through Dec. 22. http
+ s://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-carrier-mi
+ lls-stonefort-at-thompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-car
+ rier-mills-stonefort-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-08-thompsonville-at-elverado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Thompsonville at Elverado
+DESCRIPTION:Forecast: Thompsonville 95% to win\, by about 26 (projected Elv
+ erado 40\, Thompsonville 66). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-08-thompsonville-at-elverado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-tho
+ mpsonville-at-elverado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-thompsonville-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Thompsonville at Gallatin County
+DESCRIPTION:Forecast: Gallatin County 79% to win\, by about 11 (projected G
+ allatin County 59\, Thompsonville 47). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-09-thompsonville-at
+ -gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-tho
+ mpsonville-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-11-thompsonville-at-norris-city-omaha-enfield@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Thompsonville at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 88% to win\, by about 18 (p
+ rojected Norris City-Omaha-Enfield 63\, Thompsonville 45). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02
+ -11-thompsonville-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-tho
+ mpsonville-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-galatia-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Galatia at Thompsonville
+DESCRIPTION:Forecast: Thompsonville 75% to win\, by about 10 (projected Tho
+ mpsonville 58\, Galatia 49). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-16-galatia-at-thompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gal
+ atia-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

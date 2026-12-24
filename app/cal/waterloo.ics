@@ -1,0 +1,304 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Waterloo basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-waterloo-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Sparta 74\, Waterloo 45
+DESCRIPTION:Waterloo at Sparta https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-24-waterloo-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wat
+ erloo-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-waterloo-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Wesclin 75\, Waterloo 43
+DESCRIPTION:Waterloo at Wesclin https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-01-waterloo-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-wat
+ erloo-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-jerseyville-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Waterloo 58\, Jerseyville 42
+DESCRIPTION:Jerseyville at Waterloo https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-04-jerseyville-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-jer
+ seyville-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-waterloo-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Centralia 77\, Waterloo 35
+DESCRIPTION:Waterloo at Centralia https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-08-waterloo-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-wat
+ erloo-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-waterloo-at-columbia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Columbia 80\, Waterloo 64
+DESCRIPTION:Waterloo at Columbia https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-11-waterloo-at-columbia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-wat
+ erloo-at-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-waterloo-gibault-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Waterloo 56\, Waterloo Gibault 34
+DESCRIPTION:Waterloo Gibault at Waterloo https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-12-waterloo-gibault-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wat
+ erloo-gibault-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-civic-memorial-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Waterloo 58\, Civic Memorial 54
+DESCRIPTION:Civic Memorial at Waterloo https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-15-civic-memorial-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-civ
+ ic-memorial-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-waterloo-at-freeburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Freeburg 60\, Waterloo 43
+DESCRIPTION:Waterloo at Freeburg https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-18-waterloo-at-freeburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-wat
+ erloo-at-freeburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-waterloo-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Breese Central 81\, Waterloo 56
+DESCRIPTION:Waterloo at Breese Central https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-22-waterloo-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-wat
+ erloo-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-waterloo-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Waterloo at Carbondale
+DESCRIPTION:Forecast: Carbondale 83% to win\, by about 14 (projected Carbon
+ dale 61\, Waterloo 47). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-05-waterloo-at-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-wat
+ erloo-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-07-st-louis-mo-mehville-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:St. Louis (MO.) Mehville at Waterloo
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-01-07-st-louis-mo-mehville-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-st-
+ louis-mo-mehville-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-st-louis-mo-kairos-academies-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:St. Louis (MO.) Kairos Academies at Waterloo
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-01-09-st-louis-mo-kairos-academies-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-st-
+ louis-mo-kairos-academies-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-waterloo-at-jerseyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Waterloo at Jerseyville
+DESCRIPTION:Forecast: Waterloo 72% to win\, by about 8 (projected Jerseyvil
+ le 50\, Waterloo 58). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-12-waterloo-at-jerseyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-wat
+ erloo-at-jerseyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-waterloo-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Waterloo at Centralia
+DESCRIPTION:Forecast: Centralia 98% to win\, by about 36 (projected Central
+ ia 73\, Waterloo 37). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-15-waterloo-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wat
+ erloo-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-waterloo-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Waterloo at Triad
+DESCRIPTION:Forecast: Triad 84% to win\, by about 14 (projected Triad 63\, 
+ Waterloo 48). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-26-waterloo-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-wat
+ erloo-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-columbia-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Columbia at Waterloo
+DESCRIPTION:Forecast: Columbia 62% to win\, by about 4 (projected Waterloo 
+ 56\, Columbia 61). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-29-columbia-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-col
+ umbia-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-waterloo-at-civic-memorial@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Waterloo at Civic Memorial
+DESCRIPTION:Forecast: Civic Memorial 67% to win\, by about 6 (projected Civ
+ ic Memorial 57\, Waterloo 51). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-02-waterloo-at-civic-memori
+ al
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-wat
+ erloo-at-civic-memorial
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-freeburg-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Freeburg at Waterloo
+DESCRIPTION:Forecast: Freeburg 76% to win\, by about 10 (projected Waterloo
+  48\, Freeburg 58). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-05-freeburg-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-fre
+ eburg-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-cahokia-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Cahokia at Waterloo
+DESCRIPTION:Forecast: Cahokia 54% to win\, by about 1 (projected Waterloo 5
+ 4\, Cahokia 55). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-09-cahokia-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-cah
+ okia-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-waterloo-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Waterloo at Breese Central
+DESCRIPTION:Forecast: Breese Central 93% to win\, by about 22 (projected Br
+ eese Central 66\, Waterloo 43). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-12-waterloo-at-breese-cent
+ ral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-wat
+ erloo-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-highland-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Highland at Waterloo
+DESCRIPTION:Forecast: Waterloo 50% to win\, by about 0 (projected Waterloo 
+ 57\, Highland 57). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-16-highland-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hig
+ hland-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-waterloo-gibault-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Waterloo Gibault at Waterloo
+DESCRIPTION:Forecast: Waterloo 65% to win\, by about 5 (projected Waterloo 
+ 55\, Waterloo Gibault 49). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-19-waterloo-gibault-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-wat
+ erloo-gibault-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

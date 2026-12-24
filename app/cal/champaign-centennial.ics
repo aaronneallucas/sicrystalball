@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Champaign Centennial basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-28-champaign-centennial-at-effingham@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T193000
+DTEND;TZID=America/Chicago:20261228T203030
+SUMMARY:Champaign Centennial at Effingham
+DESCRIPTION:Forecast: Champaign Centennial 72% to win\, by about 8 (project
+ ed Effingham 50\, Champaign Centennial 58). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-champaign-c
+ entennial-at-effingham
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cha
+ mpaign-centennial-at-effingham
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Highland basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-highland-at-civic-memorial@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Civic Memorial 47\, Highland 44
+DESCRIPTION:Highland vs. Civic Memorial https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-24-highland-at-civic-memorial
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-hig
+ hland-at-civic-memorial
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-highland-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Centralia 78\, Highland 51
+DESCRIPTION:Highland vs. Centralia https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-25-highland-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-hig
+ hland-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-glen-carbon-father-mcgivney-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Highland 63\, Glen Carbon Father McGivney 53
+DESCRIPTION:Glen Carbon Father McGivney vs. Highland https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-11-27-glen-carbon-father-mcgivney-
+ at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-gle
+ n-carbon-father-mcgivney-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-madison-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Highland 62\, Madison 58
+DESCRIPTION:Madison vs. Highland https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-28-madison-at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mad
+ ison-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-highland-at-breese-mater-dei@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Breese Mater Dei 66\, Highland 46
+DESCRIPTION:Highland at Breese Mater Dei https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-08-highland-at-breese-mater-dei
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-hig
+ hland-at-breese-mater-dei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-highland-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Breese Central 74\, Highland 42
+DESCRIPTION:Highland at Breese Central https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-12-highland-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-hig
+ hland-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-highland-at-greenville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261219T163000
+DTEND;TZID=America/Chicago:20261219T173030
+SUMMARY:Final: Highland 73\, Greenville 66
+DESCRIPTION:Highland at Greenville https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-19-highland-at-greenville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-hig
+ hland-at-greenville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-mascoutah-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Mascoutah vs. Highland
+DESCRIPTION:Forecast: Mascoutah 83% to win\, by about 14 (projected Highlan
+ d 49\, Mascoutah 63). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-26-mascoutah-at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mas
+ coutah-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-highland-at-waterloo-gibault@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Highland vs. Waterloo Gibault
+DESCRIPTION:Forecast: Highland 64% to win\, by about 5 (projected Waterloo 
+ Gibault 50\, Highland 55). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-28-highland-at-waterloo-gibault
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-hig
+ hland-at-waterloo-gibault
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-highland-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Highland at Wesclin
+DESCRIPTION:Forecast: Wesclin 94% to win\, by about 25 (projected Wesclin 7
+ 0\, Highland 45). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-02-highland-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-hig
+ hland-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-highland-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Highland at Waterloo
+DESCRIPTION:Forecast: Waterloo 50% to win\, by about 0 (projected Waterloo 
+ 57\, Highland 57). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-16-highland-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hig
+ hland-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

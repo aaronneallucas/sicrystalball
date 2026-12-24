@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Berlin basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-lincolnwood-morrisonville-at-new-berlin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: New Berlin 59\, Lincolnwood/Morrisonville 29
+DESCRIPTION:Lincolnwood/Morrisonville at New Berlin https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-23-lincolnwood-morrisonville-at-
+ new-berlin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-lin
+ colnwood-morrisonville-at-new-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-piasa-southwestern-at-new-berlin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Piasa Southwestern 57\, New Berlin 38
+DESCRIPTION:Piasa Southwestern at New Berlin https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-25-piasa-southwestern-at-new-berlin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-pia
+ sa-southwestern-at-new-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-west-hancock-at-new-berlin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: New Berlin 67\, West Hancock 55
+DESCRIPTION:West Hancock at New Berlin https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-27-west-hancock-at-new-berlin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-wes
+ t-hancock-at-new-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-carlinville-at-new-berlin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: New Berlin 56\, Carlinville 55
+DESCRIPTION:Carlinville at New Berlin https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-08-carlinville-at-new-berlin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-car
+ linville-at-new-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-nokomis-at-new-berlin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: New Berlin 65\, Nokomis 63
+DESCRIPTION:Nokomis at New Berlin https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-18-nokomis-at-new-berlin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-nok
+ omis-at-new-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

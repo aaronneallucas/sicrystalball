@@ -284,6 +284,12 @@ tr[hidden]{display:none!important}
 #about li{margin-bottom:6px}
 #issues{color:var(--mute);font-size:15px}
 footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer .lic{display:inline-block;margin-top:8px}
+.calopts{display:flex;flex-direction:column;gap:8px}
+.calbtn{display:block;text-align:center;padding:11px 14px;border-radius:12px;background:var(--band);color:#fff;font-weight:700;text-decoration:none}
+.calbtn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+
+footer a{color:inherit}
 </style>
 <style>
 .gp-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start}
@@ -600,7 +606,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
   </div>
 </div></section>
 <div id="tip" role="tooltip" hidden></div>
-<footer>Aaron's Crystal Ball: forecasts for Southern Illinois high school boys basketball. Scores and schedules from A Baseline View (abaselineview.com). Forecasts are estimates, not guarantees. Not affiliated with the IHSA, A Baseline View, any conference or any school.</footer>
+<footer>Aaron's Crystal Ball: forecasts for Southern Illinois high school boys basketball. Scores and schedules from A Baseline View (abaselineview.com). Forecasts are estimates, not guarantees. Not affiliated with the IHSA, A Baseline View, any conference or any school.<br><span class="lic">All content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>: you may share and adapt it, with credit to Aaron's Crystal Ball.</span></footer>
 
 <script>
 {
@@ -2566,6 +2572,17 @@ document.addEventListener("click", e => {
 
 // ---- team page: banner in the team color, with a star ----
 const lum = hex => { const n = parseInt(hex.replace("#", "").slice(0, 6), 16), c = [n >> 16, (n >> 8) & 255, n & 255].map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+// calendar: one .ics per team, rebuilt with the site (extras.py); served from GitHub Pages so calendar apps can subscribe
+const CAL_BASE = "aaronneallucas.github.io/sicrystalball/app/cal/";
+function openCal(t) {
+  const f = tslug(t).slice(5) + ".ics", web = "webcal://" + CAL_BASE + f, http = "https://" + CAL_BASE + f;
+  openSheet(`<h3 style="margin:0 0 6px">Add ${esc(t)} to your calendar</h3>
+    <p class="note" style="margin:0 0 14px">Every game this season: finals with scores, and upcoming games with the latest forecast in the notes. A subscribed calendar updates by itself when new forecasts are posted.</p>
+    <div class="calopts"><a class="calbtn" href="${web}">Subscribe (iPhone, Mac, Outlook)</a>
+    <a class="calbtn" href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(web)}" target="_blank" rel="noopener">Subscribe in Google Calendar</a>
+    <a class="calbtn ghost" href="${http}" download>Download a copy (.ics)</a></div>
+    <p class="note" style="margin:12px 0 0">Calendar link: <span style="user-select:all;word-break:break-all">${http}</span></p>`);
+}
 function decorateTeam() {
   const b = $("teambody"), t = TPAGE;
   if ($("team").hidden || !t || b.querySelector(".tbanner")) return;
@@ -2575,9 +2592,11 @@ function decorateTeam() {
   for (const el of [b.querySelector(".thead"), b.querySelector(":scope > .lede"), b.querySelector(":scope > .figs")]) el?.classList.add("dsk");
   b.insertAdjacentHTML("afterbegin", `<div class="tbanner" style="background:${bg};--tbfg:${fg};--tbbg:${bg}"><h2>${esc(t)}</h2><p>${esc(confTxt)}</p>
     <div class="tbf"><div><b>${w}-${l}</b><span>This season</span></div><div><b>${Math.round(rating(t))}</b><span>${all.includes(t) ? `Rating, #${all.indexOf(t) + 1}` : `Rating, unranked until ${MINGP} games`}</span></div>
-    <button type="button" id="tbStar" aria-pressed="${isFav(t)}"><span>${isFav(t) ? "★ Starred" : "☆ Star"}</span></button></div></div>`);
+    <span class="tbb"><button type="button" id="tbStar" aria-pressed="${isFav(t)}"><span>${isFav(t) ? "★ Starred" : "☆ Star"}</span></button>
+    <button type="button" id="tbCal"><span>Add to calendar</span></button></span></div></div>`);
   const gc = isM() && b.querySelector(".gcards");
   if (gc) { const up = [...versions().values()].filter(vs => vs[0].date > D.updated && (vs[0].home === t || vs[0].away === t)).map(vs => vs[vs.length - 1]).sort(byDate); gc.outerHTML = `<div>${up.map(f => mRow(f, true)).join("")}</div>`; }
+  $("tbCal").addEventListener("click", () => openCal(t));
   $("tbStar").addEventListener("click", e => { toggleFav(t); const on = isFav(t); e.currentTarget.setAttribute("aria-pressed", String(on)); e.currentTarget.firstElementChild.textContent = on ? "★ Starred" : "☆ Star"; renderGames(); });
 }
 
@@ -3007,6 +3026,16 @@ details.math summary{cursor:pointer;font-weight:700}
 .lock{color:var(--ok,#2e9d57);font-weight:800;font-size:1.15em}.heat td.h .lock{color:inherit}
 text.halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .vcol[data-trace]{cursor:crosshair}.vcol[data-trace]:hover+.vguide{stroke-opacity:0!important}
+.tbanner .tbb{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.tbanner .tbb button{margin-left:0}
+@media (min-width:701px){
+  #sheet{display:block;position:fixed;inset:0;z-index:70;pointer-events:none}
+  #sheet .bd{position:absolute;inset:0;background:rgba(0,0,0,.4);opacity:0;transition:opacity .18s}
+  #sheet .pn{position:absolute;left:50%;top:50%;width:min(460px,92vw);max-height:84vh;overflow-y:auto;background:var(--bg);border-radius:16px;padding:22px 24px;
+    transform:translate(-50%,-46%);opacity:0;transition:transform .18s ease,opacity .18s;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+  #sheet.open{pointer-events:auto}#sheet.open .bd{opacity:1}#sheet.open .pn{transform:translate(-50%,-50%);opacity:1}
+  #sheet .grab{display:none}
+  #sheet h3{font-size:24px}
+}
 </style>
 </body>
 </html>

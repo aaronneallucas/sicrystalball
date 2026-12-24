@@ -1,0 +1,141 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Heritage basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-decatur-unity-christian-at-heritage@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Heritage 74\, Decatur Unity Christian 43
+DESCRIPTION:Decatur Unity Christian vs. Heritage https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-24-decatur-unity-christian-at-herit
+ age
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-dec
+ atur-unity-christian-at-heritage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-heritage-at-leroy@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: LeRoy 74\, Heritage 43
+DESCRIPTION:Heritage vs. LeRoy https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-25-heritage-at-leroy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-her
+ itage-at-leroy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-heritage-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Cerro Gordo/Bement 47\, Heritage 17
+DESCRIPTION:Heritage at Cerro Gordo/Bement https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-heritage-at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-her
+ itage-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-urbana-u-high-at-heritage@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Heritage 48\, Urbana U-High 34
+DESCRIPTION:Urbana U-High vs. Heritage https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-28-urbana-u-high-at-heritage
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-urb
+ ana-u-high-at-heritage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-heritage-at-tuscola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Tuscola 69\, Heritage 54
+DESCRIPTION:Heritage at Tuscola https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-15-heritage-at-tuscola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-her
+ itage-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-heritage-at-tri-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Heritage at Tri-County
+DESCRIPTION:Forecast: Tri-County 79% to win\, by about 12 (projected Tri-Co
+ unty 63\, Heritage 51). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-28-heritage-at-tri-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-her
+ itage-at-tri-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-heritage-at-windsor-stewardson-strasburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Heritage vs. Windsor/Stewardson-Strasburg
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 78% to win\, by about 11
+  (projected Windsor/Stewardson-Strasburg 61\, Heritage 50). Ratings throug
+ h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-1
+ 2-28-heritage-at-windsor-stewardson-strasburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-her
+ itage-at-windsor-stewardson-strasburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-heritage-at-martinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Heritage vs. Martinsville
+DESCRIPTION:Forecast: Heritage 79% to win\, by about 12 (projected Martinsv
+ ille 46\, Heritage 58). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-29-heritage-at-martinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-her
+ itage-at-martinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-heritage-at-okaw-valley@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Heritage at Okaw Valley
+DESCRIPTION:Forecast: Heritage 79% to win\, by about 12 (projected Okaw Val
+ ley 46\, Heritage 58). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-08-heritage-at-okaw-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-her
+ itage-at-okaw-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

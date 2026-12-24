@@ -1,0 +1,309 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eldorado basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-eldorado-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Massac County 75\, Eldorado 64
+DESCRIPTION:Eldorado vs. Massac County https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-23-eldorado-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-eld
+ orado-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-eldorado-at-cairo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Cairo 94\, Eldorado 30
+DESCRIPTION:Eldorado vs. Cairo https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-24-eldorado-at-cairo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-eld
+ orado-at-cairo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-eldorado-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Vienna 59\, Eldorado 32
+DESCRIPTION:Eldorado at Vienna https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-27-eldorado-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-eld
+ orado-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-eldorado-at-mounds-meridian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Mounds Meridian 57\, Eldorado 44
+DESCRIPTION:Eldorado vs. Mounds Meridian https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-28-eldorado-at-mounds-meridian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-eld
+ orado-at-mounds-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-eldorado-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Webber Township 66\, Eldorado 59
+DESCRIPTION:Eldorado at Webber Township https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-08-eldorado-at-webber-township
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-eld
+ orado-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-eldorado-at-fairfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Fairfield 69\, Eldorado 23
+DESCRIPTION:Eldorado at Fairfield https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-11-eldorado-at-fairfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-eld
+ orado-at-fairfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-johnston-city-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Eldorado 62\, Johnston City 41
+DESCRIPTION:Johnston City at Eldorado https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-12-johnston-city-at-eldorado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-joh
+ nston-city-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-harrisburg-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Harrisburg 76\, Eldorado 56
+DESCRIPTION:Harrisburg at Eldorado https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-15-harrisburg-at-eldorado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-har
+ risburg-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-gallatin-county-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Gallatin County 65\, Eldorado 53
+DESCRIPTION:Gallatin County at Eldorado https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-17-gallatin-county-at-eldorado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-gal
+ latin-county-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-eldorado-at-flora@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Flora 63\, Eldorado 49
+DESCRIPTION:Eldorado at Flora https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-18-eldorado-at-flora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-eld
+ orado-at-flora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-hamilton-county-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Hamilton County 67\, Eldorado 55
+DESCRIPTION:Hamilton County at Eldorado https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-19-hamilton-county-at-eldorado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-ham
+ ilton-county-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-harrisburg-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Harrisburg at Eldorado
+DESCRIPTION:Forecast: Harrisburg 85% to win\, by about 15 (projected Eldora
+ do 50\, Harrisburg 65). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-26-harrisburg-at-eldorado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-har
+ risburg-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-eldorado-at-carmi-white-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Eldorado at Carmi-White County
+DESCRIPTION:Forecast: Carmi-White County 53% to win\, by about 1 (projected
+  Carmi-White County 54\, Eldorado 53). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-01-08-eldorado-at-carm
+ i-white-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-eld
+ orado-at-carmi-white-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-11-carrier-mills-stonefort-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Carrier Mills-Stonefort at Eldorado
+DESCRIPTION:Forecast: Eldorado 98% to win\, by about 34 (projected Eldorado
+  69\, Carrier Mills-Stonefort 35). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-11-carrier-mills-stonef
+ ort-at-eldorado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-car
+ rier-mills-stonefort-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-west-frankfort-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:West Frankfort at Eldorado
+DESCRIPTION:Forecast: West Frankfort 87% to win\, by about 17 (projected El
+ dorado 48\, West Frankfort 64). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-12-west-frankfort-at-eldor
+ ado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-wes
+ t-frankfort-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-edwards-county-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Edwards County at Eldorado
+DESCRIPTION:Forecast: Edwards County 67% to win\, by about 6 (projected Eld
+ orado 55\, Edwards County 62). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-15-edwards-county-at-eldora
+ do
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-edw
+ ards-county-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-eldorado-at-hamilton-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Eldorado at Hamilton County
+DESCRIPTION:Forecast: Hamilton County 85% to win\, by about 15 (projected H
+ amilton County 61\, Eldorado 46). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-29-eldorado-at-hamilton-
+ county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-eld
+ orado-at-hamilton-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-eldorado-at-fairfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Eldorado at Fairfield
+DESCRIPTION:Forecast: Fairfield 99% to win\, by about 38 (projected Fairfie
+ ld 74\, Eldorado 36). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-05-eldorado-at-fairfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-eld
+ orado-at-fairfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-carmi-white-county-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Carmi-White County at Eldorado
+DESCRIPTION:Forecast: Eldorado 53% to win\, by about 1 (projected Eldorado 
+ 54\, Carmi-White County 53). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-09-carmi-white-county-at-eldo
+ rado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-car
+ mi-white-county-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-flora-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Flora at Eldorado
+DESCRIPTION:Forecast: Flora 88% to win\, by about 17 (projected Eldorado 47
+ \, Flora 64). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-02-12-flora-at-eldorado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-flo
+ ra-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-15-crab-orchard-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Crab Orchard at Eldorado
+DESCRIPTION:Forecast: Crab Orchard 68% to win\, by about 7 (projected Eldor
+ ado 53\, Crab Orchard 60). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-15-crab-orchard-at-eldorado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-cra
+ b-orchard-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-eldorado-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Eldorado at Edwards County
+DESCRIPTION:Forecast: Edwards County 72% to win\, by about 8 (projected Edw
+ ards County 63\, Eldorado 54). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-16-eldorado-at-edwards-coun
+ ty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-eld
+ orado-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hardin County basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-carmi-white-county-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Hardin County 54\, Carmi-White County 40
+DESCRIPTION:Carmi-White County at Hardin County https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-23-carmi-white-county-at-hardin-coun
+ ty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-car
+ mi-white-county-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-hardin-county-at-norris-city-omaha-enfield@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Norris City-Omaha-Enfield 51\, Hardin County 46
+DESCRIPTION:Hardin County at Norris City-Omaha-Enfield https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-24-hardin-county-at-norris-ci
+ ty-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-har
+ din-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-hardin-county-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Goreville 67\, Hardin County 29
+DESCRIPTION:Hardin County at Goreville https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-28-hardin-county-at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-har
+ din-county-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-massac-county-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Hardin County 66\, Massac County 60
+DESCRIPTION:Massac County at Hardin County https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-04-massac-county-at-hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mas
+ sac-county-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-hardin-county-at-harrisburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Harrisburg 63\, Hardin County 49
+DESCRIPTION:Hardin County at Harrisburg https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-08-hardin-county-at-harrisburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-har
+ din-county-at-harrisburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-thompsonville-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Hardin County 58\, Thompsonville 44
+DESCRIPTION:Thompsonville at Hardin County https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-09-thompsonville-at-hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-tho
+ mpsonville-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-carrier-mills-stonefort-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Hardin County 77\, Carrier Mills-Stonefort 26
+DESCRIPTION:Carrier Mills-Stonefort at Hardin County https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-11-carrier-mills-stonefort-at-h
+ ardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-car
+ rier-mills-stonefort-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-wayne-city-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Hardin County 62\, Wayne City 48
+DESCRIPTION:Wayne City at Hardin County https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-12-wayne-city-at-hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-way
+ ne-city-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-pope-county-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Hardin County 73\, Pope County 48
+DESCRIPTION:Pope County at Hardin County https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-15-pope-county-at-hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-pop
+ e-county-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-galatia-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Hardin County 64\, Galatia 46
+DESCRIPTION:Galatia at Hardin County https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-17-galatia-at-hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-gal
+ atia-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-hardin-county-at-norris-city-omaha-enfield@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Norris City-Omaha-Enfield 70\, Hardin County 53
+DESCRIPTION:Hardin County at Norris City-Omaha-Enfield https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-18-hardin-county-at-norris-ci
+ ty-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-har
+ din-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-hardin-county-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Hardin County vs. Massac County
+DESCRIPTION:Forecast: Massac County 78% to win\, by about 11 (projected Mas
+ sac County 62\, Hardin County 51). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2026-12-26-hardin-county-at-mas
+ sac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-har
+ din-county-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-hardin-county-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Hardin County at Thompsonville
+DESCRIPTION:Forecast: Hardin County 74% to win\, by about 9 (projected Thom
+ psonville 49\, Hardin County 58). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-08-hardin-county-at-thom
+ psonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-har
+ din-county-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-11-galatia-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Galatia at Hardin County
+DESCRIPTION:Forecast: Hardin County 90% to win\, by about 20 (projected Har
+ din County 64\, Galatia 45). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-11-galatia-at-hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-gal
+ atia-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-hardin-county-at-pope-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Hardin County at Pope County
+DESCRIPTION:Forecast: Hardin County 90% to win\, by about 19 (projected Pop
+ e County 42\, Hardin County 61). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-15-hardin-county-at-pope-
+ county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-har
+ din-county-at-pope-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-gallatin-county-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Gallatin County at Hardin County
+DESCRIPTION:Forecast: Hardin County 52% to win\, by about 1 (projected Hard
+ in County 55\, Gallatin County 54). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-01-22-gallatin-county-at-
+ hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-gal
+ latin-county-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-hardin-county-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Hardin County at Anna-Jonesboro
+DESCRIPTION:Forecast: Anna-Jonesboro 75% to win\, by about 10 (projected An
+ na-Jonesboro 59\, Hardin County 50). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-02-02-hardin-county-at-a
+ nna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-har
+ din-county-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-08-ullin-century-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ullin Century at Hardin County
+DESCRIPTION:Forecast: Hardin County 70% to win\, by about 7 (projected Hard
+ in County 56\, Ullin Century 49). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-08-ullin-century-at-hard
+ in-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-ull
+ in-century-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-hardin-county-at-dongola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Hardin County at Dongola
+DESCRIPTION:Forecast: Hardin County 93% to win\, by about 23 (projected Don
+ gola 43\, Hardin County 66). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-09-hardin-county-at-dongola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-har
+ din-county-at-dongola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-carrier-mills-stonefort-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Carrier Mills-Stonefort at Hardin County
+DESCRIPTION:Forecast: Hardin County >99% to win\, by about 51 (projected Ha
+ rdin County 76\, Carrier Mills-Stonefort 25). Ratings through Dec. 22. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-carrier-m
+ ills-stonefort-at-hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-car
+ rier-mills-stonefort-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-webber-township-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Webber Township at Hardin County
+DESCRIPTION:Forecast: Hardin County 56% to win\, by about 2 (projected Hard
+ in County 59\, Webber Township 57). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-13-webber-township-at-
+ hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-web
+ ber-township-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-hardin-county-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Hardin County at Gallatin County
+DESCRIPTION:Forecast: Gallatin County 54% to win\, by about 1 (projected Ga
+ llatin County 55\, Hardin County 54). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-02-16-hardin-county-at-
+ gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-har
+ din-county-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-crab-orchard-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Crab Orchard at Hardin County
+DESCRIPTION:Forecast: Hardin County 76% to win\, by about 10 (projected Har
+ din County 60\, Crab Orchard 50). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-19-crab-orchard-at-hardi
+ n-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cra
+ b-orchard-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

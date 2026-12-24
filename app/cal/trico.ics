@@ -1,0 +1,315 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trico basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-benton-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Trico 50\, Benton 36
+DESCRIPTION:Benton at Trico https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-11-24-benton-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-ben
+ ton-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-red-bud-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Trico 54\, Red Bud 35
+DESCRIPTION:Red Bud at Trico https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-11-28-red-bud-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-red
+ -bud-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-waterloo-gibault-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Trico 34\, Waterloo Gibault 32
+DESCRIPTION:Waterloo Gibault at Trico https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-30-waterloo-gibault-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-wat
+ erloo-gibault-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-steeleville-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Trico 52\, Steeleville 35
+DESCRIPTION:Steeleville at Trico https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-04-steeleville-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ste
+ eleville-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-carterville-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Carterville 66\, Trico 49
+DESCRIPTION:Carterville at Trico https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-05-carterville-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-car
+ terville-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-okawville-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Trico 56\, Okawville 49
+DESCRIPTION:Okawville at Trico https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-08-okawville-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-oka
+ wville-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-johnston-city-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Trico 65\, Johnston City 40
+DESCRIPTION:Johnston City at Trico https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-11-johnston-city-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-joh
+ nston-city-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-vienna-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Trico 62\, Vienna 54
+DESCRIPTION:Vienna at Trico https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-12-vienna-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-vie
+ nna-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-trico-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: New Athens 57\, Trico 40
+DESCRIPTION:Trico at New Athens https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-15-trico-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-tri
+ co-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-zeigler-royalton-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Trico 72\, Zeigler-Royalton 29
+DESCRIPTION:Zeigler-Royalton at Trico https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-19-zeigler-royalton-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-zei
+ gler-royalton-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-christopher-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Christopher at Trico
+DESCRIPTION:Forecast: Trico 98% to win\, by about 34 (projected Trico 64\, 
+ Christopher 29). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-05-christopher-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-chr
+ istopher-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-trico-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Trico at Goreville
+DESCRIPTION:Forecast: Goreville 91% to win\, by about 20 (projected Gorevil
+ le 61\, Trico 41). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-08-trico-at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-tri
+ co-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-sesser-valier-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Sesser-Valier at Trico
+DESCRIPTION:Forecast: Trico 82% to win\, by about 13 (projected Trico 59\, 
+ Sesser-Valier 45). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-09-sesser-valier-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-ses
+ ser-valier-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-vienna-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Vienna at Trico
+DESCRIPTION:Forecast: Trico 70% to win\, by about 7 (projected Trico 54\, V
+ ienna 47). Ratings through Dec. 22. https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2027-01-12-vienna-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-vie
+ nna-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-trico-at-johnston-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Trico vs. Johnston City
+DESCRIPTION:Forecast: Trico 98% to win\, by about 34 (projected Johnston Ci
+ ty 36\, Trico 70). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-15-trico-at-johnston-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-tri
+ co-at-johnston-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-trico-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Trico at Du Quoin
+DESCRIPTION:Forecast: Du Quoin 62% to win\, by about 4 (projected Du Quoin 
+ 58\, Trico 53). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-16-trico-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-tri
+ co-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-trico-at-sesser-valier@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Trico at Sesser-Valier
+DESCRIPTION:Forecast: Trico 79% to win\, by about 11 (projected Sesser-Vali
+ er 46\, Trico 58). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-29-trico-at-sesser-valier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-tri
+ co-at-sesser-valier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-trico-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Trico at Christopher
+DESCRIPTION:Forecast: Trico 98% to win\, by about 32 (projected Christopher
+  30\, Trico 63). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-02-trico-at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-tri
+ co-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-trico-at-zeigler-royalton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Trico at Zeigler-Royalton
+DESCRIPTION:Forecast: Trico 95% to win\, by about 26 (projected Zeigler-Roy
+ alton 38\, Trico 63). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-05-trico-at-zeigler-royalton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-tri
+ co-at-zeigler-royalton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-trico-at-steeleville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Trico at Steeleville
+DESCRIPTION:Forecast: Trico 90% to win\, by about 19 (projected Steeleville
+  41\, Trico 60). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-06-trico-at-steeleville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-tri
+ co-at-steeleville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-woodlawn-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Woodlawn at Trico
+DESCRIPTION:Forecast: Woodlawn 75% to win\, by about 9 (projected Trico 48\
+ , Woodlawn 57). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-12-woodlawn-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-woo
+ dlawn-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-trico-at-fredericktown-mo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Trico at Fredericktown (MO.)
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-02-16-trico-at-fredericktown-mo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-tri
+ co-at-fredericktown-mo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-goreville-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Goreville at Trico
+DESCRIPTION:Forecast: Goreville 89% to win\, by about 18 (projected Trico 4
+ 2\, Goreville 60). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-19-goreville-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-gor
+ eville-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

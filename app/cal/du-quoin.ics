@@ -1,0 +1,333 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Du Quoin basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-30-carmi-white-county-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Du Quoin 77\, Carmi-White County 44
+DESCRIPTION:Carmi-White County vs. Du Quoin https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-30-carmi-white-county-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-car
+ mi-white-county-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-chester-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Du Quoin 71\, Chester 61
+DESCRIPTION:Chester at Du Quoin https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-02-chester-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-che
+ ster-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-murphysboro-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Murphysboro 68\, Du Quoin 56
+DESCRIPTION:Murphysboro at Du Quoin https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-04-murphysboro-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mur
+ physboro-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-herrin-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Du Quoin 68\, Herrin 66
+DESCRIPTION:Herrin at Du Quoin https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-05-herrin-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-her
+ rin-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-benton-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Benton 76\, Du Quoin 67
+DESCRIPTION:Benton at Du Quoin https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-11-benton-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-ben
+ ton-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-du-quoin-at-pinckneyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Du Quoin 68\, Pinckneyville 63
+DESCRIPTION:Du Quoin at Pinckneyville https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-18-du-quoin-at-pinckneyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-du-
+ quoin-at-pinckneyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-du-quoin-at-murphysboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Murphysboro 74\, Du Quoin 35
+DESCRIPTION:Du Quoin at Murphysboro https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-21-du-quoin-at-murphysboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-du-
+ quoin-at-murphysboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-new-athens-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:New Athens vs. Du Quoin
+DESCRIPTION:Forecast: Du Quoin 63% to win\, by about 5 (projected Du Quoin 
+ 58\, New Athens 54). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-26-new-athens-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-new
+ -athens-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-west-frankfort-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:West Frankfort at Du Quoin
+DESCRIPTION:Forecast: Du Quoin 72% to win\, by about 8 (projected Du Quoin 
+ 63\, West Frankfort 54). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-05-west-frankfort-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-wes
+ t-frankfort-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-anna-jonesboro-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Anna-Jonesboro at Du Quoin
+DESCRIPTION:Forecast: Du Quoin 52% to win\, by about 1 (projected Du Quoin 
+ 59\, Anna-Jonesboro 58). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-08-anna-jonesboro-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ann
+ a-jonesboro-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-du-quoin-at-herrin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Du Quoin at Herrin
+DESCRIPTION:Forecast: Herrin 80% to win\, by about 12 (projected Herrin 66\
+ , Du Quoin 54). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-09-du-quoin-at-herrin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-du-
+ quoin-at-herrin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-du-quoin-at-harrisburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Du Quoin at Harrisburg
+DESCRIPTION:Forecast: Du Quoin 71% to win\, by about 8 (projected Harrisbur
+ g 56\, Du Quoin 64). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-12-du-quoin-at-harrisburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-du-
+ quoin-at-harrisburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-nashville-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Nashville at Du Quoin
+DESCRIPTION:Forecast: Nashville 94% to win\, by about 24 (projected Du Quoi
+ n 46\, Nashville 70). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-15-nashville-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nas
+ hville-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-trico-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Trico at Du Quoin
+DESCRIPTION:Forecast: Du Quoin 62% to win\, by about 4 (projected Du Quoin 
+ 58\, Trico 53). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-16-trico-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-tri
+ co-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-red-bud-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Red Bud at Du Quoin
+DESCRIPTION:Forecast: Du Quoin 87% to win\, by about 16 (projected Du Quoin
+  64\, Red Bud 48). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-26-red-bud-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-red
+ -bud-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-du-quoin-at-benton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Du Quoin at Benton
+DESCRIPTION:Forecast: Benton 51% to win\, by about 0 (projected Benton 59\,
+  Du Quoin 58). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-01-29-du-quoin-at-benton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-du-
+ quoin-at-benton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-webber-township-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Webber Township at Du Quoin
+DESCRIPTION:Forecast: Du Quoin 77% to win\, by about 10 (projected Du Quoin
+  67\, Webber Township 57). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-30-webber-township-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-web
+ ber-township-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-du-quoin-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Du Quoin at Salem
+DESCRIPTION:Forecast: Salem 83% to win\, by about 14 (projected Salem 66\, 
+ Du Quoin 52). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-02-02-du-quoin-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-du-
+ quoin-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-pinckneyville-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Pinckneyville at Du Quoin
+DESCRIPTION:Forecast: Du Quoin 56% to win\, by about 2 (projected Du Quoin 
+ 60\, Pinckneyville 58). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-02-05-pinckneyville-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-pin
+ ckneyville-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-du-quoin-at-west-frankfort@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Du Quoin at West Frankfort
+DESCRIPTION:Forecast: Du Quoin 67% to win\, by about 6 (projected West Fran
+ kfort 55\, Du Quoin 62). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-09-du-quoin-at-west-frankfort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-du-
+ quoin-at-west-frankfort
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-du-quoin-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Du Quoin at Anna-Jonesboro
+DESCRIPTION:Forecast: Anna-Jonesboro 54% to win\, by about 1 (projected Ann
+ a-Jonesboro 59\, Du Quoin 58). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-12-du-quoin-at-anna-jonesbo
+ ro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-du-
+ quoin-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-massac-county-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Massac County at Du Quoin
+DESCRIPTION:Forecast: Massac County 55% to win\, by about 2 (projected Du Q
+ uoin 59\, Massac County 61). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-13-massac-county-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mas
+ sac-county-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-du-quoin-at-nashville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Du Quoin at Nashville
+DESCRIPTION:Forecast: Nashville 95% to win\, by about 26 (projected Nashvil
+ le 71\, Du Quoin 45). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-16-du-quoin-at-nashville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-du-
+ quoin-at-nashville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-hamilton-county-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Hamilton County at Du Quoin
+DESCRIPTION:Forecast: Du Quoin 80% to win\, by about 12 (projected Du Quoin
+  62\, Hamilton County 50). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-19-hamilton-county-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ham
+ ilton-county-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

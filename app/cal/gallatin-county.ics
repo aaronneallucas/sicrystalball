@@ -1,0 +1,362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gallatin County basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-gallatin-county-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Goreville 70\, Gallatin County 40
+DESCRIPTION:Gallatin County at Goreville https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-23-gallatin-county-at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-gal
+ latin-county-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-edwards-county-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Gallatin County 70\, Edwards County 50
+DESCRIPTION:Edwards County vs. Gallatin County https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-30-edwards-county-at-gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-edw
+ ards-county-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-wayne-city-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Gallatin County 48\, Wayne City 38
+DESCRIPTION:Wayne City vs. Gallatin County https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-02-wayne-city-at-gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-way
+ ne-city-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-gallatin-county-at-norris-city-omaha-enfield@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Norris City-Omaha-Enfield 58\, Gallatin County 52
+DESCRIPTION:Gallatin County vs. Norris City-Omaha-Enfield https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-04-gallatin-county-at-norr
+ is-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-gal
+ latin-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-gallatin-county-at-hamilton-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Gallatin County 44\, Hamilton County 24
+DESCRIPTION:Gallatin County at Hamilton County https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-05-gallatin-county-at-hamilton-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gal
+ latin-county-at-hamilton-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-gallatin-county-at-west-frankfort@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: West Frankfort 55\, Gallatin County 43
+DESCRIPTION:Gallatin County vs. West Frankfort https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-05-gallatin-county-at-west-frankfort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gal
+ latin-county-at-west-frankfort
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-gallatin-county-at-crab-orchard@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Crab Orchard 63\, Gallatin County 62
+DESCRIPTION:Gallatin County at Crab Orchard https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-08-gallatin-county-at-crab-orchard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-gal
+ latin-county-at-crab-orchard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-thompsonville-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Gallatin County 65\, Thompsonville 57
+DESCRIPTION:Thompsonville at Gallatin County https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-11-thompsonville-at-gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-tho
+ mpsonville-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-gallatin-county-at-norris-city-omaha-enfield@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Norris City-Omaha-Enfield 57\, Gallatin County 55
+DESCRIPTION:Gallatin County at Norris City-Omaha-Enfield https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-12-gallatin-county-at-norri
+ s-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-gal
+ latin-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-gallatin-county-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Gallatin County 65\, Eldorado 53
+DESCRIPTION:Gallatin County at Eldorado https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-17-gallatin-county-at-eldorado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-gal
+ latin-county-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-galatia-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Gallatin County 75\, Galatia 57
+DESCRIPTION:Galatia at Gallatin County https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-21-galatia-at-gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-gal
+ atia-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-gallatin-county-at-fairfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Gallatin County vs. Fairfield
+DESCRIPTION:Forecast: Fairfield 91% to win\, by about 20 (projected Fairfie
+ ld 64\, Gallatin County 44). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-26-gallatin-county-at-fairfie
+ ld
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gal
+ latin-county-at-fairfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-gallatin-county-at-carmi-white-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Gallatin County at Carmi-White County
+DESCRIPTION:Forecast: Gallatin County 86% to win\, by about 16 (projected C
+ armi-White County 44\, Gallatin County 60). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gallatin-co
+ unty-at-carmi-white-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gal
+ latin-county-at-carmi-white-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-07-gallatin-county-at-pope-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Gallatin County at Pope County
+DESCRIPTION:Forecast: Gallatin County 90% to win\, by about 20 (projected P
+ ope County 41\, Gallatin County 61). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-07-gallatin-county-at
+ -pope-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-gal
+ latin-county-at-pope-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-carrier-mills-stonefort-at-gallatin-county@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Carrier Mills-Stonefort at Gallatin County
+DESCRIPTION:Forecast: Gallatin County >99% to win\, by about 52 (projected 
+ Gallatin County 77\, Carrier Mills-Stonefort 25). Ratings through Dec. 22.
+  https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-carri
+ er-mills-stonefort-at-gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-car
+ rier-mills-stonefort-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-harrisburg-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Harrisburg at Gallatin County
+DESCRIPTION:Forecast: Gallatin County 55% to win\, by about 2 (projected Ga
+ llatin County 57\, Harrisburg 55). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-16-harrisburg-at-gallat
+ in-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-har
+ risburg-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-gallatin-county-at-norris-city-omaha-enfield@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Gallatin County at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 70% to win\, by about 7 (pr
+ ojected Norris City-Omaha-Enfield 59\, Gallatin County 52). Ratings throug
+ h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
+ 1-19-gallatin-county-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-gal
+ latin-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-gallatin-county-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Gallatin County at Hardin County
+DESCRIPTION:Forecast: Hardin County 52% to win\, by about 1 (projected Hard
+ in County 55\, Gallatin County 54). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-01-22-gallatin-county-at-
+ hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-gal
+ latin-county-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-gallatin-county-at-carrier-mills-stonefort@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Gallatin County at Carrier Mills-Stonefort
+DESCRIPTION:Forecast: Gallatin County >99% to win\, by about 50 (projected 
+ Carrier Mills-Stonefort 26\, Gallatin County 76). Ratings through Dec. 22.
+  https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-galla
+ tin-county-at-carrier-mills-stonefort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-gal
+ latin-county-at-carrier-mills-stonefort
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-galatia-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Galatia at Gallatin County
+DESCRIPTION:Forecast: Gallatin County 91% to win\, by about 20 (projected G
+ allatin County 65\, Galatia 45). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-02-05-galatia-at-gallatin-co
+ unty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-gal
+ atia-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-hamilton-county-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Hamilton County at Gallatin County
+DESCRIPTION:Forecast: Gallatin County 61% to win\, by about 4 (projected Ga
+ llatin County 54\, Hamilton County 50). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-06-hamilton-county
+ -at-gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-ham
+ ilton-county-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-thompsonville-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Thompsonville at Gallatin County
+DESCRIPTION:Forecast: Gallatin County 79% to win\, by about 11 (projected G
+ allatin County 59\, Thompsonville 47). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-09-thompsonville-at
+ -gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-tho
+ mpsonville-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-pope-county-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Pope County at Gallatin County
+DESCRIPTION:Forecast: Gallatin County 92% to win\, by about 22 (projected G
+ allatin County 62\, Pope County 40). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-02-12-pope-county-at-gal
+ latin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-pop
+ e-county-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-hardin-county-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Hardin County at Gallatin County
+DESCRIPTION:Forecast: Gallatin County 54% to win\, by about 1 (projected Ga
+ llatin County 55\, Hardin County 54). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-02-16-hardin-county-at-
+ gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-har
+ din-county-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-18-gallatin-county-at-crab-orchard@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Gallatin County at Crab Orchard
+DESCRIPTION:Forecast: Gallatin County 72% to win\, by about 8 (projected Cr
+ ab Orchard 51\, Gallatin County 59). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-02-18-gallatin-county-at
+ -crab-orchard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-gal
+ latin-county-at-crab-orchard
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

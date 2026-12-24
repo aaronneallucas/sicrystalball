@@ -1,0 +1,373 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vandalia basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-04-vandalia-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Altamont 62\, Vandalia 61
+DESCRIPTION:Vandalia at Altamont https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-04-vandalia-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-van
+ dalia-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-macon-meridian-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Vandalia 55\, Macon Meridian 31
+DESCRIPTION:Macon Meridian at Vandalia https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-05-macon-meridian-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mac
+ on-meridian-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-windsor-stewardson-strasburg-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Vandalia 78\, Windsor/Stewardson-Strasburg 72
+DESCRIPTION:Windsor/Stewardson-Strasburg at Vandalia https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-08-windsor-stewardson-strasburg
+ -at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-win
+ dsor-stewardson-strasburg-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-vandalia-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Staunton 59\, Vandalia 56
+DESCRIPTION:Vandalia at Staunton https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-11-vandalia-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-van
+ dalia-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-carlyle-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Vandalia 68\, Carlyle 59
+DESCRIPTION:Carlyle at Vandalia https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-12-carlyle-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-car
+ lyle-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-auburn-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Vandalia 66\, Auburn 45
+DESCRIPTION:Auburn at Vandalia https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-15-auburn-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-aub
+ urn-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-vandalia-at-north-mac@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Vandalia 60\, North Mac 58
+DESCRIPTION:Vandalia at North Mac https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-18-vandalia-at-north-mac
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-van
+ dalia-at-north-mac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-vandalia-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Roxana 75\, Vandalia 59
+DESCRIPTION:Vandalia at Roxana https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-22-vandalia-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-van
+ dalia-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-flora-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Flora at Vandalia
+DESCRIPTION:Forecast: Vandalia 77% to win\, by about 11 (projected Vandalia
+  62\, Flora 52). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-26-flora-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-flo
+ ra-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-cumberland-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Cumberland at Vandalia
+DESCRIPTION:Forecast: Vandalia 82% to win\, by about 13 (projected Vandalia
+  61\, Cumberland 48). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-28-cumberland-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cum
+ berland-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-macon-meridian-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Macon Meridian at Vandalia
+DESCRIPTION:Forecast: Vandalia 96% to win\, by about 28 (projected Vandalia
+  69\, Macon Meridian 42). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-28-macon-meridian-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mac
+ on-meridian-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-roxana-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Roxana at Vandalia
+DESCRIPTION:Forecast: Roxana 51% to win\, by about 0 (projected Vandalia 57
+ \, Roxana 58). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-29-roxana-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-rox
+ ana-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-newton-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Newton at Vandalia
+DESCRIPTION:Forecast: Vandalia 74% to win\, by about 9 (projected Vandalia 
+ 60\, Newton 52). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-05-newton-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-new
+ ton-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-carlinville-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Carlinville at Vandalia
+DESCRIPTION:Forecast: Vandalia 96% to win\, by about 28 (projected Vandalia
+  69\, Carlinville 41). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-08-carlinville-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-car
+ linville-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-okaw-valley-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Okaw Valley at Vandalia
+DESCRIPTION:Forecast: Vandalia 98% to win\, by about 36 (projected Vandalia
+  74\, Okaw Valley 38). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-09-okaw-valley-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-oka
+ w-valley-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-vandalia-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20270116T160000
+DTEND;TZID=America/Chicago:20270116T170030
+SUMMARY:Vandalia at St. Elmo/Brownstown
+DESCRIPTION:Forecast: Vandalia 77% to win\, by about 11 (projected St. Elmo
+ /Brownstown 54\, Vandalia 64). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-16-vandalia-at-st-elmo-brow
+ nstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-van
+ dalia-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-vandalia-at-charleston@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Vandalia at Charleston
+DESCRIPTION:Forecast: Vandalia 94% to win\, by about 24 (projected Charlest
+ on 42\, Vandalia 66). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-22-vandalia-at-charleston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-van
+ dalia-at-charleston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-23-north-clay-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:North Clay at Vandalia
+DESCRIPTION:Forecast: Vandalia 72% to win\, by about 8 (projected Vandalia 
+ 63\, North Clay 55). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-23-north-clay-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-nor
+ th-clay-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-vandalia-at-flora@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Vandalia at Flora
+DESCRIPTION:Forecast: Vandalia 73% to win\, by about 9 (projected Flora 53\
+ , Vandalia 61). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-26-vandalia-at-flora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-van
+ dalia-at-flora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-vandalia-at-pana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Vandalia at Pana
+DESCRIPTION:Forecast: Vandalia 68% to win\, by about 7 (projected Pana 53\,
+  Vandalia 60). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-01-29-vandalia-at-pana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-van
+ dalia-at-pana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-vandalia-at-greenville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Vandalia at Greenville
+DESCRIPTION:Forecast: Vandalia 59% to win\, by about 3 (projected Greenvill
+ e 57\, Vandalia 60). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-02-vandalia-at-greenville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-van
+ dalia-at-greenville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-sullivan-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Sullivan at Vandalia
+DESCRIPTION:Forecast: Vandalia 69% to win\, by about 7 (projected Vandalia 
+ 60\, Sullivan 53). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-06-sullivan-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-sul
+ livan-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-litchfield-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Litchfield at Vandalia
+DESCRIPTION:Forecast: Vandalia 88% to win\, by about 18 (projected Vandalia
+  65\, Litchfield 47). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-09-litchfield-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-lit
+ chfield-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-11-vandalia-at-patoka-odin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Vandalia at Patoka/Odin
+DESCRIPTION:Forecast: Vandalia 69% to win\, by about 7 (projected Patoka/Od
+ in 51\, Vandalia 58). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-11-vandalia-at-patoka-odin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-van
+ dalia-at-patoka-odin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-vandalia-at-piasa-southwestern@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Vandalia at Piasa Southwestern
+DESCRIPTION:Forecast: Piasa Southwestern 58% to win\, by about 3 (projected
+  Piasa Southwestern 54\, Vandalia 52). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-12-vandalia-at-pias
+ a-southwestern
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-van
+ dalia-at-piasa-southwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-hillsboro-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Hillsboro at Vandalia
+DESCRIPTION:Forecast: Vandalia 84% to win\, by about 14 (projected Vandalia
+  65\, Hillsboro 51). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-16-hillsboro-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hil
+ lsboro-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-vandalia-at-gillespie@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Vandalia at Gillespie
+DESCRIPTION:Forecast: Vandalia 99% to win\, by about 40 (projected Gillespi
+ e 33\, Vandalia 74). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-19-vandalia-at-gillespie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-van
+ dalia-at-gillespie
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cerro Gordo/Bement basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-champaign-st-thomas-more-at-cerro-gordo-bement@sicrysta
+ lball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Champaign St. Thomas More 68\, Cerro Gordo/Bement 31
+DESCRIPTION:Champaign St. Thomas More at Cerro Gordo/Bement https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-11-23-champaign-st-thomas-m
+ ore-at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-cha
+ mpaign-st-thomas-more-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-chbc-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: CHBC 61\, Cerro Gordo/Bement 55
+DESCRIPTION:CHBC at Cerro Gordo/Bement https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-25-chbc-at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-chb
+ c-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-heritage-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Cerro Gordo/Bement 47\, Heritage 17
+DESCRIPTION:Heritage at Cerro Gordo/Bement https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-heritage-at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-her
+ itage-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-argenta-oreana-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Cerro Gordo/Bement 56\, Argenta-Oreana 17
+DESCRIPTION:Argenta-Oreana vs. Cerro Gordo/Bement https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-28-argenta-oreana-at-cerro-gordo-b
+ ement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-arg
+ enta-oreana-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-illini-central-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T143000
+DTEND;TZID=America/Chicago:20261205T153030
+SUMMARY:Final: Cerro Gordo/Bement 63\, Illini Central 29
+DESCRIPTION:Illini Central vs. Cerro Gordo/Bement https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-05-illini-central-at-cerro-gordo-b
+ ement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ill
+ ini-central-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-arcola-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Arcola vs. Cerro Gordo/Bement
+DESCRIPTION:Forecast: Arcola 57% to win\, by about 2 (projected Cerro Gordo
+ /Bement 48\, Arcola 50). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-28-arcola-at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-arc
+ ola-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-cerro-gordo-bement-at-westville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Cerro Gordo/Bement vs. Westville
+DESCRIPTION:Forecast: Cerro Gordo/Bement 54% to win\, by about 1 (projected
+  Westville 50\, Cerro Gordo/Bement 51). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cerro-gordo-bem
+ ent-at-westville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cer
+ ro-gordo-bement-at-westville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-cerro-gordo-bement-at-chrisman@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Cerro Gordo/Bement vs. Chrisman
+DESCRIPTION:Forecast: Cerro Gordo/Bement 94% to win\, by about 24 (projecte
+ d Chrisman 36\, Cerro Gordo/Bement 61). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2026-12-29-cerro-gordo-bem
+ ent-at-chrisman
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-cer
+ ro-gordo-bement-at-chrisman
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-arcola-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Arcola at Cerro Gordo/Bement
+DESCRIPTION:Forecast: Arcola 54% to win\, by about 1 (projected Cerro Gordo
+ /Bement 48\, Arcola 50). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-05-arcola-at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-arc
+ ola-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-okaw-valley-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Okaw Valley at Cerro Gordo/Bement
+DESCRIPTION:Forecast: Cerro Gordo/Bement 93% to win\, by about 22 (projecte
+ d Cerro Gordo/Bement 61\, Okaw Valley 39). Ratings through Dec. 22. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-okaw-valley-
+ at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-oka
+ w-valley-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

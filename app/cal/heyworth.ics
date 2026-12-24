@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Heyworth basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-argenta-oreana-at-heyworth@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Heyworth 69\, Argenta-Oreana 29
+DESCRIPTION:Argenta-Oreana vs. Heyworth https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-24-argenta-oreana-at-heyworth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-arg
+ enta-oreana-at-heyworth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-fisher-at-heyworth@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Heyworth 62\, Fisher 44
+DESCRIPTION:Fisher vs. Heyworth https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-25-fisher-at-heyworth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-fis
+ her-at-heyworth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-heyworth-at-warrensburg-latham@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Warrensburg-Latham 62\, Heyworth 29
+DESCRIPTION:Heyworth vs. Warrensburg-Latham https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-heyworth-at-warrensburg-latham
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-hey
+ worth-at-warrensburg-latham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-heyworth-at-champaign-st-thomas-more@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Champaign St. Thomas More 70\, Heyworth 54
+DESCRIPTION:Heyworth vs. Champaign St. Thomas More https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-11-28-heyworth-at-champaign-st-thoma
+ s-more
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-hey
+ worth-at-champaign-st-thomas-more
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-heyworth-at-bunker-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Bunker Hill 40\, Heyworth 38
+DESCRIPTION:Heyworth vs. Bunker Hill https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-19-heyworth-at-bunker-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-hey
+ worth-at-bunker-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

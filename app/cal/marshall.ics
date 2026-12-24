@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marshall basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-marshall-at-terre-haute-in-west-vigo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Terre Haute (IN.) West Vigo 61\, Marshall 17
+DESCRIPTION:Marshall at Terre Haute (IN.) West Vigo https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-01-marshall-at-terre-haute-in-we
+ st-vigo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mar
+ shall-at-terre-haute-in-west-vigo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-marshall-at-mt-carmel@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Mt. Carmel 62\, Marshall 27
+DESCRIPTION:Marshall at Mt. Carmel https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-04-marshall-at-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mar
+ shall-at-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-marshall-at-tolono-unity@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Tolono Unity 60\, Marshall 40
+DESCRIPTION:Marshall at Tolono Unity https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-08-marshall-at-tolono-unity
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-mar
+ shall-at-tolono-unity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-marshall-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Paris 61\, Marshall 29
+DESCRIPTION:Marshall at Paris https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-11-marshall-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mar
+ shall-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-oph-at-marshall@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Marshall 65\, OPH 64
+DESCRIPTION:OPH at Marshall https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-15-oph-at-marshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-oph
+ -at-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-lawrenceville-at-marshall@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Lawrenceville 47\, Marshall 31
+DESCRIPTION:Lawrenceville at Marshall https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-18-lawrenceville-at-marshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-law
+ renceville-at-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-marshall-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Marshall at Altamont
+DESCRIPTION:Forecast: Altamont 97% to win\, by about 30 (projected Altamont
+  66\, Marshall 36). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-05-marshall-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mar
+ shall-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-marshall-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Marshall at Richland County
+DESCRIPTION:Forecast: Richland County 89% to win\, by about 18 (projected R
+ ichland County 61\, Marshall 43). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-08-marshall-at-richland-
+ county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mar
+ shall-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-casey-westfield-at-marshall@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Casey-Westfield at Marshall
+DESCRIPTION:Forecast: Casey-Westfield 96% to win\, by about 28 (projected M
+ arshall 36\, Casey-Westfield 64). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-15-casey-westfield-at-ma
+ rshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cas
+ ey-westfield-at-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-marshall-at-south-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20270116T143000
+DTEND;TZID=America/Chicago:20270116T153030
+SUMMARY:Marshall vs. South Central
+DESCRIPTION:Forecast: South Central 66% to win\, by about 6 (projected Sout
+ h Central 54\, Marshall 48). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-16-marshall-at-south-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-mar
+ shall-at-south-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-cumberland-at-marshall@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Cumberland vs. Marshall
+DESCRIPTION:Forecast: Cumberland 85% to win\, by about 15 (projected Marsha
+ ll 42\, Cumberland 57). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-19-cumberland-at-marshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-cum
+ berland-at-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-martinsville-at-marshall@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Martinsville at Marshall
+DESCRIPTION:Forecast: Marshall 69% to win\, by about 7 (projected Marshall 
+ 54\, Martinsville 47). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-22-martinsville-at-marshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-mar
+ tinsville-at-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-03-marshall-at-terre-haute-in-west-vigo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Marshall at Terre Haute (IN.) West Vigo
+DESCRIPTION:Forecast: Terre Haute (IN.) West Vigo 98% to win\, by about 35 
+ (projected Terre Haute (IN.) West Vigo 66\, Marshall 31). Ratings through 
+ Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-
+ 03-marshall-at-terre-haute-in-west-vigo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-mar
+ shall-at-terre-haute-in-west-vigo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-marshall-at-newton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Marshall at Newton
+DESCRIPTION:Forecast: Newton 92% to win\, by about 21 (projected Newton 61\
+ , Marshall 41). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-05-marshall-at-newton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mar
+ shall-at-newton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-marshall-at-charleston@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Marshall at Charleston
+DESCRIPTION:Forecast: Charleston 60% to win\, by about 4 (projected Charles
+ ton 51\, Marshall 47). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-06-marshall-at-charleston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-mar
+ shall-at-charleston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-10-georgetown-notre-dame-de-la-salette-academy-at-marshall
+ @sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Georgetown Notre Dame de La Salette Academy at Marshall
+DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 76% to wi
+ n\, by about 10 (projected Marshall 46\, Georgetown Notre Dame de La Salet
+ te Academy 56). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-10-georgetown-notre-dame-de-la-salette-aca
+ demy-at-marshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-geo
+ rgetown-notre-dame-de-la-salette-academy-at-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-marshall-at-teutopolis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Marshall at Teutopolis
+DESCRIPTION:Forecast: Teutopolis 99% to win\, by about 39 (projected Teutop
+ olis 72\, Marshall 33). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-02-12-marshall-at-teutopolis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
+ shall-at-teutopolis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-robinson-at-marshall@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Robinson at Marshall
+DESCRIPTION:Forecast: Robinson 94% to win\, by about 23 (projected Marshall
+  42\, Robinson 66). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-16-robinson-at-marshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-rob
+ inson-at-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-marshall-at-shelbyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Marshall at Shelbyville
+DESCRIPTION:Forecast: Shelbyville 95% to win\, by about 26 (projected Shelb
+ yville 67\, Marshall 41). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-19-marshall-at-shelbyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-mar
+ shall-at-shelbyville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

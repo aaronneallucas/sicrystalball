@@ -1,0 +1,309 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Red Hill basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-edwards-county-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Red Hill 79\, Edwards County 55
+DESCRIPTION:Edwards County at Red Hill https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-23-edwards-county-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-edw
+ ards-county-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-grayville-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Red Hill 67\, Grayville 36
+DESCRIPTION:Grayville at Red Hill https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-01-grayville-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gra
+ yville-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-sandoval-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Red Hill 60\, Sandoval 41
+DESCRIPTION:Sandoval at Red Hill https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-05-sandoval-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-san
+ doval-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-dugger-in-union-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Red Hill 100\, Dugger (IN.) Union 49
+DESCRIPTION:Dugger (IN.) Union at Red Hill https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-08-dugger-in-union-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-dug
+ ger-in-union-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-red-hill-at-patoka-odin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Patoka/Odin 57\, Red Hill 38
+DESCRIPTION:Red Hill at Patoka/Odin https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-11-red-hill-at-patoka-odin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-red
+ -hill-at-patoka-odin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-red-hill-at-woodlawn@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Woodlawn 79\, Red Hill 34
+DESCRIPTION:Red Hill at Woodlawn https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-12-red-hill-at-woodlawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-red
+ -hill-at-woodlawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-martinsville-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Red Hill 69\, Martinsville 36
+DESCRIPTION:Martinsville at Red Hill https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-martinsville-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-mar
+ tinsville-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-red-hill-at-waltonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Waltonville 66\, Red Hill 34
+DESCRIPTION:Red Hill at Waltonville https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-19-red-hill-at-waltonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-red
+ -hill-at-waltonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-red-hill-at-chicago-phillips@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Red Hill vs. Chicago Phillips
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-26-red-hill-at-chicago-phillips
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-red
+ -hill-at-chicago-phillips
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-robinson-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Robinson vs. Red Hill
+DESCRIPTION:Forecast: Robinson 78% to win\, by about 11 (projected Red Hill
+  52\, Robinson 63). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-26-robinson-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-rob
+ inson-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-red-hill-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Red Hill vs. Ramsey
+DESCRIPTION:Forecast: Red Hill 98% to win\, by about 35 (projected Ramsey 3
+ 8\, Red Hill 73). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-28-red-hill-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-red
+ -hill-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-wayne-city-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Wayne City at Red Hill
+DESCRIPTION:Forecast: Wayne City 52% to win\, by about 1 (projected Red Hil
+ l 55\, Wayne City 55). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-05-wayne-city-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-way
+ ne-city-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-red-hill-at-oblong-palestine-hutsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Red Hill at Oblong/Palestine/Hutsonville
+DESCRIPTION:Forecast: Red Hill 92% to win\, by about 21 (projected Oblong/P
+ alestine/Hutsonville 43\, Red Hill 64). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-01-12-red-hill-at-obl
+ ong-palestine-hutsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-red
+ -hill-at-oblong-palestine-hutsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-red-hill-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Red Hill at Webber Township
+DESCRIPTION:Forecast: Webber Township 59% to win\, by about 3 (projected We
+ bber Township 61\, Red Hill 57). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-16-red-hill-at-webber-tow
+ nship
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-red
+ -hill-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-cisne-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Cisne at Red Hill
+DESCRIPTION:Forecast: Red Hill 75% to win\, by about 10 (projected Red Hill
+  61\, Cisne 52). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-19-cisne-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-cis
+ ne-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-casey-westfield-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Casey-Westfield at Red Hill
+DESCRIPTION:Forecast: Casey-Westfield 84% to win\, by about 14 (projected R
+ ed Hill 46\, Casey-Westfield 61). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-22-casey-westfield-at-re
+ d-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cas
+ ey-westfield-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-vincennes-in-rivet-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Vincennes (IN.) Rivet at Red Hill
+DESCRIPTION:Forecast: Red Hill 80% to win\, by about 12 (projected Red Hill
+  61\, Vincennes (IN.) Rivet 49). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-29-vincennes-in-rivet-at-
+ red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-vin
+ cennes-in-rivet-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-oblong-palestine-hutsonville-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Oblong/Palestine/Hutsonville at Red Hill
+DESCRIPTION:Forecast: Red Hill 94% to win\, by about 23 (projected Red Hill
+  65\, Oblong/Palestine/Hutsonville 42). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-02-oblong-palestin
+ e-hutsonville-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-obl
+ ong-palestine-hutsonville-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-red-hill-at-lawrenceville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Red Hill at Lawrenceville
+DESCRIPTION:Forecast: Lawrenceville 63% to win\, by about 5 (projected Lawr
+ enceville 55\, Red Hill 51). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-09-red-hill-at-lawrenceville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-red
+ -hill-at-lawrenceville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-robinson-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Robinson at Red Hill
+DESCRIPTION:Forecast: Robinson 76% to win\, by about 10 (projected Red Hill
+  52\, Robinson 62). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-12-robinson-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-rob
+ inson-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-north-clay-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:North Clay vs. Red Hill
+DESCRIPTION:Forecast: North Clay 69% to win\, by about 7 (projected Red Hil
+ l 54\, North Clay 61). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-16-north-clay-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-nor
+ th-clay-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-red-hill-at-mt-carmel@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Red Hill at Mt. Carmel
+DESCRIPTION:Forecast: Mt. Carmel 91% to win\, by about 20 (projected Mt. Ca
+ rmel 65\, Red Hill 45). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-02-19-red-hill-at-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-red
+ -hill-at-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

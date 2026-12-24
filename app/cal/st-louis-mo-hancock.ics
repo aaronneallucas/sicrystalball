@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Louis (MO.) Hancock basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2027-01-16-st-louis-mo-hancock-at-valmeyer@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:St. Louis (MO.) Hancock at Valmeyer
+DESCRIPTION:Forecast: St. Louis (MO.) Hancock 84% to win\, by about 14 (pro
+ jected Valmeyer 46\, St. Louis (MO.) Hancock 61). Ratings through Dec. 22.
+  https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-st-lo
+ uis-mo-hancock-at-valmeyer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-st-
+ louis-mo-hancock-at-valmeyer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-10-st-louis-mo-hancock-at-dupo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:St. Louis (MO.) Hancock at Dupo
+DESCRIPTION:Forecast: St. Louis (MO.) Hancock 97% to win\, by about 30 (pro
+ jected Dupo 38\, St. Louis (MO.) Hancock 68). Ratings through Dec. 22. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-st-louis-
+ mo-hancock-at-dupo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-st-
+ louis-mo-hancock-at-dupo
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

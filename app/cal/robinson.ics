@@ -1,0 +1,347 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Robinson basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-04-richland-county-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Robinson 60\, Richland County 54 (OT)
+DESCRIPTION:Richland County at Robinson https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-04-richland-county-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ric
+ hland-county-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-robinson-at-st-joseph-ogden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: St. Joseph-Ogden 60\, Robinson 55
+DESCRIPTION:Robinson at St. Joseph-Ogden https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-08-robinson-at-st-joseph-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-rob
+ inson-at-st-joseph-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-robinson-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Casey-Westfield 63\, Robinson 45
+DESCRIPTION:Robinson at Casey-Westfield https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-11-robinson-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-rob
+ inson-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-evansville-in-christian-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T143000
+DTEND;TZID=America/Chicago:20261212T153030
+SUMMARY:Final: Robinson 75\, Evansville (IN.) Christian 73 (OT)
+DESCRIPTION:Evansville (IN.) Christian vs. Robinson https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-12-evansville-in-christian-at-ro
+ binson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-eva
+ nsville-in-christian-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-robinson-at-linton-stockton-in@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T190000
+DTEND;TZID=America/Chicago:20261212T200030
+SUMMARY:Final: Linton-Stockton (IN.) 81\, Robinson 56
+DESCRIPTION:Robinson at Linton-Stockton (IN.) https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-12-robinson-at-linton-stockton-in
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-rob
+ inson-at-linton-stockton-in
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-robinson-at-newton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Robinson 59\, Newton 37
+DESCRIPTION:Robinson at Newton https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-18-robinson-at-newton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-rob
+ inson-at-newton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-fairfield-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Fairfield 68\, Robinson 53
+DESCRIPTION:Fairfield at Robinson https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-19-fairfield-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-fai
+ rfield-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-grayville-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Robinson 86\, Grayville 43
+DESCRIPTION:Grayville at Robinson https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-22-grayville-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-gra
+ yville-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-robinson-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Robinson vs. Red Hill
+DESCRIPTION:Forecast: Robinson 78% to win\, by about 11 (projected Red Hill
+  52\, Robinson 63). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-26-robinson-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-rob
+ inson-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-ramsey-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Ramsey vs. Robinson
+DESCRIPTION:Forecast: Robinson >99% to win\, by about 46 (projected Robinso
+ n 81\, Ramsey 34). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-26-ramsey-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ram
+ sey-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-phillips-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chicago Phillips vs. Robinson
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-chicago-phillips-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-phillips-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-robinson-at-effingham-st-anthony@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Robinson at Effingham St. Anthony
+DESCRIPTION:Forecast: Effingham St. Anthony 91% to win\, by about 20 (proje
+ cted Effingham St. Anthony 66\, Robinson 46). Ratings through Dec. 22. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-robinson-
+ at-effingham-st-anthony
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-rob
+ inson-at-effingham-st-anthony
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-mt-carmel-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Mt. Carmel at Robinson
+DESCRIPTION:Forecast: Mt. Carmel 70% to win\, by about 7 (projected Robinso
+ n 53\, Mt. Carmel 60). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-08-mt-carmel-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mt-
+ carmel-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-oblong-palestine-hutsonville-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Oblong/Palestine/Hutsonville vs. Robinson
+DESCRIPTION:Forecast: Robinson 98% to win\, by about 33 (projected Robinson
+  72\, Oblong/Palestine/Hutsonville 39). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-01-15-oblong-palestin
+ e-hutsonville-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-obl
+ ong-palestine-hutsonville-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-robinson-at-affton-mo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20270116T160000
+DTEND;TZID=America/Chicago:20270116T170030
+SUMMARY:Robinson vs. Affton (MO.)
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-01-16-robinson-at-affton-mo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-rob
+ inson-at-affton-mo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-lawrenceville-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Lawrenceville at Robinson
+DESCRIPTION:Forecast: Robinson 72% to win\, by about 8 (projected Robinson 
+ 59\, Lawrenceville 51). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-19-lawrenceville-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-law
+ renceville-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-21-sullivan-in-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Sullivan (IN.) at Robinson
+DESCRIPTION:Forecast: Sullivan (IN.) 88% to win\, by about 18 (projected Ro
+ binson 48\, Sullivan (IN.) 65). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-21-sullivan-in-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-sul
+ livan-in-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-paris-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Paris at Robinson
+DESCRIPTION:Forecast: Robinson 61% to win\, by about 4 (projected Robinson 
+ 60\, Paris 56). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-05-paris-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-par
+ is-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-teutopolis-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Teutopolis at Robinson
+DESCRIPTION:Forecast: Teutopolis 82% to win\, by about 13 (projected Robins
+ on 51\, Teutopolis 64). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-02-06-teutopolis-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-teu
+ topolis-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-charleston-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Charleston at Robinson
+DESCRIPTION:Forecast: Robinson 93% to win\, by about 23 (projected Robinson
+  66\, Charleston 43). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-09-charleston-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-cha
+ rleston-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-robinson-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Robinson at Red Hill
+DESCRIPTION:Forecast: Robinson 76% to win\, by about 10 (projected Red Hill
+  52\, Robinson 62). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-12-robinson-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-rob
+ inson-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-north-clay-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:North Clay at Robinson
+DESCRIPTION:Forecast: Robinson 64% to win\, by about 5 (projected Robinson 
+ 62\, North Clay 57). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-13-north-clay-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-nor
+ th-clay-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-robinson-at-marshall@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Robinson at Marshall
+DESCRIPTION:Forecast: Robinson 94% to win\, by about 23 (projected Marshall
+  42\, Robinson 66). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-16-robinson-at-marshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-rob
+ inson-at-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-17-georgetown-notre-dame-de-la-salette-academy-at-robinson
+ @sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Georgetown Notre Dame de La Salette Academy at Robinson
+DESCRIPTION:Forecast: Robinson 84% to win\, by about 14 (projected Robinson
+  64\, Georgetown Notre Dame de La Salette Academy 49). Ratings through Dec
+ . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-
+ georgetown-notre-dame-de-la-salette-academy-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-geo
+ rgetown-notre-dame-de-la-salette-academy-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-robinson-at-dieterich@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Robinson at Dieterich
+DESCRIPTION:Forecast: Dieterich 73% to win\, by about 9 (projected Dieteric
+ h 61\, Robinson 52). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-19-robinson-at-dieterich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-rob
+ inson-at-dieterich
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

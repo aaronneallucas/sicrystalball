@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Taylorville basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-28-taylorville-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Sparta 62\, Taylorville 52
+DESCRIPTION:Taylorville vs. Sparta https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-28-taylorville-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-tay
+ lorville-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-jerseyville-at-taylorville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Taylorville 66\, Jerseyville 39
+DESCRIPTION:Jerseyville at Taylorville https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-12-jerseyville-at-taylorville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-jer
+ seyville-at-taylorville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-north-mac-at-taylorville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Taylorville 70\, North Mac 61 (OT)
+DESCRIPTION:North Mac at Taylorville https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-21-north-mac-at-taylorville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-nor
+ th-mac-at-taylorville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-pana-at-taylorville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Pana at Taylorville
+DESCRIPTION:Forecast: Taylorville 81% to win\, by about 12 (projected Taylo
+ rville 62\, Pana 49). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-06-pana-at-taylorville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-pan
+ a-at-taylorville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

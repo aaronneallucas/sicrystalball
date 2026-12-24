@@ -1,0 +1,326 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Christopher basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-04-christopher-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Cobden 44\, Christopher 19
+DESCRIPTION:Christopher at Cobden https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-christopher-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chr
+ istopher-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-christopher-at-west-frankfort@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: West Frankfort 50\, Christopher 16
+DESCRIPTION:Christopher at West Frankfort https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-08-christopher-at-west-frankfort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chr
+ istopher-at-west-frankfort
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-christopher-at-woodlawn@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Woodlawn 71\, Christopher 31
+DESCRIPTION:Christopher at Woodlawn https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-11-christopher-at-woodlawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chr
+ istopher-at-woodlawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-christopher-at-waltonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Waltonville 67\, Christopher 25
+DESCRIPTION:Christopher at Waltonville https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-15-christopher-at-waltonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chr
+ istopher-at-waltonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-christopher-at-sesser-valier@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Sesser-Valier 52\, Christopher 26
+DESCRIPTION:Christopher at Sesser-Valier https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-18-christopher-at-sesser-valier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chr
+ istopher-at-sesser-valier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-christopher-at-north-clay@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Christopher vs. North Clay
+DESCRIPTION:Forecast: North Clay 98% to win\, by about 32 (projected North 
+ Clay 67\, Christopher 36). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-28-christopher-at-north-clay
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chr
+ istopher-at-north-clay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-christopher-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Christopher at Trico
+DESCRIPTION:Forecast: Trico 98% to win\, by about 34 (projected Trico 64\, 
+ Christopher 29). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-05-christopher-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-chr
+ istopher-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-06-elverado-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Elverado at Christopher
+DESCRIPTION:Forecast: Christopher 76% to win\, by about 10 (projected Chris
+ topher 54\, Elverado 44). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-06-elverado-at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-elv
+ erado-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-christopher-at-johnston-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Christopher at Johnston City
+DESCRIPTION:Forecast: Johnston City 50% to win\, by about 0 (projected John
+ ston City 51\, Christopher 50). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-08-christopher-at-johnston
+ -city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-chr
+ istopher-at-johnston-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-zeigler-royalton-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Zeigler-Royalton at Christopher
+DESCRIPTION:Forecast: Zeigler-Royalton 66% to win\, by about 6 (projected C
+ hristopher 45\, Zeigler-Royalton 51). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-01-12-zeigler-royalton-
+ at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-zei
+ gler-royalton-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-goreville-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Goreville at Christopher
+DESCRIPTION:Forecast: Goreville >99% to win\, by about 51 (projected Christ
+ opher 23\, Goreville 74). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-15-goreville-at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-gor
+ eville-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-elverado-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Elverado vs. Christopher
+DESCRIPTION:Forecast: Christopher 74% to win\, by about 9 (projected Christ
+ opher 54\, Elverado 45). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-19-elverado-at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-elv
+ erado-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-20-christopher-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Christopher vs. Cobden
+DESCRIPTION:Forecast: Cobden 78% to win\, by about 11 (projected Cobden 52\
+ , Christopher 41). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-20-christopher-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-chr
+ istopher-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-galatia-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Galatia vs. Christopher
+DESCRIPTION:Forecast: Galatia 75% to win\, by about 10 (projected Christoph
+ er 45\, Galatia 54). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-22-galatia-at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-gal
+ atia-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-vienna-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Vienna at Christopher
+DESCRIPTION:Forecast: Vienna 95% to win\, by about 26 (projected Christophe
+ r 35\, Vienna 61). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-29-vienna-at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-vie
+ nna-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-christopher-at-steeleville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Christopher at Steeleville
+DESCRIPTION:Forecast: Steeleville 84% to win\, by about 14 (projected Steel
+ eville 55\, Christopher 41). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-30-christopher-at-steeleville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-chr
+ istopher-at-steeleville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-trico-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Trico at Christopher
+DESCRIPTION:Forecast: Trico 98% to win\, by about 32 (projected Christopher
+  30\, Trico 63). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-02-trico-at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-tri
+ co-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-christopher-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Christopher at Goreville
+DESCRIPTION:Forecast: Goreville >99% to win\, by about 53 (projected Gorevi
+ lle 75\, Christopher 22). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-05-christopher-at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-chr
+ istopher-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-wayne-city-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Wayne City at Christopher
+DESCRIPTION:Forecast: Wayne City 95% to win\, by about 25 (projected Christ
+ opher 36\, Wayne City 62). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-06-wayne-city-at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-way
+ ne-city-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-08-johnston-city-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Johnston City at Christopher
+DESCRIPTION:Forecast: Christopher 55% to win\, by about 2 (projected Christ
+ opher 51\, Johnston City 50). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-08-johnston-city-at-christop
+ her
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-joh
+ nston-city-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-christopher-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Christopher at Vienna
+DESCRIPTION:Forecast: Vienna 96% to win\, by about 28 (projected Vienna 62\
+ , Christopher 34). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-12-christopher-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-chr
+ istopher-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-sesser-valier-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Sesser-Valier at Christopher
+DESCRIPTION:Forecast: Sesser-Valier 91% to win\, by about 20 (projected Chr
+ istopher 39\, Sesser-Valier 59). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-02-16-sesser-valier-at-chris
+ topher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-ses
+ ser-valier-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-christopher-at-zeigler-royalton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Christopher at Zeigler-Royalton
+DESCRIPTION:Forecast: Zeigler-Royalton 71% to win\, by about 8 (projected Z
+ eigler-Royalton 52\, Christopher 44). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-02-19-christopher-at-ze
+ igler-royalton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-chr
+ istopher-at-zeigler-royalton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

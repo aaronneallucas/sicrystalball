@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Triopia basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-triopia-at-jacksonville-routt@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Jacksonville Routt 43\, Triopia 39
+DESCRIPTION:Triopia vs. Jacksonville Routt https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-24-triopia-at-jacksonville-routt
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-tri
+ opia-at-jacksonville-routt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-triopia-at-petersburg-porta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Petersburg PORTA 46\, Triopia 41
+DESCRIPTION:Triopia vs. Petersburg PORTA https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-25-triopia-at-petersburg-porta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-tri
+ opia-at-petersburg-porta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-springfield-lutheran-at-triopia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Triopia 63\, Springfield Lutheran 43
+DESCRIPTION:Springfield Lutheran vs. Triopia https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-27-springfield-lutheran-at-triopia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-spr
+ ingfield-lutheran-at-triopia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-triopia-at-hardin-calhoun@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Triopia at Hardin Calhoun
+DESCRIPTION:Forecast: Hardin Calhoun 79% to win\, by about 12 (projected Ha
+ rdin Calhoun 57\, Triopia 45). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-02-triopia-at-hardin-calhoun
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-tri
+ opia-at-hardin-calhoun
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

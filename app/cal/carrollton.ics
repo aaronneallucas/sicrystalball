@@ -1,0 +1,165 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carrollton basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-carrollton-at-piasa-southwestern@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Piasa Southwestern 45\, Carrollton 38
+DESCRIPTION:Carrollton at Piasa Southwestern https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-01-carrollton-at-piasa-southwestern
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-car
+ rollton-at-piasa-southwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-gillespie-at-carrollton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Carrollton 63\, Gillespie 23
+DESCRIPTION:Gillespie at Carrollton https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-04-gillespie-at-carrollton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-gil
+ lespie-at-carrollton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-greenfield-northwestern-at-carrollton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Carrollton 61\, Greenfield/Northwestern 51
+DESCRIPTION:Greenfield/Northwestern vs. Carrollton https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-07-greenfield-northwestern-at-car
+ rollton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-gre
+ enfield-northwestern-at-carrollton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-barry-western-at-carrollton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Carrollton 50\, Barry Western 42
+DESCRIPTION:Barry Western vs. Carrollton https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-08-barry-western-at-carrollton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-bar
+ ry-western-at-carrollton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-carrollton-at-north-greene@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Carrollton 60\, North Greene 35
+DESCRIPTION:Carrollton at North Greene https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-10-carrollton-at-north-greene
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-car
+ rollton-at-north-greene
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-carrollton-at-hardin-calhoun@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Hardin Calhoun 68\, Carrollton 62
+DESCRIPTION:Carrollton vs. Hardin Calhoun https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-11-carrollton-at-hardin-calhoun
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-car
+ rollton-at-hardin-calhoun
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-carlinville-at-carrollton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Carrollton 65\, Carlinville 42
+DESCRIPTION:Carlinville at Carrollton https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-14-carlinville-at-carrollton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-car
+ linville-at-carrollton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-freeburg-at-carrollton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20270206T133000
+DTEND;TZID=America/Chicago:20270206T143030
+SUMMARY:Freeburg vs. Carrollton
+DESCRIPTION:Forecast: Freeburg 62% to win\, by about 4 (projected Carrollto
+ n 48\, Freeburg 52). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-06-freeburg-at-carrollton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-fre
+ eburg-at-carrollton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-carrollton-at-jerseyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Carrollton at Jerseyville
+DESCRIPTION:Forecast: Carrollton 84% to win\, by about 15 (projected Jersey
+ ville 44\, Carrollton 59). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-09-carrollton-at-jerseyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-car
+ rollton-at-jerseyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-hardin-calhoun-at-carrollton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Hardin Calhoun at Carrollton
+DESCRIPTION:Forecast: Hardin Calhoun 77% to win\, by about 10 (projected Ca
+ rrollton 47\, Hardin Calhoun 57). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-12-hardin-calhoun-at-car
+ rollton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-har
+ din-calhoun-at-carrollton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-bunker-hill-at-carrollton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Bunker Hill at Carrollton
+DESCRIPTION:Forecast: Carrollton 69% to win\, by about 7 (projected Carroll
+ ton 53\, Bunker Hill 46). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-16-bunker-hill-at-carrollton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bun
+ ker-hill-at-carrollton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

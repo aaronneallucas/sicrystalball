@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Illini Central basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-illini-central-at-clinton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Clinton 66\, Illini Central 30
+DESCRIPTION:Illini Central vs. Clinton https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-23-illini-central-at-clinton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-ill
+ ini-central-at-clinton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-illini-central-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Edinburg/South Fork 54\, Illini Central 32
+DESCRIPTION:Illini Central vs. Edinburg/South Fork https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-11-24-illini-central-at-edinburg-sou
+ th-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-ill
+ ini-central-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-illini-central-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Litchfield 69\, Illini Central 44
+DESCRIPTION:Illini Central vs. Litchfield https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-25-illini-central-at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-ill
+ ini-central-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-illini-central-at-tri-city-sangamon-valley@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Tri-City/Sangamon Valley 59\, Illini Central 51
+DESCRIPTION:Illini Central vs. Tri-City/Sangamon Valley https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-11-28-illini-central-at-tri-cit
+ y-sangamon-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ill
+ ini-central-at-tri-city-sangamon-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-illini-central-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T143000
+DTEND;TZID=America/Chicago:20261205T153030
+SUMMARY:Final: Cerro Gordo/Bement 63\, Illini Central 29
+DESCRIPTION:Illini Central vs. Cerro Gordo/Bement https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-05-illini-central-at-cerro-gordo-b
+ ement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ill
+ ini-central-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

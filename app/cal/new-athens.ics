@@ -1,0 +1,271 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Athens basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-glen-carbon-father-mcgivney-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: New Athens 60\, Glen Carbon Father McGivney 42
+DESCRIPTION:Glen Carbon Father McGivney at New Athens https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-01-glen-carbon-father-mcgivney
+ -at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gle
+ n-carbon-father-mcgivney-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-lebanon-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: New Athens 68\, Lebanon 39
+DESCRIPTION:Lebanon at New Athens https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-lebanon-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-leb
+ anon-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-new-athens-at-waterloo-gibault@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Waterloo Gibault 56\, New Athens 45
+DESCRIPTION:New Athens at Waterloo Gibault https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-08-new-athens-at-waterloo-gibault
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-new
+ -athens-at-waterloo-gibault
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-steeleville-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: New Athens 56\, Steeleville 34
+DESCRIPTION:Steeleville at New Athens https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-11-steeleville-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-ste
+ eleville-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-trico-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: New Athens 57\, Trico 40
+DESCRIPTION:Trico at New Athens https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-15-trico-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-tri
+ co-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-dupo-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: New Athens 62\, Dupo 32
+DESCRIPTION:Dupo at New Athens https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-18-dupo-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-dup
+ o-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-valmeyer-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: New Athens 58\, Valmeyer 43
+DESCRIPTION:Valmeyer at New Athens https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-22-valmeyer-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-val
+ meyer-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-new-athens-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:New Athens vs. Du Quoin
+DESCRIPTION:Forecast: Du Quoin 63% to win\, by about 5 (projected Du Quoin 
+ 58\, New Athens 54). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-26-new-athens-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-new
+ -athens-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-marissa-coulterville-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Marissa/Coulterville at New Athens
+DESCRIPTION:Forecast: New Athens 88% to win\, by about 17 (projected New At
+ hens 60\, Marissa/Coulterville 43). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-01-08-marissa-coultervill
+ e-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mar
+ issa-coulterville-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-new-athens-at-valmeyer@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:New Athens at Valmeyer
+DESCRIPTION:Forecast: New Athens 91% to win\, by about 20 (projected Valmey
+ er 42\, New Athens 62). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-22-new-athens-at-valmeyer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-new
+ -athens-at-valmeyer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-new-athens-at-waltonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:New Athens at Waltonville
+DESCRIPTION:Forecast: Waltonville 83% to win\, by about 14 (projected Walto
+ nville 57\, New Athens 44). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-26-new-athens-at-waltonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-new
+ -athens-at-waltonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-steeleville-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Steeleville at New Athens
+DESCRIPTION:Forecast: New Athens 91% to win\, by about 20 (projected New At
+ hens 61\, Steeleville 41). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-29-steeleville-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-ste
+ eleville-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-staunton-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Staunton at New Athens
+DESCRIPTION:Forecast: Staunton 96% to win\, by about 28 (projected New Athe
+ ns 39\, Staunton 67). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-02-staunton-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-sta
+ unton-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-new-athens-at-dupo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:New Athens at Dupo
+DESCRIPTION:Forecast: New Athens 99% to win\, by about 37 (projected Dupo 3
+ 3\, New Athens 69). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-05-new-athens-at-dupo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-new
+ -athens-at-dupo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-new-athens-at-centralia-corl@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:New Athens at Centralia CORL
+DESCRIPTION:Forecast: New Athens 87% to win\, by about 17 (projected Centra
+ lia CORL 41\, New Athens 58). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-06-new-athens-at-centralia-c
+ orl
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-new
+ -athens-at-centralia-corl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-new-athens-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:New Athens at Lebanon
+DESCRIPTION:Forecast: New Athens 95% to win\, by about 26 (projected Lebano
+ n 40\, New Athens 65). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-12-new-athens-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-new
+ -athens-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-carlyle-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Carlyle at New Athens
+DESCRIPTION:Forecast: New Athens 50% to win\, by about 0 (projected New Ath
+ ens 53\, Carlyle 53). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-13-carlyle-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-car
+ lyle-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-new-athens-at-marissa-coulterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:New Athens at Marissa/Coulterville
+DESCRIPTION:Forecast: New Athens 85% to win\, by about 15 (projected Mariss
+ a/Coulterville 44\, New Athens 59). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-16-new-athens-at-maris
+ sa-coulterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-new
+ -athens-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-new-athens-at-okawville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:New Athens at Okawville
+DESCRIPTION:Forecast: Okawville 70% to win\, by about 7 (projected Okawvill
+ e 58\, New Athens 51). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-19-new-athens-at-okawville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-new
+ -athens-at-okawville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

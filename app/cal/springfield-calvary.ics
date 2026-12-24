@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Springfield Calvary basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-springfield-calvary-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Nokomis 54\, Springfield Calvary 41
+DESCRIPTION:Springfield Calvary at Nokomis https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-01-springfield-calvary-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-spr
+ ingfield-calvary-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-bunker-hill-at-springfield-calvary@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Bunker Hill 61\, Springfield Calvary 30
+DESCRIPTION:Bunker Hill at Springfield Calvary https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-18-bunker-hill-at-springfield-calvary
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-bun
+ ker-hill-at-springfield-calvary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-litchfield-at-springfield-calvary@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Litchfield at Springfield Calvary
+DESCRIPTION:Forecast: Litchfield 72% to win\, by about 8 (projected Springf
+ ield Calvary 48\, Litchfield 56). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-26-litchfield-at-springf
+ ield-calvary
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-lit
+ chfield-at-springfield-calvary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-springfield-calvary-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Springfield Calvary at Nokomis
+DESCRIPTION:Forecast: Nokomis 80% to win\, by about 12 (projected Nokomis 5
+ 7\, Springfield Calvary 45). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-05-springfield-calvary-at-nok
+ omis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-spr
+ ingfield-calvary-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

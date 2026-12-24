@@ -1,0 +1,393 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Norris City-Omaha-Enfield basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-hardin-county-at-norris-city-omaha-enfield@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Norris City-Omaha-Enfield 51\, Hardin County 46
+DESCRIPTION:Hardin County at Norris City-Omaha-Enfield https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-24-hardin-county-at-norris-ci
+ ty-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-har
+ din-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-norris-city-omaha-enfield-at-hamilton-county@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Norris City-Omaha-Enfield 70\, Hamilton County 46
+DESCRIPTION:Norris City-Omaha-Enfield at Hamilton County https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-30-norris-city-omaha-enfiel
+ d-at-hamilton-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-nor
+ ris-city-omaha-enfield-at-hamilton-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-west-frankfort-at-norris-city-omaha-enfield@sicrystalba
+ ll
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Norris City-Omaha-Enfield 86\, West Frankfort 58
+DESCRIPTION:West Frankfort vs. Norris City-Omaha-Enfield https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-02-west-frankfort-at-norris
+ -city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-wes
+ t-frankfort-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-gallatin-county-at-norris-city-omaha-enfield@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Norris City-Omaha-Enfield 58\, Gallatin County 52
+DESCRIPTION:Gallatin County vs. Norris City-Omaha-Enfield https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-04-gallatin-county-at-norr
+ is-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-gal
+ latin-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-edwards-county-at-norris-city-omaha-enfield@sicrystalba
+ ll
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Norris City-Omaha-Enfield 62\, Edwards County 45
+DESCRIPTION:Edwards County vs. Norris City-Omaha-Enfield https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-05-edwards-county-at-norris
+ -city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-edw
+ ards-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-wayne-city-at-norris-city-omaha-enfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Norris City-Omaha-Enfield 72\, Wayne City 70 (OT)
+DESCRIPTION:Wayne City vs. Norris City-Omaha-Enfield https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-05-wayne-city-at-norris-city-om
+ aha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-way
+ ne-city-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-carmi-white-county-at-norris-city-omaha-enfield@sicryst
+ alball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Norris City-Omaha-Enfield 52\, Carmi-White County 45
+DESCRIPTION:Carmi-White County at Norris City-Omaha-Enfield https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-08-carmi-white-county-at
+ -norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-car
+ mi-white-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-norris-city-omaha-enfield-at-waltonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Waltonville 52\, Norris City-Omaha-Enfield 41
+DESCRIPTION:Norris City-Omaha-Enfield at Waltonville https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-11-norris-city-omaha-enfield-at
+ -waltonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-nor
+ ris-city-omaha-enfield-at-waltonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-gallatin-county-at-norris-city-omaha-enfield@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Norris City-Omaha-Enfield 57\, Gallatin County 55
+DESCRIPTION:Gallatin County at Norris City-Omaha-Enfield https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-12-gallatin-county-at-norri
+ s-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-gal
+ latin-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-galatia-at-norris-city-omaha-enfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Norris City-Omaha-Enfield 68\, Galatia 52
+DESCRIPTION:Galatia at Norris City-Omaha-Enfield https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-15-galatia-at-norris-city-omaha-enf
+ ield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-gal
+ atia-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-cisne-at-norris-city-omaha-enfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Norris City-Omaha-Enfield 63\, Cisne 46
+DESCRIPTION:Cisne at Norris City-Omaha-Enfield https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-17-cisne-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-cis
+ ne-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-hardin-county-at-norris-city-omaha-enfield@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Norris City-Omaha-Enfield 70\, Hardin County 53
+DESCRIPTION:Hardin County at Norris City-Omaha-Enfield https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-18-hardin-county-at-norris-ci
+ ty-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-har
+ din-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-west-frankfort-at-norris-city-omaha-enfield@sicrystalba
+ ll
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:West Frankfort vs. Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 66% to win\, by about 6 (pr
+ ojected Norris City-Omaha-Enfield 59\, West Frankfort 53). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12
+ -26-west-frankfort-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-wes
+ t-frankfort-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-norris-city-omaha-enfield-at-thompsonville@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Norris City-Omaha-Enfield at Thompsonville
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 86% to win\, by about 16 (p
+ rojected Thompsonville 46\, Norris City-Omaha-Enfield 62). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+ -05-norris-city-omaha-enfield-at-thompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-nor
+ ris-city-omaha-enfield-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-crab-orchard-at-norris-city-omaha-enfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Crab Orchard at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 87% to win\, by about 16 (p
+ rojected Norris City-Omaha-Enfield 65\, Crab Orchard 48). Ratings through 
+ Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-
+ 08-crab-orchard-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-cra
+ b-orchard-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-norris-city-omaha-enfield-at-pope-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Norris City-Omaha-Enfield at Pope County
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 95% to win\, by about 26 (p
+ rojected Pope County 39\, Norris City-Omaha-Enfield 65). Ratings through D
+ ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-1
+ 2-norris-city-omaha-enfield-at-pope-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-nor
+ ris-city-omaha-enfield-at-pope-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-norris-city-omaha-enfield-at-carrier-mills-stonefort@si
+ crystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Norris City-Omaha-Enfield at Carrier Mills-Stonefort
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield >99% to win\, by about 56 (
+ projected Carrier Mills-Stonefort 24\, Norris City-Omaha-Enfield 80). Rati
+ ngs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#g
+ ame-2027-01-15-norris-city-omaha-enfield-at-carrier-mills-stonefort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nor
+ ris-city-omaha-enfield-at-carrier-mills-stonefort
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-gallatin-county-at-norris-city-omaha-enfield@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Gallatin County at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 70% to win\, by about 7 (pr
+ ojected Norris City-Omaha-Enfield 59\, Gallatin County 52). Ratings throug
+ h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
+ 1-19-gallatin-county-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-gal
+ latin-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-pope-county-at-norris-city-omaha-enfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Pope County at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 96% to win\, by about 28 (p
+ rojected Norris City-Omaha-Enfield 66\, Pope County 38). Ratings through D
+ ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-2
+ 2-pope-county-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-pop
+ e-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-norris-city-omaha-enfield-at-galatia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Norris City-Omaha-Enfield at Galatia
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 94% to win\, by about 24 (p
+ rojected Galatia 44\, Norris City-Omaha-Enfield 68). Ratings through Dec. 
+ 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-no
+ rris-city-omaha-enfield-at-galatia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-nor
+ ris-city-omaha-enfield-at-galatia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-webber-township-at-norris-city-omaha-enfield@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Webber Township at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 73% to win\, by about 9 (pr
+ ojected Norris City-Omaha-Enfield 64\, Webber Township 55). Ratings throug
+ h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
+ 2-05-webber-township-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-web
+ ber-township-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-vienna-at-norris-city-omaha-enfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Vienna at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 74% to win\, by about 9 (pr
+ ojected Norris City-Omaha-Enfield 59\, Vienna 50). Ratings through Dec. 22
+ . https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-vien
+ na-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-vie
+ nna-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-11-thompsonville-at-norris-city-omaha-enfield@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Thompsonville at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 88% to win\, by about 18 (p
+ rojected Norris City-Omaha-Enfield 63\, Thompsonville 45). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02
+ -11-thompsonville-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-tho
+ mpsonville-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-norris-city-omaha-enfield-at-crab-orchard@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Norris City-Omaha-Enfield at Crab Orchard
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 84% to win\, by about 14 (p
+ rojected Crab Orchard 49\, Norris City-Omaha-Enfield 64). Ratings through 
+ Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-
+ 12-norris-city-omaha-enfield-at-crab-orchard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-nor
+ ris-city-omaha-enfield-at-crab-orchard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-carrier-mills-stonefort-at-norris-city-omaha-enfield@si
+ crystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Carrier Mills-Stonefort at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield >99% to win\, by about 58 (
+ projected Norris City-Omaha-Enfield 81\, Carrier Mills-Stonefort 23). Rati
+ ngs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#g
+ ame-2027-02-16-carrier-mills-stonefort-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-car
+ rier-mills-stonefort-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-18-norris-city-omaha-enfield-at-wayne-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Norris City-Omaha-Enfield at Wayne City
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 70% to win\, by about 8 (pr
+ ojected Wayne City 51\, Norris City-Omaha-Enfield 59). Ratings through Dec
+ . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-
+ norris-city-omaha-enfield-at-wayne-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-nor
+ ris-city-omaha-enfield-at-wayne-city
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ullin Century basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-elverado-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Ullin Century 77\, Elverado 28
+DESCRIPTION:Elverado at Ullin Century https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-27-elverado-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-elv
+ erado-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-joppa-maple-grove-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Ullin Century 59\, Joppa-Maple Grove 21
+DESCRIPTION:Joppa-Maple Grove at Ullin Century https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-10-joppa-maple-grove-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-jop
+ pa-maple-grove-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-shawnee-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Ullin Century 60\, Shawnee 34
+DESCRIPTION:Shawnee at Ullin Century https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-shawnee-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-sha
+ wnee-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-thompsonville-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Ullin Century 55\, Thompsonville 39
+DESCRIPTION:Thompsonville at Ullin Century https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-16-thompsonville-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-tho
+ mpsonville-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-elverado-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Ullin Century 81\, Elverado 54
+DESCRIPTION:Elverado at Ullin Century https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-18-elverado-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-elv
+ erado-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-egyptian-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261219T173000
+DTEND;TZID=America/Chicago:20261219T183030
+SUMMARY:Final: Ullin Century 80\, Egyptian 16
+DESCRIPTION:Egyptian vs. Ullin Century https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-19-egyptian-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-egy
+ ptian-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-joppa-maple-grove-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261221T173000
+DTEND;TZID=America/Chicago:20261221T183030
+SUMMARY:Final: Ullin Century 71\, Joppa-Maple Grove 29
+DESCRIPTION:Joppa-Maple Grove vs. Ullin Century https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-21-joppa-maple-grove-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-jop
+ pa-maple-grove-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-ullin-century-at-dongola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261222T190000
+DTEND;TZID=America/Chicago:20261222T200030
+SUMMARY:Final: Ullin Century 61\, Dongola 33
+DESCRIPTION:Ullin Century at Dongola https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-22-ullin-century-at-dongola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-ull
+ in-century-at-dongola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-pope-county-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T100000
+DTEND;TZID=America/Chicago:20261228T110030
+SUMMARY:Pope County vs. Ullin Century
+DESCRIPTION:Forecast: Ullin Century 83% to win\, by about 14 (projected Ull
+ in Century 56\, Pope County 42). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-28-pope-county-at-ullin-c
+ entury
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pop
+ e-county-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-johnston-city-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Johnston City at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 94% to win\, by about 24 (projected Ull
+ in Century 66\, Johnston City 42). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-05-johnston-city-at-ull
+ in-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-joh
+ nston-city-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-ullin-century-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Ullin Century at Cobden
+DESCRIPTION:Forecast: Ullin Century 76% to win\, by about 10 (projected Cob
+ den 45\, Ullin Century 55). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-08-ullin-century-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ull
+ in-century-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-dongola-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Dongola at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 89% to win\, by about 18 (projected Ull
+ in Century 62\, Dongola 44). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-12-dongola-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-don
+ gola-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-egyptian-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Egyptian at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 99% to win\, by about 41 (projected Ull
+ in Century 72\, Egyptian 31). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-26-egyptian-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-egy
+ ptian-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-27-joppa-maple-grove-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Joppa-Maple Grove at Ullin Century
+DESCRIPTION:Forecast: Ullin Century >99% to win\, by about 61 (projected Ul
+ lin Century 83\, Joppa-Maple Grove 23). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-01-27-joppa-maple-gro
+ ve-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-jop
+ pa-maple-grove-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-carterville-agape-christian-at-ullin-century@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Carterville Agape Christian at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 98% to win\, by about 33 (projected Ull
+ in Century 67\, Carterville Agape Christian 34). Ratings through Dec. 22. 
+ https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-carter
+ ville-agape-christian-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-car
+ terville-agape-christian-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-mounds-meridian-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Mounds Meridian at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 69% to win\, by about 7 (projected Ulli
+ n Century 58\, Mounds Meridian 51). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-05-mounds-meridian-at-
+ ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mou
+ nds-meridian-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-ullin-century-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Ullin Century at Massac County
+DESCRIPTION:Forecast: Massac County 89% to win\, by about 18 (projected Mas
+ sac County 64\, Ullin Century 46). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-02-06-ullin-century-at-mas
+ sac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-ull
+ in-century-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-08-ullin-century-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ullin Century at Hardin County
+DESCRIPTION:Forecast: Hardin County 70% to win\, by about 7 (projected Hard
+ in County 56\, Ullin Century 49). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-08-ullin-century-at-hard
+ in-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-ull
+ in-century-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-ullin-century-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Ullin Century at Shawnee
+DESCRIPTION:Forecast: Ullin Century 97% to win\, by about 30 (projected Sha
+ wnee 37\, Ullin Century 67). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-09-ullin-century-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ull
+ in-century-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-11-ullin-century-at-pope-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Ullin Century at Pope County
+DESCRIPTION:Forecast: Ullin Century 81% to win\, by about 13 (projected Pop
+ e County 43\, Ullin Century 56). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-02-11-ullin-century-at-pope-
+ county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-ull
+ in-century-at-pope-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-cobden-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Cobden at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 80% to win\, by about 12 (projected Ull
+ in Century 56\, Cobden 44). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-16-cobden-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cob
+ den-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-shawnee-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Shawnee at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 97% to win\, by about 32 (projected Ull
+ in Century 68\, Shawnee 36). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-19-shawnee-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-sha
+ wnee-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

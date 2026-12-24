@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pittsfield basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-12-pittsfield-at-pinckneyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T153000
+DTEND;TZID=America/Chicago:20261212T163030
+SUMMARY:Final: Pinckneyville 53\, Pittsfield 38
+DESCRIPTION:Pittsfield vs. Pinckneyville https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-12-pittsfield-at-pinckneyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-pit
+ tsfield-at-pinckneyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-pittsfield-at-jerseyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Pittsfield at Jerseyville
+DESCRIPTION:Forecast: Pittsfield 52% to win\, by about 1 (projected Jerseyv
+ ille 51\, Pittsfield 52). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-30-pittsfield-at-jerseyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-pit
+ tsfield-at-jerseyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-pittsfield-at-hardin-calhoun@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Pittsfield at Hardin Calhoun
+DESCRIPTION:Forecast: Hardin Calhoun 95% to win\, by about 26 (projected Ha
+ rdin Calhoun 65\, Pittsfield 39). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-16-pittsfield-at-hardin-
+ calhoun
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-pit
+ tsfield-at-hardin-calhoun
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

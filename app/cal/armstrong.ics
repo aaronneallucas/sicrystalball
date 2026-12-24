@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Armstrong basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2027-02-06-armstrong-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Armstrong at Arcola
+DESCRIPTION:Forecast: Arcola 66% to win\, by about 6 (projected Arcola 55\,
+  Armstrong 50). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-06-armstrong-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-arm
+ strong-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-armstrong-at-chrisman@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Armstrong at Chrisman
+DESCRIPTION:Forecast: Armstrong 92% to win\, by about 21 (projected Chrisma
+ n 41\, Armstrong 62). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-09-armstrong-at-chrisman
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-arm
+ strong-at-chrisman
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-18-st-joseph-ogden-at-armstrong@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:St. Joseph-Ogden at Armstrong
+DESCRIPTION:Forecast: St. Joseph-Ogden 93% to win\, by about 23 (projected 
+ Armstrong 43\, St. Joseph-Ogden 67). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-02-18-st-joseph-ogden-at
+ -armstrong
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-st-
+ joseph-ogden-at-armstrong
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

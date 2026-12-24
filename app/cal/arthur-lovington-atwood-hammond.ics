@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arthur-Lovington-Atwood-Hammond basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-08-arthur-lovington-atwood-hammond-at-tuscola@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Tuscola 64\, Arthur-Lovington-Atwood-Hammond 33
+DESCRIPTION:Arthur-Lovington-Atwood-Hammond at Tuscola https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-08-arthur-lovington-atwood-ha
+ mmond-at-tuscola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-art
+ hur-lovington-atwood-hammond-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-arthur-lovington-atwood-hammond-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Paris 63\, Arthur-Lovington-Atwood-Hammond 34
+DESCRIPTION:Arthur-Lovington-Atwood-Hammond at Paris https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-12-arthur-lovington-atwood-hamm
+ ond-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-art
+ hur-lovington-atwood-hammond-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-arthur-lovington-atwood-hammond-at-macon-meridian@sicry
+ stalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Arthur-Lovington-Atwood-Hammond at Macon Meridian
+DESCRIPTION:Forecast: Macon Meridian 71% to win\, by about 8 (projected Mac
+ on Meridian 56\, Arthur-Lovington-Atwood-Hammond 48). Ratings through Dec.
+  22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-a
+ rthur-lovington-atwood-hammond-at-macon-meridian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-art
+ hur-lovington-atwood-hammond-at-macon-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-arcola-at-arthur-lovington-atwood-hammond@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Arcola at Arthur-Lovington-Atwood-Hammond
+DESCRIPTION:Forecast: Arcola 92% to win\, by about 22 (projected Arthur-Lov
+ ington-Atwood-Hammond 40\, Arcola 62). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-01-15-arcola-at-arthur
+ -lovington-atwood-hammond
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-arc
+ ola-at-arthur-lovington-atwood-hammond
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-arthur-lovington-atwood-hammond-at-central-a-m@sicrysta
+ lball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Arthur-Lovington-Atwood-Hammond at Central A&M
+DESCRIPTION:Forecast: Central A&M 96% to win\, by about 29 (projected Centr
+ al A&M 67\, Arthur-Lovington-Atwood-Hammond 38). Ratings through Dec. 22. 
+ https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-arthur
+ -lovington-atwood-hammond-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-art
+ hur-lovington-atwood-hammond-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

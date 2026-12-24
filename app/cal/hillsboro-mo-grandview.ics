@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hillsboro (MO.) Grandview basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-09-dupo-at-hillsboro-mo-grandview@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Hillsboro (MO.) Grandview 63\, Dupo 42
+DESCRIPTION:Dupo at Hillsboro (MO.) Grandview https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-09-dupo-at-hillsboro-mo-grandview
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-dup
+ o-at-hillsboro-mo-grandview
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-18-valmeyer-at-hillsboro-mo-grandview@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Valmeyer at Hillsboro (MO.) Grandview
+DESCRIPTION:Forecast: Hillsboro (MO.) Grandview 63% to win\, by about 5 (pr
+ ojected Hillsboro (MO.) Grandview 56\, Valmeyer 51). Ratings through Dec. 
+ 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-va
+ lmeyer-at-hillsboro-mo-grandview
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-val
+ meyer-at-hillsboro-mo-grandview
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

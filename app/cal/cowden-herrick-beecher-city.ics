@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cowden-Herrick/Beecher City basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2027-01-12-cowden-herrick-beecher-city-at-martinsville@sicrystalba
+ ll
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Cowden-Herrick/Beecher City at Martinsville
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-01-12-cowden-herrick-beecher-city-at-martinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cow
+ den-herrick-beecher-city-at-martinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-cumberland-at-cowden-herrick-beecher-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Cumberland at Cowden-Herrick/Beecher City
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-01-15-cumberland-at-cowden-herrick-beecher-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cum
+ berland-at-cowden-herrick-beecher-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-cowden-herrick-beecher-city-at-sandoval@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Cowden-Herrick/Beecher City at Sandoval
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-01-16-cowden-herrick-beecher-city-at-sandoval
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-cow
+ den-herrick-beecher-city-at-sandoval
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-cowden-herrick-beecher-city-at-south-central@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Cowden-Herrick/Beecher City at South Central
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-01-22-cowden-herrick-beecher-city-at-south-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cow
+ den-herrick-beecher-city-at-south-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-mulberry-grove-at-cowden-herrick-beecher-city@sicrystal
+ ball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Mulberry Grove at Cowden-Herrick/Beecher City
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-02-02-mulberry-grove-at-cowden-herrick-beecher-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mul
+ berry-grove-at-cowden-herrick-beecher-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-cowden-herrick-beecher-city-at-patoka-odin@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Cowden-Herrick/Beecher City at Patoka/Odin
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-02-09-cowden-herrick-beecher-city-at-patoka-odin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-cow
+ den-herrick-beecher-city-at-patoka-odin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-cowden-herrick-beecher-city-at-macon-meridian@sicrystal
+ ball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Cowden-Herrick/Beecher City at Macon Meridian
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-02-13-cowden-herrick-beecher-city-at-macon-meridian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-cow
+ den-herrick-beecher-city-at-macon-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-central-a-m-at-cowden-herrick-beecher-city@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Central A&M at Cowden-Herrick/Beecher City
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-02-16-central-a-m-at-cowden-herrick-beecher-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cen
+ tral-a-m-at-cowden-herrick-beecher-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-cowden-herrick-beecher-city-at-st-elmo-brownstown@sicry
+ stalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Cowden-Herrick/Beecher City at St. Elmo/Brownstown
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-02-19-cowden-herrick-beecher-city-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cow
+ den-herrick-beecher-city-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

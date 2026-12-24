@@ -1,0 +1,297 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paris basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-paris-at-danville-schlarman@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Paris 71\, Danville Schlarman 35
+DESCRIPTION:Paris at Danville Schlarman https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-23-paris-at-danville-schlarman
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-par
+ is-at-danville-schlarman
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-bismarck-henning-rossville-alvin-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Paris 56\, Bismarck-Henning-Rossville-Alvin 52
+DESCRIPTION:Bismarck-Henning-Rossville-Alvin vs. Paris https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-24-bismarck-henning-rossville
+ -alvin-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-bis
+ marck-henning-rossville-alvin-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-newton-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Paris 66\, Newton 63
+DESCRIPTION:Newton at Paris https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-04-newton-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-new
+ ton-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-sullivan-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Paris 67\, Sullivan 61
+DESCRIPTION:Sullivan at Paris https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-05-sullivan-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-sul
+ livan-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-paris-at-teutopolis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Teutopolis 74\, Paris 60
+DESCRIPTION:Paris at Teutopolis https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-08-paris-at-teutopolis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-par
+ is-at-teutopolis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-marshall-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Paris 61\, Marshall 29
+DESCRIPTION:Marshall at Paris https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-11-marshall-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mar
+ shall-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-arthur-lovington-atwood-hammond-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Paris 63\, Arthur-Lovington-Atwood-Hammond 34
+DESCRIPTION:Arthur-Lovington-Atwood-Hammond at Paris https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-12-arthur-lovington-atwood-hamm
+ ond-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-art
+ hur-lovington-atwood-hammond-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-paris-at-tri-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Tri-County 79\, Paris 76
+DESCRIPTION:Paris at Tri-County https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-15-paris-at-tri-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-par
+ is-at-tri-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-richland-county-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Paris 51\, Richland County 48
+DESCRIPTION:Richland County at Paris https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-18-richland-county-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-ric
+ hland-county-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-paris-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Arcola 48\, Paris 43
+DESCRIPTION:Paris at Arcola https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-21-paris-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-par
+ is-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-02-paris-at-tolono-unity@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Paris at Tolono Unity
+DESCRIPTION:Forecast: Tolono Unity 61% to win\, by about 4 (projected Tolon
+ o Unity 57\, Paris 53). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-02-paris-at-tolono-unity
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-par
+ is-at-tolono-unity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-paris-at-dieterich@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Paris at Dieterich
+DESCRIPTION:Forecast: Dieterich 79% to win\, by about 11 (projected Dieteri
+ ch 61\, Paris 50). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-05-paris-at-dieterich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-par
+ is-at-dieterich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-paris-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Paris at Casey-Westfield
+DESCRIPTION:Forecast: Casey-Westfield 72% to win\, by about 8 (projected Ca
+ sey-Westfield 58\, Paris 50). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-08-paris-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-par
+ is-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-cayuga-in-north-vermillion-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Cayuga (IN.) North Vermillion at Paris
+DESCRIPTION:Forecast: Cayuga (IN.) North Vermillion 84% to win\, by about 1
+ 5 (projected Paris 48\, Cayuga (IN.) North Vermillion 62). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+ -15-cayuga-in-north-vermillion-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cay
+ uga-in-north-vermillion-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-20-paris-at-oblong-palestine-hutsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Paris at Oblong/Palestine/Hutsonville
+DESCRIPTION:Forecast: Paris 97% to win\, by about 30 (projected Oblong/Pale
+ stine/Hutsonville 39\, Paris 69). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-20-paris-at-oblong-pales
+ tine-hutsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-par
+ is-at-oblong-palestine-hutsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-chrisman-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Chrisman at Paris
+DESCRIPTION:Forecast: Paris 98% to win\, by about 32 (projected Paris 69\, 
+ Chrisman 37). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-30-chrisman-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-chr
+ isman-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-paris-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Paris at Robinson
+DESCRIPTION:Forecast: Robinson 61% to win\, by about 4 (projected Robinson 
+ 60\, Paris 56). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-05-paris-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-par
+ is-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-terre-haute-in-west-vigo-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Terre Haute (IN.) West Vigo at Paris
+DESCRIPTION:Forecast: Terre Haute (IN.) West Vigo 79% to win\, by about 12 
+ (projected Paris 47\, Terre Haute (IN.) West Vigo 59). Ratings through Dec
+ . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-
+ terre-haute-in-west-vigo-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ter
+ re-haute-in-west-vigo-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-mt-carmel-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Mt. Carmel at Paris
+DESCRIPTION:Forecast: Mt. Carmel 76% to win\, by about 10 (projected Paris 
+ 50\, Mt. Carmel 60). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-12-mt-carmel-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mt-
+ carmel-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-paris-at-georgetown-notre-dame-de-la-salette-academy@si
+ crystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Paris at Georgetown Notre Dame de La Salette Academy
+DESCRIPTION:Forecast: Paris 75% to win\, by about 10 (projected Georgetown 
+ Notre Dame de La Salette Academy 50\, Paris 60). Ratings through Dec. 22. 
+ https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-paris-
+ at-georgetown-notre-dame-de-la-salette-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-par
+ is-at-georgetown-notre-dame-de-la-salette-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-paris-at-lawrenceville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Paris at Lawrenceville
+DESCRIPTION:Forecast: Paris 60% to win\, by about 3 (projected Lawrencevill
+ e 52\, Paris 55). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-19-paris-at-lawrenceville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-par
+ is-at-lawrenceville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

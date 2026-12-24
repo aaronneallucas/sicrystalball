@@ -1,0 +1,372 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Altamont basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-altamont-at-teutopolis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Teutopolis 52\, Altamont 41
+DESCRIPTION:Altamont at Teutopolis https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-24-altamont-at-teutopolis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-alt
+ amont-at-teutopolis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-cumberland-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Altamont 74\, Cumberland 37
+DESCRIPTION:Cumberland at Altamont https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-01-cumberland-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cum
+ berland-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-vandalia-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Altamont 62\, Vandalia 61
+DESCRIPTION:Vandalia at Altamont https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-04-vandalia-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-van
+ dalia-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-newton-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Altamont 61\, Newton 48
+DESCRIPTION:Newton at Altamont https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-08-newton-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-new
+ ton-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-south-central-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Altamont 55\, South Central 31
+DESCRIPTION:South Central at Altamont https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-11-south-central-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-sou
+ th-central-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-altamont-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Casey-Westfield 47\, Altamont 37
+DESCRIPTION:Altamont at Casey-Westfield https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-12-altamont-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-alt
+ amont-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-altamont-at-carlyle@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Carlyle 53\, Altamont 49
+DESCRIPTION:Altamont at Carlyle https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-15-altamont-at-carlyle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-alt
+ amont-at-carlyle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-altamont-at-tuscola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Altamont 78\, Tuscola 71
+DESCRIPTION:Altamont at Tuscola https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-18-altamont-at-tuscola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-alt
+ amont-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-cisne-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Altamont 60\, Cisne 45
+DESCRIPTION:Cisne at Altamont https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-21-cisne-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-cis
+ ne-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-greenville-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Greenville vs. Altamont
+DESCRIPTION:Forecast: Altamont 66% to win\, by about 6 (projected Altamont 
+ 59\, Greenville 53). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-26-greenville-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gre
+ enville-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-nokomis-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Nokomis vs. Altamont
+DESCRIPTION:Forecast: Altamont 87% to win\, by about 16 (projected Altamont
+  61\, Nokomis 45). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-26-nokomis-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-nok
+ omis-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-pana-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Pana vs. Altamont
+DESCRIPTION:Forecast: Altamont 74% to win\, by about 9 (projected Altamont 
+ 59\, Pana 49). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-28-pana-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pan
+ a-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-shelbyville-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Shelbyville vs. Altamont
+DESCRIPTION:Forecast: Altamont 61% to win\, by about 4 (projected Altamont 
+ 58\, Shelbyville 55). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-29-shelbyville-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-she
+ lbyville-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-marshall-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Marshall at Altamont
+DESCRIPTION:Forecast: Altamont 97% to win\, by about 30 (projected Altamont
+  66\, Marshall 36). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-05-marshall-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mar
+ shall-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-dieterich-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Dieterich at Altamont
+DESCRIPTION:Forecast: Dieterich 54% to win\, by about 2 (projected Altamont
+  53\, Dieterich 55). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-08-dieterich-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-die
+ terich-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-altamont-at-woodlawn@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Altamont at Woodlawn
+DESCRIPTION:Forecast: Woodlawn 61% to win\, by about 4 (projected Woodlawn 
+ 57\, Altamont 53). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-09-altamont-at-woodlawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-alt
+ amont-at-woodlawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-altamont-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Altamont at Central A&M
+DESCRIPTION:Forecast: Altamont 67% to win\, by about 6 (projected Central A
+ &M 51\, Altamont 57). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-12-altamont-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-alt
+ amont-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-north-clay-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:North Clay at Altamont
+DESCRIPTION:Forecast: Altamont 76% to win\, by about 10 (projected Altamont
+  61\, North Clay 51). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-15-north-clay-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nor
+ th-clay-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-altamont-at-hillsboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Altamont at Hillsboro
+DESCRIPTION:Forecast: Altamont 84% to win\, by about 14 (projected Hillsbor
+ o 48\, Altamont 62). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-16-altamont-at-hillsboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-alt
+ amont-at-hillsboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-shelbyville-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Shelbyville at Altamont
+DESCRIPTION:Forecast: Altamont 64% to win\, by about 5 (projected Altamont 
+ 59\, Shelbyville 54). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-22-shelbyville-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-she
+ lbyville-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-altamont-at-flora@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Altamont at Flora
+DESCRIPTION:Forecast: Altamont 76% to win\, by about 10 (projected Flora 49
+ \, Altamont 59). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-02-altamont-at-flora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-alt
+ amont-at-flora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-chbc-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:CHBC at Altamont
+DESCRIPTION:Forecast: Altamont 89% to win\, by about 18 (projected Altamont
+  64\, CHBC 46). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-05-chbc-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-chb
+ c-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-altamont-at-neoga@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Altamont at Neoga
+DESCRIPTION:Forecast: Altamont 86% to win\, by about 16 (projected Neoga 47
+ \, Altamont 62). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-09-altamont-at-neoga
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-alt
+ amont-at-neoga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-altamont-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Altamont at St. Elmo/Brownstown
+DESCRIPTION:Forecast: Altamont 80% to win\, by about 12 (projected St. Elmo
+ /Brownstown 50\, Altamont 62). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-12-altamont-at-st-elmo-brow
+ nstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-alt
+ amont-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-lawrenceville-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Lawrenceville at Altamont
+DESCRIPTION:Forecast: Altamont 82% to win\, by about 13 (projected Altamont
+  59\, Lawrenceville 45). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-13-lawrenceville-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-law
+ renceville-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-effingham-st-anthony-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Effingham St. Anthony at Altamont
+DESCRIPTION:Forecast: Effingham St. Anthony 81% to win\, by about 13 (proje
+ cted Altamont 47\, Effingham St. Anthony 60). Ratings through Dec. 22. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-effingham
+ -st-anthony-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-eff
+ ingham-st-anthony-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-altamont-at-windsor-stewardson-strasburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Altamont at Windsor/Stewardson-Strasburg
+DESCRIPTION:Forecast: Altamont 79% to win\, by about 12 (projected Windsor/
+ Stewardson-Strasburg 51\, Altamont 62). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-19-altamont-at-win
+ dsor-stewardson-strasburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-alt
+ amont-at-windsor-stewardson-strasburg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

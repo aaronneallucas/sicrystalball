@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pontiac basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2027-02-09-pontiac-at-st-joseph-ogden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Pontiac at St. Joseph-Ogden
+DESCRIPTION:Forecast: St. Joseph-Ogden 55% to win\, by about 2 (projected S
+ t. Joseph-Ogden 56\, Pontiac 54). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-09-pontiac-at-st-joseph-
+ ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-pon
+ tiac-at-st-joseph-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-tolono-unity-at-pontiac@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Tolono Unity at Pontiac
+DESCRIPTION:Forecast: Pontiac 80% to win\, by about 12 (projected Pontiac 6
+ 0\, Tolono Unity 48). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-12-tolono-unity-at-pontiac
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-tol
+ ono-unity-at-pontiac
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

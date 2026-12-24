@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tri-City/Sangamon Valley basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-tri-city-sangamon-valley-at-mt-pulaski@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Mt. Pulaski 45\, Tri-City/Sangamon Valley 35
+DESCRIPTION:Tri-City/Sangamon Valley at Mt. Pulaski https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-23-tri-city-sangamon-valley-at-m
+ t-pulaski
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-tri
+ -city-sangamon-valley-at-mt-pulaski
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-tri-city-sangamon-valley-at-auburn@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Auburn 58\, Tri-City/Sangamon Valley 25
+DESCRIPTION:Tri-City/Sangamon Valley vs. Auburn https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-25-tri-city-sangamon-valley-at-auburn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-tri
+ -city-sangamon-valley-at-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-tri-city-sangamon-valley-at-delavan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Delavan 66\, Tri-City/Sangamon Valley 38
+DESCRIPTION:Tri-City/Sangamon Valley vs. Delavan https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-27-tri-city-sangamon-valley-at-dela
+ van
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-tri
+ -city-sangamon-valley-at-delavan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-illini-central-at-tri-city-sangamon-valley@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Tri-City/Sangamon Valley 59\, Illini Central 51
+DESCRIPTION:Illini Central vs. Tri-City/Sangamon Valley https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-11-28-illini-central-at-tri-cit
+ y-sangamon-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ill
+ ini-central-at-tri-city-sangamon-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-tri-city-sangamon-valley-at-bunker-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Bunker Hill 47\, Tri-City/Sangamon Valley 36
+DESCRIPTION:Tri-City/Sangamon Valley at Bunker Hill https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-04-tri-city-sangamon-valley-at-b
+ unker-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-tri
+ -city-sangamon-valley-at-bunker-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-tri-city-sangamon-valley-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Central A&M 73\, Tri-City/Sangamon Valley 30
+DESCRIPTION:Tri-City/Sangamon Valley at Central A&M https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-05-tri-city-sangamon-valley-at-c
+ entral-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-tri
+ -city-sangamon-valley-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-tri-city-sangamon-valley-at-macon-meridian@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Macon Meridian 48\, Tri-City/Sangamon Valley 45
+DESCRIPTION:Tri-City/Sangamon Valley at Macon Meridian https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-18-tri-city-sangamon-valley-a
+ t-macon-meridian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-tri
+ -city-sangamon-valley-at-macon-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-nokomis-at-tri-city-sangamon-valley@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Nokomis at Tri-City/Sangamon Valley
+DESCRIPTION:Forecast: Nokomis 89% to win\, by about 18 (projected Tri-City/
+ Sangamon Valley 41\, Nokomis 59). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-16-nokomis-at-tri-city-s
+ angamon-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-nok
+ omis-at-tri-city-sangamon-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

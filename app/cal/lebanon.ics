@@ -1,0 +1,345 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lebanon basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-lebanon-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: St. Elmo/Brownstown 69\, Lebanon 53
+DESCRIPTION:Lebanon vs. St. Elmo/Brownstown https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-23-lebanon-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-leb
+ anon-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-mt-olive-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Lebanon 65\, Mt. Olive 46
+DESCRIPTION:Mt. Olive vs. Lebanon https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-24-mt-olive-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-mt-
+ olive-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-lebanon-at-mulberry-grove@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Lebanon 56\, Mulberry Grove 41
+DESCRIPTION:Lebanon at Mulberry Grove https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-27-lebanon-at-mulberry-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-leb
+ anon-at-mulberry-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-lebanon-at-sandoval@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Sandoval 63\, Lebanon 47
+DESCRIPTION:Lebanon vs. Sandoval https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-28-lebanon-at-sandoval
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-leb
+ anon-at-sandoval
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-lebanon-at-maryville-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Maryville Christian 77\, Lebanon 36
+DESCRIPTION:Lebanon at Maryville Christian https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-30-lebanon-at-maryville-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-leb
+ anon-at-maryville-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-lebanon-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: New Athens 68\, Lebanon 39
+DESCRIPTION:Lebanon at New Athens https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-lebanon-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-leb
+ anon-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-lebanon-at-steeleville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Steeleville 62\, Lebanon 60
+DESCRIPTION:Lebanon at Steeleville https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-08-lebanon-at-steeleville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-leb
+ anon-at-steeleville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-dupo-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Lebanon 69\, Dupo 52
+DESCRIPTION:Dupo at Lebanon https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-11-dupo-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-dup
+ o-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-lebanon-at-red-bud@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Red Bud 59\, Lebanon 40
+DESCRIPTION:Lebanon at Red Bud https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-12-lebanon-at-red-bud
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-leb
+ anon-at-red-bud
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-o-fallon-first-baptist-academy-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Lebanon 54\, O'Fallon First Baptist Academy 46
+DESCRIPTION:O'Fallon First Baptist Academy at Lebanon https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-15-o-fallon-first-baptist-acad
+ emy-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-o-f
+ allon-first-baptist-academy-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-marissa-coulterville-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Lebanon 54\, Marissa/Coulterville 51
+DESCRIPTION:Marissa/Coulterville at Lebanon https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-18-marissa-coulterville-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mar
+ issa-coulterville-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-mulberry-grove-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Mulberry Grove at Lebanon
+DESCRIPTION:Forecast: Lebanon 89% to win\, by about 18 (projected Lebanon 6
+ 3\, Mulberry Grove 45). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-05-mulberry-grove-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mul
+ berry-grove-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-valmeyer-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Valmeyer at Lebanon
+DESCRIPTION:Forecast: Valmeyer 61% to win\, by about 4 (projected Lebanon 5
+ 2\, Valmeyer 56). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-08-valmeyer-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-val
+ meyer-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-lebanon-at-gillespie@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Lebanon at Gillespie
+DESCRIPTION:Forecast: Lebanon 68% to win\, by about 7 (projected Gillespie 
+ 48\, Lebanon 55). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-09-lebanon-at-gillespie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-leb
+ anon-at-gillespie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-mt-olive-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Mt. Olive at Lebanon
+DESCRIPTION:Forecast: Lebanon 91% to win\, by about 20 (projected Lebanon 6
+ 3\, Mt. Olive 42). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-12-mt-olive-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mt-
+ olive-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-ramsey-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Ramsey at Lebanon
+DESCRIPTION:Forecast: Lebanon 88% to win\, by about 17 (projected Lebanon 6
+ 4\, Ramsey 47). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-19-ramsey-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-ram
+ sey-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-20-east-alton-wood-river-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:East Alton-Wood River at Lebanon
+DESCRIPTION:Forecast: Lebanon 53% to win\, by about 1 (projected Lebanon 53
+ \, East Alton-Wood River 52). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-20-east-alton-wood-river-at-
+ lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-eas
+ t-alton-wood-river-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-lebanon-at-steeleville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Lebanon at Steeleville
+DESCRIPTION:Forecast: Steeleville 74% to win\, by about 9 (projected Steele
+ ville 58\, Lebanon 49). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-26-lebanon-at-steeleville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-leb
+ anon-at-steeleville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-lebanon-at-dupo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Lebanon at Dupo
+DESCRIPTION:Forecast: Lebanon 76% to win\, by about 10 (projected Dupo 48\,
+  Lebanon 58). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-29-lebanon-at-dupo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-leb
+ anon-at-dupo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-lebanon-at-okawville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Lebanon at Okawville
+DESCRIPTION:Forecast: Okawville 98% to win\, by about 34 (projected Okawvil
+ le 73\, Lebanon 40). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-30-lebanon-at-okawville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-leb
+ anon-at-okawville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-lebanon-at-marissa-coulterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Lebanon at Marissa/Coulterville
+DESCRIPTION:Forecast: Marissa/Coulterville 79% to win\, by about 11 (projec
+ ted Marissa/Coulterville 59\, Lebanon 48). Ratings through Dec. 22. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-lebanon-at-m
+ arissa-coulterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-leb
+ anon-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-08-bunker-hill-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Bunker Hill at Lebanon
+DESCRIPTION:Forecast: Bunker Hill 93% to win\, by about 23 (projected Leban
+ on 39\, Bunker Hill 62). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-08-bunker-hill-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-bun
+ ker-hill-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-lebanon-at-o-fallon-first-baptist-academy@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Lebanon at O'Fallon First Baptist Academy
+DESCRIPTION:Forecast: Lebanon 70% to win\, by about 8 (projected O'Fallon F
+ irst Baptist Academy 49\, Lebanon 56). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-09-lebanon-at-o-fal
+ lon-first-baptist-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-leb
+ anon-at-o-fallon-first-baptist-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-new-athens-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:New Athens at Lebanon
+DESCRIPTION:Forecast: New Athens 95% to win\, by about 26 (projected Lebano
+ n 40\, New Athens 65). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-12-new-athens-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-new
+ -athens-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-lebanon-at-valmeyer@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Lebanon at Valmeyer
+DESCRIPTION:Forecast: Valmeyer 67% to win\, by about 6 (projected Valmeyer 
+ 57\, Lebanon 51). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-16-lebanon-at-valmeyer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-leb
+ anon-at-valmeyer
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

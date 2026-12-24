@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fisher basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-argenta-oreana-at-fisher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Fisher 56\, Argenta-Oreana 41
+DESCRIPTION:Argenta-Oreana vs. Fisher https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-23-argenta-oreana-at-fisher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-arg
+ enta-oreana-at-fisher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-fisher-at-heyworth@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Heyworth 62\, Fisher 44
+DESCRIPTION:Fisher vs. Heyworth https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-25-fisher-at-heyworth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-fis
+ her-at-heyworth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-fisher-at-windsor-stewardson-strasburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Windsor/Stewardson-Strasburg 69\, Fisher 32
+DESCRIPTION:Fisher vs. Windsor/Stewardson-Strasburg https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-27-fisher-at-windsor-stewardson-
+ strasburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-fis
+ her-at-windsor-stewardson-strasburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-fisher-at-decatur-unity-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Decatur Unity Christian 69\, Fisher 62
+DESCRIPTION:Fisher vs. Decatur Unity Christian https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-28-fisher-at-decatur-unity-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-fis
+ her-at-decatur-unity-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-okaw-valley-at-fisher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Okaw Valley at Fisher
+DESCRIPTION:Forecast: Fisher 54% to win\, by about 1 (projected Fisher 54\,
+  Okaw Valley 53). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-05-okaw-valley-at-fisher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-oka
+ w-valley-at-fisher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-fisher-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Fisher at Arcola
+DESCRIPTION:Forecast: Arcola 94% to win\, by about 25 (projected Arcola 65\
+ , Fisher 40). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-12-fisher-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-fis
+ her-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

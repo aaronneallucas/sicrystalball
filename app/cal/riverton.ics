@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Riverton basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-28-north-mac-at-riverton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Riverton 70\, North Mac 43
+DESCRIPTION:North Mac at Riverton https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-north-mac-at-riverton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-nor
+ th-mac-at-riverton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-st-joseph-ogden-at-riverton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Riverton 65\, St. Joseph-Ogden 50
+DESCRIPTION:St. Joseph-Ogden at Riverton https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-11-st-joseph-ogden-at-riverton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-st-
+ joseph-ogden-at-riverton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-carterville-at-riverton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261219T150000
+DTEND;TZID=America/Chicago:20261219T160030
+SUMMARY:Final: Riverton 69\, Carterville 62
+DESCRIPTION:Carterville vs. Riverton https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-19-carterville-at-riverton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-car
+ terville-at-riverton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-02-pana-at-riverton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Pana at Riverton
+DESCRIPTION:Forecast: Riverton 92% to win\, by about 22 (projected Riverton
+  67\, Pana 45). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-02-pana-at-riverton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-pan
+ a-at-riverton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

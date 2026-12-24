@@ -1,0 +1,305 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Staunton basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-belleville-althoff-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Staunton 72\, Belleville Althoff 50
+DESCRIPTION:Belleville Althoff vs. Staunton https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-23-belleville-althoff-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-bel
+ leville-althoff-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-jerseyville-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Staunton 69\, Jerseyville 30
+DESCRIPTION:Jerseyville vs. Staunton https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-25-jerseyville-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-jer
+ seyville-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-alton-marquette-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Staunton 54\, Alton Marquette 43
+DESCRIPTION:Alton Marquette vs. Staunton https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-alton-marquette-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-alt
+ on-marquette-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-staunton-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Centralia 50\, Staunton 47
+DESCRIPTION:Staunton vs. Centralia https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-28-staunton-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-sta
+ unton-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-civic-memorial-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Staunton 75\, Civic Memorial 48
+DESCRIPTION:Civic Memorial at Staunton https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-01-civic-memorial-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-civ
+ ic-memorial-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-nashville-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Staunton 60\, Nashville 51
+DESCRIPTION:Nashville at Staunton https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-nashville-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-nas
+ hville-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-breese-mater-dei-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Staunton 75\, Breese Mater Dei 51
+DESCRIPTION:Breese Mater Dei at Staunton https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-09-breese-mater-dei-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-bre
+ ese-mater-dei-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-vandalia-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Staunton 59\, Vandalia 56
+DESCRIPTION:Vandalia at Staunton https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-11-vandalia-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-van
+ dalia-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-paris-tn-page-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T200000
+DTEND;TZID=America/Chicago:20261212T210030
+SUMMARY:Final: Staunton 59\, Paris (TN.) Page 50
+DESCRIPTION:Paris (TN.) Page at Staunton https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-12-paris-tn-page-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-par
+ is-tn-page-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-litchfield-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Staunton 89\, Litchfield 30
+DESCRIPTION:Litchfield at Staunton https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-18-litchfield-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-lit
+ chfield-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-gillespie-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Gillespie vs. Staunton
+DESCRIPTION:Forecast: Staunton >99% to win\, by about 63 (projected Staunto
+ n 83\, Gillespie 20). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-28-gillespie-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-gil
+ lespie-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-roxana-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Roxana at Staunton
+DESCRIPTION:Forecast: Staunton 92% to win\, by about 21 (projected Staunton
+  66\, Roxana 45). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-05-roxana-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-rox
+ ana-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-staunton-at-piasa-southwestern@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Staunton at Piasa Southwestern
+DESCRIPTION:Forecast: Staunton 89% to win\, by about 18 (projected Piasa So
+ uthwestern 42\, Staunton 61). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-08-staunton-at-piasa-southwe
+ stern
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-sta
+ unton-at-piasa-southwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-23-staunton-at-edwardsville-metro-east-lutheran@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Staunton at Edwardsville Metro-East Lutheran
+DESCRIPTION:Forecast: Staunton >99% to win\, by about 55 (projected Edwards
+ ville Metro-East Lutheran 29\, Staunton 84). Ratings through Dec. 22. http
+ s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-staunton-a
+ t-edwardsville-metro-east-lutheran
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-sta
+ unton-at-edwardsville-metro-east-lutheran
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-hillsboro-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Hillsboro at Staunton
+DESCRIPTION:Forecast: Staunton 98% to win\, by about 36 (projected Staunton
+  74\, Hillsboro 38). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-29-hillsboro-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-hil
+ lsboro-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-staunton-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Staunton at New Athens
+DESCRIPTION:Forecast: Staunton 96% to win\, by about 28 (projected New Athe
+ ns 39\, Staunton 67). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-02-staunton-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-sta
+ unton-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-staunton-at-gillespie@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Staunton at Gillespie
+DESCRIPTION:Forecast: Staunton >99% to win\, by about 62 (projected Gillesp
+ ie 21\, Staunton 83). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-05-staunton-at-gillespie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-sta
+ unton-at-gillespie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-alton-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20270206T163000
+DTEND;TZID=America/Chicago:20270206T173030
+SUMMARY:Alton vs. Staunton
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-02-06-alton-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-alt
+ on-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-greenville-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Greenville at Staunton
+DESCRIPTION:Forecast: Staunton 95% to win\, by about 26 (projected Staunton
+  70\, Greenville 43). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-09-greenville-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-gre
+ enville-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-staunton-at-north-mac@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Staunton vs. North Mac
+DESCRIPTION:Forecast: Staunton 97% to win\, by about 31 (projected North Ma
+ c 41\, Staunton 72). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-12-staunton-at-north-mac
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-sta
+ unton-at-north-mac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-staunton-at-carlinville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Staunton at Carlinville
+DESCRIPTION:Forecast: Staunton >99% to win\, by about 47 (projected Carlinv
+ ille 30\, Staunton 77). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-02-16-staunton-at-carlinville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-sta
+ unton-at-carlinville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-pana-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Pana at Staunton
+DESCRIPTION:Forecast: Staunton 97% to win\, by about 30 (projected Staunton
+  70\, Pana 40). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-19-pana-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-pan
+ a-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

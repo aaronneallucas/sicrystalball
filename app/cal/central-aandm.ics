@@ -1,0 +1,327 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Central A&M basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-arcola-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Central A&M 71\, Arcola 57
+DESCRIPTION:Arcola at Central A&M https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-24-arcola-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-arc
+ ola-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-charleston-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Central A&M 60\, Charleston 45
+DESCRIPTION:Charleston at Central A&M https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-25-charleston-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-cha
+ rleston-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-central-a-m-at-pana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Pana 62\, Central A&M 51
+DESCRIPTION:Central A&M at Pana https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-01-central-a-m-at-pana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cen
+ tral-a-m-at-pana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-decatur-unity-christian-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Central A&M 61\, Decatur Unity Christian 41
+DESCRIPTION:Decatur Unity Christian at Central A&M https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-04-decatur-unity-christian-at-cen
+ tral-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-dec
+ atur-unity-christian-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-tri-city-sangamon-valley-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Central A&M 73\, Tri-City/Sangamon Valley 30
+DESCRIPTION:Tri-City/Sangamon Valley at Central A&M https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-05-tri-city-sangamon-valley-at-c
+ entral-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-tri
+ -city-sangamon-valley-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-edinburg-south-fork-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Central A&M 58\, Edinburg/South Fork 48
+DESCRIPTION:Edinburg/South Fork at Central A&M https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-15-edinburg-south-fork-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-edi
+ nburg-south-fork-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-central-a-m-at-okaw-valley@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Central A&M 68\, Okaw Valley 35
+DESCRIPTION:Central A&M at Okaw Valley https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-18-central-a-m-at-okaw-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-cen
+ tral-a-m-at-okaw-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-central-a-m-at-newton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T180000
+DTEND;TZID=America/Chicago:20261228T190030
+SUMMARY:Central A&M vs. Newton
+DESCRIPTION:Forecast: Central A&M 57% to win\, by about 2 (projected Newton
+  52\, Central A&M 55). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-28-central-a-m-at-newton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cen
+ tral-a-m-at-newton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-central-a-m-at-argenta-oreana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Central A&M at Argenta-Oreana
+DESCRIPTION:Forecast: Central A&M 99% to win\, by about 40 (projected Argen
+ ta-Oreana 32\, Central A&M 72). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-05-central-a-m-at-argenta-
+ oreana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-cen
+ tral-a-m-at-argenta-oreana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-macon-meridian-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Macon Meridian at Central A&M
+DESCRIPTION:Forecast: Central A&M 93% to win\, by about 22 (projected Centr
+ al A&M 64\, Macon Meridian 42). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-08-macon-meridian-at-centr
+ al-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mac
+ on-meridian-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-neoga-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Neoga at Central A&M
+DESCRIPTION:Forecast: Central A&M 77% to win\, by about 10 (projected Centr
+ al A&M 60\, Neoga 50). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-09-neoga-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-neo
+ ga-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-altamont-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Altamont at Central A&M
+DESCRIPTION:Forecast: Altamont 67% to win\, by about 6 (projected Central A
+ &M 51\, Altamont 57). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-12-altamont-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-alt
+ amont-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-central-a-m-at-warrensburg-latham@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Central A&M at Warrensburg-Latham
+DESCRIPTION:Forecast: Warrensburg-Latham 93% to win\, by about 22 (projecte
+ d Warrensburg-Latham 67\, Central A&M 45). Ratings through Dec. 22. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-central-a-m-
+ at-warrensburg-latham
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cen
+ tral-a-m-at-warrensburg-latham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-decatur-st-teresa-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Decatur St. Teresa at Central A&M
+DESCRIPTION:Forecast: Central A&M 89% to win\, by about 18 (projected Centr
+ al A&M 63\, Decatur St. Teresa 45). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-01-19-decatur-st-teresa-a
+ t-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-dec
+ atur-st-teresa-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-central-a-m-at-neoga@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Central A&M at Neoga
+DESCRIPTION:Forecast: Central A&M 72% to win\, by about 8 (projected Neoga 
+ 51\, Central A&M 59). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-22-central-a-m-at-neoga
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cen
+ tral-a-m-at-neoga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-central-a-m-at-mt-pulaski@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Central A&M at Mt. Pulaski
+DESCRIPTION:Forecast: Central A&M 76% to win\, by about 10 (projected Mt. P
+ ulaski 47\, Central A&M 57). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-26-central-a-m-at-mt-pulaski
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cen
+ tral-a-m-at-mt-pulaski
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-ramsey-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Ramsey at Central A&M
+DESCRIPTION:Forecast: Central A&M 99% to win\, by about 45 (projected Centr
+ al A&M 78\, Ramsey 32). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-29-ramsey-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-ram
+ sey-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-shelbyville-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Shelbyville at Central A&M
+DESCRIPTION:Forecast: Shelbyville 57% to win\, by about 2 (projected Centra
+ l A&M 56\, Shelbyville 58). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-09-shelbyville-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-she
+ lbyville-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-clinton-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Clinton at Central A&M
+DESCRIPTION:Forecast: Central A&M 75% to win\, by about 9 (projected Centra
+ l A&M 58\, Clinton 48). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-02-12-clinton-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-cli
+ nton-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-arthur-lovington-atwood-hammond-at-central-a-m@sicrysta
+ lball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Arthur-Lovington-Atwood-Hammond at Central A&M
+DESCRIPTION:Forecast: Central A&M 96% to win\, by about 29 (projected Centr
+ al A&M 67\, Arthur-Lovington-Atwood-Hammond 38). Ratings through Dec. 22. 
+ https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-arthur
+ -lovington-atwood-hammond-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-art
+ hur-lovington-atwood-hammond-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-central-a-m-at-chbc@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Central A&M at CHBC
+DESCRIPTION:Forecast: Central A&M 74% to win\, by about 9 (projected CHBC 5
+ 1\, Central A&M 60). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-16-central-a-m-at-chbc
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cen
+ tral-a-m-at-chbc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-central-a-m-at-cowden-herrick-beecher-city@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Central A&M at Cowden-Herrick/Beecher City
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-02-16-central-a-m-at-cowden-herrick-beecher-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cen
+ tral-a-m-at-cowden-herrick-beecher-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-central-a-m-at-tuscola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Central A&M at Tuscola
+DESCRIPTION:Forecast: Tuscola 69% to win\, by about 7 (projected Tuscola 59
+ \, Central A&M 52). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-19-central-a-m-at-tuscola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cen
+ tral-a-m-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

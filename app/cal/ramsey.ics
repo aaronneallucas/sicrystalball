@@ -1,0 +1,323 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramsey basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-ramsey-at-sandoval@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Sandoval 67\, Ramsey 60
+DESCRIPTION:Ramsey vs. Sandoval https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-24-ramsey-at-sandoval
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-ram
+ sey-at-sandoval
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-ramsey-at-south-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: South Central 76\, Ramsey 23
+DESCRIPTION:Ramsey vs. South Central https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-25-ramsey-at-south-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-ram
+ sey-at-south-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-ramsey-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Cisne 73\, Ramsey 43
+DESCRIPTION:Ramsey vs. Cisne https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-11-27-ramsey-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ram
+ sey-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-ramsey-at-mulberry-grove@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Mulberry Grove 60\, Ramsey 50
+DESCRIPTION:Ramsey at Mulberry Grove https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-28-ramsey-at-mulberry-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ram
+ sey-at-mulberry-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-ramsey-at-sandoval@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Sandoval 72\, Ramsey 66
+DESCRIPTION:Ramsey at Sandoval https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-30-ramsey-at-sandoval
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-ram
+ sey-at-sandoval
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-ramsey-at-south-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: South Central 64\, Ramsey 47
+DESCRIPTION:Ramsey at South Central https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-01-ramsey-at-south-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-ram
+ sey-at-south-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-ramsey-at-gillespie@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T100000
+DTEND;TZID=America/Chicago:20261205T110030
+SUMMARY:Final: Gillespie 42\, Ramsey 41
+DESCRIPTION:Ramsey vs. Gillespie https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-05-ramsey-at-gillespie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ram
+ sey-at-gillespie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-ramsey-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Ramsey vs. Robinson
+DESCRIPTION:Forecast: Robinson >99% to win\, by about 46 (projected Robinso
+ n 81\, Ramsey 34). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-26-ramsey-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ram
+ sey-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-ramsey-at-chicago-phillips@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Ramsey vs. Chicago Phillips
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-ramsey-at-chicago-phillips
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ram
+ sey-at-chicago-phillips
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-red-hill-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Red Hill vs. Ramsey
+DESCRIPTION:Forecast: Red Hill 98% to win\, by about 35 (projected Ramsey 3
+ 8\, Red Hill 73). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-28-red-hill-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-red
+ -hill-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-patoka-odin-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Patoka/Odin at Ramsey
+DESCRIPTION:Forecast: Patoka/Odin 99% to win\, by about 41 (projected Ramse
+ y 32\, Patoka/Odin 73). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-05-patoka-odin-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-pat
+ oka-odin-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-mulberry-grove-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Mulberry Grove at Ramsey
+DESCRIPTION:Forecast: Ramsey 56% to win\, by about 2 (projected Ramsey 55\,
+  Mulberry Grove 53). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-08-mulberry-grove-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mul
+ berry-grove-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-ramsey-at-windsor-stewardson-strasburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Ramsey at Windsor/Stewardson-Strasburg
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 99% to win\, by about 40
+  (projected Windsor/Stewardson-Strasburg 78\, Ramsey 38). Ratings through 
+ Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-
+ 15-ramsey-at-windsor-stewardson-strasburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-ram
+ sey-at-windsor-stewardson-strasburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-ramsey-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Ramsey at Lebanon
+DESCRIPTION:Forecast: Lebanon 88% to win\, by about 17 (projected Lebanon 6
+ 4\, Ramsey 47). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-19-ramsey-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-ram
+ sey-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-ramsey-at-north-clay@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Ramsey at North Clay
+DESCRIPTION:Forecast: North Clay 99% to win\, by about 44 (projected North 
+ Clay 79\, Ramsey 36). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-22-ramsey-at-north-clay
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-ram
+ sey-at-north-clay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-ramsey-at-bunker-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Ramsey at Bunker Hill
+DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 41 (projected Bunke
+ r Hill 72\, Ramsey 31). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-26-ramsey-at-bunker-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-ram
+ sey-at-bunker-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-ramsey-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Ramsey at Central A&M
+DESCRIPTION:Forecast: Central A&M 99% to win\, by about 45 (projected Centr
+ al A&M 78\, Ramsey 32). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-29-ramsey-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-ram
+ sey-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-lincolnwood-morrisonville-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Lincolnwood/Morrisonville at Ramsey
+DESCRIPTION:Forecast: Lincolnwood/Morrisonville 92% to win\, by about 21 (p
+ rojected Ramsey 40\, Lincolnwood/Morrisonville 61). Ratings through Dec. 2
+ 2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-lin
+ colnwood-morrisonville-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-lin
+ colnwood-morrisonville-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-martinsville-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Martinsville at Ramsey
+DESCRIPTION:Forecast: Martinsville 85% to win\, by about 15 (projected Rams
+ ey 47\, Martinsville 62). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-05-martinsville-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mar
+ tinsville-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-edinburg-south-fork-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Edinburg/South Fork at Ramsey
+DESCRIPTION:Forecast: Edinburg/South Fork 99% to win\, by about 39 (project
+ ed Ramsey 34\, Edinburg/South Fork 72). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-09-edinburg-south-
+ fork-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-edi
+ nburg-south-fork-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-ramsey-at-east-alton-wood-river@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Ramsey at East Alton-Wood River
+DESCRIPTION:Forecast: East Alton-Wood River 88% to win\, by about 17 (proje
+ cted East Alton-Wood River 61\, Ramsey 44). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-ramsey-at-e
+ ast-alton-wood-river
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-ram
+ sey-at-east-alton-wood-river
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-st-elmo-brownstown-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:St. Elmo/Brownstown at Ramsey
+DESCRIPTION:Forecast: St. Elmo/Brownstown 99% to win\, by about 37 (project
+ ed Ramsey 39\, St. Elmo/Brownstown 76). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-16-st-elmo-brownst
+ own-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-st-
+ elmo-brownstown-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-ramsey-at-mulberry-grove@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Ramsey at Mulberry Grove
+DESCRIPTION:Forecast: Ramsey 51% to win\, by about 0 (projected Mulberry Gr
+ ove 54\, Ramsey 54). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-19-ramsey-at-mulberry-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ram
+ sey-at-mulberry-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

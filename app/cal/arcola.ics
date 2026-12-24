@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arcola basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-arcola-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Central A&M 71\, Arcola 57
+DESCRIPTION:Arcola at Central A&M https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-24-arcola-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-arc
+ ola-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-nokomis-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Arcola 57\, Nokomis 44
+DESCRIPTION:Nokomis vs. Arcola https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-27-nokomis-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-nok
+ omis-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-georgetown-ridge-farm-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Arcola 65\, Georgetown-Ridge Farm 25
+DESCRIPTION:Georgetown-Ridge Farm vs. Arcola https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-28-georgetown-ridge-farm-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-geo
+ rgetown-ridge-farm-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-arcola-at-neoga@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Neoga 68\, Arcola 63 (OT)
+DESCRIPTION:Arcola at Neoga https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-11-28-arcola-at-neoga
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-arc
+ ola-at-neoga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-urbana-u-high-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Arcola 47\, Urbana U-High 21
+DESCRIPTION:Urbana U-High at Arcola https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-30-urbana-u-high-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-urb
+ ana-u-high-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-catlin-salt-fork-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Arcola 41\, Catlin Salt Fork 38
+DESCRIPTION:Catlin Salt Fork at Arcola https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-01-catlin-salt-fork-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cat
+ lin-salt-fork-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-tri-county-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Arcola 65\, Tri-County 63
+DESCRIPTION:Tri-County at Arcola https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-11-tri-county-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-tri
+ -county-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-arthur-okaw-christian-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Arcola 52\, Arthur Okaw Christian 42
+DESCRIPTION:Arthur Okaw Christian at Arcola https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-15-arthur-okaw-christian-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-art
+ hur-okaw-christian-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-paris-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Arcola 48\, Paris 43
+DESCRIPTION:Paris at Arcola https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-21-paris-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-par
+ is-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chrisman-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chrisman vs. Arcola
+DESCRIPTION:Forecast: Arcola 96% to win\, by about 27 (projected Arcola 64\
+ , Chrisman 37). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-28-chrisman-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chr
+ isman-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-arcola-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Arcola vs. Cerro Gordo/Bement
+DESCRIPTION:Forecast: Arcola 57% to win\, by about 2 (projected Cerro Gordo
+ /Bement 48\, Arcola 50). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-28-arcola-at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-arc
+ ola-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-westville-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Westville vs. Arcola
+DESCRIPTION:Forecast: Arcola 60% to win\, by about 4 (projected Arcola 54\,
+  Westville 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-29-westville-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-wes
+ tville-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-arcola-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Arcola at Cerro Gordo/Bement
+DESCRIPTION:Forecast: Arcola 54% to win\, by about 1 (projected Cerro Gordo
+ /Bement 48\, Arcola 50). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-05-arcola-at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-arc
+ ola-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-arcola-at-argenta-oreana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Arcola at Argenta-Oreana
+DESCRIPTION:Forecast: Arcola 98% to win\, by about 35 (projected Argenta-Or
+ eana 33\, Arcola 68). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-08-arcola-at-argenta-oreana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-arc
+ ola-at-argenta-oreana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-arcola-at-tuscola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Arcola at Tuscola
+DESCRIPTION:Forecast: Tuscola 80% to win\, by about 12 (projected Tuscola 6
+ 0\, Arcola 48). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-09-arcola-at-tuscola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-arc
+ ola-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-fisher-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Fisher at Arcola
+DESCRIPTION:Forecast: Arcola 94% to win\, by about 25 (projected Arcola 65\
+ , Fisher 40). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-12-fisher-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-fis
+ her-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-arcola-at-arthur-lovington-atwood-hammond@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Arcola at Arthur-Lovington-Atwood-Hammond
+DESCRIPTION:Forecast: Arcola 92% to win\, by about 22 (projected Arthur-Lov
+ ington-Atwood-Hammond 40\, Arcola 62). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-01-15-arcola-at-arthur
+ -lovington-atwood-hammond
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-arc
+ ola-at-arthur-lovington-atwood-hammond
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-sullivan-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Sullivan at Arcola
+DESCRIPTION:Forecast: Sullivan 60% to win\, by about 4 (projected Arcola 51
+ \, Sullivan 55). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-19-sullivan-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-sul
+ livan-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-farmer-city-blue-ridge-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Farmer City Blue Ridge at Arcola
+DESCRIPTION:Forecast: Arcola 99% to win\, by about 40 (projected Arcola 73\
+ , Farmer City Blue Ridge 32). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-05-farmer-city-blue-ridge-at
+ -arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-far
+ mer-city-blue-ridge-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-armstrong-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Armstrong at Arcola
+DESCRIPTION:Forecast: Arcola 66% to win\, by about 6 (projected Arcola 55\,
+  Armstrong 50). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-06-armstrong-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-arm
+ strong-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-arcola-at-decatur-unity-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Arcola at Decatur Unity Christian
+DESCRIPTION:Forecast: Arcola 92% to win\, by about 21 (projected Decatur Un
+ ity Christian 43\, Arcola 64). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-09-arcola-at-decatur-unity-
+ christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-arc
+ ola-at-decatur-unity-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-villa-grove-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Villa Grove at Arcola
+DESCRIPTION:Forecast: Arcola 94% to win\, by about 24 (projected Arcola 65\
+ , Villa Grove 41). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-12-villa-grove-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-vil
+ la-grove-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-arcola-at-okaw-valley@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Arcola at Okaw Valley
+DESCRIPTION:Forecast: Arcola 93% to win\, by about 23 (projected Okaw Valle
+ y 40\, Arcola 63). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-16-arcola-at-okaw-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-arc
+ ola-at-okaw-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

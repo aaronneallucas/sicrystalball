@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carbondale basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-glen-carbon-father-mcgivney-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Carbondale 71\, Glen Carbon Father McGivney 39
+DESCRIPTION:Glen Carbon Father McGivney vs. Carbondale https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-23-glen-carbon-father-mcgivne
+ y-at-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-gle
+ n-carbon-father-mcgivney-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-granite-city-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Carbondale 59\, Granite City 54
+DESCRIPTION:Granite City vs. Carbondale https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-25-granite-city-at-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-gra
+ nite-city-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-carbondale-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Centralia 55\, Carbondale 29
+DESCRIPTION:Carbondale vs. Centralia https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-27-carbondale-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-car
+ bondale-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-carbondale-at-alton-marquette@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Alton Marquette 53\, Carbondale 39
+DESCRIPTION:Carbondale vs. Alton Marquette https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-28-carbondale-at-alton-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-car
+ bondale-at-alton-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-carbondale-at-effingham@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T150000
+DTEND;TZID=America/Chicago:20261205T160030
+SUMMARY:Final: Effingham 55\, Carbondale 54
+DESCRIPTION:Carbondale vs. Effingham https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-05-carbondale-at-effingham
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-car
+ bondale-at-effingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-waltonville-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T200000
+DTEND;TZID=America/Chicago:20261212T210030
+SUMMARY:Final: Waltonville 49\, Carbondale 43
+DESCRIPTION:Waltonville at Carbondale https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-12-waltonville-at-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wal
+ tonville-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-carbondale-at-herrin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Herrin 63\, Carbondale 53
+DESCRIPTION:Carbondale at Herrin https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-15-carbondale-at-herrin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-car
+ bondale-at-herrin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-02-carbondale-at-mounds-meridian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Carbondale at Mounds Meridian
+DESCRIPTION:Forecast: Carbondale 94% to win\, by about 25 (projected Mounds
+  Meridian 43\, Carbondale 67). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-02-carbondale-at-mounds-mer
+ idian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-car
+ bondale-at-mounds-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-waterloo-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Waterloo at Carbondale
+DESCRIPTION:Forecast: Carbondale 83% to win\, by about 14 (projected Carbon
+ dale 61\, Waterloo 47). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-05-waterloo-at-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-wat
+ erloo-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-carterville-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Carterville at Carbondale
+DESCRIPTION:Forecast: Carterville 56% to win\, by about 2 (projected Carbon
+ dale 53\, Carterville 55). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-12-carterville-at-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-car
+ terville-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-breese-mater-dei-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Breese Mater Dei at Carbondale
+DESCRIPTION:Forecast: Breese Mater Dei 52% to win\, by about 1 (projected C
+ arbondale 54\, Breese Mater Dei 54). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-30-breese-mater-dei-a
+ t-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-bre
+ ese-mater-dei-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

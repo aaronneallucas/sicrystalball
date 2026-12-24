@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Villa Grove basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-villa-grove-at-tuscola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Tuscola 74\, Villa Grove 39
+DESCRIPTION:Villa Grove at Tuscola https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-01-villa-grove-at-tuscola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-vil
+ la-grove-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-villa-grove-at-okaw-valley@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Villa Grove at Okaw Valley
+DESCRIPTION:Forecast: Villa Grove 50% to win\, by about 0 (projected Okaw V
+ alley 54\, Villa Grove 54). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-15-villa-grove-at-okaw-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-vil
+ la-grove-at-okaw-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-villa-grove-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Villa Grove at Arcola
+DESCRIPTION:Forecast: Arcola 94% to win\, by about 24 (projected Arcola 65\
+ , Villa Grove 41). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-12-villa-grove-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-vil
+ la-grove-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

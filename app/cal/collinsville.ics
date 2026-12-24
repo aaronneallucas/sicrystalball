@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Collinsville basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-12-teutopolis-at-collinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T140000
+DTEND;TZID=America/Chicago:20261212T150030
+SUMMARY:Final: Collinsville 55\, Teutopolis 52 (OT)
+DESCRIPTION:Teutopolis vs. Collinsville https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-12-teutopolis-at-collinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-teu
+ topolis-at-collinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-collinsville-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Collinsville at Centralia
+DESCRIPTION:Forecast: Centralia 80% to win\, by about 12 (projected Central
+ ia 59\, Collinsville 47). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-16-collinsville-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-col
+ linsville-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-edwardsville-metro-east-lutheran-at-collinsville@sicrys
+ talball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Edwardsville Metro-East Lutheran at Collinsville
+DESCRIPTION:Forecast: Collinsville >99% to win\, by about 49 (projected Col
+ linsville 80\, Edwardsville Metro-East Lutheran 31). Ratings through Dec. 
+ 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-ed
+ wardsville-metro-east-lutheran-at-collinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
+ ardsville-metro-east-lutheran-at-collinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-belleville-althoff-at-collinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Belleville Althoff at Collinsville
+DESCRIPTION:Forecast: Collinsville 66% to win\, by about 6 (projected Colli
+ nsville 57\, Belleville Althoff 51). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-30-belleville-althoff
+ -at-collinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-bel
+ leville-althoff-at-collinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

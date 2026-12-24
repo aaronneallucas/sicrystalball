@@ -1,0 +1,327 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Centralia basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-civic-memorial-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Centralia 66\, Civic Memorial 34
+DESCRIPTION:Civic Memorial vs. Centralia https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-23-civic-memorial-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-civ
+ ic-memorial-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-highland-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Centralia 78\, Highland 51
+DESCRIPTION:Highland vs. Centralia https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-25-highland-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-hig
+ hland-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-carbondale-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Centralia 55\, Carbondale 29
+DESCRIPTION:Carbondale vs. Centralia https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-27-carbondale-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-car
+ bondale-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-staunton-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Centralia 50\, Staunton 47
+DESCRIPTION:Staunton vs. Centralia https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-28-staunton-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-sta
+ unton-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-freeburg-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Centralia 56\, Freeburg 31
+DESCRIPTION:Freeburg at Centralia https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-freeburg-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-fre
+ eburg-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-mattoon-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Centralia 74\, Mattoon 53
+DESCRIPTION:Mattoon at Centralia https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-05-mattoon-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mat
+ toon-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-waterloo-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Centralia 77\, Waterloo 35
+DESCRIPTION:Waterloo at Centralia https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-08-waterloo-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-wat
+ erloo-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-centralia-at-kingsport-tn-dobyns-bennett@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Kingsport (TN.) Dobyns-Bennett 63\, Centralia 53
+DESCRIPTION:Centralia at Kingsport (TN.) Dobyns-Bennett https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-11-centralia-at-kingsport-tn
+ -dobyns-bennett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-cen
+ tralia-at-kingsport-tn-dobyns-bennett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-ashland-ky-blazer-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T183000
+DTEND;TZID=America/Chicago:20261212T193030
+SUMMARY:Final: Centralia 62\, Ashland (KY.) Blazer 50
+DESCRIPTION:Ashland (KY.) Blazer at Centralia https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-12-ashland-ky-blazer-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-ash
+ land-ky-blazer-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-jerseyville-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Centralia 73\, Jerseyville 33
+DESCRIPTION:Jerseyville at Centralia https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-jerseyville-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-jer
+ seyville-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-breese-central-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Centralia 68\, Breese Central 34
+DESCRIPTION:Breese Central at Centralia https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-18-breese-central-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-bre
+ ese-central-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-cahokia-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261219T200000
+DTEND;TZID=America/Chicago:20261219T210030
+SUMMARY:Final: Centralia 64\, Cahokia 33
+DESCRIPTION:Cahokia vs. Centralia https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-19-cahokia-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-cah
+ okia-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-columbia-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Centralia 67\, Columbia 37
+DESCRIPTION:Columbia at Centralia https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-22-columbia-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-col
+ umbia-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-civic-memorial-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Civic Memorial at Centralia
+DESCRIPTION:Forecast: Centralia 97% to win\, by about 30 (projected Central
+ ia 67\, Civic Memorial 37). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-08-civic-memorial-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-civ
+ ic-memorial-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-centralia-at-freeburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Centralia at Freeburg
+DESCRIPTION:Forecast: Centralia 93% to win\, by about 22 (projected Freebur
+ g 40\, Centralia 62). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-12-centralia-at-freeburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cen
+ tralia-at-freeburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-waterloo-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Waterloo at Centralia
+DESCRIPTION:Forecast: Centralia 98% to win\, by about 36 (projected Central
+ ia 73\, Waterloo 37). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-15-waterloo-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wat
+ erloo-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-collinsville-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Collinsville at Centralia
+DESCRIPTION:Forecast: Centralia 80% to win\, by about 12 (projected Central
+ ia 59\, Collinsville 47). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-16-collinsville-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-col
+ linsville-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-centralia-at-springfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Centralia at Springfield
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-01-30-centralia-at-springfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-cen
+ tralia-at-springfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-centralia-at-jerseyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Centralia at Jerseyville
+DESCRIPTION:Forecast: Centralia 99% to win\, by about 42 (projected Jerseyv
+ ille 31\, Centralia 73). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-02-centralia-at-jerseyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cen
+ tralia-at-jerseyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-breese-central-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Breese Central at Centralia
+DESCRIPTION:Forecast: Centralia 83% to win\, by about 14 (projected Central
+ ia 60\, Breese Central 46). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-05-breese-central-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-bre
+ ese-central-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-centralia-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Centralia at Salem
+DESCRIPTION:Forecast: Centralia 82% to win\, by about 13 (projected Salem 4
+ 9\, Centralia 61). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-06-centralia-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-cen
+ tralia-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-columbia-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Columbia at Centralia
+DESCRIPTION:Forecast: Centralia 97% to win\, by about 30 (projected Central
+ ia 72\, Columbia 41). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-12-columbia-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-col
+ umbia-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-belleville-east-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Belleville East at Centralia
+DESCRIPTION:Forecast: Centralia 95% to win\, by about 26 (projected Central
+ ia 68\, Belleville East 42). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-16-belleville-east-at-central
+ ia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bel
+ leville-east-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-centralia-at-civic-memorial@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Centralia at Civic Memorial
+DESCRIPTION:Forecast: Centralia 96% to win\, by about 28 (projected Civic M
+ emorial 38\, Centralia 66). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-19-centralia-at-civic-memorial
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cen
+ tralia-at-civic-memorial
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

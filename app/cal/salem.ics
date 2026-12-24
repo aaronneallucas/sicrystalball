@@ -1,0 +1,306 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Salem basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-salem-at-effingham-st-anthony@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Effingham St. Anthony 59\, Salem 44
+DESCRIPTION:Salem at Effingham St. Anthony https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-01-salem-at-effingham-st-anthony
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-sal
+ em-at-effingham-st-anthony
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-breese-mater-dei-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Salem 64\, Breese Mater Dei 45
+DESCRIPTION:Breese Mater Dei at Salem https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-04-breese-mater-dei-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-bre
+ ese-mater-dei-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-salem-at-nashville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Nashville 70\, Salem 49
+DESCRIPTION:Salem at Nashville https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-08-salem-at-nashville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-sal
+ em-at-nashville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-harrisburg-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Salem 60\, Harrisburg 35
+DESCRIPTION:Harrisburg at Salem https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-11-harrisburg-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-har
+ risburg-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-salem-at-greenville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Salem 71\, Greenville 60
+DESCRIPTION:Salem at Greenville https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-15-salem-at-greenville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-sal
+ em-at-greenville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-carterville-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Salem 67\, Carterville 52
+DESCRIPTION:Carterville at Salem https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-18-carterville-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-car
+ terville-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-salem-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261219T140000
+DTEND;TZID=America/Chicago:20261219T150030
+SUMMARY:Final: Sparta 70\, Salem 65
+DESCRIPTION:Salem vs. Sparta https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-19-salem-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-sal
+ em-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-maryville-christian-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T190000
+DTEND;TZID=America/Chicago:20261228T200030
+SUMMARY:Maryville Christian vs. Salem
+DESCRIPTION:Forecast: Salem 79% to win\, by about 11 (projected Salem 59\, 
+ Maryville Christian 48). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-28-maryville-christian-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mar
+ yville-christian-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-flora-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Flora at Salem
+DESCRIPTION:Forecast: Salem 92% to win\, by about 21 (projected Salem 66\, 
+ Flora 46). Ratings through Dec. 22. https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2027-01-05-flora-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-flo
+ ra-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-murphysboro-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Murphysboro at Salem
+DESCRIPTION:Forecast: Salem 54% to win\, by about 2 (projected Salem 57\, M
+ urphysboro 55). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-05-murphysboro-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mur
+ physboro-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-salem-at-herrin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Salem at Herrin
+DESCRIPTION:Forecast: Salem 52% to win\, by about 1 (projected Herrin 58\, 
+ Salem 58). Ratings through Dec. 22. https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2027-01-08-salem-at-herrin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-sal
+ em-at-herrin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-charleston-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Charleston at Salem
+DESCRIPTION:Forecast: Salem 98% to win\, by about 36 (projected Salem 71\, 
+ Charleston 35). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-12-charleston-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cha
+ rleston-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-salem-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Salem at Massac County
+DESCRIPTION:Forecast: Salem 73% to win\, by about 9 (projected Massac Count
+ y 54\, Salem 62). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-15-salem-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-sal
+ em-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-wesclin-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Wesclin at Salem
+DESCRIPTION:Forecast: Wesclin 58% to win\, by about 3 (projected Salem 56\,
+  Wesclin 58). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-26-wesclin-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-wes
+ clin-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-salem-at-harrisburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Salem at Harrisburg
+DESCRIPTION:Forecast: Salem 91% to win\, by about 20 (projected Harrisburg 
+ 47\, Salem 68). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-29-salem-at-harrisburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-sal
+ em-at-harrisburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-du-quoin-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Du Quoin at Salem
+DESCRIPTION:Forecast: Salem 83% to win\, by about 14 (projected Salem 66\, 
+ Du Quoin 52). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-02-02-du-quoin-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-du-
+ quoin-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-salem-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Salem at Carterville
+DESCRIPTION:Forecast: Salem 60% to win\, by about 4 (projected Carterville 
+ 55\, Salem 58). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-05-salem-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-sal
+ em-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-centralia-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Centralia at Salem
+DESCRIPTION:Forecast: Centralia 82% to win\, by about 13 (projected Salem 4
+ 9\, Centralia 61). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-06-centralia-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-cen
+ tralia-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-salem-at-murphysboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Salem at Murphysboro
+DESCRIPTION:Forecast: Murphysboro 51% to win\, by about 0 (projected Murphy
+ sboro 56\, Salem 56). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-09-salem-at-murphysboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-sal
+ em-at-murphysboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-herrin-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Herrin at Salem
+DESCRIPTION:Forecast: Salem 58% to win\, by about 3 (projected Salem 59\, H
+ errin 57). Ratings through Dec. 22. https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2027-02-12-herrin-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-her
+ rin-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-salem-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Salem at Richland County
+DESCRIPTION:Forecast: Salem 91% to win\, by about 20 (projected Richland Co
+ unty 46\, Salem 66). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-16-salem-at-richland-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-sal
+ em-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-massac-county-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Massac County at Salem
+DESCRIPTION:Forecast: Salem 78% to win\, by about 11 (projected Salem 63\, 
+ Massac County 53). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-19-massac-county-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-mas
+ sac-county-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

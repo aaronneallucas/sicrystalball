@@ -1,0 +1,295 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wesclin basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-waterloo-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Wesclin 75\, Waterloo 43
+DESCRIPTION:Waterloo at Wesclin https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-01-waterloo-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-wat
+ erloo-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-east-alton-wood-river-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Wesclin 60\, East Alton-Wood River 32
+DESCRIPTION:East Alton-Wood River at Wesclin https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-04-east-alton-wood-river-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-eas
+ t-alton-wood-river-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-greenville-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Wesclin 82\, Greenville 45
+DESCRIPTION:Greenville at Wesclin https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-12-greenville-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-gre
+ enville-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-wesclin-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Sparta 77\, Wesclin 72
+DESCRIPTION:Wesclin at Sparta https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-15-wesclin-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-wes
+ clin-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-wesclin-at-carlyle@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Wesclin 63\, Carlyle 42
+DESCRIPTION:Wesclin at Carlyle https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-18-wesclin-at-carlyle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-wes
+ clin-at-carlyle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-charleston-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261219T123000
+DTEND;TZID=America/Chicago:20261219T133030
+SUMMARY:Final: Wesclin 59\, Charleston 18
+DESCRIPTION:Charleston vs. Wesclin https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-19-charleston-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-cha
+ rleston-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-okawville-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Wesclin 77\, Okawville 64
+DESCRIPTION:Okawville at Wesclin https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-22-okawville-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-oka
+ wville-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-glen-carbon-father-mcgivney-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Glen Carbon Father McGivney vs. Wesclin
+DESCRIPTION:Forecast: Wesclin 98% to win\, by about 35 (projected Wesclin 7
+ 3\, Glen Carbon Father McGivney 39). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-12-26-glen-carbon-father
+ -mcgivney-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gle
+ n-carbon-father-mcgivney-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-wesclin-at-breese-mater-dei@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Wesclin at Breese Mater Dei
+DESCRIPTION:Forecast: Wesclin 73% to win\, by about 9 (projected Breese Mat
+ er Dei 52\, Wesclin 61). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-28-wesclin-at-breese-mater-dei
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wes
+ clin-at-breese-mater-dei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-wesclin-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Wesclin at Breese Central
+DESCRIPTION:Forecast: Wesclin 56% to win\, by about 2 (projected Breese Cen
+ tral 54\, Wesclin 56). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-05-wesclin-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-wes
+ clin-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-chester-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Chester at Wesclin
+DESCRIPTION:Forecast: Wesclin 88% to win\, by about 17 (projected Wesclin 6
+ 5\, Chester 48). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-08-chester-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-che
+ ster-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-east-alton-wood-river-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:East Alton-Wood River at Wesclin
+DESCRIPTION:Forecast: Wesclin >99% to win\, by about 49 (projected Wesclin 
+ 78\, East Alton-Wood River 29). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-12-east-alton-wood-river-a
+ t-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-eas
+ t-alton-wood-river-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-wesclin-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Wesclin at Sparta
+DESCRIPTION:Forecast: Sparta 65% to win\, by about 6 (projected Sparta 62\,
+  Wesclin 57). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-15-wesclin-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wes
+ clin-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-wesclin-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Wesclin at Salem
+DESCRIPTION:Forecast: Wesclin 58% to win\, by about 3 (projected Salem 56\,
+  Wesclin 58). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-26-wesclin-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-wes
+ clin-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-wesclin-at-red-bud@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Wesclin at Red Bud
+DESCRIPTION:Forecast: Wesclin 97% to win\, by about 31 (projected Red Bud 3
+ 8\, Wesclin 69). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-29-wesclin-at-red-bud
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-wes
+ clin-at-red-bud
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-highland-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Highland at Wesclin
+DESCRIPTION:Forecast: Wesclin 94% to win\, by about 25 (projected Wesclin 7
+ 0\, Highland 45). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-02-highland-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-hig
+ hland-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-carlyle-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Carlyle at Wesclin
+DESCRIPTION:Forecast: Wesclin 92% to win\, by about 22 (projected Wesclin 6
+ 7\, Carlyle 45). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-05-carlyle-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-car
+ lyle-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-wesclin-at-freeburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Wesclin at Freeburg
+DESCRIPTION:Forecast: Wesclin 81% to win\, by about 13 (projected Freeburg 
+ 47\, Wesclin 59). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-09-wesclin-at-freeburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-wes
+ clin-at-freeburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-wesclin-at-okawville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Wesclin at Okawville
+DESCRIPTION:Forecast: Wesclin 84% to win\, by about 14 (projected Okawville
+  51\, Wesclin 65). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-12-wesclin-at-okawville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-wes
+ clin-at-okawville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-wesclin-at-chester@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Wesclin at Chester
+DESCRIPTION:Forecast: Wesclin 85% to win\, by about 15 (projected Chester 4
+ 9\, Wesclin 64). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-16-wesclin-at-chester
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-wes
+ clin-at-chester
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-red-bud-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Red Bud at Wesclin
+DESCRIPTION:Forecast: Wesclin 98% to win\, by about 33 (projected Wesclin 7
+ 0\, Red Bud 37). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-19-red-bud-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-red
+ -bud-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

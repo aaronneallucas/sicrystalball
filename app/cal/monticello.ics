@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Monticello basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-26-clinton-at-monticello@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Clinton at Monticello
+DESCRIPTION:Forecast: Monticello 75% to win\, by about 10 (projected Montic
+ ello 58\, Clinton 48). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-26-clinton-at-monticello
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cli
+ nton-at-monticello
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-neoga-at-monticello@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Neoga at Monticello
+DESCRIPTION:Forecast: Monticello 77% to win\, by about 11 (projected Montic
+ ello 60\, Neoga 49). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-26-neoga-at-monticello
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-neo
+ ga-at-monticello
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-ridgeview-at-monticello@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Ridgeview at Monticello
+DESCRIPTION:Forecast: Monticello 84% to win\, by about 14 (projected Montic
+ ello 61\, Ridgeview 47). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-28-ridgeview-at-monticello
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-rid
+ geview-at-monticello
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-teutopolis-at-monticello@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Teutopolis at Monticello
+DESCRIPTION:Forecast: Teutopolis 84% to win\, by about 15 (projected Montic
+ ello 47\, Teutopolis 62). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-05-teutopolis-at-monticello
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-teu
+ topolis-at-monticello
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-monticello-at-st-joseph-ogden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Monticello at St. Joseph-Ogden
+DESCRIPTION:Forecast: St. Joseph-Ogden 85% to win\, by about 15 (projected 
+ St. Joseph-Ogden 62\, Monticello 48). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-01-22-monticello-at-st-
+ joseph-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-mon
+ ticello-at-st-joseph-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-28-tolono-unity-at-monticello@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Tolono Unity at Monticello
+DESCRIPTION:Forecast: Tolono Unity 53% to win\, by about 1 (projected Monti
+ cello 53\, Tolono Unity 54). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-28-tolono-unity-at-monticello
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-tol
+ ono-unity-at-monticello
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

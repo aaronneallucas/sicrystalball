@@ -1,0 +1,368 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Edwards County basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-edwards-county-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Red Hill 79\, Edwards County 55
+DESCRIPTION:Edwards County at Red Hill https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-23-edwards-county-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-edw
+ ards-county-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-martinsville-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Edwards County 62\, Martinsville 44
+DESCRIPTION:Martinsville at Edwards County https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-25-martinsville-at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-mar
+ tinsville-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-edwards-county-at-gallatin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Gallatin County 70\, Edwards County 50
+DESCRIPTION:Edwards County vs. Gallatin County https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-30-edwards-county-at-gallatin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-edw
+ ards-county-at-gallatin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-edwards-county-at-hamilton-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Hamilton County 56\, Edwards County 48
+DESCRIPTION:Edwards County at Hamilton County https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-02-edwards-county-at-hamilton-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-edw
+ ards-county-at-hamilton-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-edwards-county-at-wayne-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Wayne City 63\, Edwards County 53
+DESCRIPTION:Edwards County vs. Wayne City https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-04-edwards-county-at-wayne-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-edw
+ ards-county-at-wayne-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-edwards-county-at-norris-city-omaha-enfield@sicrystalba
+ ll
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Norris City-Omaha-Enfield 62\, Edwards County 45
+DESCRIPTION:Edwards County vs. Norris City-Omaha-Enfield https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-05-edwards-county-at-norris
+ -city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-edw
+ ards-county-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-west-frankfort-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Edwards County 80\, West Frankfort 75 (OT)
+DESCRIPTION:West Frankfort vs. Edwards County https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-05-west-frankfort-at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-wes
+ t-frankfort-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-grayville-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Edwards County 68\, Grayville 45
+DESCRIPTION:Grayville at Edwards County https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-07-grayville-at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-gra
+ yville-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-evansville-in-home-school-racers-at-edwards-county@sicr
+ ystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Edwards County 60\, Evansville (IN.) Home School Racers 47
+DESCRIPTION:Evansville (IN.) Home School Racers at Edwards County https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2026-12-10-evansville-in-h
+ ome-school-racers-at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-eva
+ nsville-in-home-school-racers-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-edwards-county-at-north-clay@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: North Clay 72\, Edwards County 60
+DESCRIPTION:Edwards County at North Clay https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-15-edwards-county-at-north-clay
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-edw
+ ards-county-at-north-clay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-sandoval-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Edwards County 82\, Sandoval 72
+DESCRIPTION:Sandoval at Edwards County https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-21-sandoval-at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-san
+ doval-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-crab-orchard-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Crab Orchard vs. Edwards County
+DESCRIPTION:Forecast: Crab Orchard 51% to win\, by about 0 (projected Edwar
+ ds County 58\, Crab Orchard 58). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-28-crab-orchard-at-edward
+ s-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cra
+ b-orchard-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-edwards-county-at-fairfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Edwards County at Fairfield
+DESCRIPTION:Forecast: Fairfield 97% to win\, by about 31 (projected Fairfie
+ ld 72\, Edwards County 41). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-05-edwards-county-at-fairfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-edw
+ ards-county-at-fairfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-flora-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Flora at Edwards County
+DESCRIPTION:Forecast: Flora 75% to win\, by about 10 (projected Edwards Cou
+ nty 53\, Flora 62). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-08-flora-at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-flo
+ ra-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-edwards-county-at-carmi-white-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Edwards County at Carmi-White County
+DESCRIPTION:Forecast: Edwards County 68% to win\, by about 6 (projected Car
+ mi-White County 52\, Edwards County 58). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-edwards-county
+ -at-carmi-white-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-edw
+ ards-county-at-carmi-white-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-edwards-county-at-eldorado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Edwards County at Eldorado
+DESCRIPTION:Forecast: Edwards County 67% to win\, by about 6 (projected Eld
+ orado 55\, Edwards County 62). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-15-edwards-county-at-eldora
+ do
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-edw
+ ards-county-at-eldorado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-edwards-county-at-patoka-odin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Edwards County at Patoka/Odin
+DESCRIPTION:Forecast: Patoka/Odin 82% to win\, by about 13 (projected Patok
+ a/Odin 62\, Edwards County 48). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-26-edwards-county-at-patok
+ a-odin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
+ ards-county-at-patoka-odin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-wayne-city-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Wayne City at Edwards County
+DESCRIPTION:Forecast: Wayne City 68% to win\, by about 6 (projected Edwards
+  County 54\, Wayne City 60). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-29-wayne-city-at-edwards-coun
+ ty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-way
+ ne-city-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-01-sandoval-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Sandoval at Edwards County
+DESCRIPTION:Forecast: Edwards County 85% to win\, by about 15 (projected Ed
+ wards County 67\, Sandoval 52). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-01-sandoval-at-edwards-cou
+ nty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-san
+ doval-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-carmi-white-county-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Carmi-White County at Edwards County
+DESCRIPTION:Forecast: Edwards County 72% to win\, by about 8 (projected Edw
+ ards County 59\, Carmi-White County 51). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-carmi-white-co
+ unty-at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-car
+ mi-white-county-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-hamilton-county-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Hamilton County vs. Edwards County
+DESCRIPTION:Forecast: Hamilton County 69% to win\, by about 7 (projected Ed
+ wards County 52\, Hamilton County 59). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-05-hamilton-county-
+ at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-ham
+ ilton-county-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-edwards-county-at-flora@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Edwards County at Flora
+DESCRIPTION:Forecast: Flora 79% to win\, by about 12 (projected Flora 63\, 
+ Edwards County 52). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-09-edwards-county-at-flora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-edw
+ ards-county-at-flora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-10-webber-township-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Webber Township at Edwards County
+DESCRIPTION:Forecast: Webber Township 69% to win\, by about 7 (projected Ed
+ wards County 58\, Webber Township 65). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-10-webber-township-
+ at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-web
+ ber-township-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-fairfield-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Fairfield at Edwards County
+DESCRIPTION:Forecast: Fairfield 97% to win\, by about 29 (projected Edwards
+  County 42\, Fairfield 71). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-12-fairfield-at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-fai
+ rfield-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-eldorado-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Eldorado at Edwards County
+DESCRIPTION:Forecast: Edwards County 72% to win\, by about 8 (projected Edw
+ ards County 63\, Eldorado 54). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-16-eldorado-at-edwards-coun
+ ty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-eld
+ orado-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-edwards-county-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Edwards County at Cisne
+DESCRIPTION:Forecast: Edwards County 55% to win\, by about 2 (projected Cis
+ ne 58\, Edwards County 60). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-19-edwards-county-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-edw
+ ards-county-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

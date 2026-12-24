@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South County basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-macon-meridian-at-south-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: South County 63\, Macon Meridian 32
+DESCRIPTION:Macon Meridian at South County https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-macon-meridian-at-south-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mac
+ on-meridian-at-south-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-litchfield-at-south-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: South County 59\, Litchfield 53
+DESCRIPTION:Litchfield at South County https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-09-litchfield-at-south-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-lit
+ chfield-at-south-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-south-county-at-bunker-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:South County vs. Bunker Hill
+DESCRIPTION:Forecast: South County 65% to win\, by about 6 (projected Bunke
+ r Hill 47\, South County 53). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-02-south-county-at-bunker-hi
+ ll
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-sou
+ th-county-at-bunker-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-south-county-at-north-mac@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:South County at North Mac
+DESCRIPTION:Forecast: South County 64% to win\, by about 5 (projected North
+  Mac 53\, South County 58). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-06-south-county-at-north-mac
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-sou
+ th-county-at-north-mac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-nokomis-at-south-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Nokomis at South County
+DESCRIPTION:Forecast: South County 79% to win\, by about 11 (projected Sout
+ h County 58\, Nokomis 47). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-12-nokomis-at-south-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-nok
+ omis-at-south-county
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

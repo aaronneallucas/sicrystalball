@@ -1,0 +1,396 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cobden basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-carrier-mills-stonefort-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Cobden 60\, Carrier Mills-Stonefort 32
+DESCRIPTION:Carrier Mills-Stonefort at Cobden https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-carrier-mills-stonefort-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-car
+ rier-mills-stonefort-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-shawnee-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Cobden 52\, Shawnee 35
+DESCRIPTION:Shawnee at Cobden https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-24-shawnee-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-sha
+ wnee-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-dongola-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Cobden 61\, Dongola 48
+DESCRIPTION:Dongola at Cobden https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-25-dongola-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-don
+ gola-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-carterville-agape-christian-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Cobden 60\, Carterville Agape Christian 39
+DESCRIPTION:Carterville Agape Christian at Cobden https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-27-carterville-agape-christian-at-
+ cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-car
+ terville-agape-christian-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-galatia-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Cobden 64\, Galatia 48
+DESCRIPTION:Galatia at Cobden https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-28-galatia-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-gal
+ atia-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-christopher-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Cobden 44\, Christopher 19
+DESCRIPTION:Christopher at Cobden https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-christopher-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chr
+ istopher-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-cobden-at-cairo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Cairo 74\, Cobden 41
+DESCRIPTION:Cobden at Cairo https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-08-cobden-at-cairo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-cob
+ den-at-cairo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-egyptian-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Cobden 58\, Egyptian 19
+DESCRIPTION:Egyptian at Cobden https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-09-egyptian-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-egy
+ ptian-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-cobden-at-crab-orchard@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Crab Orchard 66\, Cobden 27
+DESCRIPTION:Cobden at Crab Orchard https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-12-cobden-at-crab-orchard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-cob
+ den-at-crab-orchard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-dongola-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Cobden 62\, Dongola 51
+DESCRIPTION:Dongola at Cobden https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-15-dongola-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-don
+ gola-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-cobden-at-sesser-valier@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Sesser-Valier 61\, Cobden 48
+DESCRIPTION:Cobden at Sesser-Valier https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-22-cobden-at-sesser-valier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-cob
+ den-at-sesser-valier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-johnston-city-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T143000
+DTEND;TZID=America/Chicago:20261228T153030
+SUMMARY:Johnston City at Cobden
+DESCRIPTION:Forecast: Cobden 82% to win\, by about 13 (projected Cobden 60\
+ , Johnston City 47). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-28-johnston-city-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-joh
+ nston-city-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-02-zeigler-royalton-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Zeigler-Royalton at Cobden
+DESCRIPTION:Forecast: Cobden 65% to win\, by about 5 (projected Cobden 53\,
+  Zeigler-Royalton 48). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-02-zeigler-royalton-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-zei
+ gler-royalton-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-carrier-mills-stonefort-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Carrier Mills-Stonefort at Cobden
+DESCRIPTION:Forecast: Cobden 98% to win\, by about 34 (projected Cobden 65\
+ , Carrier Mills-Stonefort 32). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-05-carrier-mills-stonefort-
+ at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-car
+ rier-mills-stonefort-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-ullin-century-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Ullin Century at Cobden
+DESCRIPTION:Forecast: Ullin Century 76% to win\, by about 10 (projected Cob
+ den 45\, Ullin Century 55). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-08-ullin-century-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ull
+ in-century-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-11-cobden-at-thompsonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Cobden at Thompsonville
+DESCRIPTION:Forecast: Thompsonville 72% to win\, by about 8 (projected Thom
+ psonville 55\, Cobden 47). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-11-cobden-at-thompsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-cob
+ den-at-thompsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-cobden-at-carterville-agape-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Cobden at Carterville Agape Christian
+DESCRIPTION:Forecast: Cobden 91% to win\, by about 21 (projected Cartervill
+ e Agape Christian 39\, Cobden 60). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-12-cobden-at-cartervill
+ e-agape-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cob
+ den-at-carterville-agape-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-cobden-at-elverado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Cobden at Elverado
+DESCRIPTION:Forecast: Cobden 90% to win\, by about 19 (projected Elverado 4
+ 2\, Cobden 61). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-15-cobden-at-elverado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cob
+ den-at-elverado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-18-cobden-at-galatia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Cobden vs. Galatia
+DESCRIPTION:Forecast: Cobden 54% to win\, by about 1 (projected Galatia 52\
+ , Cobden 53). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-18-cobden-at-galatia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-cob
+ den-at-galatia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-20-christopher-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Christopher vs. Cobden
+DESCRIPTION:Forecast: Cobden 78% to win\, by about 11 (projected Cobden 52\
+ , Christopher 41). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-20-christopher-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-chr
+ istopher-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-cobden-at-elverado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Cobden vs. Elverado
+DESCRIPTION:Forecast: Cobden 91% to win\, by about 20 (projected Elverado 4
+ 2\, Cobden 62). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-22-cobden-at-elverado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cob
+ den-at-elverado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-cobden-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Cobden at Shawnee
+DESCRIPTION:Forecast: Cobden 90% to win\, by about 19 (projected Shawnee 42
+ \, Cobden 60). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-01-26-cobden-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cob
+ den-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-mounds-meridian-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Mounds Meridian at Cobden
+DESCRIPTION:Forecast: Mounds Meridian 61% to win\, by about 4 (projected Co
+ bden 52\, Mounds Meridian 56). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-02-mounds-meridian-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mou
+ nds-meridian-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-cobden-at-steeleville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Cobden at Steeleville
+DESCRIPTION:Forecast: Steeleville 59% to win\, by about 3 (projected Steele
+ ville 52\, Cobden 49). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-02-cobden-at-steeleville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cob
+ den-at-steeleville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-joppa-maple-grove-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Joppa-Maple Grove at Cobden
+DESCRIPTION:Forecast: Cobden >99% to win\, by about 50 (projected Cobden 77
+ \, Joppa-Maple Grove 27). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-05-joppa-maple-grove-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-jop
+ pa-maple-grove-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-08-cobden-at-steeleville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Cobden at Steeleville
+DESCRIPTION:Forecast: Steeleville 59% to win\, by about 3 (projected Steele
+ ville 52\, Cobden 49). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-08-cobden-at-steeleville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-cob
+ den-at-steeleville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-egyptian-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Egyptian at Cobden
+DESCRIPTION:Forecast: Cobden 97% to win\, by about 30 (projected Cobden 66\
+ , Egyptian 36). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-12-egyptian-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-egy
+ ptian-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-cobden-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Cobden at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 80% to win\, by about 12 (projected Ull
+ in Century 56\, Cobden 44). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-16-cobden-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cob
+ den-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-17-shawnee-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Shawnee at Cobden
+DESCRIPTION:Forecast: Cobden 92% to win\, by about 21 (projected Cobden 61\
+ , Shawnee 41). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-02-17-shawnee-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-sha
+ wnee-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

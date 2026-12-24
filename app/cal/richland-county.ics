@@ -1,0 +1,305 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Richland County basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-04-richland-county-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Robinson 60\, Richland County 54 (OT)
+DESCRIPTION:Richland County at Robinson https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-04-richland-county-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ric
+ hland-county-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-webber-township-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T161500
+DTEND;TZID=America/Chicago:20261205T171530
+SUMMARY:Final: Richland County 71\, Webber Township 56
+DESCRIPTION:Webber Township vs. Richland County https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-05-webber-township-at-richland-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-web
+ ber-township-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-richland-county-at-mt-zion@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Mt. Zion 61\, Richland County 26
+DESCRIPTION:Richland County at Mt. Zion https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-08-richland-county-at-mt-zion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ric
+ hland-county-at-mt-zion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-oph-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Richland County 73\, OPH 62
+DESCRIPTION:OPH at Richland County https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-14-oph-at-richland-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-oph
+ -at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-richland-county-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Paris 51\, Richland County 48
+DESCRIPTION:Richland County at Paris https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-18-richland-county-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-ric
+ hland-county-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-richland-county-at-breese-mater-dei@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261219T153000
+DTEND;TZID=America/Chicago:20261219T163030
+SUMMARY:Final: Breese Mater Dei 67\, Richland County 46
+DESCRIPTION:Richland County vs. Breese Mater Dei https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-19-richland-county-at-breese-mater-
+ dei
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-ric
+ hland-county-at-breese-mater-dei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-richland-county-at-effingham-st-anthony@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Effingham St. Anthony 64\, Richland County 41
+DESCRIPTION:Richland County at Effingham St. Anthony https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-22-richland-county-at-effingham
+ -st-anthony
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-ric
+ hland-county-at-effingham-st-anthony
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-brooks-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T180000
+DTEND;TZID=America/Chicago:20261228T190030
+SUMMARY:Chicago Brooks vs. Richland County
+DESCRIPTION:Forecast: Chicago Brooks 56% to win\, by about 2 (projected Ric
+ hland County 54\, Chicago Brooks 56). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2026-12-28-chicago-brooks-at
+ -richland-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-brooks-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-effingham-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Effingham at Richland County
+DESCRIPTION:Forecast: Effingham 77% to win\, by about 10 (projected Richlan
+ d County 49\, Effingham 60). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-05-effingham-at-richland-coun
+ ty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-eff
+ ingham-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-marshall-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Marshall at Richland County
+DESCRIPTION:Forecast: Richland County 89% to win\, by about 18 (projected R
+ ichland County 61\, Marshall 43). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-08-marshall-at-richland-
+ county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mar
+ shall-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-richland-county-at-fairfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Richland County at Fairfield
+DESCRIPTION:Forecast: Fairfield 92% to win\, by about 22 (projected Fairfie
+ ld 65\, Richland County 43). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-12-richland-county-at-fairfie
+ ld
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-ric
+ hland-county-at-fairfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-richland-county-at-mt-carmel@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Richland County at Mt. Carmel
+DESCRIPTION:Forecast: Mt. Carmel 87% to win\, by about 17 (projected Mt. Ca
+ rmel 63\, Richland County 46). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-15-richland-county-at-mt-ca
+ rmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-ric
+ hland-county-at-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-herrin-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Herrin at Richland County
+DESCRIPTION:Forecast: Herrin 89% to win\, by about 18 (projected Richland C
+ ounty 48\, Herrin 66). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-16-herrin-at-richland-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-her
+ rin-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-richland-county-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Richland County at Casey-Westfield
+DESCRIPTION:Forecast: Casey-Westfield 81% to win\, by about 13 (projected C
+ asey-Westfield 59\, Richland County 47). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-richland-count
+ y-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-ric
+ hland-county-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-mattoon-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Mattoon at Richland County
+DESCRIPTION:Forecast: Mattoon 88% to win\, by about 17 (projected Richland 
+ County 48\, Mattoon 65). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-02-mattoon-at-richland-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mat
+ toon-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-richland-county-at-lawrenceville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Richland County at Lawrenceville
+DESCRIPTION:Forecast: Lawrenceville 53% to win\, by about 1 (projected Lawr
+ enceville 53\, Richland County 52). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-05-richland-county-at-
+ lawrenceville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-ric
+ hland-county-at-lawrenceville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-richland-county-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Richland County at Mt. Vernon
+DESCRIPTION:Forecast: Mt. Vernon 95% to win\, by about 25 (projected Mt. Ve
+ rnon 68\, Richland County 43). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-09-richland-county-at-mt-ve
+ rnon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ric
+ hland-county-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-newton-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Newton at Richland County
+DESCRIPTION:Forecast: Newton 55% to win\, by about 2 (projected Richland Co
+ unty 53\, Newton 55). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-12-newton-at-richland-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-new
+ ton-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-richland-county-at-dieterich@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Richland County at Dieterich
+DESCRIPTION:Forecast: Dieterich 86% to win\, by about 16 (projected Dieteri
+ ch 63\, Richland County 47). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-13-richland-county-at-dieteri
+ ch
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-ric
+ hland-county-at-dieterich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-salem-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Salem at Richland County
+DESCRIPTION:Forecast: Salem 91% to win\, by about 20 (projected Richland Co
+ unty 46\, Salem 66). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-16-salem-at-richland-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-sal
+ em-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-richland-county-at-teutopolis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Richland County at Teutopolis
+DESCRIPTION:Forecast: Teutopolis 93% to win\, by about 22 (projected Teutop
+ olis 67\, Richland County 44). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-19-richland-county-at-teuto
+ polis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ric
+ hland-county-at-teutopolis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

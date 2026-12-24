@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Argenta-Oreana basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-argenta-oreana-at-fisher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Fisher 56\, Argenta-Oreana 41
+DESCRIPTION:Argenta-Oreana vs. Fisher https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-23-argenta-oreana-at-fisher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-arg
+ enta-oreana-at-fisher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-argenta-oreana-at-heyworth@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Heyworth 69\, Argenta-Oreana 29
+DESCRIPTION:Argenta-Oreana vs. Heyworth https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-24-argenta-oreana-at-heyworth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-arg
+ enta-oreana-at-heyworth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-argenta-oreana-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Cerro Gordo/Bement 56\, Argenta-Oreana 17
+DESCRIPTION:Argenta-Oreana vs. Cerro Gordo/Bement https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-28-argenta-oreana-at-cerro-gordo-b
+ ement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-arg
+ enta-oreana-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-argenta-oreana-at-macon-meridian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Macon Meridian 66\, Argenta-Oreana 46
+DESCRIPTION:Argenta-Oreana at Macon Meridian https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-15-argenta-oreana-at-macon-meridian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-arg
+ enta-oreana-at-macon-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-central-a-m-at-argenta-oreana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Central A&M at Argenta-Oreana
+DESCRIPTION:Forecast: Central A&M 99% to win\, by about 40 (projected Argen
+ ta-Oreana 32\, Central A&M 72). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-05-central-a-m-at-argenta-
+ oreana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-cen
+ tral-a-m-at-argenta-oreana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-arcola-at-argenta-oreana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Arcola at Argenta-Oreana
+DESCRIPTION:Forecast: Arcola 98% to win\, by about 35 (projected Argenta-Or
+ eana 33\, Arcola 68). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-08-arcola-at-argenta-oreana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-arc
+ ola-at-argenta-oreana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-okaw-valley-at-argenta-oreana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Okaw Valley at Argenta-Oreana
+DESCRIPTION:Forecast: Okaw Valley 79% to win\, by about 11 (projected Argen
+ ta-Oreana 45\, Okaw Valley 57). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-12-okaw-valley-at-argenta-
+ oreana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-oka
+ w-valley-at-argenta-oreana
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

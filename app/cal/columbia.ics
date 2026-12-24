@@ -1,0 +1,274 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Columbia basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-04-columbia-at-civic-memorial@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Civic Memorial 62\, Columbia 58
+DESCRIPTION:Columbia at Civic Memorial https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-04-columbia-at-civic-memorial
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-col
+ umbia-at-civic-memorial
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-columbia-at-freeburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Freeburg 67\, Columbia 64
+DESCRIPTION:Columbia at Freeburg https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-08-columbia-at-freeburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-col
+ umbia-at-freeburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-waterloo-at-columbia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Columbia 80\, Waterloo 64
+DESCRIPTION:Waterloo at Columbia https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-11-waterloo-at-columbia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-wat
+ erloo-at-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-columbia-at-pinckneyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Columbia 64\, Pinckneyville 60
+DESCRIPTION:Columbia at Pinckneyville https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-15-columbia-at-pinckneyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-col
+ umbia-at-pinckneyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-columbia-at-jerseyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Jerseyville 66\, Columbia 60
+DESCRIPTION:Columbia vs. Jerseyville https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-18-columbia-at-jerseyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-col
+ umbia-at-jerseyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-columbia-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Centralia 67\, Columbia 37
+DESCRIPTION:Columbia at Centralia https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-22-columbia-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-col
+ umbia-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-columbia-at-alton-marquette@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T203000
+DTEND;TZID=America/Chicago:20261228T213030
+SUMMARY:Columbia vs. Alton Marquette
+DESCRIPTION:Forecast: Alton Marquette 84% to win\, by about 14 (projected A
+ lton Marquette 64\, Columbia 50). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-28-columbia-at-alton-mar
+ quette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-col
+ umbia-at-alton-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-belleville-althoff-at-columbia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Belleville Althoff at Columbia
+DESCRIPTION:Forecast: Belleville Althoff 81% to win\, by about 12 (projecte
+ d Columbia 51\, Belleville Althoff 64). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-01-05-belleville-alth
+ off-at-columbia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-bel
+ leville-althoff-at-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-columbia-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Columbia at Breese Central
+DESCRIPTION:Forecast: Breese Central 88% to win\, by about 17 (projected Br
+ eese Central 65\, Columbia 48). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-08-columbia-at-breese-cent
+ ral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-col
+ umbia-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-columbia-at-civic-memorial@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Columbia at Civic Memorial
+DESCRIPTION:Forecast: Civic Memorial 53% to win\, by about 1 (projected Civ
+ ic Memorial 56\, Columbia 55). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-12-columbia-at-civic-memori
+ al
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-col
+ umbia-at-civic-memorial
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-freeburg-at-columbia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Freeburg at Columbia
+DESCRIPTION:Forecast: Freeburg 63% to win\, by about 5 (projected Columbia 
+ 52\, Freeburg 57). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-15-freeburg-at-columbia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-fre
+ eburg-at-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-st-louis-mo-oakville-at-columbia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:St. Louis (MO.) Oakville at Columbia
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-01-26-st-louis-mo-oakville-at-columbia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-st-
+ louis-mo-oakville-at-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-columbia-at-waterloo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Columbia at Waterloo
+DESCRIPTION:Forecast: Columbia 62% to win\, by about 4 (projected Waterloo 
+ 56\, Columbia 61). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-29-columbia-at-waterloo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-col
+ umbia-at-waterloo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-jerseyville-at-columbia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Jerseyville at Columbia
+DESCRIPTION:Forecast: Columbia 85% to win\, by about 15 (projected Columbia
+  63\, Jerseyville 48). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-05-jerseyville-at-columbia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-jer
+ seyville-at-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-columbia-at-hardin-calhoun@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20270206T103000
+DTEND;TZID=America/Chicago:20270206T113030
+SUMMARY:Columbia vs. Hardin Calhoun
+DESCRIPTION:Forecast: Hardin Calhoun 82% to win\, by about 13 (projected Ha
+ rdin Calhoun 63\, Columbia 50). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-06-columbia-at-hardin-calh
+ oun
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-col
+ umbia-at-hardin-calhoun
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-st-louis-mo-lutheran-south-at-columbia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:St. Louis (MO.) Lutheran South at Columbia
+DESCRIPTION:Forecast: Columbia 67% to win\, by about 6 (projected Columbia 
+ 60\, St. Louis (MO.) Lutheran South 54). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-st-louis-mo-lu
+ theran-south-at-columbia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-st-
+ louis-mo-lutheran-south-at-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-columbia-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Columbia at Centralia
+DESCRIPTION:Forecast: Centralia 97% to win\, by about 30 (projected Central
+ ia 72\, Columbia 41). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-12-columbia-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-col
+ umbia-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-waterloo-gibault-at-columbia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Waterloo Gibault at Columbia
+DESCRIPTION:Forecast: Columbia 77% to win\, by about 10 (projected Columbia
+  59\, Waterloo Gibault 48). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-16-waterloo-gibault-at-columbia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-wat
+ erloo-gibault-at-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-breese-central-at-columbia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Breese Central at Columbia
+DESCRIPTION:Forecast: Breese Central 85% to win\, by about 15 (projected Co
+ lumbia 49\, Breese Central 64). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-19-breese-central-at-colum
+ bia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-bre
+ ese-central-at-columbia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

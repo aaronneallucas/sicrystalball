@@ -1,0 +1,259 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Egyptian basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-30-joppa-maple-grove-at-egyptian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Egyptian 79\, Joppa-Maple Grove 35
+DESCRIPTION:Joppa-Maple Grove at Egyptian https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-30-joppa-maple-grove-at-egyptian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-jop
+ pa-maple-grove-at-egyptian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-egyptian-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Cobden 58\, Egyptian 19
+DESCRIPTION:Egyptian at Cobden https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-09-egyptian-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-egy
+ ptian-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-egyptian-at-mounds-meridian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Mounds Meridian 77\, Egyptian 41
+DESCRIPTION:Egyptian at Mounds Meridian https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-10-egyptian-at-mounds-meridian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-egy
+ ptian-at-mounds-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-egyptian-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Shawnee 66\, Egyptian 49
+DESCRIPTION:Egyptian at Shawnee https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-11-egyptian-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-egy
+ ptian-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-egyptian-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261219T173000
+DTEND;TZID=America/Chicago:20261219T183030
+SUMMARY:Final: Ullin Century 80\, Egyptian 16
+DESCRIPTION:Egyptian vs. Ullin Century https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-19-egyptian-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-egy
+ ptian-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-egyptian-at-dongola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261221T190000
+DTEND;TZID=America/Chicago:20261221T200030
+SUMMARY:Final: Dongola 61\, Egyptian 29
+DESCRIPTION:Egyptian at Dongola https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-21-egyptian-at-dongola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-egy
+ ptian-at-dongola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-joppa-maple-grove-at-egyptian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261222T173000
+DTEND;TZID=America/Chicago:20261222T183030
+SUMMARY:Final: Egyptian 78\, Joppa-Maple Grove 44
+DESCRIPTION:Joppa-Maple Grove vs. Egyptian https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-22-joppa-maple-grove-at-egyptian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-jop
+ pa-maple-grove-at-egyptian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-zeigler-royalton-at-egyptian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T130000
+DTEND;TZID=America/Chicago:20261228T140030
+SUMMARY:Zeigler-Royalton vs. Egyptian
+DESCRIPTION:Forecast: Zeigler-Royalton 95% to win\, by about 25 (projected 
+ Egyptian 40\, Zeigler-Royalton 65). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2026-12-28-zeigler-royalton-at
+ -egyptian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-zei
+ gler-royalton-at-egyptian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-07-egyptian-at-mayfield-ky-northside-baptist@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Egyptian at Mayfield (KY.) Northside Baptist
+DESCRIPTION:Forecast: Egyptian 81% to win\, by about 12 (projected Mayfield
+  (KY.) Northside Baptist 45\, Egyptian 58). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-egyptian-at
+ -mayfield-ky-northside-baptist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-egy
+ ptian-at-mayfield-ky-northside-baptist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-11-joppa-maple-grove-at-egyptian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Joppa-Maple Grove vs. Egyptian
+DESCRIPTION:Forecast: Egyptian 91% to win\, by about 20 (projected Egyptian
+  64\, Joppa-Maple Grove 44). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-11-joppa-maple-grove-at-egypt
+ ian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-jop
+ pa-maple-grove-at-egyptian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-mayfield-ky-northside-baptist-at-egyptian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Mayfield (KY.) Northside Baptist at Egyptian
+DESCRIPTION:Forecast: Egyptian 84% to win\, by about 14 (projected Egyptian
+  59\, Mayfield (KY.) Northside Baptist 44). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mayfield-ky
+ -northside-baptist-at-egyptian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-may
+ field-ky-northside-baptist-at-egyptian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-14-egyptian-at-dongola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Egyptian vs. Dongola
+DESCRIPTION:Forecast: Dongola 93% to win\, by about 23 (projected Dongola 6
+ 5\, Egyptian 42). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-14-egyptian-at-dongola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-egy
+ ptian-at-dongola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-egyptian-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Egyptian at Shawnee
+DESCRIPTION:Forecast: Shawnee 77% to win\, by about 10 (projected Shawnee 5
+ 8\, Egyptian 48). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-16-egyptian-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-egy
+ ptian-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-25-egyptian-at-elverado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Egyptian at Elverado
+DESCRIPTION:Forecast: Elverado 76% to win\, by about 10 (projected Elverado
+  58\, Egyptian 48). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-25-egyptian-at-elverado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-25-egy
+ ptian-at-elverado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-egyptian-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Egyptian at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 99% to win\, by about 41 (projected Ull
+ in Century 72\, Egyptian 31). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-26-egyptian-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-egy
+ ptian-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-01-carterville-agape-christian-at-egyptian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Carterville Agape Christian at Egyptian
+DESCRIPTION:Forecast: Carterville Agape Christian 68% to win\, by about 6 (
+ projected Egyptian 48\, Carterville Agape Christian 55). Ratings through D
+ ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-0
+ 1-carterville-agape-christian-at-egyptian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-car
+ terville-agape-christian-at-egyptian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-elverado-at-egyptian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Elverado at Egyptian
+DESCRIPTION:Forecast: Elverado 72% to win\, by about 8 (projected Egyptian 
+ 49\, Elverado 57). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-02-elverado-at-egyptian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-elv
+ erado-at-egyptian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-egyptian-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Egyptian at Cobden
+DESCRIPTION:Forecast: Cobden 97% to win\, by about 30 (projected Cobden 66\
+ , Egyptian 36). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-12-egyptian-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-egy
+ ptian-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

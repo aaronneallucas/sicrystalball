@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Westville basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-28-westville-at-chrisman@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Westville vs. Chrisman
+DESCRIPTION:Forecast: Westville 94% to win\, by about 23 (projected Chrisma
+ n 40\, Westville 64). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-28-westville-at-chrisman
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wes
+ tville-at-chrisman
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-cerro-gordo-bement-at-westville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Cerro Gordo/Bement vs. Westville
+DESCRIPTION:Forecast: Cerro Gordo/Bement 54% to win\, by about 1 (projected
+  Westville 50\, Cerro Gordo/Bement 51). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cerro-gordo-bem
+ ent-at-westville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cer
+ ro-gordo-bement-at-westville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-westville-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Westville vs. Arcola
+DESCRIPTION:Forecast: Arcola 60% to win\, by about 4 (projected Arcola 54\,
+  Westville 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-29-westville-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-wes
+ tville-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-tolono-unity-at-westville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Tolono Unity at Westville
+DESCRIPTION:Forecast: Tolono Unity 76% to win\, by about 10 (projected West
+ ville 49\, Tolono Unity 59). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-30-tolono-unity-at-westville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-tol
+ ono-unity-at-westville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-chrisman-at-westville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Chrisman at Westville
+DESCRIPTION:Forecast: Westville 94% to win\, by about 24 (projected Westvil
+ le 64\, Chrisman 40). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-05-chrisman-at-westville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-chr
+ isman-at-westville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

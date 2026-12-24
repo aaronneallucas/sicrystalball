@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Belleville East basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-05-belleville-east-at-marion@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T180000
+DTEND;TZID=America/Chicago:20261205T190030
+SUMMARY:Final: Marion 65\, Belleville East 56
+DESCRIPTION:Belleville East at Marion https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-05-belleville-east-at-marion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-bel
+ leville-east-at-marion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-belleville-east-at-breese-mater-dei@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Breese Mater Dei 66\, Belleville East 56
+DESCRIPTION:Belleville East at Breese Mater Dei https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-15-belleville-east-at-breese-mater-d
+ ei
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-bel
+ leville-east-at-breese-mater-dei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-13-belleville-althoff-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Belleville Althoff at Belleville East
+DESCRIPTION:Forecast: Belleville Althoff 71% to win\, by about 8 (projected
+  Belleville East 52\, Belleville Althoff 60). Ratings through Dec. 22. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bellevill
+ e-althoff-at-belleville-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bel
+ leville-althoff-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-27-breese-central-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Breese Central at Belleville East
+DESCRIPTION:Forecast: Breese Central 77% to win\, by about 11 (projected Be
+ lleville East 50\, Breese Central 60). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-01-27-breese-central-a
+ t-belleville-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-bre
+ ese-central-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-belleville-east-at-centralia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Belleville East at Centralia
+DESCRIPTION:Forecast: Centralia 95% to win\, by about 26 (projected Central
+ ia 68\, Belleville East 42). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-16-belleville-east-at-central
+ ia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bel
+ leville-east-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

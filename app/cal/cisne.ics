@@ -1,0 +1,366 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cisne basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-cisne-at-south-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: South Central 64\, Cisne 54
+DESCRIPTION:Cisne vs. South Central https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-24-cisne-at-south-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-cis
+ ne-at-south-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-cisne-at-sandoval@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Sandoval 68\, Cisne 63
+DESCRIPTION:Cisne vs. Sandoval https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-25-cisne-at-sandoval
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-cis
+ ne-at-sandoval
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-ramsey-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Cisne 73\, Ramsey 43
+DESCRIPTION:Ramsey vs. Cisne https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-11-27-ramsey-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ram
+ sey-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-mt-olive-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Cisne 71\, Mt. Olive 38
+DESCRIPTION:Mt. Olive vs. Cisne https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-28-mt-olive-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mt-
+ olive-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-cisne-at-dieterich@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Dieterich 77\, Cisne 40
+DESCRIPTION:Cisne at Dieterich https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-01-cisne-at-dieterich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cis
+ ne-at-dieterich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-cisne-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Casey-Westfield 64\, Cisne 47
+DESCRIPTION:Cisne at Casey-Westfield https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-03-cisne-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-cis
+ ne-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-cisne-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: St. Elmo/Brownstown 67\, Cisne 66
+DESCRIPTION:Cisne at St. Elmo/Brownstown https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-05-cisne-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-cis
+ ne-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-cisne-at-wayne-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Wayne City 54\, Cisne 46
+DESCRIPTION:Cisne at Wayne City https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-08-cisne-at-wayne-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-cis
+ ne-at-wayne-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-cisne-at-north-clay@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: North Clay 63\, Cisne 59
+DESCRIPTION:Cisne at North Clay https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-10-cisne-at-north-clay
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-cis
+ ne-at-north-clay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-cisne-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Webber Township 72\, Cisne 50
+DESCRIPTION:Cisne at Webber Township https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-cisne-at-webber-township
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-cis
+ ne-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-cisne-at-norris-city-omaha-enfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Norris City-Omaha-Enfield 63\, Cisne 46
+DESCRIPTION:Cisne at Norris City-Omaha-Enfield https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-17-cisne-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-cis
+ ne-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-cisne-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Altamont 60\, Cisne 45
+DESCRIPTION:Cisne at Altamont https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-21-cisne-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-cis
+ ne-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-cisne-at-south-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Cisne vs. South Central
+DESCRIPTION:Forecast: South Central 53% to win\, by about 1 (projected Sout
+ h Central 56\, Cisne 55). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-28-cisne-at-south-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cis
+ ne-at-south-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-sandoval-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Sandoval at Cisne
+DESCRIPTION:Forecast: Cisne 80% to win\, by about 12 (projected Cisne 64\, 
+ Sandoval 52). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-05-sandoval-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-san
+ doval-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-south-central-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:South Central at Cisne
+DESCRIPTION:Forecast: South Central 50% to win\, by about 0 (projected Cisn
+ e 55\, South Central 56). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-08-south-central-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-sou
+ th-central-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-cisne-at-hamilton-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Cisne at Hamilton County
+DESCRIPTION:Forecast: Hamilton County 77% to win\, by about 10 (projected H
+ amilton County 59\, Cisne 49). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-09-cisne-at-hamilton-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-cis
+ ne-at-hamilton-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-mt-carmel-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Mt. Carmel at Cisne
+DESCRIPTION:Forecast: Mt. Carmel 96% to win\, by about 27 (projected Cisne 
+ 42\, Mt. Carmel 69). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-12-mt-carmel-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mt-
+ carmel-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-grayville-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Grayville at Cisne
+DESCRIPTION:Forecast: Cisne 88% to win\, by about 17 (projected Cisne 65\, 
+ Grayville 48). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-01-15-grayville-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-gra
+ yville-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-cisne-at-neoga@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Cisne at Neoga
+DESCRIPTION:Forecast: Neoga 74% to win\, by about 9 (projected Neoga 61\, C
+ isne 52). Ratings through Dec. 22. https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2027-01-16-cisne-at-neoga
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-cis
+ ne-at-neoga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-cisne-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Cisne at Red Hill
+DESCRIPTION:Forecast: Red Hill 75% to win\, by about 10 (projected Red Hill
+  61\, Cisne 52). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-19-cisne-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-cis
+ ne-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-27-cisne-at-carmi-white-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Cisne at Carmi-White County
+DESCRIPTION:Forecast: Cisne 60% to win\, by about 4 (projected Carmi-White 
+ County 52\, Cisne 56). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-27-cisne-at-carmi-white-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-cis
+ ne-at-carmi-white-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-cisne-at-patoka-odin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Cisne at Patoka/Odin
+DESCRIPTION:Forecast: Patoka/Odin 86% to win\, by about 16 (projected Patok
+ a/Odin 62\, Cisne 46). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-29-cisne-at-patoka-odin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-cis
+ ne-at-patoka-odin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-lawrenceville-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Lawrenceville at Cisne
+DESCRIPTION:Forecast: Lawrenceville 79% to win\, by about 11 (projected Cis
+ ne 48\, Lawrenceville 59). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-02-lawrenceville-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-law
+ renceville-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-cisne-at-woodlawn@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Cisne at Woodlawn
+DESCRIPTION:Forecast: Woodlawn 96% to win\, by about 28 (projected Woodlawn
+  71\, Cisne 43). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-05-cisne-at-woodlawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-cis
+ ne-at-woodlawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-martinsville-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Martinsville at Cisne
+DESCRIPTION:Forecast: Cisne 79% to win\, by about 12 (projected Cisne 61\, 
+ Martinsville 49). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-12-martinsville-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
+ tinsville-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-waltonville-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Waltonville at Cisne
+DESCRIPTION:Forecast: Waltonville 96% to win\, by about 27 (projected Cisne
+  40\, Waltonville 68). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-16-waltonville-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-wal
+ tonville-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-edwards-county-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Edwards County at Cisne
+DESCRIPTION:Forecast: Edwards County 55% to win\, by about 2 (projected Cis
+ ne 58\, Edwards County 60). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-19-edwards-county-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-edw
+ ards-county-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

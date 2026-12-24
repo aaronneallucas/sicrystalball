@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Triad basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-05-triad-at-murray-ky@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T144500
+DTEND;TZID=America/Chicago:20261205T154530
+SUMMARY:Final: Murray (KY.) 55\, Triad 54
+DESCRIPTION:Triad vs. Murray (KY.) https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-05-triad-at-murray-ky
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-tri
+ ad-at-murray-ky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-litchfield-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Litchfield at Triad
+DESCRIPTION:Forecast: Triad 92% to win\, by about 21 (projected Triad 64\, 
+ Litchfield 43). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-12-litchfield-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-lit
+ chfield-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-waterloo-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Waterloo at Triad
+DESCRIPTION:Forecast: Triad 84% to win\, by about 14 (projected Triad 63\, 
+ Waterloo 48). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-26-waterloo-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-wat
+ erloo-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

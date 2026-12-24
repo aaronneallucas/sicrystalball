@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Danville Schlarman basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-paris-at-danville-schlarman@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Paris 71\, Danville Schlarman 35
+DESCRIPTION:Paris at Danville Schlarman https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-23-paris-at-danville-schlarman
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-par
+ is-at-danville-schlarman
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-bismarck-henning-rossville-alvin-at-danville-schlarman@
+ sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Bismarck-Henning-Rossville-Alvin 61\, Danville Schlarman 36
+DESCRIPTION:Bismarck-Henning-Rossville-Alvin at Danville Schlarman https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bismarck-henni
+ ng-rossville-alvin-at-danville-schlarman
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bis
+ marck-henning-rossville-alvin-at-danville-schlarman
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-chrisman-at-danville-schlarman@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Chrisman at Danville Schlarman
+DESCRIPTION:Forecast: Danville Schlarman 54% to win\, by about 1 (projected
+  Danville Schlarman 52\, Chrisman 50). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-01-26-chrisman-at-danv
+ ille-schlarman
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-chr
+ isman-at-danville-schlarman
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

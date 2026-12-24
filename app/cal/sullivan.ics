@@ -1,0 +1,190 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sullivan basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-neoga-at-sullivan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Sullivan 67\, Neoga 47
+DESCRIPTION:Neoga at Sullivan https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-24-neoga-at-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-neo
+ ga-at-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-sullivan-at-windsor-stewardson-strasburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Windsor/Stewardson-Strasburg 63\, Sullivan 58
+DESCRIPTION:Sullivan at Windsor/Stewardson-Strasburg https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-01-sullivan-at-windsor-stewards
+ on-strasburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-sul
+ livan-at-windsor-stewardson-strasburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-macon-meridian-at-sullivan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Sullivan 60\, Macon Meridian 43
+DESCRIPTION:Macon Meridian at Sullivan https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-04-macon-meridian-at-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mac
+ on-meridian-at-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-sullivan-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Paris 67\, Sullivan 61
+DESCRIPTION:Sullivan at Paris https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-05-sullivan-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-sul
+ livan-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-nokomis-at-sullivan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Sullivan 54\, Nokomis 48
+DESCRIPTION:Nokomis at Sullivan https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-08-nokomis-at-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-nok
+ omis-at-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-tuscola-at-sullivan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Sullivan 62\, Tuscola 52
+DESCRIPTION:Tuscola at Sullivan https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-11-tuscola-at-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-tus
+ cola-at-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-williamsville-at-sullivan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T190000
+DTEND;TZID=America/Chicago:20261212T200030
+SUMMARY:Final: Williamsville 45\, Sullivan 41
+DESCRIPTION:Williamsville at Sullivan https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-12-williamsville-at-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wil
+ liamsville-at-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-charleston-at-sullivan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Charleston vs. Sullivan
+DESCRIPTION:Forecast: Sullivan 90% to win\, by about 19 (projected Sullivan
+  62\, Charleston 43). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-26-charleston-at-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cha
+ rleston-at-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-sullivan-at-dieterich@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Sullivan at Dieterich
+DESCRIPTION:Forecast: Dieterich 78% to win\, by about 11 (projected Dieteri
+ ch 60\, Sullivan 49). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-28-sullivan-at-dieterich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-sul
+ livan-at-dieterich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chbc-at-sullivan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:CHBC vs. Sullivan
+DESCRIPTION:Forecast: Sullivan 75% to win\, by about 10 (projected Sullivan
+  60\, CHBC 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-28-chbc-at-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chb
+ c-at-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-sullivan-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Sullivan at Arcola
+DESCRIPTION:Forecast: Sullivan 60% to win\, by about 4 (projected Arcola 51
+ \, Sullivan 55). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-19-sullivan-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-sul
+ livan-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-okaw-valley-at-sullivan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Okaw Valley at Sullivan
+DESCRIPTION:Forecast: Sullivan 97% to win\, by about 30 (projected Sullivan
+  68\, Okaw Valley 39). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-05-okaw-valley-at-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-oka
+ w-valley-at-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-sullivan-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Sullivan at Vandalia
+DESCRIPTION:Forecast: Vandalia 69% to win\, by about 7 (projected Vandalia 
+ 60\, Sullivan 53). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-06-sullivan-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-sul
+ livan-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

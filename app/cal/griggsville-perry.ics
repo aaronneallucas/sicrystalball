@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Griggsville-Perry basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2027-01-04-north-mac-at-griggsville-perry@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:North Mac at Griggsville-Perry
+DESCRIPTION:Forecast: Griggsville-Perry 66% to win\, by about 6 (projected 
+ Griggsville-Perry 59\, North Mac 53). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-01-04-north-mac-at-grig
+ gsville-perry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-nor
+ th-mac-at-griggsville-perry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-18-hardin-calhoun-at-griggsville-perry@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Hardin Calhoun at Griggsville-Perry
+DESCRIPTION:Forecast: Hardin Calhoun 80% to win\, by about 12 (projected Gr
+ iggsville-Perry 47\, Hardin Calhoun 59). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-hardin-calhoun
+ -at-griggsville-perry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-har
+ din-calhoun-at-griggsville-perry
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

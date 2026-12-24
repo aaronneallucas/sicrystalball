@@ -1,0 +1,290 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Casey-Westfield basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-casey-westfield-at-effingham@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Effingham 66\, Casey-Westfield 49
+DESCRIPTION:Casey-Westfield at Effingham https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-01-casey-westfield-at-effingham
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cas
+ ey-westfield-at-effingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-cisne-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Casey-Westfield 64\, Cisne 47
+DESCRIPTION:Cisne at Casey-Westfield https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-03-cisne-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-cis
+ ne-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-cumberland-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Casey-Westfield 52\, Cumberland 37
+DESCRIPTION:Cumberland at Casey-Westfield https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-08-cumberland-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-cum
+ berland-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-robinson-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Casey-Westfield 63\, Robinson 45
+DESCRIPTION:Robinson at Casey-Westfield https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-11-robinson-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-rob
+ inson-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-altamont-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Casey-Westfield 47\, Altamont 37
+DESCRIPTION:Altamont at Casey-Westfield https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-12-altamont-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-alt
+ amont-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-neoga-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Casey-Westfield 48\, Neoga 41
+DESCRIPTION:Neoga at Casey-Westfield https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-neoga-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-neo
+ ga-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-casey-westfield-at-fairfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Fairfield 60\, Casey-Westfield 54
+DESCRIPTION:Casey-Westfield at Fairfield https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-18-casey-westfield-at-fairfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-cas
+ ey-westfield-at-fairfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-martinsville-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Casey-Westfield 64\, Martinsville 28
+DESCRIPTION:Martinsville at Casey-Westfield https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-21-martinsville-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-mar
+ tinsville-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-charleston-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Charleston at Casey-Westfield
+DESCRIPTION:Forecast: Casey-Westfield 96% to win\, by about 27 (projected C
+ asey-Westfield 64\, Charleston 37). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-01-05-charleston-at-casey
+ -westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-cha
+ rleston-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-paris-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Paris at Casey-Westfield
+DESCRIPTION:Forecast: Casey-Westfield 72% to win\, by about 8 (projected Ca
+ sey-Westfield 58\, Paris 50). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-08-paris-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-par
+ is-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-casey-westfield-at-breese-mater-dei@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Casey-Westfield at Breese Mater Dei
+DESCRIPTION:Forecast: Breese Mater Dei 62% to win\, by about 4 (projected B
+ reese Mater Dei 56\, Casey-Westfield 51). Ratings through Dec. 22. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-casey-westfie
+ ld-at-breese-mater-dei
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cas
+ ey-westfield-at-breese-mater-dei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-casey-westfield-at-marshall@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Casey-Westfield at Marshall
+DESCRIPTION:Forecast: Casey-Westfield 96% to win\, by about 28 (projected M
+ arshall 36\, Casey-Westfield 64). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-15-casey-westfield-at-ma
+ rshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cas
+ ey-westfield-at-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-richland-county-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Richland County at Casey-Westfield
+DESCRIPTION:Forecast: Casey-Westfield 81% to win\, by about 13 (projected C
+ asey-Westfield 59\, Richland County 47). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-richland-count
+ y-at-casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-ric
+ hland-county-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-casey-westfield-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Casey-Westfield at Red Hill
+DESCRIPTION:Forecast: Casey-Westfield 84% to win\, by about 14 (projected R
+ ed Hill 46\, Casey-Westfield 61). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-22-casey-westfield-at-re
+ d-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cas
+ ey-westfield-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-casey-westfield-at-effingham-st-anthony@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Casey-Westfield at Effingham St. Anthony
+DESCRIPTION:Forecast: Effingham St. Anthony 86% to win\, by about 15 (proje
+ cted Effingham St. Anthony 60\, Casey-Westfield 44). Ratings through Dec. 
+ 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-ca
+ sey-westfield-at-effingham-st-anthony
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cas
+ ey-westfield-at-effingham-st-anthony
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-casey-westfield-at-mt-carmel@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Casey-Westfield at Mt. Carmel
+DESCRIPTION:Forecast: Mt. Carmel 64% to win\, by about 5 (projected Mt. Car
+ mel 55\, Casey-Westfield 50). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-05-casey-westfield-at-mt-car
+ mel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-cas
+ ey-westfield-at-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-teutopolis-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Teutopolis at Casey-Westfield
+DESCRIPTION:Forecast: Teutopolis 73% to win\, by about 8 (projected Casey-W
+ estfield 49\, Teutopolis 58). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-09-teutopolis-at-casey-westf
+ ield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-teu
+ topolis-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-lawrenceville-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Lawrenceville at Casey-Westfield
+DESCRIPTION:Forecast: Casey-Westfield 81% to win\, by about 13 (projected C
+ asey-Westfield 57\, Lawrenceville 44). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-12-lawrenceville-at
+ -casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-law
+ renceville-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-casey-westfield-at-newton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Casey-Westfield at Newton
+DESCRIPTION:Forecast: Casey-Westfield 71% to win\, by about 8 (projected Ne
+ wton 48\, Casey-Westfield 56). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-16-casey-westfield-at-newton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cas
+ ey-westfield-at-newton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-casey-westfield-at-oblong-palestine-hutsonville@sicryst
+ alball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Casey-Westfield at Oblong/Palestine/Hutsonville
+DESCRIPTION:Forecast: Casey-Westfield 99% to win\, by about 37 (projected O
+ blong/Palestine/Hutsonville 33\, Casey-Westfield 69). Ratings through Dec.
+  22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-c
+ asey-westfield-at-oblong-palestine-hutsonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cas
+ ey-westfield-at-oblong-palestine-hutsonville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

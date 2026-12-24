@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paxton-Buckley-Loda basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-paxton-buckley-loda-at-tuscola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Tuscola 61\, Paxton-Buckley-Loda 26
+DESCRIPTION:Paxton-Buckley-Loda at Tuscola https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-24-paxton-buckley-loda-at-tuscola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-pax
+ ton-buckley-loda-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-paxton-buckley-loda-at-tuscola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Paxton-Buckley-Loda vs. Tuscola
+DESCRIPTION:Forecast: Tuscola 96% to win\, by about 28 (projected Tuscola 6
+ 8\, Paxton-Buckley-Loda 39). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-26-paxton-buckley-loda-at-tus
+ cola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-pax
+ ton-buckley-loda-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-paxton-buckley-loda-at-maroa-forsyth@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Paxton-Buckley-Loda vs. Maroa-Forsyth
+DESCRIPTION:Forecast: Maroa-Forsyth 81% to win\, by about 13 (projected Mar
+ oa-Forsyth 59\, Paxton-Buckley-Loda 46). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-paxton-buckley
+ -loda-at-maroa-forsyth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pax
+ ton-buckley-loda-at-maroa-forsyth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-oakwood-at-paxton-buckley-loda@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Oakwood vs. Paxton-Buckley-Loda
+DESCRIPTION:Forecast: Oakwood 58% to win\, by about 3 (projected Paxton-Buc
+ kley-Loda 51\, Oakwood 54). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-28-oakwood-at-paxton-buckley-l
+ oda
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-oak
+ wood-at-paxton-buckley-loda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-14-paxton-buckley-loda-at-st-joseph-ogden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Paxton-Buckley-Loda at St. Joseph-Ogden
+DESCRIPTION:Forecast: St. Joseph-Ogden 99% to win\, by about 37 (projected 
+ St. Joseph-Ogden 72\, Paxton-Buckley-Loda 35). Ratings through Dec. 22. ht
+ tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-paxton-b
+ uckley-loda-at-st-joseph-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-pax
+ ton-buckley-loda-at-st-joseph-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-paxton-buckley-loda-at-tolono-unity@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Paxton-Buckley-Loda at Tolono Unity
+DESCRIPTION:Forecast: Tolono Unity 95% to win\, by about 25 (projected Tolo
+ no Unity 65\, Paxton-Buckley-Loda 40). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-02-paxton-buckley-l
+ oda-at-tolono-unity
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-pax
+ ton-buckley-loda-at-tolono-unity
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,270 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marissa/Coulterville basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-02-elverado-at-marissa-coulterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Marissa/Coulterville 71\, Elverado 35
+DESCRIPTION:Elverado at Marissa/Coulterville https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-02-elverado-at-marissa-coulterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-elv
+ erado-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-dupo-at-marissa-coulterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Marissa/Coulterville 59\, Dupo 46
+DESCRIPTION:Dupo at Marissa/Coulterville https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-04-dupo-at-marissa-coulterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-dup
+ o-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-marissa-coulterville-at-red-bud@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Red Bud 62\, Marissa/Coulterville 59
+DESCRIPTION:Marissa/Coulterville at Red Bud https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-09-marissa-coulterville-at-red-bud
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-mar
+ issa-coulterville-at-red-bud
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-valmeyer-at-marissa-coulterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Marissa/Coulterville 52\, Valmeyer 51
+DESCRIPTION:Valmeyer at Marissa/Coulterville https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-11-valmeyer-at-marissa-coulterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-val
+ meyer-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-steeleville-at-marissa-coulterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Marissa/Coulterville 47\, Steeleville 35
+DESCRIPTION:Steeleville at Marissa/Coulterville https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-15-steeleville-at-marissa-coultervil
+ le
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-ste
+ eleville-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-marissa-coulterville-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Lebanon 54\, Marissa/Coulterville 51
+DESCRIPTION:Marissa/Coulterville at Lebanon https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-18-marissa-coulterville-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mar
+ issa-coulterville-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-marissa-coulterville-at-maryville-christian@sicrystalba
+ ll
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Maryville Christian 64\, Marissa/Coulterville 44
+DESCRIPTION:Marissa/Coulterville at Maryville Christian https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-22-marissa-coulterville-at-m
+ aryville-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-mar
+ issa-coulterville-at-maryville-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-marissa-coulterville-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Marissa/Coulterville vs. Goreville
+DESCRIPTION:Forecast: Goreville 99% to win\, by about 36 (projected Gorevil
+ le 71\, Marissa/Coulterville 35). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-26-marissa-coulterville-
+ at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mar
+ issa-coulterville-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-marissa-coulterville-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Marissa/Coulterville at New Athens
+DESCRIPTION:Forecast: New Athens 88% to win\, by about 17 (projected New At
+ hens 60\, Marissa/Coulterville 43). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-01-08-marissa-coultervill
+ e-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mar
+ issa-coulterville-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-marissa-coulterville-at-dupo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Marissa/Coulterville at Dupo
+DESCRIPTION:Forecast: Marissa/Coulterville 91% to win\, by about 20 (projec
+ ted Dupo 42\, Marissa/Coulterville 62). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-01-15-marissa-coulter
+ ville-at-dupo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mar
+ issa-coulterville-at-dupo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-valmeyer-at-marissa-coulterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Valmeyer at Marissa/Coulterville
+DESCRIPTION:Forecast: Marissa/Coulterville 67% to win\, by about 6 (project
+ ed Marissa/Coulterville 56\, Valmeyer 50). Ratings through Dec. 22. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-valmeyer-at-
+ marissa-coulterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-val
+ meyer-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-centralia-corl-at-marissa-coulterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Centralia CORL at Marissa/Coulterville
+DESCRIPTION:Forecast: Marissa/Coulterville 57% to win\, by about 3 (project
+ ed Marissa/Coulterville 52\, Centralia CORL 49). Ratings through Dec. 22. 
+ https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-centra
+ lia-corl-at-marissa-coulterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-cen
+ tralia-corl-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-01-marissa-coulterville-at-chester@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Marissa/Coulterville vs. Chester
+DESCRIPTION:Forecast: Chester 92% to win\, by about 22 (projected Chester 6
+ 5\, Marissa/Coulterville 44). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-01-marissa-coulterville-at-c
+ hester
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-mar
+ issa-coulterville-at-chester
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-lebanon-at-marissa-coulterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Lebanon at Marissa/Coulterville
+DESCRIPTION:Forecast: Marissa/Coulterville 79% to win\, by about 11 (projec
+ ted Marissa/Coulterville 59\, Lebanon 48). Ratings through Dec. 22. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-lebanon-at-m
+ arissa-coulterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-leb
+ anon-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-10-east-alton-wood-river-at-marissa-coulterville@sicrystal
+ ball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:East Alton-Wood River at Marissa/Coulterville
+DESCRIPTION:Forecast: Marissa/Coulterville 79% to win\, by about 11 (projec
+ ted Marissa/Coulterville 57\, East Alton-Wood River 45). Ratings through D
+ ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-1
+ 0-east-alton-wood-river-at-marissa-coulterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-eas
+ t-alton-wood-river-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-marissa-coulterville-at-steeleville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Marissa/Coulterville at Steeleville
+DESCRIPTION:Forecast: Marissa/Coulterville 54% to win\, by about 2 (project
+ ed Steeleville 51\, Marissa/Coulterville 53). Ratings through Dec. 22. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-marissa-c
+ oulterville-at-steeleville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
+ issa-coulterville-at-steeleville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-new-athens-at-marissa-coulterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:New Athens at Marissa/Coulterville
+DESCRIPTION:Forecast: New Athens 85% to win\, by about 15 (projected Mariss
+ a/Coulterville 44\, New Athens 59). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-16-new-athens-at-maris
+ sa-coulterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-new
+ -athens-at-marissa-coulterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-18-marissa-coulterville-at-glen-carbon-father-mcgivney@sic
+ rystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Marissa/Coulterville at Glen Carbon Father McGivney
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 61% to win\, by about 4 (
+ projected Glen Carbon Father McGivney 56\, Marissa/Coulterville 52). Ratin
+ gs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#ga
+ me-2027-02-18-marissa-coulterville-at-glen-carbon-father-mcgivney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-mar
+ issa-coulterville-at-glen-carbon-father-mcgivney
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

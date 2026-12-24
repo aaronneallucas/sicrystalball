@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rochester basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-hillsboro-at-rochester@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Rochester 67\, Hillsboro 64
+DESCRIPTION:Hillsboro at Rochester https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-24-hillsboro-at-rochester
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-hil
+ lsboro-at-rochester
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-tolono-unity-at-rochester@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Rochester 77\, Tolono Unity 53
+DESCRIPTION:Tolono Unity at Rochester https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-04-tolono-unity-at-rochester
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-tol
+ ono-unity-at-rochester
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-north-mac-at-rochester@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:North Mac at Rochester
+DESCRIPTION:Forecast: Rochester 83% to win\, by about 14 (projected Rochest
+ er 66\, North Mac 52). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-15-north-mac-at-rochester
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nor
+ th-mac-at-rochester
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

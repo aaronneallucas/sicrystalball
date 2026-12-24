@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Terre Haute (IN.) West Vigo basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-marshall-at-terre-haute-in-west-vigo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Terre Haute (IN.) West Vigo 61\, Marshall 17
+DESCRIPTION:Marshall at Terre Haute (IN.) West Vigo https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-01-marshall-at-terre-haute-in-we
+ st-vigo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mar
+ shall-at-terre-haute-in-west-vigo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-03-marshall-at-terre-haute-in-west-vigo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Marshall at Terre Haute (IN.) West Vigo
+DESCRIPTION:Forecast: Terre Haute (IN.) West Vigo 98% to win\, by about 35 
+ (projected Terre Haute (IN.) West Vigo 66\, Marshall 31). Ratings through 
+ Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-
+ 03-marshall-at-terre-haute-in-west-vigo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-mar
+ shall-at-terre-haute-in-west-vigo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-terre-haute-in-west-vigo-at-paris@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Terre Haute (IN.) West Vigo at Paris
+DESCRIPTION:Forecast: Terre Haute (IN.) West Vigo 79% to win\, by about 12 
+ (projected Paris 47\, Terre Haute (IN.) West Vigo 59). Ratings through Dec
+ . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-
+ terre-haute-in-west-vigo-at-paris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ter
+ re-haute-in-west-vigo-at-paris
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

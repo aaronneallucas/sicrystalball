@@ -1,0 +1,262 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lawrenceville basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-oblong-palestine-hutsonville-at-lawrenceville@sicrystal
+ ball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Lawrenceville 66\, Oblong/Palestine/Hutsonville 47
+DESCRIPTION:Oblong/Palestine/Hutsonville at Lawrenceville https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-01-oblong-palestine-hutson
+ ville-at-lawrenceville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-obl
+ ong-palestine-hutsonville-at-lawrenceville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-lawrenceville-at-waltonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T133000
+DTEND;TZID=America/Chicago:20261205T143030
+SUMMARY:Final: Waltonville 54\, Lawrenceville 44
+DESCRIPTION:Lawrenceville vs. Waltonville https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-05-lawrenceville-at-waltonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-law
+ renceville-at-waltonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-lawrenceville-at-vincennes-in-south-knox@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Vincennes (IN.) South Knox 68\, Lawrenceville 34
+DESCRIPTION:Lawrenceville at Vincennes (IN.) South Knox https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-08-lawrenceville-at-vincenne
+ s-in-south-knox
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-law
+ renceville-at-vincennes-in-south-knox
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-lawrenceville-at-mt-carmel@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Mt. Carmel 61\, Lawrenceville 46
+DESCRIPTION:Lawrenceville at Mt. Carmel https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-11-lawrenceville-at-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-law
+ renceville-at-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-lawrenceville-at-dieterich@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Dieterich 54\, Lawrenceville 36
+DESCRIPTION:Lawrenceville at Dieterich https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-15-lawrenceville-at-dieterich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-law
+ renceville-at-dieterich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-lawrenceville-at-marshall@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Lawrenceville 47\, Marshall 31
+DESCRIPTION:Lawrenceville at Marshall https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-18-lawrenceville-at-marshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-law
+ renceville-at-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-effingham-st-anthony-at-lawrenceville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T163000
+DTEND;TZID=America/Chicago:20261228T173030
+SUMMARY:Effingham St. Anthony vs. Lawrenceville
+DESCRIPTION:Forecast: Effingham St. Anthony 95% to win\, by about 26 (proje
+ cted Lawrenceville 39\, Effingham St. Anthony 65). Ratings through Dec. 22
+ . https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-effi
+ ngham-st-anthony-at-lawrenceville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-eff
+ ingham-st-anthony-at-lawrenceville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-fairfield-at-lawrenceville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Fairfield at Lawrenceville
+DESCRIPTION:Forecast: Fairfield 91% to win\, by about 20 (projected Lawrenc
+ eville 42\, Fairfield 61). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-08-fairfield-at-lawrenceville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-fai
+ rfield-at-lawrenceville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-lawrenceville-at-north-clay@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Lawrenceville at North Clay
+DESCRIPTION:Forecast: North Clay 62% to win\, by about 4 (projected North C
+ lay 57\, Lawrenceville 52). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-12-lawrenceville-at-north-clay
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-law
+ renceville-at-north-clay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-newton-at-lawrenceville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Newton at Lawrenceville
+DESCRIPTION:Forecast: Newton 55% to win\, by about 2 (projected Lawrencevil
+ le 51\, Newton 52). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-15-newton-at-lawrenceville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-new
+ ton-at-lawrenceville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-lawrenceville-at-robinson@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Lawrenceville at Robinson
+DESCRIPTION:Forecast: Robinson 72% to win\, by about 8 (projected Robinson 
+ 59\, Lawrenceville 51). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-19-lawrenceville-at-robinson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-law
+ renceville-at-robinson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-lawrenceville-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Lawrenceville at Cisne
+DESCRIPTION:Forecast: Lawrenceville 79% to win\, by about 11 (projected Cis
+ ne 48\, Lawrenceville 59). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-02-lawrenceville-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-law
+ renceville-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-richland-county-at-lawrenceville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Richland County at Lawrenceville
+DESCRIPTION:Forecast: Lawrenceville 53% to win\, by about 1 (projected Lawr
+ enceville 53\, Richland County 52). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-05-richland-county-at-
+ lawrenceville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-ric
+ hland-county-at-lawrenceville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-red-hill-at-lawrenceville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Red Hill at Lawrenceville
+DESCRIPTION:Forecast: Lawrenceville 63% to win\, by about 5 (projected Lawr
+ enceville 55\, Red Hill 51). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-09-red-hill-at-lawrenceville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-red
+ -hill-at-lawrenceville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-lawrenceville-at-casey-westfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Lawrenceville at Casey-Westfield
+DESCRIPTION:Forecast: Casey-Westfield 81% to win\, by about 13 (projected C
+ asey-Westfield 57\, Lawrenceville 44). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-12-lawrenceville-at
+ -casey-westfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-law
+ renceville-at-casey-westfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-lawrenceville-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Lawrenceville at Altamont
+DESCRIPTION:Forecast: Altamont 82% to win\, by about 13 (projected Altamont
+  59\, Lawrenceville 45). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-13-lawrenceville-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-law
+ renceville-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-lawrenceville-at-carmi-white-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Lawrenceville at Carmi-White County
+DESCRIPTION:Forecast: Lawrenceville 86% to win\, by about 16 (projected Car
+ mi-White County 42\, Lawrenceville 58). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-16-lawrenceville-a
+ t-carmi-white-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-law
+ renceville-at-carmi-white-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-paris-at-lawrenceville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Paris at Lawrenceville
+DESCRIPTION:Forecast: Paris 60% to win\, by about 3 (projected Lawrencevill
+ e 52\, Paris 55). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-19-paris-at-lawrenceville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-par
+ is-at-lawrenceville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

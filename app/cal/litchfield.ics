@@ -1,0 +1,333 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Litchfield basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-litchfield-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Edinburg/South Fork 52\, Litchfield 51
+DESCRIPTION:Litchfield vs. Edinburg/South Fork https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-23-litchfield-at-edinburg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-lit
+ chfield-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-clinton-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Litchfield 59\, Clinton 44
+DESCRIPTION:Clinton vs. Litchfield https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-24-clinton-at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-cli
+ nton-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-illini-central-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Litchfield 69\, Illini Central 44
+DESCRIPTION:Illini Central vs. Litchfield https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-25-illini-central-at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-ill
+ ini-central-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-litchfield-at-auburn@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Auburn 59\, Litchfield 43
+DESCRIPTION:Litchfield vs. Auburn https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-litchfield-at-auburn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-lit
+ chfield-at-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-litchfield-at-jacksonville-routt@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Jacksonville Routt 61\, Litchfield 36
+DESCRIPTION:Litchfield at Jacksonville Routt https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-04-litchfield-at-jacksonville-routt
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-lit
+ chfield-at-jacksonville-routt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-litchfield-at-south-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: South County 59\, Litchfield 53
+DESCRIPTION:Litchfield at South County https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-09-litchfield-at-south-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-lit
+ chfield-at-south-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-gillespie-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Litchfield 68\, Gillespie 57
+DESCRIPTION:Gillespie at Litchfield https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-11-gillespie-at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-gil
+ lespie-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-lincolnwood-morrisonville-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T153000
+DTEND;TZID=America/Chicago:20261212T163030
+SUMMARY:Final: Litchfield 45\, Lincolnwood/Morrisonville 36
+DESCRIPTION:Lincolnwood/Morrisonville vs. Litchfield https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-12-lincolnwood-morrisonville-at
+ -litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-lin
+ colnwood-morrisonville-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-jerseyville-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Litchfield 56\, Jerseyville 42
+DESCRIPTION:Jerseyville at Litchfield https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-16-jerseyville-at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-jer
+ seyville-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-litchfield-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Staunton 89\, Litchfield 30
+DESCRIPTION:Litchfield at Staunton https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-18-litchfield-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-lit
+ chfield-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-litchfield-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Nokomis 66\, Litchfield 61
+DESCRIPTION:Litchfield at Nokomis https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-22-litchfield-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-lit
+ chfield-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-hillsboro-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Hillsboro vs. Litchfield
+DESCRIPTION:Forecast: Hillsboro 59% to win\, by about 3 (projected Litchfie
+ ld 54\, Hillsboro 57). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-28-hillsboro-at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-hil
+ lsboro-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-springfield-lutheran-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Springfield Lutheran at Litchfield
+DESCRIPTION:Forecast: Litchfield 62% to win\, by about 4 (projected Litchfi
+ eld 54\, Springfield Lutheran 50). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-05-springfield-lutheran
+ -at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-spr
+ ingfield-lutheran-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-north-mac-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:North Mac at Litchfield
+DESCRIPTION:Forecast: North Mac 65% to win\, by about 6 (projected Litchfie
+ ld 53\, North Mac 58). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-08-north-mac-at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-nor
+ th-mac-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-litchfield-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Litchfield at Triad
+DESCRIPTION:Forecast: Triad 92% to win\, by about 21 (projected Triad 64\, 
+ Litchfield 43). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-12-litchfield-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-lit
+ chfield-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-litchfield-at-springfield-calvary@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Litchfield at Springfield Calvary
+DESCRIPTION:Forecast: Litchfield 72% to win\, by about 8 (projected Springf
+ ield Calvary 48\, Litchfield 56). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-26-litchfield-at-springf
+ ield-calvary
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-lit
+ chfield-at-springfield-calvary
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-litchfield-at-carlinville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Litchfield at Carlinville
+DESCRIPTION:Forecast: Litchfield 74% to win\, by about 9 (projected Carlinv
+ ille 48\, Litchfield 57). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-29-litchfield-at-carlinville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-lit
+ chfield-at-carlinville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-01-litchfield-at-civic-memorial@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Litchfield at Civic Memorial
+DESCRIPTION:Forecast: Civic Memorial 81% to win\, by about 12 (projected Ci
+ vic Memorial 59\, Litchfield 46). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-01-litchfield-at-civic-m
+ emorial
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-lit
+ chfield-at-civic-memorial
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-pana-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Pana at Litchfield
+DESCRIPTION:Forecast: Pana 72% to win\, by about 8 (projected Litchfield 50
+ \, Pana 58). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2027-02-05-pana-at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-pan
+ a-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-red-bud-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20270206T120000
+DTEND;TZID=America/Chicago:20270206T130030
+SUMMARY:Red Bud vs. Litchfield
+DESCRIPTION:Forecast: Litchfield 54% to win\, by about 1 (projected Litchfi
+ eld 53\, Red Bud 52). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-06-red-bud-at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-red
+ -bud-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-litchfield-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Litchfield at Vandalia
+DESCRIPTION:Forecast: Vandalia 88% to win\, by about 18 (projected Vandalia
+  65\, Litchfield 47). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-09-litchfield-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-lit
+ chfield-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-litchfield-at-greenville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Litchfield at Greenville
+DESCRIPTION:Forecast: Greenville 83% to win\, by about 14 (projected Greenv
+ ille 62\, Litchfield 49). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-12-litchfield-at-greenville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-lit
+ chfield-at-greenville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-piasa-southwestern-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Piasa Southwestern at Litchfield
+DESCRIPTION:Forecast: Piasa Southwestern 88% to win\, by about 17 (projecte
+ d Litchfield 42\, Piasa Southwestern 59). Ratings through Dec. 22. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-piasa-southwe
+ stern-at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-pia
+ sa-southwestern-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-18-litchfield-at-hillsboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Litchfield at Hillsboro
+DESCRIPTION:Forecast: Hillsboro 62% to win\, by about 4 (projected Hillsbor
+ o 57\, Litchfield 53). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-18-litchfield-at-hillsboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-lit
+ chfield-at-hillsboro
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,346 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roxana basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-madison-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Roxana 58\, Madison 36
+DESCRIPTION:Madison at Roxana https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-23-madison-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mad
+ ison-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-alton-marquette-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Alton Marquette 60\, Roxana 59
+DESCRIPTION:Alton Marquette at Roxana https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-25-alton-marquette-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-alt
+ on-marquette-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-belleville-althoff-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Belleville Althoff 66\, Roxana 46
+DESCRIPTION:Belleville Althoff at Roxana https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-belleville-althoff-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bel
+ leville-althoff-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-civic-memorial-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Roxana 52\, Civic Memorial 31
+DESCRIPTION:Civic Memorial at Roxana https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-28-civic-memorial-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-civ
+ ic-memorial-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-alton-marquette-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Roxana 66\, Alton Marquette 58 (OT)
+DESCRIPTION:Alton Marquette at Roxana https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-01-alton-marquette-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-alt
+ on-marquette-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-roxana-at-piasa-southwestern@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Piasa Southwestern 61\, Roxana 34
+DESCRIPTION:Roxana at Piasa Southwestern https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-04-roxana-at-piasa-southwestern
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-rox
+ ana-at-piasa-southwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-webber-township-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Roxana 63\, Webber Township 54
+DESCRIPTION:Webber Township at Roxana https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-11-webber-township-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-web
+ ber-township-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-hillsboro-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T123000
+DTEND;TZID=America/Chicago:20261212T133030
+SUMMARY:Final: Roxana 66\, Hillsboro 50
+DESCRIPTION:Hillsboro vs. Roxana https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-12-hillsboro-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-hil
+ lsboro-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-lovejoy-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Roxana 80\, Lovejoy 55
+DESCRIPTION:Lovejoy at Roxana https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-18-lovejoy-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-lov
+ ejoy-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-vandalia-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Roxana 75\, Vandalia 59
+DESCRIPTION:Vandalia at Roxana https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-22-vandalia-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-van
+ dalia-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-macon-meridian-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Macon Meridian vs. Roxana
+DESCRIPTION:Forecast: Roxana 96% to win\, by about 28 (projected Roxana 68\
+ , Macon Meridian 40). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-26-macon-meridian-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mac
+ on-meridian-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-roxana-at-cumberland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Roxana vs. Cumberland
+DESCRIPTION:Forecast: Roxana 83% to win\, by about 14 (projected Cumberland
+  46\, Roxana 60). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-28-roxana-at-cumberland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-rox
+ ana-at-cumberland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-flora-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Flora vs. Roxana
+DESCRIPTION:Forecast: Roxana 78% to win\, by about 11 (projected Roxana 61\
+ , Flora 50). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-28-flora-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-flo
+ ra-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-roxana-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Roxana at Vandalia
+DESCRIPTION:Forecast: Roxana 51% to win\, by about 0 (projected Vandalia 57
+ \, Roxana 58). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-29-roxana-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-rox
+ ana-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-roxana-at-staunton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Roxana at Staunton
+DESCRIPTION:Forecast: Staunton 92% to win\, by about 21 (projected Staunton
+  66\, Roxana 45). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-05-roxana-at-staunton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-rox
+ ana-at-staunton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-edwardsville-metro-east-lutheran-at-roxana@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Edwardsville Metro-East Lutheran at Roxana
+DESCRIPTION:Forecast: Roxana 99% to win\, by about 37 (projected Roxana 75\
+ , Edwardsville Metro-East Lutheran 38). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-01-08-edwardsville-me
+ tro-east-lutheran-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-edw
+ ardsville-metro-east-lutheran-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-roxana-at-north-mac@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Roxana at North Mac
+DESCRIPTION:Forecast: Roxana 77% to win\, by about 10 (projected North Mac 
+ 52\, Roxana 62). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-12-roxana-at-north-mac
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-rox
+ ana-at-north-mac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-valmeyer-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Valmeyer at Roxana
+DESCRIPTION:Forecast: Roxana 97% to win\, by about 31 (projected Roxana 70\
+ , Valmeyer 39). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-15-valmeyer-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-val
+ meyer-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-roxana-at-waterloo-gibault@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Roxana at Waterloo Gibault
+DESCRIPTION:Forecast: Roxana 85% to win\, by about 15 (projected Waterloo G
+ ibault 44\, Roxana 59). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-29-roxana-at-waterloo-gibault
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-rox
+ ana-at-waterloo-gibault
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-gillespie-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Gillespie at Roxana
+DESCRIPTION:Forecast: Roxana 99% to win\, by about 44 (projected Roxana 74\
+ , Gillespie 30). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-02-gillespie-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-gil
+ lespie-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-east-alton-wood-river-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:East Alton-Wood River at Roxana
+DESCRIPTION:Forecast: Roxana 98% to win\, by about 36 (projected Roxana 71\
+ , East Alton-Wood River 35). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-05-east-alton-wood-river-at-r
+ oxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-eas
+ t-alton-wood-river-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-roxana-at-greenfield-northwestern@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Roxana at Greenfield/Northwestern
+DESCRIPTION:Forecast: Roxana 75% to win\, by about 10 (projected Greenfield
+ /Northwestern 50\, Roxana 60). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-09-roxana-at-greenfield-nor
+ thwestern
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-rox
+ ana-at-greenfield-northwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-madison-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Madison at Roxana
+DESCRIPTION:Forecast: Roxana 93% to win\, by about 22 (projected Roxana 67\
+ , Madison 44). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-02-12-madison-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mad
+ ison-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-maryville-christian-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Maryville Christian at Roxana
+DESCRIPTION:Forecast: Roxana 60% to win\, by about 4 (projected Roxana 55\,
+  Maryville Christian 51). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-16-maryville-christian-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-mar
+ yville-christian-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-hardin-calhoun-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Hardin Calhoun at Roxana
+DESCRIPTION:Forecast: Hardin Calhoun 65% to win\, by about 5 (projected Rox
+ ana 52\, Hardin Calhoun 57). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-19-hardin-calhoun-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-har
+ din-calhoun-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

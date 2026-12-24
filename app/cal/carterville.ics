@@ -1,0 +1,349 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carterville basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-28-waterloo-gibault-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Carterville 78\, Waterloo Gibault 44
+DESCRIPTION:Waterloo Gibault vs. Carterville https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-28-waterloo-gibault-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-wat
+ erloo-gibault-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-steeleville-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Carterville 71\, Steeleville 39
+DESCRIPTION:Steeleville vs. Carterville https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-02-steeleville-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-ste
+ eleville-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-red-bud-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Carterville 71\, Red Bud 53
+DESCRIPTION:Red Bud vs. Carterville https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-04-red-bud-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-red
+ -bud-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-carterville-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Carterville 66\, Trico 49
+DESCRIPTION:Carterville at Trico https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-05-carterville-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-car
+ terville-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-vienna-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Carterville 53\, Vienna 47
+DESCRIPTION:Vienna at Carterville https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-08-vienna-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-vie
+ nna-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-herrin-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Herrin 45\, Carterville 39
+DESCRIPTION:Herrin at Carterville https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-11-herrin-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-her
+ rin-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-carterville-at-nashville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Nashville 60\, Carterville 51
+DESCRIPTION:Carterville at Nashville https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-12-carterville-at-nashville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-car
+ terville-at-nashville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-carterville-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Salem 67\, Carterville 52
+DESCRIPTION:Carterville at Salem https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-18-carterville-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-car
+ terville-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-carterville-at-riverton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261219T150000
+DTEND;TZID=America/Chicago:20261219T160030
+SUMMARY:Final: Riverton 69\, Carterville 62
+DESCRIPTION:Carterville vs. Riverton https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-19-carterville-at-riverton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-car
+ terville-at-riverton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-carrier-mills-stonefort-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Carrier Mills-Stonefort vs. Carterville
+DESCRIPTION:Forecast: Carterville >99% to win\, by about 66 (projected Cart
+ erville 85\, Carrier Mills-Stonefort 19). Ratings through Dec. 22. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-carrier-mills
+ -stonefort-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-car
+ rier-mills-stonefort-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-02-carterville-at-harrisburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Carterville at Harrisburg
+DESCRIPTION:Forecast: Carterville 86% to win\, by about 16 (projected Harri
+ sburg 49\, Carterville 65). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-02-carterville-at-harrisburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-car
+ terville-at-harrisburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-goreville-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Goreville at Carterville
+DESCRIPTION:Forecast: Goreville 68% to win\, by about 6 (projected Cartervi
+ lle 51\, Goreville 58). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-05-goreville-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gor
+ eville-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-massac-county-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Massac County at Carterville
+DESCRIPTION:Forecast: Carterville 67% to win\, by about 6 (projected Carter
+ ville 61\, Massac County 54). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-08-massac-county-at-cartervi
+ lle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mas
+ sac-county-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-pinckneyville-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Pinckneyville at Carterville
+DESCRIPTION:Forecast: Carterville 76% to win\, by about 10 (projected Carte
+ rville 61\, Pinckneyville 51). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-09-pinckneyville-at-carterv
+ ille
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-pin
+ ckneyville-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-carterville-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Carterville at Carbondale
+DESCRIPTION:Forecast: Carterville 56% to win\, by about 2 (projected Carbon
+ dale 53\, Carterville 55). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-12-carterville-at-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-car
+ terville-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-murphysboro-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Murphysboro at Carterville
+DESCRIPTION:Forecast: Murphysboro 59% to win\, by about 3 (projected Carter
+ ville 54\, Murphysboro 57). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-15-murphysboro-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mur
+ physboro-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-chester-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Chester at Carterville
+DESCRIPTION:Forecast: Carterville 72% to win\, by about 8 (projected Carter
+ ville 60\, Chester 52). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-26-chester-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-che
+ ster-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-carterville-at-herrin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Carterville at Herrin
+DESCRIPTION:Forecast: Herrin 61% to win\, by about 4 (projected Herrin 59\,
+  Carterville 55). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-29-carterville-at-herrin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-car
+ terville-at-herrin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-benton-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Benton at Carterville
+DESCRIPTION:Forecast: Carterville 75% to win\, by about 10 (projected Carte
+ rville 61\, Benton 51). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-30-benton-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-ben
+ ton-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-salem-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Salem at Carterville
+DESCRIPTION:Forecast: Salem 60% to win\, by about 4 (projected Carterville 
+ 55\, Salem 58). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-05-salem-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-sal
+ em-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-carterville-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Carterville at Anna-Jonesboro
+DESCRIPTION:Forecast: Carterville 69% to win\, by about 7 (projected Anna-J
+ onesboro 52\, Carterville 59). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-06-carterville-at-anna-jone
+ sboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-car
+ terville-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-harrisburg-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Harrisburg at Carterville
+DESCRIPTION:Forecast: Carterville 88% to win\, by about 18 (projected Carte
+ rville 66\, Harrisburg 48). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-09-harrisburg-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-har
+ risburg-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-carterville-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Carterville at Massac County
+DESCRIPTION:Forecast: Carterville 62% to win\, by about 4 (projected Massac
+  County 55\, Carterville 60). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-12-carterville-at-massac-cou
+ nty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-car
+ terville-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-carterville-at-sesser-valier@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Carterville at Sesser-Valier
+DESCRIPTION:Forecast: Carterville 93% to win\, by about 23 (projected Sesse
+ r-Valier 44\, Carterville 67). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-13-carterville-at-sesser-va
+ lier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-car
+ terville-at-sesser-valier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-carterville-at-murphysboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Carterville at Murphysboro
+DESCRIPTION:Forecast: Murphysboro 64% to win\, by about 5 (projected Murphy
+ sboro 58\, Carterville 53). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-19-carterville-at-murphysboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-car
+ terville-at-murphysboro
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Decatur St. Teresa basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2027-01-15-decatur-st-teresa-at-macon-meridian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Decatur St. Teresa at Macon Meridian
+DESCRIPTION:Forecast: Decatur St. Teresa 57% to win\, by about 2 (projected
+  Macon Meridian 52\, Decatur St. Teresa 54). Ratings through Dec. 22. http
+ s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-decatur-st
+ -teresa-at-macon-meridian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-dec
+ atur-st-teresa-at-macon-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-decatur-st-teresa-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Decatur St. Teresa at Central A&M
+DESCRIPTION:Forecast: Central A&M 89% to win\, by about 18 (projected Centr
+ al A&M 63\, Decatur St. Teresa 45). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-01-19-decatur-st-teresa-a
+ t-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-dec
+ atur-st-teresa-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-tuscola-at-decatur-st-teresa@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Tuscola at Decatur St. Teresa
+DESCRIPTION:Forecast: Tuscola 93% to win\, by about 22 (projected Decatur S
+ t. Teresa 44\, Tuscola 66). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-12-tuscola-at-decatur-st-teresa
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-tus
+ cola-at-decatur-st-teresa
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

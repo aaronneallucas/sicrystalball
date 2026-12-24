@@ -1,0 +1,219 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lincolnwood/Morrisonville basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-lincolnwood-morrisonville-at-new-berlin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: New Berlin 59\, Lincolnwood/Morrisonville 29
+DESCRIPTION:Lincolnwood/Morrisonville at New Berlin https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-23-lincolnwood-morrisonville-at-
+ new-berlin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-lin
+ colnwood-morrisonville-at-new-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-lincolnwood-morrisonville-at-west-hancock@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: West Hancock 69\, Lincolnwood/Morrisonville 32
+DESCRIPTION:Lincolnwood/Morrisonville vs. West Hancock https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-25-lincolnwood-morrisonville-
+ at-west-hancock
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-lin
+ colnwood-morrisonville-at-west-hancock
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-lincolnwood-morrisonville-at-piasa-southwestern@sicryst
+ alball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Piasa Southwestern 60\, Lincolnwood/Morrisonville 26
+DESCRIPTION:Lincolnwood/Morrisonville vs. Piasa Southwestern https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2026-11-27-lincolnwood-morrison
+ ville-at-piasa-southwestern
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-lin
+ colnwood-morrisonville-at-piasa-southwestern
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-lincolnwood-morrisonville-at-springfield-lutheran@sicry
+ stalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Springfield Lutheran 61\, Lincolnwood/Morrisonville 53
+DESCRIPTION:Lincolnwood/Morrisonville vs. Springfield Lutheran https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-11-28-lincolnwood-morris
+ onville-at-springfield-lutheran
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-lin
+ colnwood-morrisonville-at-springfield-lutheran
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-lincolnwood-morrisonville-at-hillsboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Hillsboro 44\, Lincolnwood/Morrisonville 42
+DESCRIPTION:Lincolnwood/Morrisonville at Hillsboro https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-08-lincolnwood-morrisonville-at-h
+ illsboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-lin
+ colnwood-morrisonville-at-hillsboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-lincolnwood-morrisonville-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T153000
+DTEND;TZID=America/Chicago:20261212T163030
+SUMMARY:Final: Litchfield 45\, Lincolnwood/Morrisonville 36
+DESCRIPTION:Lincolnwood/Morrisonville vs. Litchfield https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-12-lincolnwood-morrisonville-at
+ -litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-lin
+ colnwood-morrisonville-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-gillespie-at-lincolnwood-morrisonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Lincolnwood/Morrisonville 43\, Gillespie 32
+DESCRIPTION:Gillespie at Lincolnwood/Morrisonville https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-15-gillespie-at-lincolnwood-morri
+ sonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-gil
+ lespie-at-lincolnwood-morrisonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-lincolnwood-morrisonville-at-bunker-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Bunker Hill 38\, Lincolnwood/Morrisonville 34 (OT)
+DESCRIPTION:Lincolnwood/Morrisonville at Bunker Hill https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-22-lincolnwood-morrisonville-at
+ -bunker-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-lin
+ colnwood-morrisonville-at-bunker-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-nokomis-at-lincolnwood-morrisonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Nokomis at Lincolnwood/Morrisonville
+DESCRIPTION:Forecast: Nokomis 81% to win\, by about 12 (projected Lincolnwo
+ od/Morrisonville 43\, Nokomis 55). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-08-nokomis-at-lincolnwo
+ od-morrisonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-nok
+ omis-at-lincolnwood-morrisonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-maryville-christian-at-lincolnwood-morrisonville@sicrys
+ talball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Maryville Christian at Lincolnwood/Morrisonville
+DESCRIPTION:Forecast: Maryville Christian 95% to win\, by about 26 (project
+ ed Lincolnwood/Morrisonville 35\, Maryville Christian 61). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+ -12-maryville-christian-at-lincolnwood-morrisonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mar
+ yville-christian-at-lincolnwood-morrisonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-mulberry-grove-at-lincolnwood-morrisonville@sicrystalba
+ ll
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Mulberry Grove at Lincolnwood/Morrisonville
+DESCRIPTION:Forecast: Lincolnwood/Morrisonville 94% to win\, by about 24 (p
+ rojected Lincolnwood/Morrisonville 61\, Mulberry Grove 37). Ratings throug
+ h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
+ 1-15-mulberry-grove-at-lincolnwood-morrisonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mul
+ berry-grove-at-lincolnwood-morrisonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-madison-at-lincolnwood-morrisonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Madison at Lincolnwood/Morrisonville
+DESCRIPTION:Forecast: Madison 69% to win\, by about 7 (projected Lincolnwoo
+ d/Morrisonville 47\, Madison 54). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-29-madison-at-lincolnwoo
+ d-morrisonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-mad
+ ison-at-lincolnwood-morrisonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-lincolnwood-morrisonville-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Lincolnwood/Morrisonville at Ramsey
+DESCRIPTION:Forecast: Lincolnwood/Morrisonville 92% to win\, by about 21 (p
+ rojected Ramsey 40\, Lincolnwood/Morrisonville 61). Ratings through Dec. 2
+ 2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-lin
+ colnwood-morrisonville-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-lin
+ colnwood-morrisonville-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-carlinville-at-lincolnwood-morrisonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Carlinville at Lincolnwood/Morrisonville
+DESCRIPTION:Forecast: Carlinville 51% to win\, by about 0 (projected Lincol
+ nwood/Morrisonville 48\, Carlinville 49). Ratings through Dec. 22. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-carlinville-a
+ t-lincolnwood-morrisonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-car
+ linville-at-lincolnwood-morrisonville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

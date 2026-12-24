@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mt. Olive basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-mt-olive-at-mulberry-grove@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Mt. Olive 38\, Mulberry Grove 36
+DESCRIPTION:Mt. Olive at Mulberry Grove https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-23-mt-olive-at-mulberry-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mt-
+ olive-at-mulberry-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-mt-olive-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Lebanon 65\, Mt. Olive 46
+DESCRIPTION:Mt. Olive vs. Lebanon https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-24-mt-olive-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-mt-
+ olive-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-mt-olive-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: St. Elmo/Brownstown 64\, Mt. Olive 19
+DESCRIPTION:Mt. Olive vs. St. Elmo/Brownstown https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-27-mt-olive-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mt-
+ olive-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-mt-olive-at-cisne@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Cisne 71\, Mt. Olive 38
+DESCRIPTION:Mt. Olive vs. Cisne https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-28-mt-olive-at-cisne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mt-
+ olive-at-cisne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-mt-olive-at-gillespie@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Gillespie 72\, Mt. Olive 50
+DESCRIPTION:Mt. Olive at Gillespie https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-01-mt-olive-at-gillespie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mt-
+ olive-at-gillespie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-mt-olive-at-hartsburg-emden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T113000
+DTEND;TZID=America/Chicago:20261205T123030
+SUMMARY:Final: Hartsburg-Emden 56\, Mt. Olive 42
+DESCRIPTION:Mt. Olive vs. Hartsburg-Emden https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-05-mt-olive-at-hartsburg-emden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mt-
+ olive-at-hartsburg-emden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-mt-olive-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Nokomis 67\, Mt. Olive 34
+DESCRIPTION:Mt. Olive at Nokomis https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-11-mt-olive-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mt-
+ olive-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-07-bunker-hill-at-mt-olive@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Bunker Hill at Mt. Olive
+DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 43 (projected Mt. O
+ live 28\, Bunker Hill 70). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-07-bunker-hill-at-mt-olive
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-bun
+ ker-hill-at-mt-olive
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-mt-olive-at-lebanon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Mt. Olive at Lebanon
+DESCRIPTION:Forecast: Lebanon 91% to win\, by about 20 (projected Lebanon 6
+ 3\, Mt. Olive 42). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-12-mt-olive-at-lebanon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mt-
+ olive-at-lebanon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-east-alton-wood-river-at-mt-olive@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:East Alton-Wood River at Mt. Olive
+DESCRIPTION:Forecast: East Alton-Wood River 89% to win\, by about 18 (proje
+ cted Mt. Olive 41\, East Alton-Wood River 60). Ratings through Dec. 22. ht
+ tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-east-alt
+ on-wood-river-at-mt-olive
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-eas
+ t-alton-wood-river-at-mt-olive
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-08-valmeyer-at-mt-olive@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Valmeyer at Mt. Olive
+DESCRIPTION:Forecast: Valmeyer 94% to win\, by about 24 (projected Mt. Oliv
+ e 40\, Valmeyer 64). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-08-valmeyer-at-mt-olive
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-val
+ meyer-at-mt-olive
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

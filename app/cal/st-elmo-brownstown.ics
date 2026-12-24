@@ -1,0 +1,364 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Elmo/Brownstown basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-lebanon-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: St. Elmo/Brownstown 69\, Lebanon 53
+DESCRIPTION:Lebanon vs. St. Elmo/Brownstown https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-23-lebanon-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-leb
+ anon-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-st-elmo-brownstown-at-mulberry-grove@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: St. Elmo/Brownstown 89\, Mulberry Grove 32
+DESCRIPTION:St. Elmo/Brownstown at Mulberry Grove https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-25-st-elmo-brownstown-at-mulberry-
+ grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-st-
+ elmo-brownstown-at-mulberry-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-mt-olive-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: St. Elmo/Brownstown 64\, Mt. Olive 19
+DESCRIPTION:Mt. Olive vs. St. Elmo/Brownstown https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-27-mt-olive-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mt-
+ olive-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-south-central-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: St. Elmo/Brownstown 63\, South Central 40
+DESCRIPTION:South Central vs. St. Elmo/Brownstown https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-28-south-central-at-st-elmo-browns
+ town
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-sou
+ th-central-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-shelbyville-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: St. Elmo/Brownstown 70\, Shelbyville 67
+DESCRIPTION:Shelbyville at St. Elmo/Brownstown https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-01-shelbyville-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-she
+ lbyville-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-st-elmo-brownstown-at-neoga@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Neoga 55\, St. Elmo/Brownstown 52
+DESCRIPTION:St. Elmo/Brownstown at Neoga https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-04-st-elmo-brownstown-at-neoga
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-st-
+ elmo-brownstown-at-neoga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-cisne-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: St. Elmo/Brownstown 67\, Cisne 66
+DESCRIPTION:Cisne at St. Elmo/Brownstown https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-05-cisne-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-cis
+ ne-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-st-elmo-brownstown-at-north-clay@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: North Clay 81\, St. Elmo/Brownstown 77 (OT)
+DESCRIPTION:St. Elmo/Brownstown at North Clay https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-st-elmo-brownstown-at-north-clay
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-st-
+ elmo-brownstown-at-north-clay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-st-elmo-brownstown-at-effingham-st-anthony@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Effingham St. Anthony 76\, St. Elmo/Brownstown 35
+DESCRIPTION:St. Elmo/Brownstown at Effingham St. Anthony https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-11-st-elmo-brownstown-at-ef
+ fingham-st-anthony
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-st-
+ elmo-brownstown-at-effingham-st-anthony
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-oblong-palestine-hutsonville-at-st-elmo-brownstown@sicr
+ ystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Oblong/Palestine/Hutsonville at St. Elmo/Brownstown
+DESCRIPTION:Forecast: St. Elmo/Brownstown 95% to win\, by about 26 (project
+ ed St. Elmo/Brownstown 68\, Oblong/Palestine/Hutsonville 42). Ratings thro
+ ugh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027
+ -01-05-oblong-palestine-hutsonville-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-obl
+ ong-palestine-hutsonville-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-06-okaw-valley-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Okaw Valley at St. Elmo/Brownstown
+DESCRIPTION:Forecast: St. Elmo/Brownstown 94% to win\, by about 24 (project
+ ed St. Elmo/Brownstown 68\, Okaw Valley 44). Ratings through Dec. 22. http
+ s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-okaw-valle
+ y-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-oka
+ w-valley-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-st-elmo-brownstown-at-windsor-stewardson-strasburg@sicr
+ ystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:St. Elmo/Brownstown at Windsor/Stewardson-Strasburg
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 55% to win\, by about 2 
+ (projected Windsor/Stewardson-Strasburg 60\, St. Elmo/Brownstown 58). Rati
+ ngs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#g
+ ame-2027-01-08-st-elmo-brownstown-at-windsor-stewardson-strasburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-st-
+ elmo-brownstown-at-windsor-stewardson-strasburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-st-elmo-brownstown-at-cumberland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:St. Elmo/Brownstown at Cumberland
+DESCRIPTION:Forecast: Cumberland 51% to win\, by about 0 (projected Cumberl
+ and 55\, St. Elmo/Brownstown 54). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-12-st-elmo-brownstown-at
+ -cumberland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-st-
+ elmo-brownstown-at-cumberland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-patoka-odin-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Patoka/Odin at St. Elmo/Brownstown
+DESCRIPTION:Forecast: Patoka/Odin 58% to win\, by about 3 (projected St. El
+ mo/Brownstown 53\, Patoka/Odin 56). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-01-15-patoka-odin-at-st-e
+ lmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-pat
+ oka-odin-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-vandalia-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20270116T160000
+DTEND;TZID=America/Chicago:20270116T170030
+SUMMARY:Vandalia at St. Elmo/Brownstown
+DESCRIPTION:Forecast: Vandalia 77% to win\, by about 11 (projected St. Elmo
+ /Brownstown 54\, Vandalia 64). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-16-vandalia-at-st-elmo-brow
+ nstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-van
+ dalia-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-martinsville-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Martinsville at St. Elmo/Brownstown
+DESCRIPTION:Forecast: St. Elmo/Brownstown 93% to win\, by about 23 (project
+ ed St. Elmo/Brownstown 67\, Martinsville 44). Ratings through Dec. 22. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-martinsvi
+ lle-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-mar
+ tinsville-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-22-st-elmo-brownstown-at-mulberry-grove@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:St. Elmo/Brownstown at Mulberry Grove
+DESCRIPTION:Forecast: St. Elmo/Brownstown 99% to win\, by about 38 (project
+ ed Mulberry Grove 36\, St. Elmo/Brownstown 75). Ratings through Dec. 22. h
+ ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-st-elmo
+ -brownstown-at-mulberry-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-st-
+ elmo-brownstown-at-mulberry-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-dieterich-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Dieterich at St. Elmo/Brownstown
+DESCRIPTION:Forecast: Dieterich 85% to win\, by about 15 (projected St. Elm
+ o/Brownstown 49\, Dieterich 64). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-02-02-dieterich-at-st-elmo-b
+ rownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-die
+ terich-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-03-st-elmo-brownstown-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:St. Elmo/Brownstown at Edinburg/South Fork
+DESCRIPTION:Forecast: Edinburg/South Fork 57% to win\, by about 2 (projecte
+ d Edinburg/South Fork 56\, St. Elmo/Brownstown 53). Ratings through Dec. 2
+ 2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st-
+ elmo-brownstown-at-edinburg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st-
+ elmo-brownstown-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-south-central-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:South Central at St. Elmo/Brownstown
+DESCRIPTION:Forecast: St. Elmo/Brownstown 78% to win\, by about 11 (project
+ ed St. Elmo/Brownstown 62\, South Central 51). Ratings through Dec. 22. ht
+ tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-south-ce
+ ntral-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-sou
+ th-central-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-st-elmo-brownstown-at-sandoval@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:St. Elmo/Brownstown at Sandoval
+DESCRIPTION:Forecast: St. Elmo/Brownstown 92% to win\, by about 22 (project
+ ed Sandoval 48\, St. Elmo/Brownstown 70). Ratings through Dec. 22. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-st-elmo-brown
+ stown-at-sandoval
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-st-
+ elmo-brownstown-at-sandoval
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-altamont-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Altamont at St. Elmo/Brownstown
+DESCRIPTION:Forecast: Altamont 80% to win\, by about 12 (projected St. Elmo
+ /Brownstown 50\, Altamont 62). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-12-altamont-at-st-elmo-brow
+ nstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-alt
+ amont-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-st-elmo-brownstown-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:St. Elmo/Brownstown at Ramsey
+DESCRIPTION:Forecast: St. Elmo/Brownstown 99% to win\, by about 37 (project
+ ed Ramsey 39\, St. Elmo/Brownstown 76). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-16-st-elmo-brownst
+ own-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-st-
+ elmo-brownstown-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-chbc-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:CHBC at St. Elmo/Brownstown
+DESCRIPTION:Forecast: St. Elmo/Brownstown 64% to win\, by about 5 (projecte
+ d St. Elmo/Brownstown 60\, CHBC 55). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-02-19-chbc-at-st-elmo-br
+ ownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-chb
+ c-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-cowden-herrick-beecher-city-at-st-elmo-brownstown@sicry
+ stalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Cowden-Herrick/Beecher City at St. Elmo/Brownstown
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-02-19-cowden-herrick-beecher-city-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cow
+ den-herrick-beecher-city-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

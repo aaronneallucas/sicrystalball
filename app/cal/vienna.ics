@@ -1,0 +1,343 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vienna basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-joppa-maple-grove-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Vienna 88\, Joppa-Maple Grove 9
+DESCRIPTION:Joppa-Maple Grove at Vienna https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-23-joppa-maple-grove-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-jop
+ pa-maple-grove-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-mounds-meridian-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Vienna 61\, Mounds Meridian 44
+DESCRIPTION:Mounds Meridian at Vienna https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-24-mounds-meridian-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-mou
+ nds-meridian-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-cairo-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Cairo 72\, Vienna 56
+DESCRIPTION:Cairo at Vienna https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-11-25-cairo-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-cai
+ ro-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-eldorado-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Vienna 59\, Eldorado 32
+DESCRIPTION:Eldorado at Vienna https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-27-eldorado-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-eld
+ orado-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-massac-county-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Massac County 54\, Vienna 48
+DESCRIPTION:Massac County at Vienna https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-28-massac-county-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mas
+ sac-county-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-ballard-county-ky-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Vienna 47\, Ballard County (KY.) 37
+DESCRIPTION:Ballard County (KY.) at Vienna https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-05-ballard-county-ky-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-bal
+ lard-county-ky-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-vienna-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Carterville 53\, Vienna 47
+DESCRIPTION:Vienna at Carterville https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-08-vienna-at-carterville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-vie
+ nna-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-zeigler-royalton-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Vienna 47\, Zeigler-Royalton 37
+DESCRIPTION:Zeigler-Royalton at Vienna https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-11-zeigler-royalton-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-zei
+ gler-royalton-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-vienna-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Trico 62\, Vienna 54
+DESCRIPTION:Vienna at Trico https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-12-vienna-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-vie
+ nna-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-johnston-city-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Vienna 68\, Johnston City 52
+DESCRIPTION:Johnston City at Vienna https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-19-johnston-city-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-joh
+ nston-city-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-vienna-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Vienna vs. Anna-Jonesboro
+DESCRIPTION:Forecast: Anna-Jonesboro 75% to win\, by about 10 (projected An
+ na-Jonesboro 58\, Vienna 49). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-26-vienna-at-anna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-vie
+ nna-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-vienna-at-sesser-valier@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Vienna vs. Sesser-Valier
+DESCRIPTION:Forecast: Vienna 67% to win\, by about 6 (projected Sesser-Vali
+ er 50\, Vienna 56). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-05-vienna-at-sesser-valier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-vie
+ nna-at-sesser-valier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-vienna-at-zeigler-royalton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Vienna at Zeigler-Royalton
+DESCRIPTION:Forecast: Vienna 90% to win\, by about 19 (projected Zeigler-Ro
+ yalton 42\, Vienna 61). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-08-vienna-at-zeigler-royalton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-vie
+ nna-at-zeigler-royalton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-goreville-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Goreville at Vienna
+DESCRIPTION:Forecast: Goreville 94% to win\, by about 24 (projected Vienna 
+ 40\, Goreville 65). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-09-goreville-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-gor
+ eville-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-vienna-at-trico@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Vienna at Trico
+DESCRIPTION:Forecast: Trico 70% to win\, by about 7 (projected Trico 54\, V
+ ienna 47). Ratings through Dec. 22. https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2027-01-12-vienna-at-trico
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-vie
+ nna-at-trico
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-anna-jonesboro-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Anna-Jonesboro at Vienna
+DESCRIPTION:Forecast: Anna-Jonesboro 73% to win\, by about 9 (projected Vie
+ nna 49\, Anna-Jonesboro 58). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-16-anna-jonesboro-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-ann
+ a-jonesboro-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-vienna-at-zeigler-royalton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Vienna at Zeigler-Royalton
+DESCRIPTION:Forecast: Vienna 90% to win\, by about 19 (projected Zeigler-Ro
+ yalton 42\, Vienna 61). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-26-vienna-at-zeigler-royalton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-vie
+ nna-at-zeigler-royalton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-vienna-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Vienna at Christopher
+DESCRIPTION:Forecast: Vienna 95% to win\, by about 26 (projected Christophe
+ r 35\, Vienna 61). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-29-vienna-at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-vie
+ nna-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-sesser-valier-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sesser-Valier at Vienna
+DESCRIPTION:Forecast: Vienna 69% to win\, by about 7 (projected Vienna 57\,
+  Sesser-Valier 50). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-30-sesser-valier-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-ses
+ ser-valier-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-vienna-at-herrin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Vienna at Herrin
+DESCRIPTION:Forecast: Herrin 92% to win\, by about 22 (projected Herrin 66\
+ , Vienna 44). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-02-02-vienna-at-herrin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-vie
+ nna-at-herrin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-vienna-at-johnston-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Vienna at Johnston City
+DESCRIPTION:Forecast: Vienna 96% to win\, by about 27 (projected Johnston C
+ ity 41\, Vienna 68). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-05-vienna-at-johnston-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-vie
+ nna-at-johnston-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-vienna-at-norris-city-omaha-enfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Vienna at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 74% to win\, by about 9 (pr
+ ojected Norris City-Omaha-Enfield 59\, Vienna 50). Ratings through Dec. 22
+ . https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-vien
+ na-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-vie
+ nna-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-christopher-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Christopher at Vienna
+DESCRIPTION:Forecast: Vienna 96% to win\, by about 28 (projected Vienna 62\
+ , Christopher 34). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-12-christopher-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-chr
+ istopher-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-west-frankfort-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:West Frankfort at Vienna
+DESCRIPTION:Forecast: West Frankfort 54% to win\, by about 1 (projected Vie
+ nna 53\, West Frankfort 54). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-16-west-frankfort-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-wes
+ t-frankfort-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-20-vienna-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Vienna at Goreville
+DESCRIPTION:Forecast: Goreville 95% to win\, by about 26 (projected Gorevil
+ le 66\, Vienna 39). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-20-vienna-at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-20-vie
+ nna-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

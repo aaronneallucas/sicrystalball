@@ -1,0 +1,182 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Edinburg/South Fork basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-litchfield-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Edinburg/South Fork 52\, Litchfield 51
+DESCRIPTION:Litchfield vs. Edinburg/South Fork https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-23-litchfield-at-edinburg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-lit
+ chfield-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-illini-central-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Edinburg/South Fork 54\, Illini Central 32
+DESCRIPTION:Illini Central vs. Edinburg/South Fork https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-11-24-illini-central-at-edinburg-sou
+ th-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-ill
+ ini-central-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-clinton-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Edinburg/South Fork 54\, Clinton 49
+DESCRIPTION:Clinton vs. Edinburg/South Fork https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-clinton-at-edinburg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-cli
+ nton-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-delavan-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Edinburg/South Fork 60\, Delavan 48
+DESCRIPTION:Delavan vs. Edinburg/South Fork https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-28-delavan-at-edinburg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-del
+ avan-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-carlinville-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T190000
+DTEND;TZID=America/Chicago:20261205T200030
+SUMMARY:Final: Edinburg/South Fork 58\, Carlinville 38
+DESCRIPTION:Carlinville at Edinburg/South Fork https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-05-carlinville-at-edinburg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-car
+ linville-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-bunker-hill-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Edinburg/South Fork 46\, Bunker Hill 42
+DESCRIPTION:Bunker Hill at Edinburg/South Fork https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-14-bunker-hill-at-edinburg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-bun
+ ker-hill-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-edinburg-south-fork-at-central-a-m@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Central A&M 58\, Edinburg/South Fork 48
+DESCRIPTION:Edinburg/South Fork at Central A&M https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-15-edinburg-south-fork-at-central-a-m
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-edi
+ nburg-south-fork-at-central-a-m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-gillespie-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Gillespie at Edinburg/South Fork
+DESCRIPTION:Forecast: Edinburg/South Fork 98% to win\, by about 32 (project
+ ed Edinburg/South Fork 65\, Gillespie 33). Ratings through Dec. 22. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gillespie-at
+ -edinburg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gil
+ lespie-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-11-edinburg-south-fork-at-mulberry-grove@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Edinburg/South Fork at Mulberry Grove
+DESCRIPTION:Forecast: Edinburg/South Fork 99% to win\, by about 40 (project
+ ed Mulberry Grove 31\, Edinburg/South Fork 71). Ratings through Dec. 22. h
+ ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-edinbur
+ g-south-fork-at-mulberry-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-edi
+ nburg-south-fork-at-mulberry-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-nokomis-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Nokomis at Edinburg/South Fork
+DESCRIPTION:Forecast: Edinburg/South Fork 65% to win\, by about 6 (projecte
+ d Edinburg/South Fork 54\, Nokomis 48). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nokomis-at-edin
+ burg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nok
+ omis-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-03-st-elmo-brownstown-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:St. Elmo/Brownstown at Edinburg/South Fork
+DESCRIPTION:Forecast: Edinburg/South Fork 57% to win\, by about 2 (projecte
+ d Edinburg/South Fork 56\, St. Elmo/Brownstown 53). Ratings through Dec. 2
+ 2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st-
+ elmo-brownstown-at-edinburg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st-
+ elmo-brownstown-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-edinburg-south-fork-at-ramsey@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Edinburg/South Fork at Ramsey
+DESCRIPTION:Forecast: Edinburg/South Fork 99% to win\, by about 39 (project
+ ed Ramsey 34\, Edinburg/South Fork 72). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-09-edinburg-south-
+ fork-at-ramsey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-edi
+ nburg-south-fork-at-ramsey
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

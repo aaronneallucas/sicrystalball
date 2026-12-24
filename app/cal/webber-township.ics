@@ -1,0 +1,292 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Webber Township basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-mounds-meridian-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Webber Township 83\, Mounds Meridian 75
+DESCRIPTION:Mounds Meridian at Webber Township https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-01-mounds-meridian-at-webber-township
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mou
+ nds-meridian-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-webber-township-at-richland-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T161500
+DTEND;TZID=America/Chicago:20261205T171530
+SUMMARY:Final: Richland County 71\, Webber Township 56
+DESCRIPTION:Webber Township vs. Richland County https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-05-webber-township-at-richland-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-web
+ ber-township-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-eldorado-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Webber Township 66\, Eldorado 59
+DESCRIPTION:Eldorado at Webber Township https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-08-eldorado-at-webber-township
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-eld
+ orado-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-webber-township-at-roxana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Roxana 63\, Webber Township 54
+DESCRIPTION:Webber Township at Roxana https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-11-webber-township-at-roxana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-web
+ ber-township-at-roxana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-cisne-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Webber Township 72\, Cisne 50
+DESCRIPTION:Cisne at Webber Township https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-cisne-at-webber-township
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-cis
+ ne-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-webber-township-at-north-clay@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: North Clay 70\, Webber Township 64
+DESCRIPTION:Webber Township at North Clay https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-18-webber-township-at-north-clay
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-web
+ ber-township-at-north-clay
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-webber-township-at-tuscola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Tuscola 70\, Webber Township 55
+DESCRIPTION:Webber Township at Tuscola https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-22-webber-township-at-tuscola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-web
+ ber-township-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-02-sesser-valier-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Sesser-Valier at Webber Township
+DESCRIPTION:Forecast: Webber Township 69% to win\, by about 7 (projected We
+ bber Township 62\, Sesser-Valier 55). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-01-02-sesser-valier-at-
+ webber-township
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-ses
+ ser-valier-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-webber-township-at-woodlawn@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Webber Township at Woodlawn
+DESCRIPTION:Forecast: Woodlawn 89% to win\, by about 18 (projected Woodlawn
+  68\, Webber Township 50). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-05-webber-township-at-woodlawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-web
+ ber-township-at-woodlawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-waltonville-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Waltonville at Webber Township
+DESCRIPTION:Forecast: Waltonville 87% to win\, by about 16 (projected Webbe
+ r Township 48\, Waltonville 65). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-08-waltonville-at-webber-
+ township
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-wal
+ tonville-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-webber-township-at-johnston-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Webber Township at Johnston City
+DESCRIPTION:Forecast: Webber Township 96% to win\, by about 27 (projected J
+ ohnston City 46\, Webber Township 73). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-01-12-webber-township-
+ at-johnston-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-web
+ ber-township-at-johnston-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-sandoval-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Sandoval at Webber Township
+DESCRIPTION:Forecast: Webber Township 93% to win\, by about 23 (projected W
+ ebber Township 72\, Sandoval 49). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-15-sandoval-at-webber-to
+ wnship
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-san
+ doval-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-red-hill-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Red Hill at Webber Township
+DESCRIPTION:Forecast: Webber Township 59% to win\, by about 3 (projected We
+ bber Township 61\, Red Hill 57). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-16-red-hill-at-webber-tow
+ nship
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-red
+ -hill-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-webber-township-at-wayne-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Webber Township at Wayne City
+DESCRIPTION:Forecast: Wayne City 51% to win\, by about 0 (projected Wayne C
+ ity 58\, Webber Township 58). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-26-webber-township-at-wayne-
+ city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-web
+ ber-township-at-wayne-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-webber-township-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Webber Township at Du Quoin
+DESCRIPTION:Forecast: Du Quoin 77% to win\, by about 10 (projected Du Quoin
+  67\, Webber Township 57). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-30-webber-township-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-web
+ ber-township-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-webber-township-at-norris-city-omaha-enfield@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Webber Township at Norris City-Omaha-Enfield
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 73% to win\, by about 9 (pr
+ ojected Norris City-Omaha-Enfield 64\, Webber Township 55). Ratings throug
+ h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
+ 2-05-webber-township-at-norris-city-omaha-enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-web
+ ber-township-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-10-webber-township-at-edwards-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Webber Township at Edwards County
+DESCRIPTION:Forecast: Webber Township 69% to win\, by about 7 (projected Ed
+ wards County 58\, Webber Township 65). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-10-webber-township-
+ at-edwards-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-web
+ ber-township-at-edwards-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-grayville-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Grayville at Webber Township
+DESCRIPTION:Forecast: Webber Township 96% to win\, by about 28 (projected W
+ ebber Township 73\, Grayville 45). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-02-12-grayville-at-webber-
+ township
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-gra
+ yville-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-webber-township-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Webber Township at Hardin County
+DESCRIPTION:Forecast: Hardin County 56% to win\, by about 2 (projected Hard
+ in County 59\, Webber Township 57). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-13-webber-township-at-
+ hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-web
+ ber-township-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-patoka-odin-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Patoka/Odin at Webber Township
+DESCRIPTION:Forecast: Patoka/Odin 59% to win\, by about 3 (projected Webber
+  Township 55\, Patoka/Odin 58). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-16-patoka-odin-at-webber-t
+ ownship
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-pat
+ oka-odin-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

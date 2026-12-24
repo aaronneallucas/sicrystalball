@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Petersburg PORTA basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-springfield-lutheran-at-petersburg-porta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Petersburg PORTA 56\, Springfield Lutheran 25
+DESCRIPTION:Springfield Lutheran vs. Petersburg PORTA https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-11-24-springfield-lutheran-at-pet
+ ersburg-porta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-spr
+ ingfield-lutheran-at-petersburg-porta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-triopia-at-petersburg-porta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Petersburg PORTA 46\, Triopia 41
+DESCRIPTION:Triopia vs. Petersburg PORTA https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-25-triopia-at-petersburg-porta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-tri
+ opia-at-petersburg-porta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-petersburg-porta-at-jacksonville-routt@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Jacksonville Routt 50\, Petersburg PORTA 48
+DESCRIPTION:Petersburg PORTA vs. Jacksonville Routt https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-27-petersburg-porta-at-jacksonvi
+ lle-routt
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-pet
+ ersburg-porta-at-jacksonville-routt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-north-mac-at-petersburg-porta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Petersburg PORTA 57\, North Mac 54
+DESCRIPTION:North Mac at Petersburg PORTA https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-15-north-mac-at-petersburg-porta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-nor
+ th-mac-at-petersburg-porta
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

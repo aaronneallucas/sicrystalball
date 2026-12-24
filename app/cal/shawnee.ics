@@ -1,0 +1,398 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shawnee basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-shawnee-at-galatia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Galatia 68\, Shawnee 38
+DESCRIPTION:Shawnee vs. Galatia https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-23-shawnee-at-galatia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-sha
+ wnee-at-galatia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-shawnee-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Cobden 52\, Shawnee 35
+DESCRIPTION:Shawnee at Cobden https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-24-shawnee-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-sha
+ wnee-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-shawnee-at-carterville-agape-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Carterville Agape Christian 49\, Shawnee 43
+DESCRIPTION:Shawnee vs. Carterville Agape Christian https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-25-shawnee-at-carterville-agape-
+ christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-sha
+ wnee-at-carterville-agape-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-carrier-mills-stonefort-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Shawnee 61\, Carrier Mills-Stonefort 47
+DESCRIPTION:Carrier Mills-Stonefort vs. Shawnee https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-27-carrier-mills-stonefort-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-car
+ rier-mills-stonefort-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-shawnee-at-dongola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Dongola 64\, Shawnee 57
+DESCRIPTION:Shawnee vs. Dongola https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-28-shawnee-at-dongola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-sha
+ wnee-at-dongola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-shawnee-at-elverado@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Elverado 60\, Shawnee 43
+DESCRIPTION:Shawnee at Elverado https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-01-shawnee-at-elverado
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-sha
+ wnee-at-elverado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-shawnee-at-paducah-ky-cca@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Paducah (KY.) CCA 63\, Shawnee 46
+DESCRIPTION:Shawnee at Paducah (KY.) CCA https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-03-shawnee-at-paducah-ky-cca
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-sha
+ wnee-at-paducah-ky-cca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-shawnee-at-eagle-ridge-mo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Eagle Ridge (MO.) 66\, Shawnee 57
+DESCRIPTION:Shawnee at Eagle Ridge (MO.) https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-07-shawnee-at-eagle-ridge-mo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-sha
+ wnee-at-eagle-ridge-mo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-carterville-agape-christian-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Shawnee 64\, Carterville Agape Christian 40
+DESCRIPTION:Carterville Agape Christian at Shawnee https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-10-carterville-agape-christian-at
+ -shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-car
+ terville-agape-christian-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-egyptian-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Shawnee 66\, Egyptian 49
+DESCRIPTION:Egyptian at Shawnee https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-11-egyptian-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-egy
+ ptian-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-shawnee-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Ullin Century 60\, Shawnee 34
+DESCRIPTION:Shawnee at Ullin Century https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-shawnee-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-sha
+ wnee-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-shawnee-at-mounds-meridian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Mounds Meridian 63\, Shawnee 37
+DESCRIPTION:Shawnee at Mounds Meridian https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-18-shawnee-at-mounds-meridian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-sha
+ wnee-at-mounds-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-shawnee-at-joppa-maple-grove@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Shawnee vs. Joppa-Maple Grove
+DESCRIPTION:Forecast: Shawnee 97% to win\, by about 29 (projected Joppa-Map
+ le Grove 39\, Shawnee 68). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-08-shawnee-at-joppa-maple-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-sha
+ wnee-at-joppa-maple-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-elverado-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Elverado at Shawnee
+DESCRIPTION:Forecast: Shawnee 54% to win\, by about 1 (projected Shawnee 54
+ \, Elverado 53). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-12-elverado-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-elv
+ erado-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-egyptian-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Egyptian at Shawnee
+DESCRIPTION:Forecast: Shawnee 77% to win\, by about 10 (projected Shawnee 5
+ 8\, Egyptian 48). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-16-egyptian-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-egy
+ ptian-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-18-shawnee-at-grayville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Shawnee vs. Grayville
+DESCRIPTION:Forecast: Grayville 74% to win\, by about 9 (projected Grayvill
+ e 59\, Shawnee 50). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-18-shawnee-at-grayville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-sha
+ wnee-at-grayville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-19-shawnee-at-zeigler-royalton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Shawnee at Zeigler-Royalton
+DESCRIPTION:Forecast: Zeigler-Royalton 87% to win\, by about 16 (projected 
+ Zeigler-Royalton 61\, Shawnee 44). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-19-shawnee-at-zeigler-r
+ oyalton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-sha
+ wnee-at-zeigler-royalton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-21-dongola-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Dongola vs. Shawnee
+DESCRIPTION:Forecast: Dongola 82% to win\, by about 13 (projected Shawnee 4
+ 7\, Dongola 60). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-21-dongola-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-don
+ gola-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-cobden-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Cobden at Shawnee
+DESCRIPTION:Forecast: Cobden 90% to win\, by about 19 (projected Shawnee 42
+ \, Cobden 60). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-01-26-cobden-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cob
+ den-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-28-shawnee-at-zeigler-royalton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Shawnee at Zeigler-Royalton
+DESCRIPTION:Forecast: Zeigler-Royalton 87% to win\, by about 16 (projected 
+ Zeigler-Royalton 61\, Shawnee 44). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-28-shawnee-at-zeigler-r
+ oyalton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-sha
+ wnee-at-zeigler-royalton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-dongola-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Dongola at Shawnee
+DESCRIPTION:Forecast: Dongola 80% to win\, by about 12 (projected Shawnee 4
+ 8\, Dongola 60). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-29-dongola-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-don
+ gola-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-01-shawnee-at-carrier-mills-stonefort@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Shawnee at Carrier Mills-Stonefort
+DESCRIPTION:Forecast: Shawnee 80% to win\, by about 12 (projected Carrier M
+ ills-Stonefort 44\, Shawnee 56). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-02-01-shawnee-at-carrier-mil
+ ls-stonefort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-sha
+ wnee-at-carrier-mills-stonefort
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-shawnee-at-dongola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Shawnee at Dongola
+DESCRIPTION:Forecast: Dongola 84% to win\, by about 14 (projected Dongola 6
+ 1\, Shawnee 47). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-05-shawnee-at-dongola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-sha
+ wnee-at-dongola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-08-shawnee-at-carterville-agape-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Shawnee at Carterville Agape Christian
+DESCRIPTION:Forecast: Shawnee 52% to win\, by about 1 (projected Cartervill
+ e Agape Christian 51\, Shawnee 52). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-08-shawnee-at-cartervi
+ lle-agape-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-sha
+ wnee-at-carterville-agape-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-shawnee-at-pope-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Shawnee at Pope County
+DESCRIPTION:Forecast: Pope County 89% to win\, by about 18 (projected Pope 
+ County 59\, Shawnee 42). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-09-shawnee-at-pope-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-sha
+ wnee-at-pope-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-ullin-century-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Ullin Century at Shawnee
+DESCRIPTION:Forecast: Ullin Century 97% to win\, by about 30 (projected Sha
+ wnee 37\, Ullin Century 67). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-09-ullin-century-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ull
+ in-century-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-pope-county-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Pope County at Shawnee
+DESCRIPTION:Forecast: Pope County 86% to win\, by about 16 (projected Shawn
+ ee 43\, Pope County 58). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-16-pope-county-at-shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-pop
+ e-county-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-17-shawnee-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Shawnee at Cobden
+DESCRIPTION:Forecast: Cobden 92% to win\, by about 21 (projected Cobden 61\
+ , Shawnee 41). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-02-17-shawnee-at-cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-sha
+ wnee-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-shawnee-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Shawnee at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 97% to win\, by about 32 (projected Ull
+ in Century 68\, Shawnee 36). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-19-shawnee-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-sha
+ wnee-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

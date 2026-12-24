@@ -1,0 +1,303 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anna-Jonesboro basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-chester-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Anna-Jonesboro 72\, Chester 65
+DESCRIPTION:Chester at Anna-Jonesboro https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-24-chester-at-anna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-che
+ ster-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-nashville-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Nashville 72\, Anna-Jonesboro 31
+DESCRIPTION:Nashville at Anna-Jonesboro https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-11-nashville-at-anna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-nas
+ hville-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-elverado-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Anna-Jonesboro 72\, Elverado 30
+DESCRIPTION:Elverado at Anna-Jonesboro https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-12-elverado-at-anna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-elv
+ erado-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-cairo-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Cairo 71\, Anna-Jonesboro 64
+DESCRIPTION:Cairo at Anna-Jonesboro https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-15-cairo-at-anna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-cai
+ ro-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-benton-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Anna-Jonesboro 63\, Benton 46
+DESCRIPTION:Benton at Anna-Jonesboro https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-18-benton-at-anna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-ben
+ ton-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-anna-jonesboro-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Massac County 51\, Anna-Jonesboro 45
+DESCRIPTION:Anna-Jonesboro at Massac County https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-19-anna-jonesboro-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-ann
+ a-jonesboro-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-anna-jonesboro-at-jackson-mo-saxony-lutheran@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Anna-Jonesboro 59\, Jackson (MO.) Saxony Lutheran 36
+DESCRIPTION:Anna-Jonesboro at Jackson (MO.) Saxony Lutheran https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-22-anna-jonesboro-at-jac
+ kson-mo-saxony-lutheran
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-ann
+ a-jonesboro-at-jackson-mo-saxony-lutheran
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-vienna-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Vienna vs. Anna-Jonesboro
+DESCRIPTION:Forecast: Anna-Jonesboro 75% to win\, by about 10 (projected An
+ na-Jonesboro 58\, Vienna 49). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-26-vienna-at-anna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-vie
+ nna-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-pinckneyville-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Pinckneyville at Anna-Jonesboro
+DESCRIPTION:Forecast: Anna-Jonesboro 56% to win\, by about 2 (projected Ann
+ a-Jonesboro 57\, Pinckneyville 55). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-01-05-pinckneyville-at-an
+ na-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-pin
+ ckneyville-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-anna-jonesboro-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Anna-Jonesboro at Du Quoin
+DESCRIPTION:Forecast: Du Quoin 52% to win\, by about 1 (projected Du Quoin 
+ 59\, Anna-Jonesboro 58). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-08-anna-jonesboro-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ann
+ a-jonesboro-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-09-anna-jonesboro-at-harrisburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Anna-Jonesboro at Harrisburg
+DESCRIPTION:Forecast: Anna-Jonesboro 71% to win\, by about 8 (projected Har
+ risburg 53\, Anna-Jonesboro 60). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-09-anna-jonesboro-at-harr
+ isburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-ann
+ a-jonesboro-at-harrisburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-west-frankfort-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:West Frankfort at Anna-Jonesboro
+DESCRIPTION:Forecast: Anna-Jonesboro 73% to win\, by about 8 (projected Ann
+ a-Jonesboro 60\, West Frankfort 51). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-15-west-frankfort-at-
+ anna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wes
+ t-frankfort-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-16-anna-jonesboro-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Anna-Jonesboro at Vienna
+DESCRIPTION:Forecast: Anna-Jonesboro 73% to win\, by about 9 (projected Vie
+ nna 49\, Anna-Jonesboro 58). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-16-anna-jonesboro-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-ann
+ a-jonesboro-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-anna-jonesboro-at-nashville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Anna-Jonesboro at Nashville
+DESCRIPTION:Forecast: Nashville 95% to win\, by about 25 (projected Nashvil
+ le 68\, Anna-Jonesboro 42). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-29-anna-jonesboro-at-nashville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-ann
+ a-jonesboro-at-nashville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-sparta-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sparta at Anna-Jonesboro
+DESCRIPTION:Forecast: Sparta 91% to win\, by about 20 (projected Anna-Jones
+ boro 49\, Sparta 69). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-30-sparta-at-anna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-spa
+ rta-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-hardin-county-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Hardin County at Anna-Jonesboro
+DESCRIPTION:Forecast: Anna-Jonesboro 75% to win\, by about 10 (projected An
+ na-Jonesboro 59\, Hardin County 50). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-02-02-hardin-county-at-a
+ nna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-har
+ din-county-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-anna-jonesboro-at-benton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Anna-Jonesboro at Benton
+DESCRIPTION:Forecast: Benton 51% to win\, by about 0 (projected Benton 55\,
+  Anna-Jonesboro 55). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-05-anna-jonesboro-at-benton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-ann
+ a-jonesboro-at-benton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-carterville-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Carterville at Anna-Jonesboro
+DESCRIPTION:Forecast: Carterville 69% to win\, by about 7 (projected Anna-J
+ onesboro 52\, Carterville 59). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-06-carterville-at-anna-jone
+ sboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-car
+ terville-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-anna-jonesboro-at-pinckneyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Anna-Jonesboro at Pinckneyville
+DESCRIPTION:Forecast: Anna-Jonesboro 51% to win\, by about 0 (projected Pin
+ ckneyville 56\, Anna-Jonesboro 56). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-09-anna-jonesboro-at-p
+ inckneyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ann
+ a-jonesboro-at-pinckneyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-du-quoin-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Du Quoin at Anna-Jonesboro
+DESCRIPTION:Forecast: Anna-Jonesboro 54% to win\, by about 1 (projected Ann
+ a-Jonesboro 59\, Du Quoin 58). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-02-12-du-quoin-at-anna-jonesbo
+ ro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-du-
+ quoin-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-anna-jonesboro-at-west-frankfort@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Anna-Jonesboro at West Frankfort
+DESCRIPTION:Forecast: Anna-Jonesboro 68% to win\, by about 6 (projected Wes
+ t Frankfort 52\, Anna-Jonesboro 59). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-02-19-anna-jonesboro-at-
+ west-frankfort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ann
+ a-jonesboro-at-west-frankfort
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

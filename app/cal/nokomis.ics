@@ -1,0 +1,357 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nokomis basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-nokomis-at-greenville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Greenville 51\, Nokomis 38
+DESCRIPTION:Nokomis at Greenville https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-24-nokomis-at-greenville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-nok
+ omis-at-greenville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-nokomis-at-arcola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Arcola 57\, Nokomis 44
+DESCRIPTION:Nokomis vs. Arcola https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-27-nokomis-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-nok
+ omis-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-georgetown-ridge-farm-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Nokomis 72\, Georgetown-Ridge Farm 53
+DESCRIPTION:Georgetown-Ridge Farm vs. Nokomis https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-28-georgetown-ridge-farm-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-geo
+ rgetown-ridge-farm-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-nokomis-at-neoga@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Neoga 51\, Nokomis 45
+DESCRIPTION:Nokomis at Neoga https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-11-28-nokomis-at-neoga
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-nok
+ omis-at-neoga
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-springfield-calvary-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Nokomis 54\, Springfield Calvary 41
+DESCRIPTION:Springfield Calvary at Nokomis https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-01-springfield-calvary-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-spr
+ ingfield-calvary-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-nokomis-at-auburn@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Auburn 46\, Nokomis 29
+DESCRIPTION:Nokomis at Auburn https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-04-nokomis-at-auburn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-nok
+ omis-at-auburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-nokomis-at-sullivan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Sullivan 54\, Nokomis 48
+DESCRIPTION:Nokomis at Sullivan https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-08-nokomis-at-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-nok
+ omis-at-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-mt-olive-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Nokomis 67\, Mt. Olive 34
+DESCRIPTION:Mt. Olive at Nokomis https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-11-mt-olive-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mt-
+ olive-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-carlinville-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261212T170000
+DTEND;TZID=America/Chicago:20261212T180030
+SUMMARY:Final: Nokomis 57\, Carlinville 31
+DESCRIPTION:Carlinville vs. Nokomis https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-12-carlinville-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-car
+ linville-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-pana-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Nokomis 57\, Pana 53
+DESCRIPTION:Pana at Nokomis https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-15-pana-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-pan
+ a-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-nokomis-at-new-berlin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: New Berlin 65\, Nokomis 63
+DESCRIPTION:Nokomis at New Berlin https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-18-nokomis-at-new-berlin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-nok
+ omis-at-new-berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-litchfield-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Nokomis 66\, Litchfield 61
+DESCRIPTION:Litchfield at Nokomis https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-22-litchfield-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-lit
+ chfield-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-nokomis-at-altamont@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Nokomis vs. Altamont
+DESCRIPTION:Forecast: Altamont 87% to win\, by about 16 (projected Altamont
+  61\, Nokomis 45). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-26-nokomis-at-altamont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-nok
+ omis-at-altamont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-shelbyville-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Shelbyville vs. Nokomis
+DESCRIPTION:Forecast: Shelbyville 81% to win\, by about 12 (projected Nokom
+ is 49\, Shelbyville 62). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-26-shelbyville-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-she
+ lbyville-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-greenville-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Greenville vs. Nokomis
+DESCRIPTION:Forecast: Greenville 77% to win\, by about 11 (projected Nokomi
+ s 49\, Greenville 60). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-28-greenville-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-gre
+ enville-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-nokomis-at-pana@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Nokomis vs. Pana
+DESCRIPTION:Forecast: Pana 69% to win\, by about 7 (projected Pana 57\, Nok
+ omis 50). Ratings through Dec. 22. https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-29-nokomis-at-pana
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-nok
+ omis-at-pana
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-06-centralia-corl-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Centralia CORL at Nokomis
+DESCRIPTION:Forecast: Nokomis 79% to win\, by about 11 (projected Nokomis 5
+ 6\, Centralia CORL 45). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-06-centralia-corl-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-cen
+ tralia-corl-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-nokomis-at-lincolnwood-morrisonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Nokomis at Lincolnwood/Morrisonville
+DESCRIPTION:Forecast: Nokomis 81% to win\, by about 12 (projected Lincolnwo
+ od/Morrisonville 43\, Nokomis 55). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-08-nokomis-at-lincolnwo
+ od-morrisonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-nok
+ omis-at-lincolnwood-morrisonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-nokomis-at-edinburg-south-fork@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Nokomis at Edinburg/South Fork
+DESCRIPTION:Forecast: Edinburg/South Fork 65% to win\, by about 6 (projecte
+ d Edinburg/South Fork 54\, Nokomis 48). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nokomis-at-edin
+ burg-south-fork
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nok
+ omis-at-edinburg-south-fork
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-macon-meridian-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Macon Meridian at Nokomis
+DESCRIPTION:Forecast: Nokomis 81% to win\, by about 13 (projected Nokomis 5
+ 8\, Macon Meridian 46). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-29-macon-meridian-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-mac
+ on-meridian-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-springfield-calvary-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Springfield Calvary at Nokomis
+DESCRIPTION:Forecast: Nokomis 80% to win\, by about 12 (projected Nokomis 5
+ 7\, Springfield Calvary 45). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-05-springfield-calvary-at-nok
+ omis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-spr
+ ingfield-calvary-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-hillsboro-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Hillsboro at Nokomis
+DESCRIPTION:Forecast: Hillsboro 51% to win\, by about 0 (projected Nokomis 
+ 54\, Hillsboro 55). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-06-hillsboro-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-hil
+ lsboro-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-pawnee-at-nokomis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Pawnee at Nokomis
+DESCRIPTION:Forecast: Pawnee 68% to win\, by about 6 (projected Nokomis 49\
+ , Pawnee 56). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-02-09-pawnee-at-nokomis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-paw
+ nee-at-nokomis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-11-nokomis-at-bunker-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Nokomis at Bunker Hill
+DESCRIPTION:Forecast: Bunker Hill 66% to win\, by about 6 (projected Bunker
+  Hill 52\, Nokomis 46). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-02-11-nokomis-at-bunker-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-nok
+ omis-at-bunker-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-nokomis-at-south-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Nokomis at South County
+DESCRIPTION:Forecast: South County 79% to win\, by about 11 (projected Sout
+ h County 58\, Nokomis 47). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-12-nokomis-at-south-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-nok
+ omis-at-south-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-nokomis-at-tri-city-sangamon-valley@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Nokomis at Tri-City/Sangamon Valley
+DESCRIPTION:Forecast: Nokomis 89% to win\, by about 18 (projected Tri-City/
+ Sangamon Valley 41\, Nokomis 59). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-16-nokomis-at-tri-city-s
+ angamon-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-nok
+ omis-at-tri-city-sangamon-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

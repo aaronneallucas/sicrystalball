@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pleasant Plains basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-05-pana-at-pleasant-plains@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T160000
+DTEND;TZID=America/Chicago:20261205T170030
+SUMMARY:Final: Pleasant Plains 62\, Pana 54
+DESCRIPTION:Pana vs. Pleasant Plains https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-05-pana-at-pleasant-plains
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-pan
+ a-at-pleasant-plains
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-pleasant-plains-at-tolono-unity@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Tolono Unity 59\, Pleasant Plains 47
+DESCRIPTION:Pleasant Plains at Tolono Unity https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-18-pleasant-plains-at-tolono-unity
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-ple
+ asant-plains-at-tolono-unity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-north-mac-at-pleasant-plains@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Pleasant Plains 63\, North Mac 38
+DESCRIPTION:North Mac at Pleasant Plains https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-19-north-mac-at-pleasant-plains
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-nor
+ th-mac-at-pleasant-plains
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-pleasant-plains-at-dixon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T163000
+DTEND;TZID=America/Chicago:20261228T173030
+SUMMARY:Pleasant Plains vs. Dixon
+DESCRIPTION:Forecast: Dixon 52% to win\, by about 1 (projected Dixon 54\, P
+ leasant Plains 53). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-28-pleasant-plains-at-dixon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ple
+ asant-plains-at-dixon
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

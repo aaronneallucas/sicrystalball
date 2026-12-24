@@ -1,0 +1,344 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sparta basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-waterloo-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Sparta 74\, Waterloo 45
+DESCRIPTION:Waterloo at Sparta https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-24-waterloo-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wat
+ erloo-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-taylorville-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Sparta 62\, Taylorville 52
+DESCRIPTION:Taylorville vs. Sparta https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-28-taylorville-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-tay
+ lorville-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-sesser-valier-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Sparta 75\, Sesser-Valier 46
+DESCRIPTION:Sesser-Valier vs. Sparta https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-01-sesser-valier-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-ses
+ ser-valier-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-cairo-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Sparta 88\, Cairo 59
+DESCRIPTION:Cairo vs. Sparta https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-02-cairo-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-cai
+ ro-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-herrin-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Sparta 71\, Herrin 57
+DESCRIPTION:Herrin vs. Sparta https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-04-herrin-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-her
+ rin-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-murphysboro-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Sparta 63\, Murphysboro 46
+DESCRIPTION:Murphysboro vs. Sparta https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-05-murphysboro-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mur
+ physboro-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-carlyle-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Sparta 78\, Carlyle 57
+DESCRIPTION:Carlyle at Sparta https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-11-carlyle-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-car
+ lyle-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-wesclin-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Sparta 77\, Wesclin 72
+DESCRIPTION:Wesclin at Sparta https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-15-wesclin-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-wes
+ clin-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-sparta-at-okawville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Sparta 78\, Okawville 56
+DESCRIPTION:Sparta at Okawville https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-18-sparta-at-okawville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-spa
+ rta-at-okawville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-salem-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261219T140000
+DTEND;TZID=America/Chicago:20261219T150030
+SUMMARY:Final: Sparta 70\, Salem 65
+DESCRIPTION:Salem vs. Sparta https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-19-salem-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-sal
+ em-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-east-alton-wood-river-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Sparta 81\, East Alton-Wood River 24
+DESCRIPTION:East Alton-Wood River at Sparta https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-22-east-alton-wood-river-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-eas
+ t-alton-wood-river-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-steeleville-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261228T160000
+DTEND;TZID=America/Chicago:20261228T170030
+SUMMARY:Steeleville vs. Sparta
+DESCRIPTION:Forecast: Sparta 99% to win\, by about 44 (projected Sparta 79\
+ , Steeleville 35). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-28-steeleville-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ste
+ eleville-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-04-chester-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Chester at Sparta
+DESCRIPTION:Forecast: Sparta 92% to win\, by about 22 (projected Sparta 70\
+ , Chester 49). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-01-04-chester-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-che
+ ster-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-red-bud-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Red Bud at Sparta
+DESCRIPTION:Forecast: Sparta 99% to win\, by about 38 (projected Sparta 75\
+ , Red Bud 38). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-01-08-red-bud-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-red
+ -bud-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-11-sparta-at-edwardsville-metro-east-lutheran@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Sparta at Edwardsville Metro-East Lutheran
+DESCRIPTION:Forecast: Sparta >99% to win\, by about 53 (projected Edwardsvi
+ lle Metro-East Lutheran 33\, Sparta 86). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-sparta-at-edwa
+ rdsville-metro-east-lutheran
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-spa
+ rta-at-edwardsville-metro-east-lutheran
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-sparta-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Sparta at Breese Central
+DESCRIPTION:Forecast: Sparta 68% to win\, by about 6 (projected Breese Cent
+ ral 54\, Sparta 61). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-12-sparta-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-spa
+ rta-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-wesclin-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Wesclin at Sparta
+DESCRIPTION:Forecast: Sparta 65% to win\, by about 6 (projected Sparta 62\,
+  Wesclin 57). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-15-wesclin-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wes
+ clin-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-carlyle-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Carlyle at Sparta
+DESCRIPTION:Forecast: Sparta 95% to win\, by about 26 (projected Sparta 71\
+ , Carlyle 45). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-01-29-carlyle-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-car
+ lyle-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-sparta-at-anna-jonesboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sparta at Anna-Jonesboro
+DESCRIPTION:Forecast: Sparta 91% to win\, by about 20 (projected Anna-Jones
+ boro 49\, Sparta 69). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-30-sparta-at-anna-jonesboro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-spa
+ rta-at-anna-jonesboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-sparta-at-east-alton-wood-river@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Sparta at East Alton-Wood River
+DESCRIPTION:Forecast: Sparta >99% to win\, by about 51 (projected East Alto
+ n-Wood River 30\, Sparta 82). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-02-sparta-at-east-alton-wood
+ -river
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-spa
+ rta-at-east-alton-wood-river
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-okawville-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Okawville at Sparta
+DESCRIPTION:Forecast: Sparta 91% to win\, by about 21 (projected Sparta 71\
+ , Okawville 50). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-05-okawville-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-oka
+ wville-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-sparta-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Sparta vs. Goreville
+DESCRIPTION:Forecast: Sparta 66% to win\, by about 6 (projected Goreville 5
+ 5\, Sparta 60). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-06-sparta-at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-spa
+ rta-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-steeleville-at-sparta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Steeleville at Sparta
+DESCRIPTION:Forecast: Sparta 99% to win\, by about 46 (projected Sparta 80\
+ , Steeleville 34). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-09-steeleville-at-sparta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ste
+ eleville-at-sparta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-sparta-at-chester@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Sparta at Chester
+DESCRIPTION:Forecast: Sparta 90% to win\, by about 20 (projected Chester 50
+ \, Sparta 69). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-02-12-sparta-at-chester
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-spa
+ rta-at-chester
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-sparta-at-red-bud@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Sparta at Red Bud
+DESCRIPTION:Forecast: Sparta 98% to win\, by about 36 (projected Red Bud 39
+ \, Sparta 74). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-02-16-sparta-at-red-bud
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-spa
+ rta-at-red-bud
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

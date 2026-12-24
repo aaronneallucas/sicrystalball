@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Springfield Lutheran basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-springfield-lutheran-at-jacksonville-routt@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Jacksonville Routt 50\, Springfield Lutheran 41
+DESCRIPTION:Springfield Lutheran vs. Jacksonville Routt https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-11-23-springfield-lutheran-at-j
+ acksonville-routt
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-spr
+ ingfield-lutheran-at-jacksonville-routt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-springfield-lutheran-at-petersburg-porta@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Petersburg PORTA 56\, Springfield Lutheran 25
+DESCRIPTION:Springfield Lutheran vs. Petersburg PORTA https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-11-24-springfield-lutheran-at-pet
+ ersburg-porta
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-spr
+ ingfield-lutheran-at-petersburg-porta
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-springfield-lutheran-at-triopia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Triopia 63\, Springfield Lutheran 43
+DESCRIPTION:Springfield Lutheran vs. Triopia https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-27-springfield-lutheran-at-triopia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-spr
+ ingfield-lutheran-at-triopia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-lincolnwood-morrisonville-at-springfield-lutheran@sicry
+ stalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Springfield Lutheran 61\, Lincolnwood/Morrisonville 53
+DESCRIPTION:Lincolnwood/Morrisonville vs. Springfield Lutheran https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-11-28-lincolnwood-morris
+ onville-at-springfield-lutheran
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-lin
+ colnwood-morrisonville-at-springfield-lutheran
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-springfield-lutheran-at-bunker-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Bunker Hill 59\, Springfield Lutheran 46
+DESCRIPTION:Springfield Lutheran at Bunker Hill https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-11-springfield-lutheran-at-bunker-hi
+ ll
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-spr
+ ingfield-lutheran-at-bunker-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-springfield-lutheran-at-litchfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Springfield Lutheran at Litchfield
+DESCRIPTION:Forecast: Litchfield 62% to win\, by about 4 (projected Litchfi
+ eld 54\, Springfield Lutheran 50). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-05-springfield-lutheran
+ -at-litchfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-spr
+ ingfield-lutheran-at-litchfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-springfield-lutheran-at-carlinville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Springfield Lutheran at Carlinville
+DESCRIPTION:Forecast: Springfield Lutheran 66% to win\, by about 6 (project
+ ed Carlinville 48\, Springfield Lutheran 54). Ratings through Dec. 22. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-springfie
+ ld-lutheran-at-carlinville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-spr
+ ingfield-lutheran-at-carlinville
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

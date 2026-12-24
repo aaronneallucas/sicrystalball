@@ -1,0 +1,349 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Massac County basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-eldorado-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Massac County 75\, Eldorado 64
+DESCRIPTION:Eldorado vs. Massac County https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-23-eldorado-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-eld
+ orado-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-mounds-meridian-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Massac County 73\, Mounds Meridian 43
+DESCRIPTION:Mounds Meridian vs. Massac County https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-25-mounds-meridian-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-mou
+ nds-meridian-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-massac-county-at-cairo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Cairo 86\, Massac County 84 (OT)
+DESCRIPTION:Massac County vs. Cairo https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-27-massac-county-at-cairo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mas
+ sac-county-at-cairo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-massac-county-at-vienna@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Massac County 54\, Vienna 48
+DESCRIPTION:Massac County at Vienna https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-28-massac-county-at-vienna
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mas
+ sac-county-at-vienna
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-massac-county-at-hardin-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Hardin County 66\, Massac County 60
+DESCRIPTION:Massac County at Hardin County https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-04-massac-county-at-hardin-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mas
+ sac-county-at-hardin-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-massac-county-at-mccracken-county-ky@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: McCracken County (KY.) 50\, Massac County 41
+DESCRIPTION:Massac County at McCracken County (KY.) https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-05-massac-county-at-mccracken-co
+ unty-ky
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mas
+ sac-county-at-mccracken-county-ky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-massac-county-at-johnston-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Massac County 75\, Johnston City 33
+DESCRIPTION:Massac County at Johnston City https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-08-massac-county-at-johnston-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-mas
+ sac-county-at-johnston-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-murphysboro-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Massac County 67\, Murphysboro 48
+DESCRIPTION:Murphysboro at Massac County https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-11-murphysboro-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mur
+ physboro-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-massac-county-at-hamilton-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Massac County 67\, Hamilton County 48
+DESCRIPTION:Massac County at Hamilton County https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-12-massac-county-at-hamilton-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-mas
+ sac-county-at-hamilton-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-massac-county-at-harrisburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Massac County 76\, Harrisburg 62
+DESCRIPTION:Massac County at Harrisburg https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-18-massac-county-at-harrisburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mas
+ sac-county-at-harrisburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-anna-jonesboro-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Massac County 51\, Anna-Jonesboro 45
+DESCRIPTION:Anna-Jonesboro at Massac County https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-19-anna-jonesboro-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-ann
+ a-jonesboro-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-hardin-county-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Hardin County vs. Massac County
+DESCRIPTION:Forecast: Massac County 78% to win\, by about 11 (projected Mas
+ sac County 62\, Hardin County 51). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2026-12-26-hardin-county-at-mas
+ sac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-har
+ din-county-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-05-massac-county-at-herrin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Massac County at Herrin
+DESCRIPTION:Forecast: Herrin 74% to win\, by about 9 (projected Herrin 63\,
+  Massac County 54). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-05-massac-county-at-herrin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mas
+ sac-county-at-herrin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-massac-county-at-carterville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Massac County at Carterville
+DESCRIPTION:Forecast: Carterville 67% to win\, by about 6 (projected Carter
+ ville 61\, Massac County 54). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-08-massac-county-at-cartervi
+ lle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mas
+ sac-county-at-carterville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-benton-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Benton at Massac County
+DESCRIPTION:Forecast: Massac County 63% to win\, by about 4 (projected Mass
+ ac County 60\, Benton 55). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-12-benton-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-ben
+ ton-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-salem-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Salem at Massac County
+DESCRIPTION:Forecast: Salem 73% to win\, by about 9 (projected Massac Count
+ y 54\, Salem 62). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-15-salem-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-sal
+ em-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-massac-county-at-murphysboro@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Massac County at Murphysboro
+DESCRIPTION:Forecast: Murphysboro 77% to win\, by about 10 (projected Murph
+ ysboro 62\, Massac County 52). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-29-massac-county-at-murphys
+ boro
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-mas
+ sac-county-at-murphysboro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-30-cairo-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Cairo at Massac County
+DESCRIPTION:Forecast: Cairo 58% to win\, by about 3 (projected Massac Count
+ y 61\, Cairo 64). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-30-cairo-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-cai
+ ro-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-massac-county-at-west-frankfort@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Massac County at West Frankfort
+DESCRIPTION:Forecast: Massac County 74% to win\, by about 9 (projected West
+  Frankfort 53\, Massac County 62). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-02-02-massac-county-at-wes
+ t-frankfort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mas
+ sac-county-at-west-frankfort
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-harrisburg-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Harrisburg at Massac County
+DESCRIPTION:Forecast: Massac County 81% to win\, by about 12 (projected Mas
+ sac County 65\, Harrisburg 52). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-05-harrisburg-at-massac-co
+ unty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-har
+ risburg-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-06-ullin-century-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Ullin Century at Massac County
+DESCRIPTION:Forecast: Massac County 89% to win\, by about 18 (projected Mas
+ sac County 64\, Ullin Century 46). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-02-06-ullin-century-at-mas
+ sac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-ull
+ in-century-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-herrin-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Herrin at Massac County
+DESCRIPTION:Forecast: Herrin 70% to win\, by about 7 (projected Massac Coun
+ ty 55\, Herrin 62). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-09-herrin-at-massac-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-her
+ rin-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-carterville-at-massac-county@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Carterville at Massac County
+DESCRIPTION:Forecast: Carterville 62% to win\, by about 4 (projected Massac
+  County 55\, Carterville 60). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-12-carterville-at-massac-cou
+ nty
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-car
+ terville-at-massac-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-13-massac-county-at-du-quoin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Massac County at Du Quoin
+DESCRIPTION:Forecast: Massac County 55% to win\, by about 2 (projected Du Q
+ uoin 59\, Massac County 61). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-13-massac-county-at-du-quoin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mas
+ sac-county-at-du-quoin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-massac-county-at-salem@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Massac County at Salem
+DESCRIPTION:Forecast: Salem 78% to win\, by about 11 (projected Salem 63\, 
+ Massac County 53). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-19-massac-county-at-salem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-mas
+ sac-county-at-salem
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

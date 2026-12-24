@@ -1,0 +1,293 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carterville Agape Christian basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-carterville-agape-christian-at-dongola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Dongola 63\, Carterville Agape Christian 46
+DESCRIPTION:Carterville Agape Christian vs. Dongola https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-23-carterville-agape-christian-a
+ t-dongola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-car
+ terville-agape-christian-at-dongola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-carterville-agape-christian-at-galatia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Galatia 58\, Carterville Agape Christian 54
+DESCRIPTION:Carterville Agape Christian vs. Galatia https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-24-carterville-agape-christian-a
+ t-galatia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-car
+ terville-agape-christian-at-galatia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-shawnee-at-carterville-agape-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Carterville Agape Christian 49\, Shawnee 43
+DESCRIPTION:Shawnee vs. Carterville Agape Christian https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-25-shawnee-at-carterville-agape-
+ christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-sha
+ wnee-at-carterville-agape-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-carterville-agape-christian-at-cobden@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Cobden 60\, Carterville Agape Christian 39
+DESCRIPTION:Carterville Agape Christian at Cobden https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-27-carterville-agape-christian-at-
+ cobden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-car
+ terville-agape-christian-at-cobden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-carrier-mills-stonefort-at-carterville-agape-christian@
+ sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Carterville Agape Christian 41\, Carrier Mills-Stonefort 32
+DESCRIPTION:Carrier Mills-Stonefort vs. Carterville Agape Christian https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-carrier-mills
+ -stonefort-at-carterville-agape-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-car
+ rier-mills-stonefort-at-carterville-agape-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-carterville-agape-christian-at-pope-county@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Pope County 59\, Carterville Agape Christian 31
+DESCRIPTION:Carterville Agape Christian at Pope County https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-04-carterville-agape-christia
+ n-at-pope-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-car
+ terville-agape-christian-at-pope-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-carterville-agape-christian-at-shawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Shawnee 64\, Carterville Agape Christian 40
+DESCRIPTION:Carterville Agape Christian at Shawnee https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-10-carterville-agape-christian-at
+ -shawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-car
+ terville-agape-christian-at-shawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-carterville-agape-christian-at-joppa-maple-grove@sicrys
+ talball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Carterville Agape Christian 72\, Joppa-Maple Grove 34
+DESCRIPTION:Carterville Agape Christian at Joppa-Maple Grove https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2026-12-18-carterville-agape-ch
+ ristian-at-joppa-maple-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-car
+ terville-agape-christian-at-joppa-maple-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-04-carterville-agape-christian-at-paducah-ky-cca@sicrystal
+ ball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Carterville Agape Christian at Paducah (KY.) CCA
+DESCRIPTION:Forecast: Paducah (KY.) CCA 94% to win\, by about 25 (projected
+  Paducah (KY.) CCA 63\, Carterville Agape Christian 38). Ratings through D
+ ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-0
+ 4-carterville-agape-christian-at-paducah-ky-cca
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-car
+ terville-agape-christian-at-paducah-ky-cca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-08-carterville-agape-christian-at-dongola@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Carterville Agape Christian at Dongola
+DESCRIPTION:Forecast: Dongola 86% to win\, by about 16 (projected Dongola 6
+ 0\, Carterville Agape Christian 44). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-08-carterville-agape-
+ christian-at-dongola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-car
+ terville-agape-christian-at-dongola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-cobden-at-carterville-agape-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Cobden at Carterville Agape Christian
+DESCRIPTION:Forecast: Cobden 91% to win\, by about 21 (projected Cartervill
+ e Agape Christian 39\, Cobden 60). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-12-cobden-at-cartervill
+ e-agape-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cob
+ den-at-carterville-agape-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-26-mounds-meridian-at-carterville-agape-christian@sicrysta
+ lball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Mounds Meridian at Carterville Agape Christian
+DESCRIPTION:Forecast: Mounds Meridian 95% to win\, by about 26 (projected C
+ arterville Agape Christian 41\, Mounds Meridian 67). Ratings through Dec. 
+ 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-mo
+ unds-meridian-at-carterville-agape-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-mou
+ nds-meridian-at-carterville-agape-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-28-dongola-at-carterville-agape-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Dongola at Carterville Agape Christian
+DESCRIPTION:Forecast: Dongola 83% to win\, by about 14 (projected Cartervil
+ le Agape Christian 45\, Dongola 59). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-28-dongola-at-carterv
+ ille-agape-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-don
+ gola-at-carterville-agape-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-carterville-agape-christian-at-ullin-century@sicrystalb
+ all
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Carterville Agape Christian at Ullin Century
+DESCRIPTION:Forecast: Ullin Century 98% to win\, by about 33 (projected Ull
+ in Century 67\, Carterville Agape Christian 34). Ratings through Dec. 22. 
+ https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-carter
+ ville-agape-christian-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-car
+ terville-agape-christian-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-01-carterville-agape-christian-at-egyptian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Carterville Agape Christian at Egyptian
+DESCRIPTION:Forecast: Carterville Agape Christian 68% to win\, by about 6 (
+ projected Egyptian 48\, Carterville Agape Christian 55). Ratings through D
+ ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-0
+ 1-carterville-agape-christian-at-egyptian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-car
+ terville-agape-christian-at-egyptian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-08-shawnee-at-carterville-agape-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Shawnee at Carterville Agape Christian
+DESCRIPTION:Forecast: Shawnee 52% to win\, by about 1 (projected Cartervill
+ e Agape Christian 51\, Shawnee 52). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-08-shawnee-at-cartervi
+ lle-agape-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-sha
+ wnee-at-carterville-agape-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-11-carterville-agape-christian-at-galatia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Carterville Agape Christian at Galatia
+DESCRIPTION:Forecast: Galatia 92% to win\, by about 21 (projected Galatia 6
+ 3\, Carterville Agape Christian 42). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-02-11-carterville-agape-
+ christian-at-galatia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-car
+ terville-agape-christian-at-galatia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-joppa-maple-grove-at-carterville-agape-christian@sicrys
+ talball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Joppa-Maple Grove at Carterville Agape Christian
+DESCRIPTION:Forecast: Carterville Agape Christian 96% to win\, by about 28 
+ (projected Carterville Agape Christian 67\, Joppa-Maple Grove 38). Ratings
+  through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game
+ -2027-02-12-joppa-maple-grove-at-carterville-agape-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-jop
+ pa-maple-grove-at-carterville-agape-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-15-carterville-agape-christian-at-zeigler-royalton@sicryst
+ alball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Carterville Agape Christian at Zeigler-Royalton
+DESCRIPTION:Forecast: Zeigler-Royalton 89% to win\, by about 18 (projected 
+ Zeigler-Royalton 60\, Carterville Agape Christian 42). Ratings through Dec
+ . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-
+ carterville-agape-christian-at-zeigler-royalton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-car
+ terville-agape-christian-at-zeigler-royalton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
