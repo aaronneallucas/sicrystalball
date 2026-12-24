@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#ec5f12">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Crystal Ball">
+<meta name="apple-mobile-web-app-title" content="Aaron's Crystal Ball">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <script>try{const t=JSON.parse(localStorage.getItem("cb:theme")||'"auto"');if(t!=="auto")document.documentElement.dataset.theme=t}catch(e){}</script>
 <title>Aaron's Crystal Ball</title>
@@ -408,7 +408,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 <section class="band" id="sim" hidden><div class="wrap" id="simbody"></div></section>
 <section class="band" id="about" hidden><div class="wrap">
   <h2>How it works</h2>
-  <p class="lede">Crystal Ball gives every team one number, a rating. The gap between two teams' ratings becomes a predicted margin, and the margin becomes a chance to win. Every day, all the ratings are refit from the whole season so far, so each result is judged against what we now know about both teams.</p>
+  <p class="lede">Aaron's Crystal Ball gives every team one number, a rating. The gap between two teams' ratings becomes a predicted margin, and the margin becomes a chance to win. Every day, all the ratings are refit from the whole season so far, so each result is judged against what we now know about both teams.</p>
   <div class="subtabs" role="tablist" aria-label="About">
     <button type="button" role="tab" data-ab="how" aria-selected="true">How it works</button>
     <button type="button" role="tab" data-ab="data" aria-selected="false">The data</button>
@@ -2346,7 +2346,7 @@ document.body.insertAdjacentHTML("beforeend", `
 
 // ---- wide screens: slim sticky bar with every section and the appearance switch ----
 const DTABS = ["next", "standings", "ratings", "teams", "shootouts", "simulations", "record", "history", "about"];
-document.querySelector("header.band").insertAdjacentHTML("beforebegin", `<nav id="dbar" aria-label="Sections"><a class="brand" href="#next"><img src="icons/icon-192.png" alt="" width="28" height="28"><span>Crystal Ball</span></a>
+document.querySelector("header.band").insertAdjacentHTML("beforebegin", `<nav id="dbar" aria-label="Sections"><a class="brand" href="#next"><img src="icons/icon-192.png" alt="" width="28" height="28"><span>Aaron's Crystal Ball</span></a>
   <div class="dl">${DTABS.map(k => `<a href="#${k}" data-db="${k}">${svgI(k === "next" ? "next" : k)}<span>${k === "about" ? "About" : TITLES[k]}</span></a>`).join("")}</div>
   <button type="button" id="dTheme" aria-label="Appearance"></button></nav>`);
 const THEMES = [["auto", "Match device", "◐"], ["light", "Light", "☀"], ["dark", "Dark", "☾"]];
@@ -2390,7 +2390,7 @@ $("bbMore").addEventListener("click", () => {
     <div class="mlinks">${MORE.map(k => `<a href="#${k}"${cur === k ? ' aria-current="page"' : ""}>${svgI(k)}${TITLES[k]}</a>`).join("")}</div>
     <p class="note" style="margin:0 0 6px;font-weight:600;color:var(--ink)">Appearance</p>
     <div class="seg" role="group" aria-label="Appearance">${[["auto", "Match phone"], ["light", "Light"], ["dark", "Dark"]].map(([k, n]) => `<button type="button" data-theme-set="${k}" aria-pressed="${themeNow() === k}">${n}</button>`).join("")}</div>
-    <p class="note" style="margin-top:14px">To add Crystal Ball to your home screen, open the site in Safari or Chrome and choose "Add to Home Screen." Starred teams are saved on this phone only.</p>`);
+    <p class="note" style="margin-top:14px">To add Aaron's Crystal Ball to your home screen, open the site in Safari or Chrome and choose "Add to Home Screen." Starred teams are saved on this phone only.</p>`);
 });
 $("sheetBody").addEventListener("click", e => {
   const b = e.target.closest("[data-theme-set]"); if (!b) return;
@@ -2928,10 +2928,10 @@ start();
 body.inner header.band{display:none}
 #dbar{display:none}
 @media (min-width:701px){
-  #dbar{display:flex;align-items:center;gap:6px;position:sticky;top:0;z-index:40;background:var(--band);color:#fff;padding:0 max(16px,calc((100vw - 1160px)/2));height:54px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+  #dbar{display:flex;align-items:center;gap:6px;position:sticky;top:0;z-index:40;background:var(--band);color:#fff;padding:0 16px 0 max(16px,calc((100vw - 1160px)/2));height:54px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
   #dbar .brand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:800 21px/1 "Barlow Condensed",sans-serif;margin-right:10px;white-space:nowrap}
   #dbar .brand img{border-radius:7px}
-  #dbar .dl{display:flex;flex-wrap:nowrap;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+  #dbar .dl{display:flex;align-items:center;margin:0;flex-wrap:nowrap;gap:2px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;flex:1;min-width:0}
   #dbar .dl::-webkit-scrollbar{display:none}
   #dbar .dl a{flex:none;display:flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:7px 9px;border-radius:9px;white-space:nowrap;opacity:.9}
   #dbar .dl a svg{width:17px;height:17px}
@@ -2943,11 +2943,11 @@ body.inner header.band{display:none}
   header h1{font-size:14px;font-family:Barlow,system-ui,sans-serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
   header #mTitle + p{display:none}
 }
-@media (min-width:701px) and (max-width:1420px){
+@media (min-width:701px) and (max-width:1640px){
   #dbar .dl a svg{display:none}
   #dbar .dl a{font-size:14px;padding:7px 8px}
 }
-@media (min-width:701px) and (max-width:960px){
+@media (min-width:701px) and (max-width:1180px){
   #dbar .brand span,#dTheme .tl{display:none}
 }
 @media (min-width:701px){
