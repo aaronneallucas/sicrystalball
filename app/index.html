@@ -622,6 +622,8 @@ footer a{color:inherit}
 <div id="tip" role="tooltip" hidden></div>
 <footer>Aaron's Crystal Ball: forecasts for Southern Illinois high school boys basketball. Scores and schedules from A Baseline View (abaselineview.com). Forecasts are estimates, not guarantees. Not affiliated with the IHSA, A Baseline View, any conference or any school.<br><span class="lic">All content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>: you may share and adapt it, with credit to Aaron's Crystal Ball.</span></footer>
 
+<script>if (new URLSearchParams(location.search).has("embed")) document.documentElement.classList.add("emb-mode");</script>
+<style>html.emb-mode body > :not(#embedBox){display:none!important}html.emb-mode body{margin:0;background:transparent;padding:0}</style>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -2799,6 +2801,142 @@ document.addEventListener("click", e => {
   navigator.clipboard?.writeText(text).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); }, () => {});
 });
 
+// ---------- Share images and embeds ----------
+// One "card model" per thing worth sharing (a game, a team, a tournament or title race, the rankings). It is drawn
+// two ways: as a 1200x675 picture for social media, and as a live HTML box for other sites (?embed=...).
+const SITE = "https://aaronneallucas.github.io/sicrystalball/app/";
+const pctS = x => x === 1 ? "✓" : x === 0 ? "–" : x >= 0.995 ? ">99%" : x < 0.005 ? "<1%" : Math.round(x * 100) + "%";
+function gameModel(id) {
+  const e = GAMES.get(id); if (!e) return null;
+  const pre = e.vs.filter(v => v.data_through < e.date && v.rated), f = pre[pre.length - 1] || e.vs[e.vs.length - 1];
+  const sep = e.site === "home" ? " at " : " vs. ", title = e.away + sep + e.home;
+  if (e.result) {
+    const g = e.result, hs = g.home === e.home ? g.hs : g.as, as = g.home === e.home ? g.as : g.hs, hw = hs > as;
+    const rows = [{name: e.away, color: col(e.away), val: String(as), bold: !hw}, {name: e.home, color: col(e.home), val: String(hs), bold: hw}];
+    const ph = f ? (f.home === e.home ? f.p : 1 - f.p) : null;
+    return {kicker: `Final · ${fmt(e.date)}`, title, rows, line: ph == null ? "" : `Forecast before tip-off: ${hw ? e.home : e.away} ${pctS(hw ? ph : 1 - ph)} to win.`, hash: id};
+  }
+  if (!f) return null;
+  const ph = f.home === e.home ? f.p : 1 - f.p, mg = f.home === e.home ? f.margin : -f.margin;
+  return {kicker: `Forecast · ${fmt(e.date)}${timeOf(e.date, e.home, e.away) ? " · " + timeOf(e.date, e.home, e.away) : ""}`, title,
+    rows: [{name: e.away, color: col(e.away), val: pctS(1 - ph), bold: ph < 0.5}, {name: e.home, color: col(e.home), val: pctS(ph), bold: ph >= 0.5}],
+    bar: [[col(e.away), 1 - ph], [col(e.home), ph]],
+    line: `Predicted: ${byTxt(e.home, e.away, mg)}${f.hs_pred != null ? ` (${f.home === e.home ? f.hs_pred : f.as_pred}–${f.home === e.home ? f.as_pred : f.hs_pred})` : ""}. Chance to win shown.`, hash: id};
+}
+function teamModel(t) {
+  if (!(t in R)) return null;
+  const all = Object.keys(R).filter(ranked).sort((x, y) => rating(y) - rating(x)), [w, l] = seasonRecord(t);
+  const up = [...versions().values()].filter(vs => vs[0].date > D.updated && (vs[0].home === t || vs[0].away === t)).map(vs => vs[vs.length - 1]).sort(byDate).slice(0, 5);
+  let rows, kick;
+  if (up.length) {
+    kick = "Next games · chance to win";
+    rows = up.map(f => { const home = f.home === t, o = home ? f.away : f.home, p = home ? f.p : 1 - f.p; return {name: `${short(f.date)} ${f.neutral ? "vs." : home ? "vs." : "at"} ${o}`, color: col(o), val: pctS(p), bold: p >= 0.5}; });
+  } else {
+    kick = "Latest results";
+    rows = D.games.filter(g => g.home === t || g.away === t).sort((a, b) => a.date < b.date ? 1 : -1).slice(0, 5).map(g => { const x = scoreTxt(g, t); return {name: `${short(g.date)} ${g.home === t ? "vs." : "at"} ${x.o}`, color: col(x.o), val: x.s, bold: x.w}; });
+  }
+  return {kicker: kick, title: t, color: col(t), rows, line: `${w}-${l} this season · rating ${Math.round(rating(t))}${all.includes(t) ? `, #${all.indexOf(t) + 1} of ${all.length}` : ""}${confLabel(t) ? " · " + confLabel(t) : ""}`, hash: tslug(t)};
+}
+function simModel(slug) {
+  const S = D.sims || {}, ti = (S.titles || []).find(x => x.slug === slug), tr = (S.tournaments || []).find(x => x.slug === slug);
+  if (ti) {
+    const nm = (ti.conf === "SIRR" ? "River-to-River" : ti.conf) + (ti.div ? " " + ti.div : "");
+    return {kicker: "League title · chance of finishing first", title: nm, rows: ti.teams.slice(0, 8).map(r => ({name: `${r.team} (${r.w}-${r.l})`, color: col(r.team), val: pctS(r.title), bold: r.title >= 0.5})),
+      line: `From ${(S.n || 10000).toLocaleString()} simulations of the rest of the season. Ties for first count.`, hash: "sim-" + slug};
+  }
+  if (tr) {
+    const rr = tr.kind === "rr", v = r => rr ? r.best : r.place ? r.place[0] : r.champ || 0;
+    return {kicker: rr ? "Tournament · chance of the best record" : "Tournament · chance to win it", title: tr.short || tr.name, rows: [...tr.teams].sort((a, b) => v(b) - v(a)).slice(0, 8).map(r => ({name: r.team, color: col(r.team), val: pctS(v(r)), bold: v(r) >= 0.5})),
+      line: `From ${(S.n || 10000).toLocaleString()} simulations.`, hash: "sim-" + slug};
+  }
+  return null;
+}
+function rankModel() {
+  const eds = editions(); if (!eds.length) return null;
+  const now = rankAt(eds[0]), was = rankAt(addDays(eds[0], -7));
+  return {kicker: `Power rankings · week ending ${short(eds[0])}`, title: "Top 10", rows: now.order.slice(0, 10).map((t, i) => {
+    const q = was.pos.get(t), mv = q ? q - (i + 1) : null; return {name: `${i + 1}. ${t}${mv ? (mv > 0 ? `  ▲${mv}` : `  ▼${-mv}`) : ""}`, color: col(t), val: String(Math.round(now.r.get(t)))};
+  }), line: "Ranked by rating; arrows compare with a week earlier.", hash: "rankings"};
+}
+const modelFor = key => key === "rankings" ? rankModel() : key.startsWith("game-") ? gameModel(key) : key.startsWith("team-") ? teamModel(Object.keys(R).find(t => tslug(t) === key)) : key.startsWith("sim-") ? simModel(key.slice(4)) : null;
+// ---- picture ----
+function drawCard(m) {
+  const W = 1200, H = 675, c = document.createElement("canvas"); c.width = W; c.height = H;
+  const x = c.getContext("2d"), probe = document.createElement("i");
+  probe.style.cssText = "position:absolute;visibility:hidden;color:var(--band)"; document.body.append(probe);
+  const rgb = getComputedStyle(probe).color.match(/\d+(\.\d+)?/g)?.slice(0, 3).map(Number) || [236, 95, 23]; probe.remove();
+  const band = "#" + rgb.map(v => Math.round(v).toString(16).padStart(2, "0")).join("");
+  const F = (w, s) => `${w} ${s}px Barlow, "Helvetica Neue", Arial, sans-serif`, FC = (w, s) => `${w} ${s}px "Barlow Condensed", "Arial Narrow", Arial, sans-serif`;
+  const fit = (txt, font, max) => { x.font = font; if (x.measureText(txt).width <= max) return txt; let t = txt; while (t.length > 1 && x.measureText(t + "…").width > max) t = t.slice(0, -1); return t + "…"; };
+  x.fillStyle = "#ffffff"; x.fillRect(0, 0, W, H);
+  x.fillStyle = m.color && /^#[0-9a-f]{6}/i.test(m.color) ? m.color : band; x.fillRect(0, 0, W, 110);
+  const hdrDark = (() => { const h = x.fillStyle.replace("#", ""); const n = parseInt(h.slice(0, 6), 16); return ((n >> 16) * 0.299 + ((n >> 8) & 255) * 0.587 + (n & 255) * 0.114) > 170; })();
+  x.fillStyle = hdrDark ? "#141215" : "#ffffff"; x.font = FC(800, 40); x.textBaseline = "middle"; x.fillText("Aaron's Crystal Ball", 56, 56);
+  x.font = F(600, 24); x.textAlign = "right"; x.fillText(fit(m.kicker, F(600, 24), 620), W - 56, 57); x.textAlign = "left";
+  x.fillStyle = "#141215"; x.font = FC(800, 64); x.fillText(fit(m.title, FC(800, 64), W - 112), 56, 175);
+  const n = m.rows.length, cols = n > 8 ? 2 : 1, per = Math.ceil(n / cols), top = 228, avail = H - 140 - top - (m.bar ? 56 : 0);
+  const rh = Math.min(84, avail / Math.max(per, 1)), fs = Math.min(44, rh * 0.6), cw = (W - 112 - (cols - 1) * 60) / cols;
+  m.rows.forEach((r, i) => {
+    const y = top + (i % per) * rh + rh / 2, x0 = 56 + Math.floor(i / per) * (cw + 60), x1 = x0 + cw;
+    x.fillStyle = /^#[0-9a-f]{6}/i.test(r.color) ? r.color : "#8a8590"; x.fillRect(x0, y - fs * 0.36, fs * 0.72, fs * 0.72);
+    x.font = FC(800, fs * 1.25); const vw = x.measureText(r.val).width;
+    x.fillStyle = "#141215"; x.font = F(r.bold ? 700 : 500, fs); x.fillText(fit(r.name, F(r.bold ? 700 : 500, fs), cw - fs - vw - 24), x0 + fs, y);
+    x.font = FC(800, fs * 1.25); x.textAlign = "right"; x.fillText(r.val, x1, y); x.textAlign = "left";
+  });
+  if (m.bar) { let bx = 56; const bw = W - 112, by = top + n * rh + 18; for (const [cc, w] of m.bar) { x.fillStyle = /^#[0-9a-f]{6}/i.test(cc) ? cc : "#8a8590"; x.fillRect(bx, by, bw * w, 26); bx += bw * w; } }
+  x.fillStyle = "#4a4650"; x.font = F(500, 26); x.fillText(fit(m.line, F(500, 26), W - 112), 56, H - 92);
+  x.fillStyle = "#77727c"; x.font = F(500, 21); x.fillText(`aaronneallucas.github.io/sicrystalball · forecasts as of ${short(D.updated)} · CC BY 4.0`, 56, H - 46);
+  return c;
+}
+async function shareCard(key) {
+  const m = modelFor(key); if (!m) return;
+  if (document.fonts?.ready) await document.fonts.ready;
+  const c = drawCard(m), name = `crystal-ball-${key}.png`;
+  c.toBlob(async blob => {
+    const file = new File([blob], name, {type: "image/png"});
+    if (navigator.canShare?.({files: [file]})) { try { await navigator.share({files: [file], title: m.title, text: `${m.title}: ${SITE}#${m.hash}`}); return; } catch (e) { if (e.name === "AbortError") return; } }
+    const url = URL.createObjectURL(blob);
+    openSheet(`<h3 style="margin:0 0 10px">Share image</h3><img src="${url}" alt="" style="width:100%;border:1px solid var(--line);border-radius:10px">
+      <div class="calopts" style="margin-top:12px"><a class="calbtn" href="${url}" download="${name}">Download the picture</a></div>
+      <p class="note" style="margin:10px 0 0">Free to post with credit (CC BY 4.0). Link: <span style="user-select:all;word-break:break-all">${SITE}#${esc(m.hash)}</span></p>`, () => URL.revokeObjectURL(url));
+  }, "image/png");
+}
+// ---- embed code ----
+function embedCode(key) {
+  const m = modelFor(key); if (!m) return;
+  const h = 150 + m.rows.length * 40 + (m.bar ? 24 : 0);
+  const code = `<iframe src="${SITE}?embed=${encodeURIComponent(key)}" title="${esc(m.title)}: Aaron's Crystal Ball" width="100%" height="${h}" style="border:0;max-width:560px" loading="lazy"></iframe>`;
+  openSheet(`<h3 style="margin:0 0 6px">Embed on your site</h3><p class="note" style="margin:0 0 10px">Paste this into your page. The box updates by itself whenever new forecasts are posted. Free to use with credit (CC BY 4.0); the box links back here.</p>
+    <textarea readonly id="emCode" style="width:100%;min-height:96px;font:13px/1.4 ui-monospace,monospace;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:var(--ink)">${esc(code)}</textarea>
+    <div class="calopts" style="margin-top:10px"><button type="button" class="calbtn" id="emCopy" style="border:0;cursor:pointer">Copy the code</button></div>
+    <p class="note" style="margin:12px 0 6px">Preview:</p><iframe src="?embed=${encodeURIComponent(key)}" title="Preview" style="width:100%;height:${h}px;border:1px solid var(--line);border-radius:10px"></iframe>`);
+  $("emCopy").addEventListener("click", () => navigator.clipboard?.writeText(code).then(() => $("emCopy").textContent = "Copied"));
+}
+function shareBar(key) { return `<div class="sharebar"><button type="button" data-share="${esc(key)}">Share image</button><button type="button" data-embed="${esc(key)}">Embed</button></div>`; }
+document.addEventListener("click", e => {
+  const s = e.target.closest("[data-share]"), m = e.target.closest("[data-embed]");
+  if (s) { e.preventDefault(); shareCard(s.dataset.share); } else if (m) { e.preventDefault(); embedCode(m.dataset.embed); }
+});
+function addShareBar() {
+  const h = location.hash.slice(1), host = h.startsWith("game-") ? $("gamebody") : h.startsWith("team-") ? $("teambody") : h.startsWith("sim-") && !h.startsWith("sim-so-") ? $("simbody") : h === "rankings" ? $("rkBody")?.parentElement : null;
+  if (!host) return;
+  const old = host.querySelector(".sharebar"); if (old && old.querySelector("[data-share]").dataset.share === h) return; old?.remove();
+  if (!modelFor(h)) return;
+  const anchor = host.querySelector(":scope > .tbanner") || host.querySelector(":scope > h2") || host.querySelector(":scope > .lede");
+  anchor ? anchor.insertAdjacentHTML("afterend", shareBar(h)) : host.insertAdjacentHTML("afterbegin", shareBar(h));
+}
+// ---- embed mode: ?embed=<key> shows just the live box ----
+function renderEmbed(key) {
+  const m = modelFor(key);
+  document.body.classList.add("embedded");
+  const box = document.createElement("div"); box.id = "embedBox"; document.body.append(box);
+  box.innerHTML = !m ? `<p style="padding:12px">This forecast isn't available anymore.</p>` : `<a class="emb" href="${SITE}#${esc(m.hash)}" target="_blank" rel="noopener">
+    <div class="embh" style="background:${/^#[0-9a-f]{6}/i.test(m.color || "") ? m.color : "var(--band)"};color:${m.color && lum(m.color) > 0.4 ? "#141215" : "#fff"}"><b>Aaron's Crystal Ball</b><span>${esc(m.kicker)}</span></div>
+    <div class="embb"><div class="embt">${esc(m.title)}</div>${m.rows.map(r => `<div class="embr"><i style="background:${r.color}"></i><span${r.bold ? ' class="b"' : ""}>${esc(r.name)}</span><b>${esc(r.val)}</b></div>`).join("")}
+    ${m.bar ? `<div class="embbar">${m.bar.map(([c, w]) => `<i style="background:${c};width:${(w * 100).toFixed(1)}%"></i>`).join("")}</div>` : ""}
+    <p>${esc(m.line)}</p><p class="embf">As of ${short(D.updated)} · CC BY 4.0 · Full forecast ↗</p></div></a>`;
+}
+
 // ---------- About page: tabs, interactive diagrams, worked example, calculator ----------
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-ab]"); if (!b) return;
@@ -2978,7 +3116,9 @@ function renderAbout() {
 }
 
 const start0 = start;
-start = async function () { await start0(); setupFilterButtons(); cardTables(); mChrome(); paintThemeBtn(); };
+const EMBED = new URLSearchParams(location.search).get("embed");
+start = async function () { await start0(); if (EMBED) { renderEmbed(EMBED); return; } setupFilterButtons(); cardTables(); mChrome(); paintThemeBtn(); addShareBar(); };
+addEventListener("hashchange", () => setTimeout(addShareBar, 0));
 
 start();
 }
@@ -3220,6 +3360,16 @@ text.halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:r
 .cpy{font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:16px;padding:4px 12px;min-height:30px;background:transparent;color:var(--ink);cursor:pointer}
 @media (min-width:701px) and (max-width:1640px){#dbar .dl a{font-size:13.5px;padding:7px 6px}}
 @media (min-width:701px) and (max-width:980px){#dbar .dl a{font-size:12.5px;padding:6px 4px}#dbar{gap:2px}#dbar .brand{margin-right:4px}}
+.sharebar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.sharebar button{font-size:14px;font-weight:700;border:1px solid var(--line);border-radius:18px;padding:6px 14px;min-height:34px;background:transparent;color:var(--ink);cursor:pointer}
+.sharebar button:hover{background:var(--soft)}
+body.embedded{margin:0;background:transparent}
+.emb{display:block;max-width:560px;border:1px solid #ddd8e0;border-radius:14px;overflow:hidden;text-decoration:none;color:#141215;background:#fff;font-family:Barlow,"Helvetica Neue",Arial,sans-serif}
+.embh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;font-size:13px}.embh b{font:800 18px/1 "Barlow Condensed","Arial Narrow",sans-serif}.embh span{text-align:right;opacity:.9}
+.embb{padding:10px 14px 12px}.embt{font:800 24px/1.15 "Barlow Condensed","Arial Narrow",sans-serif;margin-bottom:6px}
+.embr{display:flex;align-items:center;gap:8px;height:40px;font-size:16px;border-bottom:1px solid #eee}.embr i{width:12px;height:12px;flex:none;border-radius:2px}.embr span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.embr span.b{font-weight:700}.embr b{font:800 22px/1 "Barlow Condensed","Arial Narrow",sans-serif}
+.embbar{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:10px 0 2px}.embbar i{display:block;height:100%}
+.emb p{margin:8px 0 0;font-size:14px;color:#4a4650}.emb .embf{font-size:12px;color:#77727c}
 </style>
 </body>
 </html>
