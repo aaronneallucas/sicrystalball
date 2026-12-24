@@ -55,7 +55,7 @@ def simulate(data, key, cutoff, games):
 def units_for(data):
     us = []
     for c in data["conferences"]:
-        if c["name"] == "Independents" or c.get("standings_only"): continue
+        if c["name"] == "Independents" or c.get("standings_only") or c.get("no_backtest"): continue
         mem = {t: dv["name"] for dv in c["divisions"] for t in dv["teams"]}
         named = any(dv["name"] for dv in c["divisions"])
         for dv in c["divisions"]:

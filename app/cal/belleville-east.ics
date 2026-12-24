@@ -149,6 +149,34 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-bel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2027-01-08-belleville-east-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Belleville East at Mascoutah
+DESCRIPTION:Forecast: Mascoutah 80% to win\, by about 12 (projected Mascout
+ ah 66\, Belleville East 54). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-08-belleville-east-at-mascout
+ ah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-bel
+ leville-east-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-belleville-east-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Belleville East at Belleville West
+DESCRIPTION:Forecast: Belleville West 90% to win\, by about 19 (projected B
+ elleville West 69\, Belleville East 50). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-belleville-eas
+ t-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-bel
+ leville-east-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-13-belleville-althoff-at-belleville-east@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270113
@@ -160,6 +188,20 @@ DESCRIPTION:Forecast: Belleville Althoff 76% to win\, by about 10 (projecte
  le-althoff-at-belleville-east
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bel
  leville-althoff-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-belleville-east-at-collinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Belleville East at Collinsville
+DESCRIPTION:Forecast: Belleville East 56% to win\, by about 2 (projected Co
+ llinsville 56\, Belleville East 58). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-15-belleville-east-at
+ -collinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-bel
+ leville-east-at-collinsville
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -177,6 +219,75 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-bre
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2027-01-29-granite-city-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Granite City at Belleville East
+DESCRIPTION:Forecast: Granite City 77% to win\, by about 11 (projected Bell
+ eville East 54\, Granite City 64). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-29-granite-city-at-bell
+ eville-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-gra
+ nite-city-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-o-fallon-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:O'Fallon at Belleville East
+DESCRIPTION:Forecast: O'Fallon 76% to win\, by about 10 (projected Bellevil
+ le East 54\, O'Fallon 64). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-02-o-fallon-at-belleville-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-o-f
+ allon-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-belleville-east-at-east-st-louis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Belleville East at East St. Louis
+DESCRIPTION:Forecast: East St. Louis 69% to win\, by about 7 (projected Eas
+ t St. Louis 67\, Belleville East 60). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-02-05-belleville-east-a
+ t-east-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-bel
+ leville-east-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-belleville-east-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Belleville East at Edwardsville
+DESCRIPTION:Forecast: Edwardsville 95% to win\, by about 26 (projected Edwa
+ rdsville 68\, Belleville East 42). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-02-09-belleville-east-at-e
+ dwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-bel
+ leville-east-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-belleville-west-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Belleville West at Belleville East
+DESCRIPTION:Forecast: Belleville West 88% to win\, by about 17 (projected B
+ elleville East 51\, Belleville West 68). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-belleville-wes
+ t-at-belleville-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-bel
+ leville-west-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-02-16-belleville-east-at-centralia@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
@@ -188,6 +299,19 @@ DESCRIPTION:Forecast: Centralia 97% to win\, by about 30 (projected Central
  ia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bel
  leville-east-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-belleville-east-at-o-fallon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Belleville East at O'Fallon
+DESCRIPTION:Forecast: O'Fallon 80% to win\, by about 12 (projected O'Fallon
+  65\, Belleville East 53). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-19-belleville-east-at-o-fallon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-bel
+ leville-east-at-o-fallon
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

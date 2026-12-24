@@ -175,6 +175,98 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wat
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2027-01-08-belleville-east-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Belleville East at Mascoutah
+DESCRIPTION:Forecast: Mascoutah 80% to win\, by about 12 (projected Mascout
+ ah 66\, Belleville East 54). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-08-belleville-east-at-mascout
+ ah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-bel
+ leville-east-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-mascoutah-at-granite-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Mascoutah at Granite City
+DESCRIPTION:Forecast: Granite City 55% to win\, by about 2 (projected Grani
+ te City 62\, Mascoutah 60). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-12-mascoutah-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mas
+ coutah-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-mascoutah-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Mascoutah at Edwardsville
+DESCRIPTION:Forecast: Edwardsville 85% to win\, by about 15 (projected Edwa
+ rdsville 64\, Mascoutah 49). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-15-mascoutah-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mas
+ coutah-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-alton-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Alton at Mascoutah
+DESCRIPTION:Forecast: Mascoutah 78% to win\, by about 11 (projected Mascout
+ ah 69\, Alton 57). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-01-29-alton-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-alt
+ on-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-triad-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Triad at Mascoutah
+DESCRIPTION:Forecast: Mascoutah 74% to win\, by about 9 (projected Mascouta
+ h 61\, Triad 52). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-02-triad-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-tri
+ ad-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-mascoutah-at-collinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Mascoutah at Collinsville
+DESCRIPTION:Forecast: Mascoutah 82% to win\, by about 13 (projected Collins
+ ville 52\, Mascoutah 65). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-05-mascoutah-at-collinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mas
+ coutah-at-collinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-granite-city-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Granite City at Mascoutah
+DESCRIPTION:Forecast: Mascoutah 51% to win\, by about 0 (projected Mascouta
+ h 61\, Granite City 61). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-12-granite-city-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-gra
+ nite-city-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-02-13-mascoutah-at-herrin@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
@@ -185,6 +277,32 @@ DESCRIPTION:Forecast: Herrin 52% to win\, by about 1 (projected Herrin 60\,
  sicrystalball/app/#game-2027-02-13-mascoutah-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mas
  coutah-at-herrin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-mascoutah-at-alton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Mascoutah at Alton
+DESCRIPTION:Forecast: Mascoutah 74% to win\, by about 9 (projected Alton 58
+ \, Mascoutah 68). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-16-mascoutah-at-alton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-mas
+ coutah-at-alton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-mascoutah-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Mascoutah at Triad
+DESCRIPTION:Forecast: Mascoutah 69% to win\, by about 7 (projected Triad 53
+ \, Mascoutah 60). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-19-mascoutah-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-mas
+ coutah-at-triad
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

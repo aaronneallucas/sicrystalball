@@ -170,6 +170,45 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mur
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2027-01-15-marion-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Marion at Mt. Vernon
+DESCRIPTION:Forecast: Mt. Vernon 79% to win\, by about 12 (projected Mt. Ve
+ rnon 62\, Marion 51). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-15-marion-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mar
+ ion-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-mt-vernon-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Mt. Vernon at Highland
+DESCRIPTION:Forecast: Mt. Vernon 94% to win\, by about 25 (projected Highla
+ nd 46\, Mt. Vernon 71). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-29-mt-vernon-at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-mt-
+ vernon-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-mt-vernon-at-cahokia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Mt. Vernon at Cahokia
+DESCRIPTION:Forecast: Mt. Vernon 77% to win\, by about 10 (projected Cahoki
+ a 53\, Mt. Vernon 63). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-05-mt-vernon-at-cahokia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mt-
+ vernon-at-cahokia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-02-09-richland-county-at-mt-vernon@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
@@ -181,6 +220,19 @@ DESCRIPTION:Forecast: Mt. Vernon 98% to win\, by about 33 (projected Mt. Ve
  rnon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ric
  hland-county-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-carbondale-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Carbondale at Mt. Vernon
+DESCRIPTION:Forecast: Mt. Vernon 92% to win\, by about 21 (projected Mt. Ve
+ rnon 67\, Carbondale 46). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-12-carbondale-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-car
+ bondale-at-mt-vernon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -149,6 +149,46 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-gra
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2027-01-08-granite-city-at-east-st-louis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Granite City at East St. Louis
+DESCRIPTION:Forecast: Granite City 63% to win\, by about 5 (projected East 
+ St. Louis 62\, Granite City 67). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-08-granite-city-at-east-s
+ t-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-gra
+ nite-city-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-12-mascoutah-at-granite-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Mascoutah at Granite City
+DESCRIPTION:Forecast: Granite City 55% to win\, by about 2 (projected Grani
+ te City 62\, Mascoutah 60). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-12-mascoutah-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mas
+ coutah-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-o-fallon-at-granite-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:O'Fallon at Granite City
+DESCRIPTION:Forecast: Granite City 54% to win\, by about 2 (projected Grani
+ te City 61\, O'Fallon 60). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-15-o-fallon-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-o-f
+ allon-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-26-granite-city-at-belleville-althoff@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
@@ -163,6 +203,73 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-gra
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2027-01-29-granite-city-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Granite City at Belleville East
+DESCRIPTION:Forecast: Granite City 77% to win\, by about 11 (projected Bell
+ eville East 54\, Granite City 64). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-29-granite-city-at-bell
+ eville-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-gra
+ nite-city-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-granite-city-at-alton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Granite City at Alton
+DESCRIPTION:Forecast: Granite City 76% to win\, by about 10 (projected Alto
+ n 58\, Granite City 67). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-02-granite-city-at-alton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-gra
+ nite-city-at-alton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-triad-at-granite-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Triad at Granite City
+DESCRIPTION:Forecast: Granite City 75% to win\, by about 10 (projected Gran
+ ite City 61\, Triad 51). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-05-triad-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-tri
+ ad-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-collinsville-at-granite-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Collinsville at Granite City
+DESCRIPTION:Forecast: Granite City 86% to win\, by about 16 (projected Gran
+ ite City 66\, Collinsville 50). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-09-collinsville-at-granite
+ -city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-col
+ linsville-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-granite-city-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Granite City at Mascoutah
+DESCRIPTION:Forecast: Mascoutah 51% to win\, by about 0 (projected Mascouta
+ h 61\, Granite City 61). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-12-granite-city-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-gra
+ nite-city-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-02-16-granite-city-at-freeburg@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
@@ -173,6 +280,19 @@ DESCRIPTION:Forecast: Granite City 73% to win\, by about 8 (projected Freeb
  .github.io/sicrystalball/app/#game-2027-02-16-granite-city-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gra
  nite-city-at-freeburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-alton-at-granite-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Alton at Granite City
+DESCRIPTION:Forecast: Granite City 80% to win\, by about 12 (projected Gran
+ ite City 68\, Alton 57). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-19-alton-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-alt
+ on-at-granite-city
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

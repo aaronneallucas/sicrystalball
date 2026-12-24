@@ -335,8 +335,8 @@ def as_list(games, sites):
 # ---------- conferences and school colors (ABV standings + schedule-page banners) ----------
 import sys as _sys, glob as _glob
 _sys.path.insert(0, os.path.join(ROOT, "conf"))
-from membership import M as CONF_MEMBERS, STANDINGS_ONLY
-CONFERENCES = [dict({"name": c, "divisions": [{"name": d, "teams": ts} for d, ts in ds.items()]}, **({"standings_only": True} if c in STANDINGS_ONLY else {})) for c, ds in CONF_MEMBERS.items()]
+from membership import M as CONF_MEMBERS, STANDINGS_ONLY, NO_BACKTEST
+CONFERENCES = [dict({"name": c, "divisions": [{"name": d, "teams": ts} for d, ts in ds.items()]}, **({"standings_only": True} if c in STANDINGS_ONLY else {}), **({"no_backtest": True, "sched_source": "MaxPreps"} if c in NO_BACKTEST else {})) for c, ds in CONF_MEMBERS.items()]
 TEAM_COLORS = {}
 for _f in sorted(_glob.glob(os.path.join(ROOT, "conf", "*.json"))):
     for _r in json.load(open(_f)):

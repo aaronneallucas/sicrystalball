@@ -145,6 +145,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-cal
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2027-01-08-marion-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Marion at Highland
+DESCRIPTION:Forecast: Marion 83% to win\, by about 14 (projected Highland 4
+ 9\, Marion 63). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-08-marion-at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mar
+ ion-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-12-marion-at-mounds-meridian@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
@@ -155,6 +168,45 @@ DESCRIPTION:Forecast: Marion 97% to win\, by about 30 (projected Mounds Mer
  hub.io/sicrystalball/app/#game-2027-01-12-marion-at-mounds-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mar
  ion-at-mounds-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-15-marion-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Marion at Mt. Vernon
+DESCRIPTION:Forecast: Mt. Vernon 79% to win\, by about 12 (projected Mt. Ve
+ rnon 62\, Marion 51). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-15-marion-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mar
+ ion-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-cahokia-at-marion@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Cahokia at Marion
+DESCRIPTION:Forecast: Marion 55% to win\, by about 2 (projected Marion 56\,
+  Cahokia 54). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-01-29-cahokia-at-marion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-cah
+ okia-at-marion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-marion-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Marion at Carbondale
+DESCRIPTION:Forecast: Marion 72% to win\, by about 8 (projected Carbondale 
+ 49\, Marion 58). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-05-marion-at-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mar
+ ion-at-carbondale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -181,6 +233,19 @@ DESCRIPTION:Forecast: Herrin 50% to win\, by about 0 (projected Marion 56\,
  rystalball/app/#game-2027-02-16-herrin-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-her
  rin-at-marion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-highland-at-marion@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Highland at Marion
+DESCRIPTION:Forecast: Marion 86% to win\, by about 16 (projected Marion 64\
+ , Highland 48). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-19-highland-at-marion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-hig
+ hland-at-marion
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

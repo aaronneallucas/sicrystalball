@@ -145,6 +145,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-tri
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2027-01-08-edwardsville-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Edwardsville at Triad
+DESCRIPTION:Forecast: Edwardsville 92% to win\, by about 21 (projected Tria
+ d 41\, Edwardsville 62). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-08-edwardsville-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-edw
+ ardsville-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-12-litchfield-at-triad@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
@@ -158,6 +171,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-lit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2027-01-15-belleville-west-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Belleville West at Triad
+DESCRIPTION:Forecast: Belleville West 84% to win\, by about 14 (projected T
+ riad 49\, Belleville West 63). Ratings through Dec. 22. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-15-belleville-west-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-bel
+ leville-west-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-26-waterloo-at-triad@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
@@ -168,6 +194,97 @@ DESCRIPTION:Forecast: Triad 78% to win\, by about 11 (projected Triad 59\,
  crystalball/app/#game-2027-01-26-waterloo-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-wat
  erloo-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-01-29-collinsville-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Collinsville at Triad
+DESCRIPTION:Forecast: Triad 69% to win\, by about 7 (projected Triad 57\, C
+ ollinsville 50). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-29-collinsville-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-col
+ linsville-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-02-triad-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Triad at Mascoutah
+DESCRIPTION:Forecast: Mascoutah 74% to win\, by about 9 (projected Mascouta
+ h 61\, Triad 52). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-02-triad-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-tri
+ ad-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-05-triad-at-granite-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Triad at Granite City
+DESCRIPTION:Forecast: Granite City 75% to win\, by about 10 (projected Gran
+ ite City 61\, Triad 51). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-05-triad-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-tri
+ ad-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-09-alton-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Alton at Triad
+DESCRIPTION:Forecast: Triad 59% to win\, by about 3 (projected Triad 60\, A
+ lton 56). Ratings through Dec. 22. https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2027-02-09-alton-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-alt
+ on-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-12-triad-at-east-st-louis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Triad at East St. Louis
+DESCRIPTION:Forecast: East St. Louis 62% to win\, by about 4 (projected Eas
+ t St. Louis 62\, Triad 58). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-12-triad-at-east-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-tri
+ ad-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-16-triad-at-collinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Triad at Collinsville
+DESCRIPTION:Forecast: Triad 64% to win\, by about 5 (projected Collinsville
+  51\, Triad 56). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-16-triad-at-collinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-tri
+ ad-at-collinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2027-02-19-mascoutah-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Mascoutah at Triad
+DESCRIPTION:Forecast: Mascoutah 69% to win\, by about 7 (projected Triad 53
+ \, Mascoutah 60). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-19-mascoutah-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-mas
+ coutah-at-triad
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
