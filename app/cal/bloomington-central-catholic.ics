@@ -25,6 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-bloomington-central-catholic-at-bloomington@sicrystalba
+ ll
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Bloomington 77\, Bloomington Central Catholic 42
+DESCRIPTION:Bloomington Central Catholic at Bloomington https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-11-23-bloomington-central-catho
+ lic-at-bloomington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-blo
+ omington-central-catholic-at-bloomington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-11-teutopolis-at-bloomington-central-catholic@sicrystalbal
  l
 DTSTAMP:20261222T120000Z
@@ -45,10 +59,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Bloomington Central Catholic at Effingham St. Anthony
-DESCRIPTION:Forecast: Bloomington Central Catholic 56% to win\, by about 2 
- (projected Effingham St. Anthony 58\, Bloomington Central Catholic 60). Ra
- tings through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/
- #game-2027-01-08-bloomington-central-catholic-at-effingham-st-anthony
+DESCRIPTION:Forecast: Effingham St. Anthony 76% to win\, by about 10 (proje
+ cted Effingham St. Anthony 64\, Bloomington Central Catholic 54). Ratings 
+ through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-
+ 2027-01-08-bloomington-central-catholic-at-effingham-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-blo
  omington-central-catholic-at-effingham-st-anthony
 TRANSP:TRANSPARENT
@@ -60,8 +74,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Tolono Unity at Bloomington Central Catholic
-DESCRIPTION:Forecast: Bloomington Central Catholic 92% to win\, by about 22
-  (projected Bloomington Central Catholic 70\, Tolono Unity 48). Ratings th
+DESCRIPTION:Forecast: Bloomington Central Catholic 75% to win\, by about 10
+  (projected Bloomington Central Catholic 63\, Tolono Unity 54). Ratings th
  rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
  27-01-16-tolono-unity-at-bloomington-central-catholic
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-tol
@@ -75,10 +89,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Bloomington Central Catholic at Tolono Unity
-DESCRIPTION:Forecast: Bloomington Central Catholic 90% to win\, by about 20
-  (projected Tolono Unity 49\, Bloomington Central Catholic 69). Ratings th
- rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
- 27-01-26-bloomington-central-catholic-at-tolono-unity
+DESCRIPTION:Forecast: Bloomington Central Catholic 71% to win\, by about 8 
+ (projected Tolono Unity 55\, Bloomington Central Catholic 62). Ratings thr
+ ough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-202
+ 7-01-26-bloomington-central-catholic-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-blo
  omington-central-catholic-at-tolono-unity
 TRANSP:TRANSPARENT
@@ -90,10 +104,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:St. Joseph-Ogden at Bloomington Central Catholic
-DESCRIPTION:Forecast: Bloomington Central Catholic 72% to win\, by about 8 
- (projected Bloomington Central Catholic 64\, St. Joseph-Ogden 56). Ratings
-  through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game
- -2027-02-12-st-joseph-ogden-at-bloomington-central-catholic
+DESCRIPTION:Forecast: St. Joseph-Ogden 54% to win\, by about 1 (projected B
+ loomington Central Catholic 59\, St. Joseph-Ogden 60). Ratings through Dec
+ . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-
+ st-joseph-ogden-at-bloomington-central-catholic
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-st-
  joseph-ogden-at-bloomington-central-catholic
 TRANSP:TRANSPARENT
@@ -105,8 +119,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Bloomington Central Catholic at Macon Meridian
-DESCRIPTION:Forecast: Bloomington Central Catholic 99% to win\, by about 40
-  (projected Macon Meridian 38\, Bloomington Central Catholic 78). Ratings 
+DESCRIPTION:Forecast: Bloomington Central Catholic 96% to win\, by about 28
+  (projected Macon Meridian 44\, Bloomington Central Catholic 71). Ratings 
  through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-
  2027-02-16-bloomington-central-catholic-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-blo

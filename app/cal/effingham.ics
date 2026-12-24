@@ -126,7 +126,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T193000
 DTEND;TZID=America/Chicago:20261228T203030
 SUMMARY:Champaign Centennial at Effingham
-DESCRIPTION:Forecast: Champaign Centennial 51% to win\, by about 0 (project
+DESCRIPTION:Forecast: Champaign Centennial 52% to win\, by about 1 (project
  ed Effingham 55\, Champaign Centennial 55). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-champaign-c
  entennial-at-effingham
@@ -141,7 +141,7 @@ DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Effingham at Richland County
 DESCRIPTION:Forecast: Effingham 76% to win\, by about 10 (projected Richlan
- d County 49\, Effingham 60). Ratings through Dec. 22. https://aaronnealluc
+ d County 49\, Effingham 59). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-05-effingham-at-richland-coun
  ty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-eff
@@ -154,7 +154,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Effingham at Newton
-DESCRIPTION:Forecast: Effingham 59% to win\, by about 3 (projected Newton 5
+DESCRIPTION:Forecast: Effingham 60% to win\, by about 3 (projected Newton 5
  1\, Effingham 54). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-12-effingham-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-eff
@@ -167,7 +167,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Civic Memorial at Effingham
-DESCRIPTION:Forecast: Effingham 53% to win\, by about 1 (projected Effingha
+DESCRIPTION:Forecast: Effingham 52% to win\, by about 1 (projected Effingha
  m 53\, Civic Memorial 52). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-13-civic-memorial-at-effingham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-civ

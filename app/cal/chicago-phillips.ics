@@ -25,13 +25,26 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-chicago-phillips-at-depaul-prep@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: DePaul Prep 73\, Chicago Phillips 51
+DESCRIPTION:Chicago Phillips at DePaul Prep https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-23-chicago-phillips-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-phillips-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-26-red-hill-at-chicago-phillips@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Red Hill vs. Chicago Phillips
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-26-red-hill-at-chicago-phillips
+DESCRIPTION:Forecast: Red Hill 62% to win\, by about 4 (projected Chicago P
+ hillips 54\, Red Hill 58). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-26-red-hill-at-chicago-phillips
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-red
  -hill-at-chicago-phillips
 TRANSP:TRANSPARENT
@@ -42,8 +55,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Ramsey vs. Chicago Phillips
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-28-ramsey-at-chicago-phillips
+DESCRIPTION:Forecast: Chicago Phillips 97% to win\, by about 31 (projected 
+ Chicago Phillips 72\, Ramsey 41). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-28-ramsey-at-chicago-phi
+ llips
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ram
  sey-at-chicago-phillips
 TRANSP:TRANSPARENT
@@ -54,8 +69,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Chicago Phillips vs. Robinson
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-28-chicago-phillips-at-robinson
+DESCRIPTION:Forecast: Robinson 84% to win\, by about 14 (projected Robinson
+  65\, Chicago Phillips 51). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-28-chicago-phillips-at-robinson
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
  cago-phillips-at-robinson
 TRANSP:TRANSPARENT

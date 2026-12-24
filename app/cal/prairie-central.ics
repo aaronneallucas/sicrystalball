@@ -25,15 +25,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-armstrong-at-prairie-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Prairie Central 63\, Armstrong 31
+DESCRIPTION:Armstrong at Prairie Central https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-23-armstrong-at-prairie-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-arm
+ strong-at-prairie-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-19-st-joseph-ogden-at-prairie-central@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:St. Joseph-Ogden at Prairie Central
-DESCRIPTION:Forecast: St. Joseph-Ogden 89% to win\, by about 18 (projected 
- Prairie Central 46\, St. Joseph-Ogden 64). Ratings through Dec. 22. https:
- //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-st-joseph-og
- den-at-prairie-central
+DESCRIPTION:Forecast: St. Joseph-Ogden 62% to win\, by about 4 (projected P
+ rairie Central 52\, St. Joseph-Ogden 56). Ratings through Dec. 22. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-st-joseph-ogd
+ en-at-prairie-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-st-
  joseph-ogden-at-prairie-central
 TRANSP:TRANSPARENT
@@ -44,10 +56,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Prairie Central at Tolono Unity
-DESCRIPTION:Forecast: Tolono Unity 68% to win\, by about 7 (projected Tolon
- o Unity 58\, Prairie Central 51). Ratings through Dec. 22. https://aaronne
- allucas.github.io/sicrystalball/app/#game-2027-01-22-prairie-central-at-to
- lono-unity
+DESCRIPTION:Forecast: Prairie Central 63% to win\, by about 5 (projected To
+ lono Unity 51\, Prairie Central 55). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-22-prairie-central-at
+ -tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-pra
  irie-central-at-tolono-unity
 TRANSP:TRANSPARENT

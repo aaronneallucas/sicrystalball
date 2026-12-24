@@ -102,9 +102,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T150000
 DTEND;TZID=America/Chicago:20261228T160030
 SUMMARY:Mattoon vs. Oregon
-DESCRIPTION:Forecast: Mattoon 91% to win\, by about 20 (projected Oregon 44
- \, Mattoon 64). Ratings through Dec. 22. https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-28-mattoon-at-oregon
+DESCRIPTION:Forecast: Mattoon 60% to win\, by about 4 (projected Oregon 52\
+ , Mattoon 55). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-28-mattoon-at-oregon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mat
  toon-at-oregon
 TRANSP:TRANSPARENT
@@ -128,10 +128,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:St. Joseph-Ogden at Mattoon
-DESCRIPTION:Forecast: St. Joseph-Ogden 53% to win\, by about 1 (projected M
- attoon 55\, St. Joseph-Ogden 56). Ratings through Dec. 22. https://aaronne
- allucas.github.io/sicrystalball/app/#game-2027-01-16-st-joseph-ogden-at-ma
- ttoon
+DESCRIPTION:Forecast: Mattoon 55% to win\, by about 2 (projected Mattoon 56
+ \, St. Joseph-Ogden 54). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-16-st-joseph-ogden-at-mattoon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-st-
  joseph-ogden-at-mattoon
 TRANSP:TRANSPARENT

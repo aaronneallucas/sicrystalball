@@ -25,14 +25,26 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-flanagan-cornell-at-ridgeview@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Ridgeview 63\, Flanagan-Cornell 56
+DESCRIPTION:Flanagan-Cornell vs. Ridgeview https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-23-flanagan-cornell-at-ridgeview
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-fla
+ nagan-cornell-at-ridgeview
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-26-ridgeview-at-neoga@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Ridgeview vs. Neoga
-DESCRIPTION:Forecast: Neoga 60% to win\, by about 4 (projected Neoga 57\, R
- idgeview 53). Ratings through Dec. 22. https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-26-ridgeview-at-neoga
+DESCRIPTION:Forecast: Ridgeview 55% to win\, by about 2 (projected Neoga 55
+ \, Ridgeview 57). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-26-ridgeview-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-rid
  geview-at-neoga
 TRANSP:TRANSPARENT
@@ -43,9 +55,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Clinton vs. Ridgeview
-DESCRIPTION:Forecast: Clinton 63% to win\, by about 5 (projected Ridgeview 
- 51\, Clinton 56). Ratings through Dec. 22. https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-12-26-clinton-at-ridgeview
+DESCRIPTION:Forecast: Ridgeview 52% to win\, by about 0 (projected Ridgevie
+ w 54\, Clinton 54). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-26-clinton-at-ridgeview
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cli
  nton-at-ridgeview
 TRANSP:TRANSPARENT
@@ -56,9 +68,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Ridgeview at Monticello
-DESCRIPTION:Forecast: Monticello 84% to win\, by about 14 (projected Montic
- ello 62\, Ridgeview 47). Ratings through Dec. 22. https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-12-28-ridgeview-at-monticello
+DESCRIPTION:Forecast: Monticello 74% to win\, by about 9 (projected Montice
+ llo 60\, Ridgeview 51). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-28-ridgeview-at-monticello
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-rid
  geview-at-monticello
 TRANSP:TRANSPARENT

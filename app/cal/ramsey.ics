@@ -138,9 +138,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Ramsey vs. Robinson
-DESCRIPTION:Forecast: Robinson >99% to win\, by about 46 (projected Robinso
- n 80\, Ramsey 34). Ratings through Dec. 22. https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-12-26-ramsey-at-robinson
+DESCRIPTION:Forecast: Robinson 99% to win\, by about 46 (projected Robinson
+  80\, Ramsey 34). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-26-ramsey-at-robinson
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ram
  sey-at-robinson
 TRANSP:TRANSPARENT
@@ -151,8 +151,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Ramsey vs. Chicago Phillips
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-28-ramsey-at-chicago-phillips
+DESCRIPTION:Forecast: Chicago Phillips 97% to win\, by about 31 (projected 
+ Chicago Phillips 72\, Ramsey 41). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-28-ramsey-at-chicago-phi
+ llips
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ram
  sey-at-chicago-phillips
 TRANSP:TRANSPARENT
@@ -164,7 +166,7 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Red Hill vs. Ramsey
 DESCRIPTION:Forecast: Red Hill 98% to win\, by about 36 (projected Ramsey 3
- 7\, Red Hill 73). Ratings through Dec. 22. https://aaronneallucas.github.i
+ 8\, Red Hill 73). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2026-12-28-red-hill-at-ramsey
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-red
  -hill-at-ramsey
@@ -255,9 +257,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Ramsey at Central A&M
-DESCRIPTION:Forecast: Central A&M >99% to win\, by about 46 (projected Cent
- ral A&M 78\, Ramsey 32). Ratings through Dec. 22. https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2027-01-29-ramsey-at-central-a-m
+DESCRIPTION:Forecast: Central A&M 99% to win\, by about 46 (projected Centr
+ al A&M 78\, Ramsey 32). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-29-ramsey-at-central-a-m
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-ram
  sey-at-central-a-m
 TRANSP:TRANSPARENT

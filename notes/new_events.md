@@ -40,3 +40,10 @@ in the database.
 
 Already on the pages (no action): Kaskaskia College Shootout and Greenville
 Shootout (Dec. 19), Marion Shootout (Dec. 22), Dongola Christmas Tournament.
+
+## Chicago Sun-Times pastes
+- `scores/p11232026_suntimes.txt`: the Sun-Times scores page for Nov. 23, 2026 (pasted Dec. 24). The page gives no home/away.
+  Headers are tournament sites, so a game under a one-school header is a home game for that school when it plays and neutral otherwise;
+  two-school headers become neutral blocks; "Nonconference" and "Other scores" games are site unknown. Blocks are named "at <site>" so they
+  don't show up as tracked tournaments. Games already in our data from Section 618 were left out. Skipped: York 36, Lake Park 36 (a tie)
+  and Clemente vs. Latin (no score). Disputed: the page has Tri-City 52, Mt. Pulaski 51; we have Mt. Pulaski 45, Tri-City 35 (kept ours).

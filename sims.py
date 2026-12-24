@@ -63,7 +63,7 @@ def completed_tournaments(canon, skip=()):
             a, as_, b, bs = canon(m.group(1)), int(m.group(2)), canon(m.group(3)), int(m.group(4))
             ot = m.group(5) or ""
             if block:
-                if re.search(r"shootout|hoopfest", block, re.I) or block in SKIP_EVENTS or block in skip: continue
+                if re.search(r"shootout|hoopfest", block, re.I) or block.startswith("at ") or block in SKIP_EVENTS or block in skip: continue   # "at X": a site header from a newspaper scores page, not a tournament we track
                 T.setdefault(block, {"name": block, "games": []})["games"].append({"date": date, "a": a, "b": b, "as": as_, "bs": bs, "host": None, "ot": ot})
             elif host_next and host_next in (a, b):
                 hostg.append(({"date": date, "a": a, "b": b, "as": as_, "bs": bs, "host": host_next, "ot": ot}, last))

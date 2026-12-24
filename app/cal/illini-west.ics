@@ -25,14 +25,26 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-illini-bluffs-at-illini-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Illini West 65\, Illini Bluffs 39
+DESCRIPTION:Illini Bluffs at Illini West https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-23-illini-bluffs-at-illini-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-ill
+ ini-bluffs-at-illini-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-08-illini-west-at-newton@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Illini West at Newton
-DESCRIPTION:Forecast: Newton 56% to win\, by about 2 (projected Newton 54\,
-  Illini West 52). Ratings through Dec. 22. https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2027-01-08-illini-west-at-newton
+DESCRIPTION:Forecast: Illini West 82% to win\, by about 13 (projected Newto
+ n 46\, Illini West 59). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-08-illini-west-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ill
  ini-west-at-newton
 TRANSP:TRANSPARENT

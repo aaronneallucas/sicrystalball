@@ -25,14 +25,26 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-morrison-at-oregon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Oregon 70\, Morrison 30
+DESCRIPTION:Morrison at Oregon https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-23-morrison-at-oregon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mor
+ rison-at-oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-28-mattoon-at-oregon@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T150000
 DTEND;TZID=America/Chicago:20261228T160030
 SUMMARY:Mattoon vs. Oregon
-DESCRIPTION:Forecast: Mattoon 91% to win\, by about 20 (projected Oregon 44
- \, Mattoon 64). Ratings through Dec. 22. https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-28-mattoon-at-oregon
+DESCRIPTION:Forecast: Mattoon 60% to win\, by about 4 (projected Oregon 52\
+ , Mattoon 55). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-28-mattoon-at-oregon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mat
  toon-at-oregon
 TRANSP:TRANSPARENT

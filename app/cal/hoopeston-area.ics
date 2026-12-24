@@ -25,13 +25,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-hoopeston-area-at-lexington@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Lexington 58\, Hoopeston Area 53
+DESCRIPTION:Hoopeston Area at Lexington https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-23-hoopeston-area-at-lexington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-hoo
+ peston-area-at-lexington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-02-16-hoopeston-area-at-chrisman@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Hoopeston Area at Chrisman
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-16-hoopeston-area-at-chrisman
+DESCRIPTION:Forecast: Hoopeston Area 94% to win\, by about 24 (projected Ch
+ risman 41\, Hoopeston Area 64). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-02-16-hoopeston-area-at-chris
+ man
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hoo
  peston-area-at-chrisman
 TRANSP:TRANSPARENT

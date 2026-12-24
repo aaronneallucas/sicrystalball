@@ -876,7 +876,7 @@ function untrackedHTML() {
   return `<div style="margin-top:28px"><h3 style="font-size:26px;margin-bottom:8px">Leagues we don't track</h3>
     <p class="note" style="margin-top:-4px">These leagues' schools show up only as opponents of teams we follow, so we have almost none of their league games and can't post their standings. Membership comes from the source listed; older lists may have changed.</p>
     <div class="scroll"><table class="stack"><thead><tr><th>League</th><th>Its teams in our data</th><th class="n">Games</th><th>Membership from</th></tr></thead><tbody>${rows}</tbody></table></div>
-    ${rest.length ? `<p class="note" style="margin-top:10px"><b>League not identified yet</b> (${rest.length} Illinois schools): ${rest.map(t => `<button class="tm" data-t="${esc(t)}">${esc(t)}</button>`).join(", ")}.</p>` : ""}
+    ${rest.length ? (few => `<p class="note" style="margin-top:10px"><b>League not identified yet</b> (${rest.length} Illinois schools)${few.length ? `. With 3 or more games: ${few.map(t => `<button class="tm" data-t="${esc(t)}">${esc(t)}</button>`).join(", ")}` : ""}. The rest have one or two games, most from the Chicago Sun-Times scores pages.</p>`)(rest.filter(t => n.get(t) >= 3)) : ""}
     <p class="note">${oos} out-of-state schools are labeled by state on their team pages.</p></div>`;
 }
 function leagueRec(conf) {

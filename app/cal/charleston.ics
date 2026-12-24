@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-charleston-at-sullivan@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Sullivan 69\, Charleston 34
+DESCRIPTION:Charleston at Sullivan https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-charleston-at-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-cha
+ rleston-at-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-11-25-charleston-at-central-a-m@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
@@ -78,8 +90,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Charleston at Dieterich
-DESCRIPTION:Forecast: Dieterich 97% to win\, by about 31 (projected Dieteri
- ch 67\, Charleston 36). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Dieterich 98% to win\, by about 34 (projected Dieteri
+ ch 68\, Charleston 34). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2026-12-26-charleston-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cha
  rleston-at-dieterich
@@ -91,8 +103,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Charleston vs. Sullivan
-DESCRIPTION:Forecast: Sullivan 92% to win\, by about 21 (projected Sullivan
-  63\, Charleston 42). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Sullivan 95% to win\, by about 25 (projected Sullivan
+  65\, Charleston 40). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2026-12-26-charleston-at-sullivan
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cha
  rleston-at-sullivan
@@ -104,8 +116,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Charleston vs. CHBC
-DESCRIPTION:Forecast: CHBC 77% to win\, by about 11 (projected CHBC 59\, Ch
- arleston 49). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: CHBC 82% to win\, by about 13 (projected CHBC 61\, Ch
+ arleston 48). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2026-12-28-charleston-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cha
  rleston-at-chbc
@@ -117,8 +129,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Charleston at Casey-Westfield
-DESCRIPTION:Forecast: Casey-Westfield 96% to win\, by about 27 (projected C
- asey-Westfield 63\, Charleston 37). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Casey-Westfield 97% to win\, by about 29 (projected C
+ asey-Westfield 65\, Charleston 36). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-05-charleston-at-casey
  -westfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-cha
@@ -131,8 +143,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Charleston at Salem
-DESCRIPTION:Forecast: Salem 98% to win\, by about 36 (projected Salem 71\, 
- Charleston 35). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Salem 99% to win\, by about 38 (projected Salem 73\, 
+ Charleston 34). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-12-charleston-at-salem
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cha
  rleston-at-salem
@@ -144,8 +156,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Vandalia at Charleston
-DESCRIPTION:Forecast: Vandalia 95% to win\, by about 26 (projected Charlest
- on 41\, Vandalia 67). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Vandalia 96% to win\, by about 29 (projected Charlest
+ on 40\, Vandalia 68). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-22-vandalia-at-charleston
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-van
  dalia-at-charleston
@@ -157,8 +169,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Charleston at Pana
-DESCRIPTION:Forecast: Pana 90% to win\, by about 19 (projected Pana 62\, Ch
- arleston 43). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: Pana 92% to win\, by about 21 (projected Pana 63\, Ch
+ arleston 42). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-26-charleston-at-pana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cha
  rleston-at-pana
@@ -170,8 +182,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Marshall at Charleston
-DESCRIPTION:Forecast: Charleston 73% to win\, by about 9 (projected Charles
- ton 53\, Marshall 44). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Charleston 68% to win\, by about 6 (projected Charles
+ ton 52\, Marshall 45). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-06-marshall-at-charleston
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-mar
  shall-at-charleston
@@ -183,8 +195,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Charleston at Robinson
-DESCRIPTION:Forecast: Robinson 93% to win\, by about 22 (projected Robinson
-  65\, Charleston 43). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Robinson 94% to win\, by about 24 (projected Robinson
+  66\, Charleston 42). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-09-charleston-at-robinson
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-cha
  rleston-at-robinson
