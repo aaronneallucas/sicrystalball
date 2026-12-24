@@ -336,6 +336,7 @@ def as_list(games, sites):
 import sys as _sys, glob as _glob
 _sys.path.insert(0, os.path.join(ROOT, "conf"))
 from membership import M as CONF_MEMBERS, STANDINGS_ONLY, NO_BACKTEST
+from untracked import UNTRACKED, STATES as OOS_STATES
 CONFERENCES = [dict({"name": c, "divisions": [{"name": d, "teams": ts} for d, ts in ds.items()]}, **({"standings_only": True} if c in STANDINGS_ONLY else {}), **({"no_backtest": True, "sched_source": "MaxPreps"} if c in NO_BACKTEST else {})) for c, ds in CONF_MEMBERS.items()]
 TEAM_COLORS = {}
 for _f in sorted(_glob.glob(os.path.join(ROOT, "conf", "*.json"))):
@@ -362,6 +363,8 @@ for _t, _m in NEW_NAMES.items():
 data = {
     "new_names": NEW_NAMES,
     "conferences": CONFERENCES,
+    "untracked": UNTRACKED,
+    "oos_states": OOS_STATES,
     "colors": TEAM_COLORS,
     "prev3_games": as_list(prev3_games, prev3_sites),
     "prev2_games": as_list(prev2_games, prev2_sites),

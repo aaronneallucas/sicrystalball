@@ -855,6 +855,30 @@ function gameFits(sc, home, away, neutral) {
   return true;
 }
 const confLabel = t => confOf(t).map(x => x.c === "SIRR" ? `${x.d}` : x.d ? `${x.c} ${x.d}` : x.c).join(" · ");
+// leagues we don't track, for labeling opponents (conf/untracked.py); out-of-state schools by their state tag
+const untr = t => (D.untracked || []).find(L => L.teams.includes(t));
+const oosState = t => { const m = t.match(/\(([A-Z]{2}\.)\)/); return m ? (D.oos_states?.[m[1]] || m[1].replace(".", "")) : ""; };
+const leagueTxt = t => {
+  const lab = confLabel(t), u = untr(t);
+  if (u && (!lab || lab === "Independents")) return `${u.name} Conference (not tracked here)`;
+  return lab || (oosState(t) ? `${oosState(t)} school` : "League not identified yet");
+};
+function untrackedHTML() {
+  const n = new Map(); for (const g of D.games) for (const t of [g.home, g.away]) n.set(t, (n.get(t) || 0) + 1);
+  const inLeague = new Set((D.conferences || []).filter(c => c.name !== "Independents").flatMap(c => c.divisions.flatMap(dv => dv.teams)));
+  const known = new Set((D.untracked || []).flatMap(L => L.teams));
+  const rows = (D.untracked || []).map(L => {
+    const ts = L.teams.filter(t => n.has(t)), games = D.games.filter(g => ts.includes(g.home) || ts.includes(g.away)).length;
+    return `<tr><td>${esc(L.name)}</td><td>${ts.map(t => `<button class="tm" data-t="${esc(t)}">${esc(t)}</button>`).join(", ")}</td><td class="n">${games}</td><td>${esc(L.source)}${L.current ? "" : " <span style=\"color:var(--mute)\">(may be out of date)</span>"}</td></tr>`;
+  }).join("");
+  const rest = [...n.keys()].filter(t => !inLeague.has(t) && !known.has(t) && !oosState(t) && !confOf(t).length).sort();
+  const oos = [...n.keys()].filter(t => oosState(t)).length;
+  return `<div style="margin-top:28px"><h3 style="font-size:26px;margin-bottom:8px">Leagues we don't track</h3>
+    <p class="note" style="margin-top:-4px">These leagues' schools show up only as opponents of teams we follow, so we have almost none of their league games and can't post their standings. Membership comes from the source listed; older lists may have changed.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>League</th><th>Its teams in our data</th><th class="n">Games</th><th>Membership from</th></tr></thead><tbody>${rows}</tbody></table></div>
+    ${rest.length ? `<p class="note" style="margin-top:10px"><b>League not identified yet</b> (${rest.length} Illinois schools): ${rest.map(t => `<button class="tm" data-t="${esc(t)}">${esc(t)}</button>`).join(", ")}.</p>` : ""}
+    <p class="note">${oos} out-of-state schools are labeled by state on their team pages.</p></div>`;
+}
 function leagueRec(conf) {
   // this season, both teams listed in the conference, not at a neutral site (tournaments)
   const mem = new Map(); for (const dv of conf.divisions) for (const t of dv.teams) mem.set(t, dv.name);
@@ -883,7 +907,7 @@ function renderStandings(rec) {
       <tbody>${rows}</tbody></table></div></div>`;
   }).join("");
   if (pick === "all") {   // every league: the River-to-River's division tables first, then the rest
-    $("divs").innerHTML = $("divs").innerHTML.replace(/<h3 style="font-size:28px;margin-bottom:8px">/g, '<h3 style="font-size:26px;margin-bottom:8px">River-to-River: ') + D.conferences.filter(c => c.name !== "SIRR").map(confTable).join("");
+    $("divs").innerHTML = $("divs").innerHTML.replace(/<h3 style="font-size:28px;margin-bottom:8px">/g, '<h3 style="font-size:26px;margin-bottom:8px">River-to-River: ') + D.conferences.filter(c => c.name !== "SIRR").map(confTable).join("") + untrackedHTML();
     $("stLede").textContent = "Every league we track. River-to-River divisions are decided by division record; for the other leagues, league record counts every game between two members that wasn't at a tournament site, so it can include a non-league meeting.";
     const two = Object.entries(CONF).filter(([, xs]) => xs.length > 1).map(([t, xs]) => `${t} (${xs.map(x => x.c).join(", ")})`);
     $("stNote").textContent = two.length ? `Listed in two leagues on A Baseline View's standings page: ${two.join("; ")}.` : "";
@@ -907,7 +931,7 @@ function confTable(conf) {
 function renderOtherStandings(pick) {
   const list = pick === "all" ? D.conferences.filter(c => c.name !== "SIRR") : D.conferences.filter(c => c.name === pick);
   $("stLede").textContent = "Records this season from the games in the data. League record counts every game between two members that wasn't at a tournament site, so it can include a non-league meeting and miss games we don't have. Check the league's own standings before quoting one.";
-  $("divs").innerHTML = list.map(confTable).join("");
+  $("divs").innerHTML = list.map(confTable).join("") + (pick === "all" || pick === "Independents" ? untrackedHTML() : "");
   const two = Object.entries(CONF).filter(([, xs]) => xs.length > 1).map(([t, xs]) => `${t} (${xs.map(x => x.c).join(", ")})`);
   $("stNote").textContent = two.length ? `Listed in two leagues on A Baseline View's standings page: ${two.join("; ")}.` : "";
 }
@@ -2227,7 +2251,13 @@ function renderTeams() {
     if (ts.length) h += `<h3 class="tconf">${esc(c.name === "SIRR" ? "River-to-River" : c.name === "Independents" ? "Independents and others" : c.name)}</h3><div class="tgrid">${ts.map(teamTile).join("")}</div>`;
   }
   const rest = Object.keys(R).filter(t => !listed.has(t) && !SIRR[t] && hit(t)).sort();
-  if (rest.length) h += `<h3 class="tconf">Other teams in the data</h3><p class="note" style="margin-top:-4px">Schools outside the leagues on the Standings tab, mostly opponents in tournaments and statewide pastes. Many have only a few games.</p><div class="tgrid">${rest.map(teamTile).join("")}</div>`;
+  if (rest.length) {
+    h += `<h3 class="tconf">Other teams in the data</h3><p class="note" style="margin-top:-4px">Schools outside the leagues on the Standings tab, mostly opponents in tournaments and statewide pastes, grouped by the league each one plays in. We don't track these leagues, and many of these teams have only a few games.</p>`;
+    const groups = new Map();
+    for (const t of rest) { const k = untr(t) ? `${untr(t).name} Conference` : oosState(t) ? "Out of state" : "League not identified yet"; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(t); }
+    const order = [...groups.keys()].sort((a, b) => (a === "League not identified yet") - (b === "League not identified yet") || (a === "Out of state") - (b === "Out of state") || a.localeCompare(b));
+    for (const k of order) h += `<h4 style="margin:14px 0 6px">${esc(k)}</h4><div class="tgrid">${groups.get(k).map(teamTile).join("")}</div>`;
+  }
   $("tlist").innerHTML = h || `<p class="lede">No team matches “${esc(q)}”.</p>`;
 }
 function drawTeamPageChart() {
@@ -2240,7 +2270,7 @@ function renderTeamPage(h) {
   TPAGE = t;
   const all = Object.keys(R).filter(ranked).sort((a, b) => rating(b) - rating(a)), rank = all.indexOf(t) + 1;
   const [w, l] = seasonRecord(t), lab = confLabel(t);
-  const confTxt = SIRR[t] ? `River-to-River, ${SIRR[t]} Division` : lab || "Not in a listed league";
+  const confTxt = SIRR[t] ? `River-to-River, ${SIRR[t]} Division` : leagueTxt(t);
   // upcoming: newest saved version of each future game
   const up = [...versions().values()].filter(vs => vs[0].date > D.updated && (vs[0].home === t || vs[0].away === t)).map(vs => vs[vs.length - 1]).sort(byDate);
   const played = PREALL.filter(x => x.season === CUR && (x.g.home === t || x.g.away === t)).sort((a, b) => a.g.date < b.g.date ? 1 : -1);
@@ -2681,7 +2711,7 @@ function decorateTeam() {
   if ($("team").hidden || !t || b.querySelector(".tbanner")) return;
   const all = Object.keys(R).filter(ranked).sort((x, y) => rating(y) - rating(x)), [w, l] = seasonRecord(t), bg = /^#[0-9a-f]{6}/i.test(col(t)) ? col(t) : "#5e5a63";
   const fg = lum(bg) > 0.4 ? "#141215" : "#ffffff";
-  const confTxt = SIRR[t] ? `River-to-River, ${SIRR[t]} Division` : confLabel(t) || "Not in a listed league";
+  const confTxt = SIRR[t] ? `River-to-River, ${SIRR[t]} Division` : leagueTxt(t);
   for (const el of [b.querySelector(".thead"), b.querySelector(":scope > .lede"), b.querySelector(":scope > .figs")]) el?.classList.add("dsk");
   b.insertAdjacentHTML("afterbegin", `<div class="tbanner" style="background:${bg};--tbfg:${fg};--tbbg:${bg}"><h2>${esc(t)}</h2><p>${esc(confTxt)}</p>
     <div class="tbf"><div><b>${w}-${l}</b><span>This season</span></div><div><b>${Math.round(rating(t))}</b><span>${all.includes(t) ? `Rating, #${all.indexOf(t) + 1}` : `Rating, unranked until ${MINGP} games`}</span></div>

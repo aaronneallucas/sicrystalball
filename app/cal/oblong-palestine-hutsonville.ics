@@ -81,6 +81,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-dug
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-14-oblong-palestine-hutsonville-at-richland-county@sicryst
+ alball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Richland County 73\, Oblong/Palestine/Hutsonville 62
+DESCRIPTION:Oblong/Palestine/Hutsonville at Richland County https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-14-oblong-palestine-huts
+ onville-at-richland-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-obl
+ ong-palestine-hutsonville-at-richland-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-15-oblong-palestine-hutsonville-at-marshall@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
@@ -100,8 +114,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Oblong/Palestine/Hutsonville at St. Elmo/Brownstown
-DESCRIPTION:Forecast: St. Elmo/Brownstown 89% to win\, by about 18 (project
- ed St. Elmo/Brownstown 66\, Oblong/Palestine/Hutsonville 48). Ratings thro
+DESCRIPTION:Forecast: St. Elmo/Brownstown 88% to win\, by about 18 (project
+ ed St. Elmo/Brownstown 67\, Oblong/Palestine/Hutsonville 49). Ratings thro
  ugh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027
  -01-05-oblong-palestine-hutsonville-at-st-elmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-obl
@@ -114,8 +128,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Grayville at Oblong/Palestine/Hutsonville
-DESCRIPTION:Forecast: Oblong/Palestine/Hutsonville 75% to win\, by about 10
-  (projected Oblong/Palestine/Hutsonville 60\, Grayville 50). Ratings throu
+DESCRIPTION:Forecast: Oblong/Palestine/Hutsonville 77% to win\, by about 10
+  (projected Oblong/Palestine/Hutsonville 61\, Grayville 50). Ratings throu
  gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
  01-08-grayville-at-oblong-palestine-hutsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-gra
@@ -128,8 +142,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Mt. Carmel at Oblong/Palestine/Hutsonville
-DESCRIPTION:Forecast: Mt. Carmel 98% to win\, by about 32 (projected Oblong
- /Palestine/Hutsonville 38\, Mt. Carmel 70). Ratings through Dec. 22. https
+DESCRIPTION:Forecast: Mt. Carmel 97% to win\, by about 32 (projected Oblong
+ /Palestine/Hutsonville 39\, Mt. Carmel 71). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mt-carmel-a
  t-oblong-palestine-hutsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mt-
@@ -142,8 +156,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Red Hill at Oblong/Palestine/Hutsonville
-DESCRIPTION:Forecast: Red Hill 87% to win\, by about 16 (projected Oblong/P
- alestine/Hutsonville 47\, Red Hill 63). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: Red Hill 86% to win\, by about 16 (projected Oblong/P
+ alestine/Hutsonville 48\, Red Hill 63). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-12-red-hill-at-obl
  ong-palestine-hutsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-red
@@ -156,8 +170,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Oblong/Palestine/Hutsonville vs. Robinson
-DESCRIPTION:Forecast: Robinson 96% to win\, by about 28 (projected Robinson
-  71\, Oblong/Palestine/Hutsonville 43). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: Robinson 96% to win\, by about 27 (projected Robinson
+  71\, Oblong/Palestine/Hutsonville 44). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-15-oblong-palestin
  e-hutsonville-at-robinson
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-obl
@@ -170,8 +184,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Paris at Oblong/Palestine/Hutsonville
-DESCRIPTION:Forecast: Paris 95% to win\, by about 25 (projected Oblong/Pale
- stine/Hutsonville 43\, Paris 68). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Paris 94% to win\, by about 24 (projected Oblong/Pale
+ stine/Hutsonville 44\, Paris 68). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-20-paris-at-oblong-pales
  tine-hutsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-par
@@ -184,8 +198,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Oblong/Palestine/Hutsonville at Red Hill
-DESCRIPTION:Forecast: Red Hill 89% to win\, by about 18 (projected Red Hill
-  64\, Oblong/Palestine/Hutsonville 46). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: Red Hill 88% to win\, by about 18 (projected Red Hill
+  64\, Oblong/Palestine/Hutsonville 47). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-02-02-oblong-palestin
  e-hutsonville-at-red-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-obl
@@ -198,8 +212,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Oblong/Palestine/Hutsonville at Newton
-DESCRIPTION:Forecast: Newton 95% to win\, by about 25 (projected Newton 66\
- , Oblong/Palestine/Hutsonville 41). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Newton 94% to win\, by about 24 (projected Newton 66\
+ , Oblong/Palestine/Hutsonville 42). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-09-oblong-palestine-hu
  tsonville-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-obl
@@ -214,9 +228,9 @@ DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Georgetown Notre Dame de La Salette Academy at Oblong/Palestine/Hut
  sonville
-DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 85% to wi
- n\, by about 15 (projected Oblong/Palestine/Hutsonville 47\, Georgetown No
- tre Dame de La Salette Academy 62). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 84% to wi
+ n\, by about 15 (projected Oblong/Palestine/Hutsonville 48\, Georgetown No
+ tre Dame de La Salette Academy 63). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-11-georgetown-notre-da
  me-de-la-salette-academy-at-oblong-palestine-hutsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-geo
@@ -229,8 +243,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Oblong/Palestine/Hutsonville at Neoga
-DESCRIPTION:Forecast: Neoga 90% to win\, by about 19 (projected Neoga 65\, 
- Oblong/Palestine/Hutsonville 46). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Neoga 89% to win\, by about 18 (projected Neoga 65\, 
+ Oblong/Palestine/Hutsonville 47). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-12-oblong-palestine-huts
  onville-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-obl
@@ -244,8 +258,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Oblong/Palestine/Hutsonville at South Central
-DESCRIPTION:Forecast: South Central 77% to win\, by about 11 (projected Sou
- th Central 60\, Oblong/Palestine/Hutsonville 49). Ratings through Dec. 22.
+DESCRIPTION:Forecast: South Central 76% to win\, by about 10 (projected Sou
+ th Central 60\, Oblong/Palestine/Hutsonville 50). Ratings through Dec. 22.
   https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-oblon
  g-palestine-hutsonville-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-obl
@@ -258,8 +272,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Oblong/Palestine/Hutsonville vs. Chrisman
-DESCRIPTION:Forecast: Oblong/Palestine/Hutsonville 65% to win\, by about 5 
- (projected Chrisman 50\, Oblong/Palestine/Hutsonville 55). Ratings through
+DESCRIPTION:Forecast: Oblong/Palestine/Hutsonville 67% to win\, by about 6 
+ (projected Chrisman 50\, Oblong/Palestine/Hutsonville 56). Ratings through
   Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02
  -18-oblong-palestine-hutsonville-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-obl
@@ -273,8 +287,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Casey-Westfield at Oblong/Palestine/Hutsonville
-DESCRIPTION:Forecast: Casey-Westfield 97% to win\, by about 32 (projected O
- blong/Palestine/Hutsonville 37\, Casey-Westfield 68). Ratings through Dec.
+DESCRIPTION:Forecast: Casey-Westfield 97% to win\, by about 31 (projected O
+ blong/Palestine/Hutsonville 38\, Casey-Westfield 69). Ratings through Dec.
   22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-c
  asey-westfield-at-oblong-palestine-hutsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cas

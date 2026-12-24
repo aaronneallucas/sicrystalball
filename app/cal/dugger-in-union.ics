@@ -37,18 +37,6 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-dug
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-11-dugger-in-union-at-oph@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: OPH 80\, Dugger (IN.) Union 51
-DESCRIPTION:Dugger (IN.) Union at OPH https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-11-dugger-in-union-at-oph
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-dug
- ger-in-union-at-oph
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-11-dugger-in-union-at-oblong-palestine-hutsonville@sicryst
  alball
 DTSTAMP:20261222T120000Z
@@ -68,8 +56,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Dugger (IN.) Union vs. Martinsville
-DESCRIPTION:Forecast: Martinsville 92% to win\, by about 22 (projected Mart
- insville 69\, Dugger (IN.) Union 47). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Martinsville 93% to win\, by about 23 (projected Mart
+ insville 69\, Dugger (IN.) Union 46). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-23-dugger-in-union-a
  t-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-dug
