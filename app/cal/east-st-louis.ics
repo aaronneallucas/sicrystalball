@@ -25,6 +25,79 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-27-east-st-louis-at-plano-tx-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Plano (TX.) East 71\, East St. Louis 64
+DESCRIPTION:East St. Louis vs. Plano (TX.) East https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-27-east-st-louis-at-plano-tx-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-eas
+ t-st-louis-at-plano-tx-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-east-st-louis-at-dallas-tx-carter@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Dallas (TX.) Carter 83\, East St. Louis 68
+DESCRIPTION:East St. Louis vs. Dallas (TX.) Carter https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-11-28-east-st-louis-at-dallas-tx-car
+ ter
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-eas
+ t-st-louis-at-dallas-tx-carter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-mascoutah-at-east-st-louis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: East St. Louis 69\, Mascoutah 68
+DESCRIPTION:Mascoutah at East St. Louis https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-04-mascoutah-at-east-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mas
+ coutah-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-belleville-east-at-east-st-louis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: East St. Louis 89\, Belleville East 71
+DESCRIPTION:Belleville East at East St. Louis https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-belleville-east-at-east-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-bel
+ leville-east-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-collinsville-at-east-st-louis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: East St. Louis 94\, Collinsville 66
+DESCRIPTION:Collinsville at East St. Louis https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-11-collinsville-at-east-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-col
+ linsville-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-east-st-louis-at-peoria@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Peoria 75\, East St. Louis 70
+DESCRIPTION:East St. Louis vs. Peoria https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-12-east-st-louis-at-peoria
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-eas
+ t-st-louis-at-peoria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-17-dillard-fl-at-east-st-louis@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261217

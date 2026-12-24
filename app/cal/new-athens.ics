@@ -25,6 +25,42 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-patoka-odin-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: New Athens 54\, Patoka/Odin 51
+DESCRIPTION:Patoka/Odin vs. New Athens https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-patoka-odin-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-pat
+ oka-odin-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-new-athens-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Webber Township 57\, New Athens 51
+DESCRIPTION:New Athens vs. Webber Township https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-new-athens-at-webber-township
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-new
+ -athens-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-thompsonville-at-new-athens@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: New Athens 60\, Thompsonville 40
+DESCRIPTION:Thompsonville vs. New Athens https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-28-thompsonville-at-new-athens
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-tho
+ mpsonville-at-new-athens
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-01-glen-carbon-father-mcgivney-at-new-athens@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
@@ -115,8 +151,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:New Athens vs. Du Quoin
-DESCRIPTION:Forecast: Du Quoin 64% to win\, by about 5 (projected Du Quoin 
- 58\, New Athens 54). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Du Quoin 68% to win\, by about 6 (projected Du Quoin 
+ 60\, New Athens 53). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2026-12-26-new-athens-at-du-quoin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-new
  -athens-at-du-quoin
@@ -128,8 +164,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Marissa/Coulterville at New Athens
-DESCRIPTION:Forecast: New Athens 88% to win\, by about 17 (projected New At
- hens 60\, Marissa/Coulterville 43). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: New Athens 89% to win\, by about 18 (projected New At
+ hens 61\, Marissa/Coulterville 43). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-08-marissa-coultervill
  e-at-new-athens
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mar
@@ -143,7 +179,7 @@ DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:New Athens at Valmeyer
 DESCRIPTION:Forecast: New Athens 91% to win\, by about 20 (projected Valmey
- er 42\, New Athens 62). Ratings through Dec. 22. https://aaronneallucas.gi
+ er 43\, New Athens 63). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-22-new-athens-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-new
  -athens-at-valmeyer
@@ -155,7 +191,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:New Athens at Waltonville
-DESCRIPTION:Forecast: Waltonville 82% to win\, by about 13 (projected Walto
+DESCRIPTION:Forecast: Waltonville 81% to win\, by about 13 (projected Walto
  nville 57\, New Athens 44). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-26-new-athens-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-new
@@ -169,7 +205,7 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Steeleville at New Athens
 DESCRIPTION:Forecast: New Athens 91% to win\, by about 20 (projected New At
- hens 61\, Steeleville 41). Ratings through Dec. 22. https://aaronneallucas
+ hens 61\, Steeleville 42). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-29-steeleville-at-new-athens
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-ste
  eleville-at-new-athens
@@ -182,7 +218,7 @@ DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Staunton at New Athens
 DESCRIPTION:Forecast: Staunton 96% to win\, by about 28 (projected New Athe
- ns 39\, Staunton 67). Ratings through Dec. 22. https://aaronneallucas.gith
+ ns 39\, Staunton 68). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-02-staunton-at-new-athens
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-sta
  unton-at-new-athens
@@ -195,7 +231,7 @@ DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:New Athens at Dupo
 DESCRIPTION:Forecast: New Athens 99% to win\, by about 37 (projected Dupo 3
- 3\, New Athens 69). Ratings through Dec. 22. https://aaronneallucas.github
+ 3\, New Athens 70). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-05-new-athens-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-new
  -athens-at-dupo
@@ -221,7 +257,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:New Athens at Lebanon
-DESCRIPTION:Forecast: New Athens 95% to win\, by about 26 (projected Lebano
+DESCRIPTION:Forecast: New Athens 95% to win\, by about 25 (projected Lebano
  n 40\, New Athens 65). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-12-new-athens-at-lebanon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-new
@@ -234,9 +270,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Carlyle at New Athens
-DESCRIPTION:Forecast: Carlyle 51% to win\, by about 0 (projected New Athens
-  53\, Carlyle 53). Ratings through Dec. 22. https://aaronneallucas.github.
- io/sicrystalball/app/#game-2027-02-13-carlyle-at-new-athens
+DESCRIPTION:Forecast: New Athens 51% to win\, by about 0 (projected New Ath
+ ens 54\, Carlyle 53). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-13-carlyle-at-new-athens
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-car
  lyle-at-new-athens
 TRANSP:TRANSPARENT
@@ -247,8 +283,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:New Athens at Marissa/Coulterville
-DESCRIPTION:Forecast: New Athens 85% to win\, by about 15 (projected Mariss
- a/Coulterville 44\, New Athens 59). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: New Athens 87% to win\, by about 16 (projected Mariss
+ a/Coulterville 44\, New Athens 60). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-16-new-athens-at-maris
  sa-coulterville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-new
@@ -261,8 +297,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:New Athens at Okawville
-DESCRIPTION:Forecast: Okawville 70% to win\, by about 7 (projected Okawvill
- e 58\, New Athens 51). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Okawville 69% to win\, by about 7 (projected Okawvill
+ e 57\, New Athens 50). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-19-new-athens-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-new
  -athens-at-okawville

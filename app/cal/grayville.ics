@@ -49,6 +49,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gra
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-05-grayville-at-mt-carmel@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Mt. Carmel 72\, Grayville 22
+DESCRIPTION:Grayville at Mt. Carmel https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-05-grayville-at-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gra
+ yville-at-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-07-grayville-at-edwards-county@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261207
@@ -102,8 +114,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Grayville at Wayne City
-DESCRIPTION:Forecast: Wayne City 96% to win\, by about 27 (projected Wayne 
- City 69\, Grayville 41). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Wayne City 96% to win\, by about 28 (projected Wayne 
+ City 69\, Grayville 40). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-28-grayville-at-wayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-gra
  yville-at-wayne-city
@@ -115,8 +127,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Patoka/Odin at Grayville
-DESCRIPTION:Forecast: Patoka/Odin 94% to win\, by about 24 (projected Grayv
- ille 42\, Patoka/Odin 65). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Patoka/Odin 97% to win\, by about 30 (projected Grayv
+ ille 39\, Patoka/Odin 68). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-04-patoka-odin-at-grayville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-pat
  oka-odin-at-grayville
@@ -128,10 +140,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Grayville at Oblong/Palestine/Hutsonville
-DESCRIPTION:Forecast: Oblong/Palestine/Hutsonville 64% to win\, by about 5 
- (projected Oblong/Palestine/Hutsonville 56\, Grayville 51). Ratings throug
- h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
- 1-08-grayville-at-oblong-palestine-hutsonville
+DESCRIPTION:Forecast: Oblong/Palestine/Hutsonville 75% to win\, by about 10
+  (projected Oblong/Palestine/Hutsonville 60\, Grayville 50). Ratings throu
+ gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
+ 01-08-grayville-at-oblong-palestine-hutsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-gra
  yville-at-oblong-palestine-hutsonville
 TRANSP:TRANSPARENT
@@ -155,8 +167,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Grayville at Cisne
-DESCRIPTION:Forecast: Cisne 88% to win\, by about 17 (projected Cisne 65\, 
- Grayville 48). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Cisne 90% to win\, by about 19 (projected Cisne 66\, 
+ Grayville 47). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-15-grayville-at-cisne
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-gra
  yville-at-cisne
@@ -168,8 +180,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Shawnee vs. Grayville
-DESCRIPTION:Forecast: Grayville 73% to win\, by about 9 (projected Grayvill
- e 59\, Shawnee 50). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Grayville 70% to win\, by about 7 (projected Grayvill
+ e 58\, Shawnee 50). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-18-shawnee-at-grayville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-sha
  wnee-at-grayville
@@ -181,8 +193,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Grayville vs. Dongola
-DESCRIPTION:Forecast: Dongola 63% to win\, by about 5 (projected Dongola 58
- \, Grayville 53). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Dongola 66% to win\, by about 6 (projected Dongola 58
+ \, Grayville 52). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-19-grayville-at-dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-gra
  yville-at-dongola
@@ -194,8 +206,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Grayville at Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 71% to win\, by about 8 (projected Z
- eigler-Royalton 58\, Grayville 50). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Zeigler-Royalton 63% to win\, by about 4 (projected Z
+ eigler-Royalton 55\, Grayville 51). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-21-grayville-at-zeigle
  r-royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-gra
@@ -208,9 +220,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Woodlawn at Grayville
-DESCRIPTION:Forecast: Woodlawn 99% to win\, by about 41 (projected Grayvill
- e 36\, Woodlawn 77). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-01-26-woodlawn-at-grayville
+DESCRIPTION:Forecast: Woodlawn >99% to win\, by about 47 (projected Grayvil
+ le 31\, Woodlawn 78). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-26-woodlawn-at-grayville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-woo
  dlawn-at-grayville
 TRANSP:TRANSPARENT
@@ -221,8 +233,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Carmi-White County at Grayville
-DESCRIPTION:Forecast: Carmi-White County 77% to win\, by about 11 (projecte
- d Grayville 48\, Carmi-White County 58). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Carmi-White County 80% to win\, by about 12 (projecte
+ d Grayville 47\, Carmi-White County 59). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-carmi-white-co
  unty-at-grayville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-car
@@ -236,7 +248,7 @@ DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Grayville vs. Martinsville
 DESCRIPTION:Forecast: Martinsville 66% to win\, by about 6 (projected Marti
- nsville 57\, Grayville 52). Ratings through Dec. 22. https://aaronnealluca
+ nsville 57\, Grayville 51). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-02-grayville-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-gra
  yville-at-martinsville
@@ -248,8 +260,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Grayville at Waltonville
-DESCRIPTION:Forecast: Waltonville 99% to win\, by about 45 (projected Walto
- nville 76\, Grayville 31). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Waltonville 99% to win\, by about 46 (projected Walto
+ nville 76\, Grayville 30). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-05-grayville-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-gra
  yville-at-waltonville
@@ -261,8 +273,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:North Clay at Grayville
-DESCRIPTION:Forecast: North Clay 97% to win\, by about 31 (projected Grayvi
- lle 42\, North Clay 73). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: North Clay 98% to win\, by about 32 (projected Grayvi
+ lle 41\, North Clay 73). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-09-north-clay-at-grayville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-nor
  th-clay-at-grayville
@@ -274,8 +286,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Grayville at Webber Township
-DESCRIPTION:Forecast: Webber Township 96% to win\, by about 28 (projected W
- ebber Township 73\, Grayville 45). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Webber Township 97% to win\, by about 30 (projected W
+ ebber Township 73\, Grayville 42). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-12-grayville-at-webber-
  township
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-gra
@@ -288,8 +300,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Grayville vs. Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 99% to win\, by about 44 (projected Mt. Ca
- rmel 77\, Grayville 33). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Mt. Carmel 99% to win\, by about 42 (projected Mt. Ca
+ rmel 75\, Grayville 33). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-16-grayville-at-mt-carmel
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gra
  yville-at-mt-carmel

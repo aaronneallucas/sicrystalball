@@ -74,6 +74,31 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-car
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-st-louis-mo-mckinley-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Carbondale 75\, St. Louis (MO.) McKinley 45
+DESCRIPTION:St. Louis (MO.) McKinley at Carbondale https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-01-st-louis-mo-mckinley-at-carbon
+ dale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-st-
+ louis-mo-mckinley-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-carbondale-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Highland 60\, Carbondale 55
+DESCRIPTION:Carbondale at Highland https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-04-carbondale-at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-car
+ bondale-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-carbondale-at-effingham@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261205T150000
@@ -83,6 +108,18 @@ DESCRIPTION:Carbondale vs. Effingham https://aaronneallucas.github.io/sicry
  stalball/app/#game-2026-12-05-carbondale-at-effingham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-car
  bondale-at-effingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-lincoln-park-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Lincoln Park 60\, Carbondale 47
+DESCRIPTION:Chicago Lincoln Park at Carbondale https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-11-chicago-lincoln-park-at-carbondale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-lincoln-park-at-carbondale
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -139,8 +176,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Carbondale at Mounds Meridian
-DESCRIPTION:Forecast: Carbondale 93% to win\, by about 22 (projected Mounds
-  Meridian 44\, Carbondale 67). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Carbondale 91% to win\, by about 20 (projected Mounds
+  Meridian 46\, Carbondale 66). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-02-carbondale-at-mounds-mer
  idian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-car
@@ -153,9 +190,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Waterloo at Carbondale
-DESCRIPTION:Forecast: Carbondale 80% to win\, by about 12 (projected Carbon
- dale 61\, Waterloo 49). Ratings through Dec. 22. https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2027-01-05-waterloo-at-carbondale
+DESCRIPTION:Forecast: Carbondale 72% to win\, by about 8 (projected Carbond
+ ale 59\, Waterloo 51). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-05-waterloo-at-carbondale
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-wat
  erloo-at-carbondale
 TRANSP:TRANSPARENT
@@ -166,8 +203,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Carterville at Carbondale
-DESCRIPTION:Forecast: Carterville 61% to win\, by about 4 (projected Carbon
- dale 52\, Carterville 56). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Carterville 68% to win\, by about 7 (projected Carbon
+ dale 52\, Carterville 58). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-12-carterville-at-carbondale
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-car
  terville-at-carbondale
@@ -179,8 +216,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Breese Mater Dei at Carbondale
-DESCRIPTION:Forecast: Breese Mater Dei 59% to win\, by about 3 (projected C
- arbondale 53\, Breese Mater Dei 56). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: Breese Mater Dei 64% to win\, by about 5 (projected C
+ arbondale 53\, Breese Mater Dei 58). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-01-30-breese-mater-dei-a
  t-carbondale
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-bre

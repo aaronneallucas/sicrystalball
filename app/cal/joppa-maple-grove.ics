@@ -61,6 +61,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-jop
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-07-joppa-maple-grove-at-mayfield-ky-northside-baptist@sicr
+ ystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Mayfield (KY.) Northside Baptist 65\, Joppa-Maple Grove 57
+DESCRIPTION:Joppa-Maple Grove at Mayfield (KY.) Northside Baptist https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2026-12-07-joppa-maple-gro
+ ve-at-mayfield-ky-northside-baptist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-jop
+ pa-maple-grove-at-mayfield-ky-northside-baptist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-10-joppa-maple-grove-at-ullin-century@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261210
@@ -154,8 +168,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Shawnee vs. Joppa-Maple Grove
-DESCRIPTION:Forecast: Shawnee 97% to win\, by about 29 (projected Joppa-Map
- le Grove 39\, Shawnee 68). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Shawnee 97% to win\, by about 30 (projected Joppa-Map
+ le Grove 39\, Shawnee 69). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-08-shawnee-at-joppa-maple-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-sha
  wnee-at-joppa-maple-grove
@@ -167,7 +181,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Joppa-Maple Grove vs. Egyptian
-DESCRIPTION:Forecast: Egyptian 91% to win\, by about 20 (projected Egyptian
+DESCRIPTION:Forecast: Egyptian 90% to win\, by about 20 (projected Egyptian
   64\, Joppa-Maple Grove 44). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-11-joppa-maple-grove-at-egypt
  ian
@@ -195,8 +209,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Joppa-Maple Grove at Elverado
-DESCRIPTION:Forecast: Elverado 97% to win\, by about 30 (projected Elverado
-  69\, Joppa-Maple Grove 40). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Elverado 96% to win\, by about 28 (projected Elverado
+  69\, Joppa-Maple Grove 41). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-26-joppa-maple-grove-at-elver
  ado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-jop
@@ -209,8 +223,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Joppa-Maple Grove at Ullin Century
-DESCRIPTION:Forecast: Ullin Century >99% to win\, by about 60 (projected Ul
- lin Century 83\, Joppa-Maple Grove 23). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: Ullin Century >99% to win\, by about 57 (projected Ul
+ lin Century 82\, Joppa-Maple Grove 25). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-27-joppa-maple-gro
  ve-at-ullin-century
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-jop
@@ -223,8 +237,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Joppa-Maple Grove at Paducah (KY.) CCA
-DESCRIPTION:Forecast: Paducah (KY.) CCA >99% to win\, by about 52 (projecte
- d Paducah (KY.) CCA 79\, Joppa-Maple Grove 27). Ratings through Dec. 22. h
+DESCRIPTION:Forecast: Paducah (KY.) CCA >99% to win\, by about 53 (projecte
+ d Paducah (KY.) CCA 80\, Joppa-Maple Grove 27). Ratings through Dec. 22. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-joppa-m
  aple-grove-at-paducah-ky-cca
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-jop
@@ -237,7 +251,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Joppa-Maple Grove at Dongola
-DESCRIPTION:Forecast: Dongola 99% to win\, by about 43 (projected Dongola 7
+DESCRIPTION:Forecast: Dongola 99% to win\, by about 44 (projected Dongola 7
  7\, Joppa-Maple Grove 33). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-02-joppa-maple-grove-at-dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-jop
@@ -250,7 +264,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Joppa-Maple Grove at Cobden
-DESCRIPTION:Forecast: Cobden >99% to win\, by about 50 (projected Cobden 77
+DESCRIPTION:Forecast: Cobden >99% to win\, by about 51 (projected Cobden 78
  \, Joppa-Maple Grove 27). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-05-joppa-maple-grove-at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-jop
@@ -264,8 +278,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Joppa-Maple Grove at Mayfield (KY.) Northside Baptist
-DESCRIPTION:Forecast: Mayfield (KY.) Northside Baptist 70% to win\, by abou
- t 7 (projected Mayfield (KY.) Northside Baptist 57\, Joppa-Maple Grove 49)
+DESCRIPTION:Forecast: Mayfield (KY.) Northside Baptist 73% to win\, by abou
+ t 9 (projected Mayfield (KY.) Northside Baptist 59\, Joppa-Maple Grove 50)
  . Ratings through Dec. 22. https://aaronneallucas.github.io/sicrystalball/
  app/#game-2027-02-08-joppa-maple-grove-at-mayfield-ky-northside-baptist
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-jop
@@ -278,8 +292,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Paducah (KY.) CCA at Joppa-Maple Grove
-DESCRIPTION:Forecast: Paducah (KY.) CCA >99% to win\, by about 50 (projecte
- d Joppa-Maple Grove 28\, Paducah (KY.) CCA 78). Ratings through Dec. 22. h
+DESCRIPTION:Forecast: Paducah (KY.) CCA >99% to win\, by about 51 (projecte
+ d Joppa-Maple Grove 28\, Paducah (KY.) CCA 79). Ratings through Dec. 22. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-paducah
  -ky-cca-at-joppa-maple-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-pad
@@ -293,8 +307,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Joppa-Maple Grove at Carterville Agape Christian
-DESCRIPTION:Forecast: Carterville Agape Christian 96% to win\, by about 28 
- (projected Carterville Agape Christian 67\, Joppa-Maple Grove 38). Ratings
+DESCRIPTION:Forecast: Carterville Agape Christian 97% to win\, by about 30 
+ (projected Carterville Agape Christian 68\, Joppa-Maple Grove 38). Ratings
   through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game
  -2027-02-12-joppa-maple-grove-at-carterville-agape-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-jop
@@ -319,8 +333,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Pope County at Joppa-Maple Grove
-DESCRIPTION:Forecast: Pope County 99% to win\, by about 45 (projected Joppa
- -Maple Grove 29\, Pope County 74). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Pope County 99% to win\, by about 46 (projected Joppa
+ -Maple Grove 29\, Pope County 75). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-18-pope-county-at-joppa
  -maple-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-pop

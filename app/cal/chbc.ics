@@ -78,7 +78,7 @@ UID:game-2026-12-01-neoga-at-chbc@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:Final: CHBC 71\, Neoga 69
+SUMMARY:Final: CHBC 71\, Neoga 69 (OT)
 DESCRIPTION:Neoga at CHBC https://aaronneallucas.github.io/sicrystalball/ap
  p/#game-2026-12-01-neoga-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-neo
@@ -110,6 +110,43 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chb
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-16-chbc-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: CHBC 67\, St. Elmo/Brownstown 51
+DESCRIPTION:CHBC at St. Elmo/Brownstown https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-16-chbc-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-chb
+ c-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chbc-at-windsor-stewardson-strasburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Windsor/Stewardson-Strasburg 79\, CHBC 50
+DESCRIPTION:CHBC vs. Windsor/Stewardson-Strasburg https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-18-chbc-at-windsor-stewardson-stra
+ sburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chb
+ c-at-windsor-stewardson-strasburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-patoka-odin-at-chbc@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: CHBC 66\, Patoka/Odin 64
+DESCRIPTION:Patoka/Odin vs. CHBC https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-19-patoka-odin-at-chbc
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-pat
+ oka-odin-at-chbc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-26-chbc-at-dieterich@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
@@ -128,8 +165,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Charleston vs. CHBC
-DESCRIPTION:Forecast: CHBC 76% to win\, by about 10 (projected CHBC 58\, Ch
- arleston 48). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: CHBC 77% to win\, by about 11 (projected CHBC 59\, Ch
+ arleston 49). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2026-12-28-charleston-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cha
  rleston-at-chbc
@@ -142,7 +179,7 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:CHBC vs. Sullivan
 DESCRIPTION:Forecast: Sullivan 77% to win\, by about 10 (projected Sullivan
-  61\, CHBC 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
+  62\, CHBC 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2026-12-28-chbc-at-sullivan
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chb
  c-at-sullivan
@@ -154,8 +191,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:North Clay at CHBC
-DESCRIPTION:Forecast: North Clay 69% to win\, by about 7 (projected CHBC 54
- \, North Clay 61). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: North Clay 67% to win\, by about 6 (projected CHBC 56
+ \, North Clay 62). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-08-north-clay-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-nor
  th-clay-at-chbc
@@ -167,8 +204,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:CHBC at Martinsville
-DESCRIPTION:Forecast: CHBC 88% to win\, by about 18 (projected Martinsville
-  46\, CHBC 64). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: CHBC 90% to win\, by about 19 (projected Martinsville
+  46\, CHBC 65). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-12-chbc-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-chb
  c-at-martinsville
@@ -180,8 +217,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Cumberland at CHBC
-DESCRIPTION:Forecast: Cumberland 66% to win\, by about 6 (projected CHBC 51
- \, Cumberland 56). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Cumberland 70% to win\, by about 7 (projected CHBC 50
+ \, Cumberland 58). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-15-cumberland-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cum
  berland-at-chbc
@@ -193,7 +230,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Sandoval at CHBC
-DESCRIPTION:Forecast: CHBC 91% to win\, by about 21 (projected CHBC 68\, Sa
+DESCRIPTION:Forecast: CHBC 92% to win\, by about 21 (projected CHBC 69\, Sa
  ndoval 48). Ratings through Dec. 22. https://aaronneallucas.github.io/sicr
  ystalball/app/#game-2027-01-16-sandoval-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-san
@@ -207,7 +244,7 @@ DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:CHBC at South Central
 DESCRIPTION:Forecast: CHBC 69% to win\, by about 7 (projected South Central
-  52\, CHBC 59). Ratings through Dec. 22. https://aaronneallucas.github.io/
+  53\, CHBC 59). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-22-chbc-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-chb
  c-at-south-central
@@ -220,7 +257,7 @@ DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Mulberry Grove at CHBC
 DESCRIPTION:Forecast: CHBC 99% to win\, by about 37 (projected CHBC 74\, Mu
- lberry Grove 36). Ratings through Dec. 22. https://aaronneallucas.github.i
+ lberry Grove 37). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-02-mulberry-grove-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mul
  berry-grove-at-chbc
@@ -233,7 +270,7 @@ DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:CHBC at Altamont
 DESCRIPTION:Forecast: Altamont 89% to win\, by about 18 (projected Altamont
-  64\, CHBC 46). Ratings through Dec. 22. https://aaronneallucas.github.io/
+  65\, CHBC 47). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-05-chbc-at-altamont
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-chb
  c-at-altamont
@@ -245,8 +282,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:CHBC at Patoka/Odin
-DESCRIPTION:Forecast: Patoka/Odin 54% to win\, by about 1 (projected Patoka
- /Odin 54\, CHBC 53). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Patoka/Odin 66% to win\, by about 6 (projected Patoka
+ /Odin 58\, CHBC 52). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-09-chbc-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-chb
  c-at-patoka-odin
@@ -258,8 +295,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Windsor/Stewardson-Strasburg at CHBC
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 66% to win\, by about 6 
- (projected CHBC 55\, Windsor/Stewardson-Strasburg 61). Ratings through Dec
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 67% to win\, by about 6 
+ (projected CHBC 56\, Windsor/Stewardson-Strasburg 62). Ratings through Dec
  . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-
  windsor-stewardson-strasburg-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-win
@@ -272,8 +309,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:CHBC at Macon Meridian
-DESCRIPTION:Forecast: CHBC 76% to win\, by about 10 (projected Macon Meridi
- an 49\, CHBC 60). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: CHBC 75% to win\, by about 10 (projected Macon Meridi
+ an 51\, CHBC 60). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-13-chbc-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-chb
  c-at-macon-meridian
@@ -285,8 +322,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Central A&M at CHBC
-DESCRIPTION:Forecast: Central A&M 73% to win\, by about 8 (projected CHBC 5
- 1\, Central A&M 60). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Central A&M 72% to win\, by about 8 (projected CHBC 5
+ 2\, Central A&M 60). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-16-central-a-m-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cen
  tral-a-m-at-chbc
@@ -298,8 +335,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:CHBC at St. Elmo/Brownstown
-DESCRIPTION:Forecast: St. Elmo/Brownstown 57% to win\, by about 3 (projecte
- d St. Elmo/Brownstown 60\, CHBC 57). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: St. Elmo/Brownstown 52% to win\, by about 1 (projecte
+ d St. Elmo/Brownstown 59\, CHBC 59). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-02-19-chbc-at-st-elmo-br
  ownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-chb

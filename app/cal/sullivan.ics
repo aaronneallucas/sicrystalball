@@ -127,7 +127,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Charleston vs. Sullivan
-DESCRIPTION:Forecast: Sullivan 91% to win\, by about 21 (projected Sullivan
+DESCRIPTION:Forecast: Sullivan 92% to win\, by about 21 (projected Sullivan
   63\, Charleston 42). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2026-12-26-charleston-at-sullivan
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cha
@@ -141,7 +141,7 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Sullivan at Dieterich
 DESCRIPTION:Forecast: Dieterich 76% to win\, by about 10 (projected Dieteri
- ch 60\, Sullivan 50). Ratings through Dec. 22. https://aaronneallucas.gith
+ ch 59\, Sullivan 49). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2026-12-28-sullivan-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-sul
  livan-at-dieterich
@@ -154,7 +154,7 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:CHBC vs. Sullivan
 DESCRIPTION:Forecast: Sullivan 77% to win\, by about 10 (projected Sullivan
-  61\, CHBC 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
+  62\, CHBC 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2026-12-28-chbc-at-sullivan
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chb
  c-at-sullivan
@@ -179,8 +179,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Okaw Valley at Sullivan
-DESCRIPTION:Forecast: Sullivan 97% to win\, by about 31 (projected Sullivan
-  69\, Okaw Valley 38). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Sullivan 98% to win\, by about 33 (projected Sullivan
+  69\, Okaw Valley 36). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-05-okaw-valley-at-sullivan
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-oka
  w-valley-at-sullivan
@@ -192,8 +192,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Sullivan at Vandalia
-DESCRIPTION:Forecast: Vandalia 67% to win\, by about 6 (projected Vandalia 
- 60\, Sullivan 54). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Vandalia 69% to win\, by about 7 (projected Vandalia 
+ 60\, Sullivan 53). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-06-sullivan-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-sul
  livan-at-vandalia

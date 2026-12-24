@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chatham Glenwood basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-chatham-glenwood-at-dunlap@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Dunlap 65\, Chatham Glenwood 38
+DESCRIPTION:Chatham Glenwood vs. Dunlap https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-chatham-glenwood-at-dunlap
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-cha
+ tham-glenwood-at-dunlap
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chatham-glenwood-at-jacksonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Jacksonville 57\, Chatham Glenwood 35
+DESCRIPTION:Chatham Glenwood at Jacksonville https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-28-chatham-glenwood-at-jacksonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-cha
+ tham-glenwood-at-jacksonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chatham-glenwood-at-marion@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Marion 54\, Chatham Glenwood 37
+DESCRIPTION:Chatham Glenwood vs. Marion https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-28-chatham-glenwood-at-marion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-cha
+ tham-glenwood-at-marion
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

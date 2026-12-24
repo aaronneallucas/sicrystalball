@@ -25,6 +25,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-01-st-louis-mo-normandy-at-cahokia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Cahokia 91\, St. Louis (MO.) Normandy 41
+DESCRIPTION:St. Louis (MO.) Normandy at Cahokia https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-01-st-louis-mo-normandy-at-cahokia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-st-
+ louis-mo-normandy-at-cahokia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-st-louis-mo-normandy-at-madison@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Madison 66\, St. Louis (MO.) Normandy 40
+DESCRIPTION:St. Louis (MO.) Normandy at Madison https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-08-st-louis-mo-normandy-at-madison
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-st-
+ louis-mo-normandy-at-madison
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-22-lovejoy-at-st-louis-mo-normandy@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
@@ -42,10 +66,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Madison at St. Louis (MO.) Normandy
-DESCRIPTION:Forecast: St. Louis (MO.) Normandy 87% to win\, by about 16 (pr
- ojected St. Louis (MO.) Normandy 64\, Madison 47). Ratings through Dec. 22
- . https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-madi
- son-at-st-louis-mo-normandy
+DESCRIPTION:Forecast: Madison 80% to win\, by about 12 (projected St. Louis
+  (MO.) Normandy 50\, Madison 62). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-02-madison-at-st-louis-m
+ o-normandy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mad
  ison-at-st-louis-mo-normandy
 TRANSP:TRANSPARENT

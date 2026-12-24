@@ -49,6 +49,42 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-har
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-crab-orchard-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Goreville 70\, Crab Orchard 37
+DESCRIPTION:Crab Orchard at Goreville https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-01-crab-orchard-at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cra
+ b-orchard-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-harrisburg-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Goreville 57\, Harrisburg 27
+DESCRIPTION:Harrisburg at Goreville https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-04-harrisburg-at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-har
+ risburg-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-benton-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Goreville 51\, Benton 43
+DESCRIPTION:Benton at Goreville https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-05-benton-at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ben
+ ton-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-zeigler-royalton-at-goreville@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
@@ -115,7 +151,7 @@ DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Marissa/Coulterville vs. Goreville
 DESCRIPTION:Forecast: Goreville 99% to win\, by about 37 (projected Gorevil
- le 71\, Marissa/Coulterville 35). Ratings through Dec. 22. https://aaronne
+ le 71\, Marissa/Coulterville 34). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2026-12-26-marissa-coulterville-
  at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mar
@@ -128,8 +164,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Goreville at Carterville
-DESCRIPTION:Forecast: Goreville 68% to win\, by about 7 (projected Cartervi
- lle 51\, Goreville 58). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Goreville 67% to win\, by about 6 (projected Cartervi
+ lle 51\, Goreville 57). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-05-goreville-at-carterville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gor
  eville-at-carterville
@@ -141,8 +177,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Trico at Goreville
-DESCRIPTION:Forecast: Goreville 91% to win\, by about 20 (projected Gorevil
- le 61\, Trico 41). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Goreville 90% to win\, by about 19 (projected Gorevil
+ le 60\, Trico 41). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-08-trico-at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-tri
  co-at-goreville
@@ -155,7 +191,7 @@ DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Goreville at Vienna
 DESCRIPTION:Forecast: Goreville 94% to win\, by about 24 (projected Vienna 
- 40\, Goreville 65). Ratings through Dec. 22. https://aaronneallucas.github
+ 40\, Goreville 64). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-09-goreville-at-vienna
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-gor
  eville-at-vienna
@@ -167,8 +203,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Sesser-Valier at Goreville
-DESCRIPTION:Forecast: Goreville 98% to win\, by about 32 (projected Gorevil
- le 70\, Sesser-Valier 38). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Goreville 97% to win\, by about 31 (projected Gorevil
+ le 69\, Sesser-Valier 38). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-12-sesser-valier-at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-ses
  ser-valier-at-goreville
@@ -180,9 +216,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Goreville at Christopher
-DESCRIPTION:Forecast: Goreville >99% to win\, by about 52 (projected Christ
- opher 23\, Goreville 74). Ratings through Dec. 22. https://aaronneallucas.
- github.io/sicrystalball/app/#game-2027-01-15-goreville-at-christopher
+DESCRIPTION:Forecast: Goreville 99% to win\, by about 45 (projected Christo
+ pher 26\, Goreville 71). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-15-goreville-at-christopher
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-gor
  eville-at-christopher
 TRANSP:TRANSPARENT
@@ -193,9 +229,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Woodlawn at Goreville
-DESCRIPTION:Forecast: Goreville 78% to win\, by about 11 (projected Gorevil
- le 60\, Woodlawn 49). Ratings through Dec. 22. https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2027-01-29-woodlawn-at-goreville
+DESCRIPTION:Forecast: Goreville 67% to win\, by about 6 (projected Gorevill
+ e 56\, Woodlawn 50). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-29-woodlawn-at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-woo
  dlawn-at-goreville
 TRANSP:TRANSPARENT
@@ -206,8 +242,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Goreville at Johnston City
-DESCRIPTION:Forecast: Goreville >99% to win\, by about 52 (projected Johnst
- on City 29\, Goreville 81). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Goreville >99% to win\, by about 51 (projected Johnst
+ on City 29\, Goreville 80). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-02-goreville-at-johnston-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-gor
  eville-at-johnston-city
@@ -219,8 +255,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Christopher at Goreville
-DESCRIPTION:Forecast: Goreville >99% to win\, by about 54 (projected Gorevi
- lle 75\, Christopher 22). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Goreville >99% to win\, by about 47 (projected Gorevi
+ lle 72\, Christopher 25). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-05-christopher-at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-chr
  istopher-at-goreville
@@ -232,8 +268,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Sparta vs. Goreville
-DESCRIPTION:Forecast: Sparta 66% to win\, by about 6 (projected Goreville 5
- 5\, Sparta 60). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Sparta 68% to win\, by about 6 (projected Goreville 5
+ 4\, Sparta 60). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-06-sparta-at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-spa
  rta-at-goreville
@@ -245,8 +281,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Zeigler-Royalton at Goreville
-DESCRIPTION:Forecast: Goreville >99% to win\, by about 46 (projected Gorevi
- lle 76\, Zeigler-Royalton 29). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Goreville >99% to win\, by about 50 (projected Gorevi
+ lle 77\, Zeigler-Royalton 27). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-zeigler-royalton-at-gore
  ville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-zei
@@ -259,8 +295,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Goreville at Sesser-Valier
-DESCRIPTION:Forecast: Goreville 97% to win\, by about 30 (projected Sesser-
- Valier 39\, Goreville 69). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Goreville 97% to win\, by about 29 (projected Sesser-
+ Valier 39\, Goreville 68). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-11-goreville-at-sesser-valier
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-gor
  eville-at-sesser-valier
@@ -272,8 +308,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Johnston City at Goreville
-DESCRIPTION:Forecast: Goreville >99% to win\, by about 54 (projected Gorevi
- lle 82\, Johnston City 28). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Goreville >99% to win\, by about 53 (projected Gorevi
+ lle 81\, Johnston City 28). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-16-johnston-city-at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-joh
  nston-city-at-goreville
@@ -285,8 +321,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Goreville at Trico
-DESCRIPTION:Forecast: Goreville 89% to win\, by about 18 (projected Trico 4
- 2\, Goreville 60). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Goreville 88% to win\, by about 17 (projected Trico 4
+ 2\, Goreville 59). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-19-goreville-at-trico
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-gor
  eville-at-trico
@@ -299,7 +335,7 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Vienna at Goreville
 DESCRIPTION:Forecast: Goreville 95% to win\, by about 26 (projected Gorevil
- le 66\, Vienna 39). Ratings through Dec. 22. https://aaronneallucas.github
+ le 65\, Vienna 39). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-20-vienna-at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-20-vie
  nna-at-goreville

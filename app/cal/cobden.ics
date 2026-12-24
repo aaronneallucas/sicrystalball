@@ -176,9 +176,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Zeigler-Royalton at Cobden
-DESCRIPTION:Forecast: Cobden 65% to win\, by about 5 (projected Cobden 53\,
-  Zeigler-Royalton 48). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2027-01-02-zeigler-royalton-at-cobden
+DESCRIPTION:Forecast: Cobden 77% to win\, by about 10 (projected Cobden 56\
+ , Zeigler-Royalton 45). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-02-zeigler-royalton-at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-zei
  gler-royalton-at-cobden
 TRANSP:TRANSPARENT
@@ -189,8 +189,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Carrier Mills-Stonefort at Cobden
-DESCRIPTION:Forecast: Cobden 98% to win\, by about 34 (projected Cobden 65\
- , Carrier Mills-Stonefort 32). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Cobden 98% to win\, by about 34 (projected Cobden 66\
+ , Carrier Mills-Stonefort 31). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-05-carrier-mills-stonefort-
  at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-car
@@ -203,9 +203,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ullin Century at Cobden
-DESCRIPTION:Forecast: Ullin Century 76% to win\, by about 10 (projected Cob
- den 45\, Ullin Century 55). Ratings through Dec. 22. https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2027-01-08-ullin-century-at-cobden
+DESCRIPTION:Forecast: Ullin Century 63% to win\, by about 5 (projected Cobd
+ en 48\, Ullin Century 53). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-08-ullin-century-at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ull
  in-century-at-cobden
 TRANSP:TRANSPARENT
@@ -216,8 +216,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Cobden at Thompsonville
-DESCRIPTION:Forecast: Thompsonville 72% to win\, by about 8 (projected Thom
- psonville 55\, Cobden 47). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Thompsonville 70% to win\, by about 7 (projected Thom
+ psonville 54\, Cobden 46). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-11-cobden-at-thompsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-cob
  den-at-thompsonville
@@ -229,7 +229,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Cobden at Carterville Agape Christian
-DESCRIPTION:Forecast: Cobden 91% to win\, by about 20 (projected Cartervill
+DESCRIPTION:Forecast: Cobden 92% to win\, by about 21 (projected Cartervill
  e Agape Christian 39\, Cobden 60). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-12-cobden-at-cartervill
  e-agape-christian
@@ -243,8 +243,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Cobden at Elverado
-DESCRIPTION:Forecast: Cobden 90% to win\, by about 19 (projected Elverado 4
- 2\, Cobden 61). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Cobden 93% to win\, by about 22 (projected Elverado 4
+ 1\, Cobden 63). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-15-cobden-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cob
  den-at-elverado
@@ -256,9 +256,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Cobden vs. Galatia
-DESCRIPTION:Forecast: Cobden 54% to win\, by about 1 (projected Galatia 52\
- , Cobden 53). Ratings through Dec. 22. https://aaronneallucas.github.io/si
- crystalball/app/#game-2027-01-18-cobden-at-galatia
+DESCRIPTION:Forecast: Galatia 54% to win\, by about 1 (projected Galatia 53
+ \, Cobden 52). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-01-18-cobden-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-cob
  den-at-galatia
 TRANSP:TRANSPARENT
@@ -269,9 +269,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Christopher vs. Cobden
-DESCRIPTION:Forecast: Cobden 79% to win\, by about 12 (projected Cobden 53\
- , Christopher 41). Ratings through Dec. 22. https://aaronneallucas.github.
- io/sicrystalball/app/#game-2027-01-20-christopher-at-cobden
+DESCRIPTION:Forecast: Cobden 68% to win\, by about 6 (projected Cobden 51\,
+  Christopher 44). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-20-christopher-at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-chr
  istopher-at-cobden
 TRANSP:TRANSPARENT
@@ -282,8 +282,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Cobden vs. Elverado
-DESCRIPTION:Forecast: Cobden 91% to win\, by about 20 (projected Elverado 4
- 2\, Cobden 62). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Cobden 93% to win\, by about 23 (projected Elverado 4
+ 0\, Cobden 63). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-22-cobden-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cob
  den-at-elverado
@@ -295,7 +295,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Cobden at Shawnee
-DESCRIPTION:Forecast: Cobden 90% to win\, by about 19 (projected Shawnee 42
+DESCRIPTION:Forecast: Cobden 90% to win\, by about 19 (projected Shawnee 41
  \, Cobden 61). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-26-cobden-at-shawnee
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cob
@@ -308,8 +308,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Mounds Meridian at Cobden
-DESCRIPTION:Forecast: Mounds Meridian 61% to win\, by about 4 (projected Co
- bden 52\, Mounds Meridian 56). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Mounds Meridian 57% to win\, by about 3 (projected Co
+ bden 53\, Mounds Meridian 55). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-02-mounds-meridian-at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mou
  nds-meridian-at-cobden
@@ -321,8 +321,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Cobden at Steeleville
-DESCRIPTION:Forecast: Steeleville 59% to win\, by about 3 (projected Steele
- ville 52\, Cobden 49). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Steeleville 57% to win\, by about 2 (projected Steele
+ ville 52\, Cobden 50). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-02-cobden-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cob
  den-at-steeleville
@@ -334,7 +334,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Joppa-Maple Grove at Cobden
-DESCRIPTION:Forecast: Cobden >99% to win\, by about 50 (projected Cobden 77
+DESCRIPTION:Forecast: Cobden >99% to win\, by about 51 (projected Cobden 78
  \, Joppa-Maple Grove 27). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-05-joppa-maple-grove-at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-jop
@@ -347,8 +347,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Cobden at Steeleville
-DESCRIPTION:Forecast: Steeleville 59% to win\, by about 3 (projected Steele
- ville 52\, Cobden 49). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Steeleville 57% to win\, by about 2 (projected Steele
+ ville 52\, Cobden 50). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-08-cobden-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-cob
  den-at-steeleville
@@ -360,8 +360,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Egyptian at Cobden
-DESCRIPTION:Forecast: Cobden 97% to win\, by about 30 (projected Cobden 66\
- , Egyptian 36). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Cobden 98% to win\, by about 32 (projected Cobden 67\
+ , Egyptian 35). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-12-egyptian-at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-egy
  ptian-at-cobden
@@ -373,9 +373,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Cobden at Ullin Century
-DESCRIPTION:Forecast: Ullin Century 80% to win\, by about 12 (projected Ull
- in Century 56\, Cobden 44). Ratings through Dec. 22. https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2027-02-16-cobden-at-ullin-century
+DESCRIPTION:Forecast: Ullin Century 69% to win\, by about 7 (projected Ulli
+ n Century 54\, Cobden 47). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-16-cobden-at-ullin-century
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cob
  den-at-ullin-century
 TRANSP:TRANSPARENT
@@ -387,7 +387,7 @@ DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Shawnee at Cobden
 DESCRIPTION:Forecast: Cobden 92% to win\, by about 21 (projected Cobden 62\
- , Shawnee 41). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ , Shawnee 40). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-02-17-shawnee-at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-sha
  wnee-at-cobden

@@ -25,6 +25,42 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-triad-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Wesclin 50\, Triad 35
+DESCRIPTION:Triad at Wesclin https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-11-24-triad-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-tri
+ ad-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-breese-mater-dei-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Wesclin 71\, Breese Mater Dei 52
+DESCRIPTION:Breese Mater Dei at Wesclin https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-breese-mater-dei-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bre
+ ese-mater-dei-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-mt-vernon-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Mt. Vernon 62\, Wesclin 58
+DESCRIPTION:Mt. Vernon at Wesclin https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-mt-vernon-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mt-
+ vernon-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-01-waterloo-at-wesclin@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
@@ -128,9 +164,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Wesclin at Breese Mater Dei
-DESCRIPTION:Forecast: Wesclin 73% to win\, by about 9 (projected Breese Mat
- er Dei 52\, Wesclin 61). Ratings through Dec. 22. https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-12-28-wesclin-at-breese-mater-dei
+DESCRIPTION:Forecast: Wesclin 76% to win\, by about 10 (projected Breese Ma
+ ter Dei 51\, Wesclin 62). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-28-wesclin-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wes
  clin-at-breese-mater-dei
 TRANSP:TRANSPARENT
@@ -141,9 +177,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Wesclin at Breese Central
-DESCRIPTION:Forecast: Wesclin 56% to win\, by about 2 (projected Breese Cen
- tral 54\, Wesclin 56). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2027-01-05-wesclin-at-breese-central
+DESCRIPTION:Forecast: Breese Central 56% to win\, by about 2 (projected Bre
+ ese Central 55\, Wesclin 52). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-05-wesclin-at-breese-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-wes
  clin-at-breese-central
 TRANSP:TRANSPARENT
@@ -154,7 +190,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Chester at Wesclin
-DESCRIPTION:Forecast: Wesclin 88% to win\, by about 17 (projected Wesclin 6
+DESCRIPTION:Forecast: Wesclin 88% to win\, by about 18 (projected Wesclin 6
  5\, Chester 48). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-08-chester-at-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-che
@@ -168,7 +204,7 @@ DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:East Alton-Wood River at Wesclin
 DESCRIPTION:Forecast: Wesclin >99% to win\, by about 48 (projected Wesclin 
- 78\, East Alton-Wood River 29). Ratings through Dec. 22. https://aaronneal
+ 77\, East Alton-Wood River 29). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-12-east-alton-wood-river-a
  t-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-eas
@@ -181,7 +217,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Wesclin at Sparta
-DESCRIPTION:Forecast: Sparta 65% to win\, by about 6 (projected Sparta 62\,
+DESCRIPTION:Forecast: Sparta 64% to win\, by about 5 (projected Sparta 62\,
   Wesclin 57). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-15-wesclin-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wes
@@ -194,7 +230,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Wesclin at Salem
-DESCRIPTION:Forecast: Wesclin 58% to win\, by about 3 (projected Salem 56\,
+DESCRIPTION:Forecast: Wesclin 61% to win\, by about 4 (projected Salem 55\,
   Wesclin 58). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-26-wesclin-at-salem
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-wes
@@ -207,7 +243,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Wesclin at Red Bud
-DESCRIPTION:Forecast: Wesclin 97% to win\, by about 31 (projected Red Bud 3
+DESCRIPTION:Forecast: Wesclin 97% to win\, by about 32 (projected Red Bud 3
  8\, Wesclin 69). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-29-wesclin-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-wes
@@ -220,8 +256,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Highland at Wesclin
-DESCRIPTION:Forecast: Wesclin 95% to win\, by about 26 (projected Wesclin 7
- 1\, Highland 44). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Wesclin 94% to win\, by about 24 (projected Wesclin 6
+ 9\, Highland 45). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-02-highland-at-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-hig
  hland-at-wesclin
@@ -233,8 +269,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Carlyle at Wesclin
-DESCRIPTION:Forecast: Wesclin 92% to win\, by about 21 (projected Wesclin 6
- 7\, Carlyle 45). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Wesclin 93% to win\, by about 23 (projected Wesclin 6
+ 8\, Carlyle 45). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-carlyle-at-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-car
  lyle-at-wesclin
@@ -246,8 +282,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Wesclin at Freeburg
-DESCRIPTION:Forecast: Wesclin 81% to win\, by about 13 (projected Freeburg 
- 47\, Wesclin 59). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Wesclin 84% to win\, by about 14 (projected Freeburg 
+ 45\, Wesclin 60). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-09-wesclin-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-wes
  clin-at-freeburg
@@ -259,8 +295,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Wesclin at Okawville
-DESCRIPTION:Forecast: Wesclin 84% to win\, by about 14 (projected Okawville
-  51\, Wesclin 65). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Wesclin 85% to win\, by about 15 (projected Okawville
+  49\, Wesclin 64). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-12-wesclin-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-wes
  clin-at-okawville
@@ -272,7 +308,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Wesclin at Chester
-DESCRIPTION:Forecast: Wesclin 85% to win\, by about 15 (projected Chester 4
+DESCRIPTION:Forecast: Wesclin 86% to win\, by about 16 (projected Chester 4
  9\, Wesclin 64). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-16-wesclin-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-wes
@@ -285,7 +321,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Red Bud at Wesclin
-DESCRIPTION:Forecast: Wesclin 98% to win\, by about 33 (projected Wesclin 7
+DESCRIPTION:Forecast: Wesclin 98% to win\, by about 34 (projected Wesclin 7
  0\, Red Bud 37). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-19-red-bud-at-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-red

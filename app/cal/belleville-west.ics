@@ -25,6 +25,66 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-danville-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Belleville West 70\, Danville 40
+DESCRIPTION:Danville vs. Belleville West https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-24-danville-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-dan
+ ville-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-mt-zion-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Belleville West 83\, Mt. Zion 51
+DESCRIPTION:Mt. Zion vs. Belleville West https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-25-mt-zion-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-mt-
+ zion-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-springfield-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Belleville West 72\, Springfield 60
+DESCRIPTION:Springfield vs. Belleville West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-springfield-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-spr
+ ingfield-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-east-peoria-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Belleville West 74\, East Peoria 68
+DESCRIPTION:East Peoria vs. Belleville West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-28-east-peoria-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-eas
+ t-peoria-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-collinsville-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Belleville West 60\, Collinsville 28
+DESCRIPTION:Collinsville at Belleville West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-04-collinsville-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-col
+ linsville-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-st-louis-mo-desmet-at-belleville-west@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261205T174500
@@ -35,6 +95,30 @@ DESCRIPTION:St. Louis (MO.) DeSmet vs. Belleville West https://aaronnealluc
  eville-west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-st-
  louis-mo-desmet-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-belleville-west-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Edwardsville 57\, Belleville West 48
+DESCRIPTION:Belleville West at Edwardsville https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-08-belleville-west-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-bel
+ leville-west-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-granite-city-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Belleville West 77\, Granite City 64
+DESCRIPTION:Granite City at Belleville West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-11-granite-city-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-gra
+ nite-city-at-belleville-west
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

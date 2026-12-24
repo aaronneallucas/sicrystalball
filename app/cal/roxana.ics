@@ -151,7 +151,7 @@ DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Macon Meridian vs. Roxana
 DESCRIPTION:Forecast: Roxana 96% to win\, by about 28 (projected Roxana 68\
- , Macon Meridian 40). Ratings through Dec. 22. https://aaronneallucas.gith
+ , Macon Meridian 41). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2026-12-26-macon-meridian-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mac
  on-meridian-at-roxana
@@ -163,9 +163,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Roxana vs. Cumberland
-DESCRIPTION:Forecast: Roxana 76% to win\, by about 10 (projected Cumberland
-  48\, Roxana 58). Ratings through Dec. 22. https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-12-28-roxana-at-cumberland
+DESCRIPTION:Forecast: Roxana 72% to win\, by about 8 (projected Cumberland 
+ 49\, Roxana 57). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-28-roxana-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-rox
  ana-at-cumberland
 TRANSP:TRANSPARENT
@@ -176,7 +176,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Flora vs. Roxana
-DESCRIPTION:Forecast: Roxana 79% to win\, by about 12 (projected Roxana 61\
+DESCRIPTION:Forecast: Roxana 78% to win\, by about 11 (projected Roxana 61\
  , Flora 50). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2026-12-28-flora-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-flo
@@ -189,9 +189,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Roxana at Vandalia
-DESCRIPTION:Forecast: Roxana 51% to win\, by about 0 (projected Vandalia 57
- \, Roxana 58). Ratings through Dec. 22. https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-29-roxana-at-vandalia
+DESCRIPTION:Forecast: Vandalia 53% to win\, by about 1 (projected Vandalia 
+ 57\, Roxana 57). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-29-roxana-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-rox
  ana-at-vandalia
 TRANSP:TRANSPARENT
@@ -202,7 +202,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Roxana at Staunton
-DESCRIPTION:Forecast: Staunton 91% to win\, by about 20 (projected Staunton
+DESCRIPTION:Forecast: Staunton 91% to win\, by about 21 (projected Staunton
   66\, Roxana 46). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-05-roxana-at-staunton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-rox
@@ -231,7 +231,7 @@ DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Roxana at North Mac
 DESCRIPTION:Forecast: Roxana 78% to win\, by about 11 (projected North Mac 
- 51\, Roxana 62). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 52\, Roxana 62). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-12-roxana-at-north-mac
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-rox
  ana-at-north-mac
@@ -243,8 +243,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valmeyer at Roxana
-DESCRIPTION:Forecast: Roxana 98% to win\, by about 32 (projected Roxana 71\
- , Valmeyer 39). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Roxana 97% to win\, by about 32 (projected Roxana 72\
+ , Valmeyer 40). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-15-valmeyer-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-val
  meyer-at-roxana
@@ -257,7 +257,7 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Roxana at Waterloo Gibault
 DESCRIPTION:Forecast: Roxana 86% to win\, by about 16 (projected Waterloo G
- ibault 44\, Roxana 59). Ratings through Dec. 22. https://aaronneallucas.gi
+ ibault 44\, Roxana 60). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-29-roxana-at-waterloo-gibault
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-rox
  ana-at-waterloo-gibault
@@ -269,7 +269,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Gillespie at Roxana
-DESCRIPTION:Forecast: Roxana 99% to win\, by about 44 (projected Roxana 74\
+DESCRIPTION:Forecast: Roxana 99% to win\, by about 43 (projected Roxana 74\
  , Gillespie 30). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-02-gillespie-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-gil
@@ -296,7 +296,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Roxana at Greenfield/Northwestern
-DESCRIPTION:Forecast: Roxana 77% to win\, by about 10 (projected Greenfield
+DESCRIPTION:Forecast: Roxana 76% to win\, by about 10 (projected Greenfield
  /Northwestern 50\, Roxana 60). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-roxana-at-greenfield-nor
  thwestern
@@ -310,8 +310,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Madison at Roxana
-DESCRIPTION:Forecast: Roxana 94% to win\, by about 23 (projected Roxana 67\
- , Madison 44). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Roxana 88% to win\, by about 17 (projected Roxana 64\
+ , Madison 47). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-02-12-madison-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mad
  ison-at-roxana
@@ -336,7 +336,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Hardin Calhoun at Roxana
-DESCRIPTION:Forecast: Hardin Calhoun 63% to win\, by about 5 (projected Rox
+DESCRIPTION:Forecast: Hardin Calhoun 64% to win\, by about 5 (projected Rox
  ana 52\, Hardin Calhoun 57). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-19-hardin-calhoun-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-har

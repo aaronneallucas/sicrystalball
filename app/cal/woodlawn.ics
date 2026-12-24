@@ -39,6 +39,54 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-edw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-11-28-hillsboro-at-woodlawn@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Woodlawn 55\, Hillsboro 27
+DESCRIPTION:Hillsboro vs. Woodlawn https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-28-hillsboro-at-woodlawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-hil
+ lsboro-at-woodlawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-greenville-at-woodlawn@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Woodlawn 63\, Greenville 54
+DESCRIPTION:Greenville vs. Woodlawn https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-30-greenville-at-woodlawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-gre
+ enville-at-woodlawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-woodlawn-at-carlyle@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Woodlawn 70\, Carlyle 48
+DESCRIPTION:Woodlawn at Carlyle https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-02-woodlawn-at-carlyle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-woo
+ dlawn-at-carlyle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-woodlawn-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Breese Central 52\, Woodlawn 45
+DESCRIPTION:Woodlawn vs. Breese Central https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-05-woodlawn-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-woo
+ dlawn-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-11-christopher-at-woodlawn@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
@@ -92,8 +140,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Woodlawn at Sesser-Valier
-DESCRIPTION:Forecast: Woodlawn 91% to win\, by about 20 (projected Sesser-V
- alier 45\, Woodlawn 66). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Woodlawn 94% to win\, by about 24 (projected Sesser-V
+ alier 43\, Woodlawn 67). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-26-woodlawn-at-sesser-valier
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-woo
  dlawn-at-sesser-valier
@@ -105,8 +153,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Webber Township at Woodlawn
-DESCRIPTION:Forecast: Woodlawn 86% to win\, by about 16 (projected Woodlawn
-  67\, Webber Township 51). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Woodlawn 90% to win\, by about 19 (projected Woodlawn
+  67\, Webber Township 48). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-05-webber-township-at-woodlawn
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-web
  ber-township-at-woodlawn
@@ -118,8 +166,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Altamont at Woodlawn
-DESCRIPTION:Forecast: Woodlawn 56% to win\, by about 2 (projected Woodlawn 
- 56\, Altamont 54). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Woodlawn 65% to win\, by about 5 (projected Woodlawn 
+ 57\, Altamont 52). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-09-altamont-at-woodlawn
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-alt
  amont-at-woodlawn
@@ -131,8 +179,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Woodlawn at Flora
-DESCRIPTION:Forecast: Woodlawn 79% to win\, by about 12 (projected Flora 50
- \, Woodlawn 61). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Woodlawn 85% to win\, by about 15 (projected Flora 48
+ \, Woodlawn 63). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-12-woodlawn-at-flora
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-woo
  dlawn-at-flora
@@ -144,8 +192,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:North Clay at Woodlawn
-DESCRIPTION:Forecast: Woodlawn 78% to win\, by about 11 (projected Woodlawn
-  63\, North Clay 52). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Woodlawn 86% to win\, by about 16 (projected Woodlawn
+  65\, North Clay 49). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-16-north-clay-at-woodlawn
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-nor
  th-clay-at-woodlawn
@@ -157,9 +205,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Woodlawn at Grayville
-DESCRIPTION:Forecast: Woodlawn 99% to win\, by about 41 (projected Grayvill
- e 36\, Woodlawn 77). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-01-26-woodlawn-at-grayville
+DESCRIPTION:Forecast: Woodlawn >99% to win\, by about 47 (projected Grayvil
+ le 31\, Woodlawn 78). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-26-woodlawn-at-grayville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-woo
  dlawn-at-grayville
 TRANSP:TRANSPARENT
@@ -170,9 +218,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Woodlawn at Goreville
-DESCRIPTION:Forecast: Goreville 78% to win\, by about 11 (projected Gorevil
- le 60\, Woodlawn 49). Ratings through Dec. 22. https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2027-01-29-woodlawn-at-goreville
+DESCRIPTION:Forecast: Goreville 67% to win\, by about 6 (projected Gorevill
+ e 56\, Woodlawn 50). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-29-woodlawn-at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-woo
  dlawn-at-goreville
 TRANSP:TRANSPARENT
@@ -183,8 +231,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Sesser-Valier at Woodlawn
-DESCRIPTION:Forecast: Woodlawn 93% to win\, by about 22 (projected Woodlawn
-  67\, Sesser-Valier 44). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Woodlawn 95% to win\, by about 26 (projected Woodlawn
+  68\, Sesser-Valier 42). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-02-sesser-valier-at-woodlawn
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-ses
  ser-valier-at-woodlawn
@@ -196,8 +244,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Cisne at Woodlawn
-DESCRIPTION:Forecast: Woodlawn 96% to win\, by about 27 (projected Woodlawn
-  70\, Cisne 43). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Woodlawn 97% to win\, by about 31 (projected Woodlawn
+  72\, Cisne 41). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-cisne-at-woodlawn
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-cis
  ne-at-woodlawn
@@ -209,8 +257,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Woodlawn at Wayne City
-DESCRIPTION:Forecast: Woodlawn 85% to win\, by about 15 (projected Wayne Ci
- ty 48\, Woodlawn 62). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Woodlawn 90% to win\, by about 19 (projected Wayne Ci
+ ty 45\, Woodlawn 64). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-09-woodlawn-at-wayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-woo
  dlawn-at-wayne-city
@@ -222,9 +270,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Woodlawn at Trico
-DESCRIPTION:Forecast: Woodlawn 71% to win\, by about 8 (projected Trico 49\
- , Woodlawn 57). Ratings through Dec. 22. https://aaronneallucas.github.io/
- sicrystalball/app/#game-2027-02-12-woodlawn-at-trico
+DESCRIPTION:Forecast: Woodlawn 80% to win\, by about 12 (projected Trico 46
+ \, Woodlawn 58). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-12-woodlawn-at-trico
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-woo
  dlawn-at-trico
 TRANSP:TRANSPARENT
@@ -235,9 +283,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Dieterich at Woodlawn
-DESCRIPTION:Forecast: Dieterich 52% to win\, by about 1 (projected Woodlawn
-  55\, Dieterich 56). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-02-16-dieterich-at-woodlawn
+DESCRIPTION:Forecast: Woodlawn 59% to win\, by about 3 (projected Woodlawn 
+ 55\, Dieterich 52). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-16-dieterich-at-woodlawn
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-die
  terich-at-woodlawn
 TRANSP:TRANSPARENT
@@ -248,8 +296,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Sandoval at Woodlawn
-DESCRIPTION:Forecast: Woodlawn 99% to win\, by about 38 (projected Woodlawn
-  77\, Sandoval 38). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Woodlawn 99% to win\, by about 42 (projected Woodlawn
+  78\, Sandoval 36). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-19-sandoval-at-woodlawn
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-san
  doval-at-woodlawn

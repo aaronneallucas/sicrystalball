@@ -25,14 +25,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-st-louis-mo-soldan-at-freeburg@sicrystalball
+UID:game-2026-11-23-st-louis-mo-soldan-at-freeburg@sicrystalball
 DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Freeburg 54\, St. Louis (MO.) Soldan 18
 DESCRIPTION:St. Louis (MO.) Soldan vs. Freeburg https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-11-24-st-louis-mo-soldan-at-freeburg
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-st-
+ ub.io/sicrystalball/app/#game-2026-11-23-st-louis-mo-soldan-at-freeburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-st-
  louis-mo-soldan-at-freeburg
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -59,6 +59,18 @@ DESCRIPTION:Dupo vs. St. Louis (MO.) Soldan https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2026-11-28-dupo-at-st-louis-mo-soldan
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-dup
  o-at-st-louis-mo-soldan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-st-louis-mo-soldan-at-madison@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Madison 56\, St. Louis (MO.) Soldan 36
+DESCRIPTION:St. Louis (MO.) Soldan at Madison https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-st-louis-mo-soldan-at-madison
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-st-
+ louis-mo-soldan-at-madison
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

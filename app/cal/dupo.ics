@@ -25,14 +25,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-dupo-at-centralia-corl@sicrystalball
+UID:game-2026-11-23-dupo-at-centralia-corl@sicrystalball
 DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Centralia CORL 62\, Dupo 37
 DESCRIPTION:Dupo at Centralia CORL https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-11-24-dupo-at-centralia-corl
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-dup
+ alball/app/#game-2026-11-23-dupo-at-centralia-corl
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-dup
  o-at-centralia-corl
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -150,10 +150,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Dupo vs. O'Fallon First Baptist Academy
-DESCRIPTION:Forecast: Dupo 52% to win\, by about 1 (projected O'Fallon Firs
- t Baptist Academy 50\, Dupo 50). Ratings through Dec. 22. https://aaronnea
- llucas.github.io/sicrystalball/app/#game-2026-12-28-dupo-at-o-fallon-first
- -baptist-academy
+DESCRIPTION:Forecast: O'Fallon First Baptist Academy 68% to win\, by about 
+ 7 (projected O'Fallon First Baptist Academy 52\, Dupo 45). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12
+ -28-dupo-at-o-fallon-first-baptist-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dup
  o-at-o-fallon-first-baptist-academy
 TRANSP:TRANSPARENT
@@ -164,7 +164,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Dupo at Piasa Southwestern
-DESCRIPTION:Forecast: Piasa Southwestern >99% to win\, by about 48 (project
+DESCRIPTION:Forecast: Piasa Southwestern >99% to win\, by about 49 (project
  ed Piasa Southwestern 74\, Dupo 25). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2026-12-28-dupo-at-piasa-sout
  hwestern
@@ -178,8 +178,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Dupo vs. Valmeyer
-DESCRIPTION:Forecast: Valmeyer 87% to win\, by about 16 (projected Valmeyer
-  61\, Dupo 44). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Valmeyer 87% to win\, by about 17 (projected Valmeyer
+  62\, Dupo 45). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2026-12-29-dupo-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-dup
  o-at-valmeyer
@@ -191,10 +191,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:O'Fallon First Baptist Academy at Dupo
-DESCRIPTION:Forecast: Dupo 55% to win\, by about 2 (projected Dupo 51\, O'F
- allon First Baptist Academy 49). Ratings through Dec. 22. https://aaronnea
- llucas.github.io/sicrystalball/app/#game-2027-01-05-o-fallon-first-baptist
- -academy-at-dupo
+DESCRIPTION:Forecast: O'Fallon First Baptist Academy 66% to win\, by about 
+ 6 (projected Dupo 46\, O'Fallon First Baptist Academy 51). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+ -05-o-fallon-first-baptist-academy-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-o-f
  allon-first-baptist-academy-at-dupo
 TRANSP:TRANSPARENT
@@ -205,8 +205,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Dupo at East Alton-Wood River
-DESCRIPTION:Forecast: East Alton-Wood River 82% to win\, by about 13 (proje
- cted East Alton-Wood River 57\, Dupo 44). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: East Alton-Wood River 84% to win\, by about 14 (proje
+ cted East Alton-Wood River 58\, Dupo 44). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-dupo-at-east-
  alton-wood-river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-dup
@@ -220,7 +220,7 @@ DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Dupo at Red Bud
 DESCRIPTION:Forecast: Red Bud 96% to win\, by about 28 (projected Red Bud 6
- 5\, Dupo 37). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ 6\, Dupo 37). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-12-dupo-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-dup
  o-at-red-bud
@@ -232,8 +232,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Marissa/Coulterville at Dupo
-DESCRIPTION:Forecast: Marissa/Coulterville 91% to win\, by about 21 (projec
- ted Dupo 42\, Marissa/Coulterville 62). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: Marissa/Coulterville 90% to win\, by about 19 (projec
+ ted Dupo 43\, Marissa/Coulterville 62). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-15-marissa-coulter
  ville-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mar
@@ -246,8 +246,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Lebanon at Dupo
-DESCRIPTION:Forecast: Lebanon 76% to win\, by about 10 (projected Dupo 48\,
-  Lebanon 58). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: Lebanon 78% to win\, by about 11 (projected Dupo 48\,
+  Lebanon 59). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-29-lebanon-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-leb
  anon-at-dupo
@@ -260,7 +260,7 @@ DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Maryville Christian at Dupo
 DESCRIPTION:Forecast: Maryville Christian 99% to win\, by about 43 (project
- ed Dupo 30\, Maryville Christian 72). Ratings through Dec. 22. https://aar
+ ed Dupo 29\, Maryville Christian 73). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-02-04-maryville-christi
  an-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-mar
@@ -274,7 +274,7 @@ DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:New Athens at Dupo
 DESCRIPTION:Forecast: New Athens 99% to win\, by about 37 (projected Dupo 3
- 3\, New Athens 69). Ratings through Dec. 22. https://aaronneallucas.github
+ 3\, New Athens 70). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-05-new-athens-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-new
  -athens-at-dupo
@@ -286,8 +286,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:St. Louis (MO.) Hancock at Dupo
-DESCRIPTION:Forecast: St. Louis (MO.) Hancock 97% to win\, by about 31 (pro
- jected Dupo 38\, St. Louis (MO.) Hancock 68). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: St. Louis (MO.) Hancock 98% to win\, by about 32 (pro
+ jected Dupo 37\, St. Louis (MO.) Hancock 69). Ratings through Dec. 22. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-st-louis-
  mo-hancock-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-st-
@@ -300,8 +300,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Valmeyer at Dupo
-DESCRIPTION:Forecast: Valmeyer 85% to win\, by about 15 (projected Dupo 45\
- , Valmeyer 60). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Valmeyer 86% to win\, by about 16 (projected Dupo 46\
+ , Valmeyer 62). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-12-valmeyer-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-val
  meyer-at-dupo

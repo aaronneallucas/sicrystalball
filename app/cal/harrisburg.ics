@@ -25,6 +25,44 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-01-anna-jonesboro-at-harrisburg@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Harrisburg 56\, Anna-Jonesboro 45
+DESCRIPTION:Anna-Jonesboro vs. Harrisburg https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-01-anna-jonesboro-at-harrisburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-ann
+ a-jonesboro-at-harrisburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-harrisburg-at-goreville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Goreville 57\, Harrisburg 27
+DESCRIPTION:Harrisburg at Goreville https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-04-harrisburg-at-goreville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-har
+ risburg-at-goreville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-harrisburg-at-cape-girardeau-mo-notre-dame@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Cape Girardeau (MO.) Notre Dame 73\, Harrisburg 43
+DESCRIPTION:Harrisburg vs. Cape Girardeau (MO.) Notre Dame https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-05-harrisburg-at-cape-gir
+ ardeau-mo-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-har
+ risburg-at-cape-girardeau-mo-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-hardin-county-at-harrisburg@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
@@ -102,8 +140,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Harrisburg at Eldorado
-DESCRIPTION:Forecast: Harrisburg 87% to win\, by about 16 (projected Eldora
- do 49\, Harrisburg 66). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Harrisburg 84% to win\, by about 15 (projected Eldora
+ do 49\, Harrisburg 64). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2026-12-26-harrisburg-at-eldorado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-har
  risburg-at-eldorado
@@ -115,8 +153,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Carterville at Harrisburg
-DESCRIPTION:Forecast: Carterville 84% to win\, by about 14 (projected Harri
- sburg 50\, Carterville 64). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Carterville 86% to win\, by about 16 (projected Harri
+ sburg 48\, Carterville 64). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-02-carterville-at-harrisburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-car
  terville-at-harrisburg
@@ -128,8 +166,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Harrisburg at Murphysboro
-DESCRIPTION:Forecast: Murphysboro 91% to win\, by about 20 (projected Murph
- ysboro 67\, Harrisburg 46). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Murphysboro 92% to win\, by about 21 (projected Murph
+ ysboro 66\, Harrisburg 45). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-08-harrisburg-at-murphysboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-har
  risburg-at-murphysboro
@@ -141,8 +179,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Anna-Jonesboro at Harrisburg
-DESCRIPTION:Forecast: Anna-Jonesboro 68% to win\, by about 6 (projected Har
- risburg 53\, Anna-Jonesboro 60). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Anna-Jonesboro 64% to win\, by about 5 (projected Har
+ risburg 53\, Anna-Jonesboro 58). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-09-anna-jonesboro-at-harr
  isburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-ann
@@ -155,9 +193,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Du Quoin at Harrisburg
-DESCRIPTION:Forecast: Du Quoin 67% to win\, by about 6 (projected Harrisbur
- g 57\, Du Quoin 63). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-01-12-du-quoin-at-harrisburg
+DESCRIPTION:Forecast: Du Quoin 75% to win\, by about 10 (projected Harrisbu
+ rg 54\, Du Quoin 64). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-12-du-quoin-at-harrisburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-du-
  quoin-at-harrisburg
 TRANSP:TRANSPARENT
@@ -168,8 +206,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Herrin at Harrisburg
-DESCRIPTION:Forecast: Herrin 88% to win\, by about 17 (projected Harrisburg
-  50\, Herrin 67). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Herrin 90% to win\, by about 19 (projected Harrisburg
+  48\, Herrin 67). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-15-herrin-at-harrisburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-her
  rin-at-harrisburg
@@ -181,8 +219,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Harrisburg at Gallatin County
-DESCRIPTION:Forecast: Gallatin County 51% to win\, by about 0 (projected Ga
- llatin County 56\, Harrisburg 56). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Gallatin County 57% to win\, by about 2 (projected Ga
+ llatin County 56\, Harrisburg 54). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-16-harrisburg-at-gallat
  in-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-har
@@ -195,8 +233,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Hamilton County at Harrisburg
-DESCRIPTION:Forecast: Harrisburg 63% to win\, by about 4 (projected Harrisb
- urg 56\, Hamilton County 52). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Harrisburg 57% to win\, by about 2 (projected Harrisb
+ urg 54\, Hamilton County 52). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-01-26-hamilton-county-at-harris
  burg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-ham
@@ -209,8 +247,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Salem at Harrisburg
-DESCRIPTION:Forecast: Salem 90% to win\, by about 19 (projected Harrisburg 
- 48\, Salem 67). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Salem 92% to win\, by about 21 (projected Harrisburg 
+ 46\, Salem 67). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-29-salem-at-harrisburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-sal
  em-at-harrisburg
@@ -222,9 +260,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Benton at Harrisburg
-DESCRIPTION:Forecast: Benton 66% to win\, by about 6 (projected Harrisburg 
- 54\, Benton 60). Ratings through Dec. 22. https://aaronneallucas.github.io
- /sicrystalball/app/#game-2027-02-02-benton-at-harrisburg
+DESCRIPTION:Forecast: Benton 78% to win\, by about 11 (projected Harrisburg
+  49\, Benton 60). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-02-02-benton-at-harrisburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-ben
  ton-at-harrisburg
 TRANSP:TRANSPARENT
@@ -235,8 +273,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Harrisburg at Massac County
-DESCRIPTION:Forecast: Massac County 79% to win\, by about 11 (projected Mas
- sac County 64\, Harrisburg 53). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Massac County 81% to win\, by about 12 (projected Mas
+ sac County 64\, Harrisburg 51). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-05-harrisburg-at-massac-co
  unty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-har
@@ -249,8 +287,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Harrisburg at Carterville
-DESCRIPTION:Forecast: Carterville 87% to win\, by about 16 (projected Carte
- rville 65\, Harrisburg 49). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Carterville 89% to win\, by about 18 (projected Carte
+ rville 65\, Harrisburg 47). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-09-harrisburg-at-carterville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-har
  risburg-at-carterville
@@ -262,8 +300,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Murphysboro at Harrisburg
-DESCRIPTION:Forecast: Murphysboro 89% to win\, by about 18 (projected Harri
- sburg 47\, Murphysboro 66). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Murphysboro 90% to win\, by about 19 (projected Harri
+ sburg 46\, Murphysboro 65). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-12-murphysboro-at-harrisburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mur
  physboro-at-harrisburg
@@ -275,8 +313,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Harrisburg at Herrin
-DESCRIPTION:Forecast: Herrin 90% to win\, by about 19 (projected Herrin 68\
- , Harrisburg 49). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Herrin 91% to win\, by about 21 (projected Herrin 68\
+ , Harrisburg 47). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-18-harrisburg-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-har
  risburg-at-herrin

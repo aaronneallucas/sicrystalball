@@ -39,6 +39,21 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-o-f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-04-north-county-christian-mo-at-o-fallon-first-baptist-aca
+ demy@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: O'Fallon First Baptist Academy 36\, North County Christian (
+ MO.) 28
+DESCRIPTION:North County Christian (MO.) at O'Fallon First Baptist Academy 
+ https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-north-
+ county-christian-mo-at-o-fallon-first-baptist-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-nor
+ th-county-christian-mo-at-o-fallon-first-baptist-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-east-alton-wood-river-at-o-fallon-first-baptist-academy
  @sicrystalball
 DTSTAMP:20261222T120000Z
@@ -50,6 +65,21 @@ DESCRIPTION:East Alton-Wood River at O'Fallon First Baptist Academy https:/
  od-river-at-o-fallon-first-baptist-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-eas
  t-alton-wood-river-at-o-fallon-first-baptist-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-st-louis-mo-providence-academy-at-o-fallon-first-baptis
+ t-academy@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: O'Fallon First Baptist Academy 57\, St. Louis (MO.) Providen
+ ce Academy 25
+DESCRIPTION:St. Louis (MO.) Providence Academy at O'Fallon First Baptist Ac
+ ademy https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-
+ st-louis-mo-providence-academy-at-o-fallon-first-baptist-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-st-
+ louis-mo-providence-academy-at-o-fallon-first-baptist-academy
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -85,10 +115,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Dupo vs. O'Fallon First Baptist Academy
-DESCRIPTION:Forecast: Dupo 52% to win\, by about 1 (projected O'Fallon Firs
- t Baptist Academy 50\, Dupo 50). Ratings through Dec. 22. https://aaronnea
- llucas.github.io/sicrystalball/app/#game-2026-12-28-dupo-at-o-fallon-first
- -baptist-academy
+DESCRIPTION:Forecast: O'Fallon First Baptist Academy 68% to win\, by about 
+ 7 (projected O'Fallon First Baptist Academy 52\, Dupo 45). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12
+ -28-dupo-at-o-fallon-first-baptist-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dup
  o-at-o-fallon-first-baptist-academy
 TRANSP:TRANSPARENT
@@ -100,8 +130,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:O'Fallon First Baptist Academy vs. Valmeyer
-DESCRIPTION:Forecast: Valmeyer 87% to win\, by about 17 (projected Valmeyer
-  59\, O'Fallon First Baptist Academy 42). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: Valmeyer 76% to win\, by about 10 (projected Valmeyer
+  56\, O'Fallon First Baptist Academy 45). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-o-fallon-firs
  t-baptist-academy-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-o-f
@@ -115,10 +145,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:O'Fallon First Baptist Academy at Piasa Southwestern
-DESCRIPTION:Forecast: Piasa Southwestern >99% to win\, by about 49 (project
- ed Piasa Southwestern 72\, O'Fallon First Baptist Academy 23). Ratings thr
- ough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-202
- 6-12-29-o-fallon-first-baptist-academy-at-piasa-southwestern
+DESCRIPTION:Forecast: Piasa Southwestern 99% to win\, by about 42 (projecte
+ d Piasa Southwestern 67\, O'Fallon First Baptist Academy 25). Ratings thro
+ ugh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026
+ -12-29-o-fallon-first-baptist-academy-at-piasa-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-o-f
  allon-first-baptist-academy-at-piasa-southwestern
 TRANSP:TRANSPARENT
@@ -129,10 +159,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:O'Fallon First Baptist Academy at Dupo
-DESCRIPTION:Forecast: Dupo 55% to win\, by about 2 (projected Dupo 51\, O'F
- allon First Baptist Academy 49). Ratings through Dec. 22. https://aaronnea
- llucas.github.io/sicrystalball/app/#game-2027-01-05-o-fallon-first-baptist
- -academy-at-dupo
+DESCRIPTION:Forecast: O'Fallon First Baptist Academy 66% to win\, by about 
+ 6 (projected Dupo 46\, O'Fallon First Baptist Academy 51). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+ -05-o-fallon-first-baptist-academy-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-o-f
  allon-first-baptist-academy-at-dupo
 TRANSP:TRANSPARENT
@@ -144,10 +174,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Sandoval at O'Fallon First Baptist Academy
-DESCRIPTION:Forecast: Sandoval 77% to win\, by about 10 (projected O'Fallon
-  First Baptist Academy 48\, Sandoval 59). Ratings through Dec. 22. https:/
- /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-sandoval-at-o
- -fallon-first-baptist-academy
+DESCRIPTION:Forecast: Sandoval 60% to win\, by about 4 (projected O'Fallon 
+ First Baptist Academy 50\, Sandoval 54). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-sandoval-at-o-
+ fallon-first-baptist-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-san
  doval-at-o-fallon-first-baptist-academy
 TRANSP:TRANSPARENT
@@ -159,10 +189,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:O'Fallon First Baptist Academy at Mulberry Grove
-DESCRIPTION:Forecast: O'Fallon First Baptist Academy 62% to win\, by about 
- 4 (projected Mulberry Grove 48\, O'Fallon First Baptist Academy 53). Ratin
- gs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#ga
- me-2027-02-08-o-fallon-first-baptist-academy-at-mulberry-grove
+DESCRIPTION:Forecast: O'Fallon First Baptist Academy 77% to win\, by about 
+ 10 (projected Mulberry Grove 44\, O'Fallon First Baptist Academy 54). Rati
+ ngs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#g
+ ame-2027-02-08-o-fallon-first-baptist-academy-at-mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-o-f
  allon-first-baptist-academy-at-mulberry-grove
 TRANSP:TRANSPARENT
@@ -173,10 +203,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Lebanon at O'Fallon First Baptist Academy
-DESCRIPTION:Forecast: Lebanon 77% to win\, by about 10 (projected O'Fallon 
- First Baptist Academy 46\, Lebanon 57). Ratings through Dec. 22. https://a
- aronneallucas.github.io/sicrystalball/app/#game-2027-02-09-lebanon-at-o-fa
- llon-first-baptist-academy
+DESCRIPTION:Forecast: Lebanon 62% to win\, by about 4 (projected O'Fallon F
+ irst Baptist Academy 48\, Lebanon 52). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-09-lebanon-at-o-fal
+ lon-first-baptist-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-leb
  anon-at-o-fallon-first-baptist-academy
 TRANSP:TRANSPARENT
@@ -188,10 +218,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Valmeyer at O'Fallon First Baptist Academy
-DESCRIPTION:Forecast: Valmeyer 86% to win\, by about 16 (projected O'Fallon
-  First Baptist Academy 43\, Valmeyer 59). Ratings through Dec. 22. https:/
- /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-valmeyer-at-o
- -fallon-first-baptist-academy
+DESCRIPTION:Forecast: Valmeyer 74% to win\, by about 9 (projected O'Fallon 
+ First Baptist Academy 46\, Valmeyer 55). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-valmeyer-at-o-
+ fallon-first-baptist-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-val
  meyer-at-o-fallon-first-baptist-academy
 TRANSP:TRANSPARENT

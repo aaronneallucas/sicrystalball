@@ -25,6 +25,43 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-zeigler-royalton-at-webber-township@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Webber Township 74\, Zeigler-Royalton 39
+DESCRIPTION:Zeigler-Royalton vs. Webber Township https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-24-zeigler-royalton-at-webber-towns
+ hip
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-zei
+ gler-royalton-at-webber-township
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-zeigler-royalton-at-patoka-odin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Patoka/Odin 65\, Zeigler-Royalton 33
+DESCRIPTION:Zeigler-Royalton vs. Patoka/Odin https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-27-zeigler-royalton-at-patoka-odin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-zei
+ gler-royalton-at-patoka-odin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-zeigler-royalton-at-christopher@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Christopher 57\, Zeigler-Royalton 34
+DESCRIPTION:Zeigler-Royalton at Christopher https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-28-zeigler-royalton-at-christopher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-zei
+ gler-royalton-at-christopher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-04-elverado-at-zeigler-royalton@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
@@ -114,8 +151,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T130000
 DTEND;TZID=America/Chicago:20261228T140030
 SUMMARY:Zeigler-Royalton vs. Egyptian
-DESCRIPTION:Forecast: Zeigler-Royalton 95% to win\, by about 25 (projected 
- Egyptian 40\, Zeigler-Royalton 65). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Zeigler-Royalton 92% to win\, by about 21 (projected 
+ Egyptian 41\, Zeigler-Royalton 63). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2026-12-28-zeigler-royalton-at
  -egyptian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-zei
@@ -128,8 +165,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Zeigler-Royalton at Elverado
-DESCRIPTION:Forecast: Zeigler-Royalton 85% to win\, by about 15 (projected 
- Elverado 45\, Zeigler-Royalton 60). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Zeigler-Royalton 81% to win\, by about 12 (projected 
+ Elverado 47\, Zeigler-Royalton 59). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2026-12-31-zeigler-royalton-at
  -elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-31-zei
@@ -142,9 +179,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Zeigler-Royalton at Cobden
-DESCRIPTION:Forecast: Cobden 65% to win\, by about 5 (projected Cobden 53\,
-  Zeigler-Royalton 48). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2027-01-02-zeigler-royalton-at-cobden
+DESCRIPTION:Forecast: Cobden 77% to win\, by about 10 (projected Cobden 56\
+ , Zeigler-Royalton 45). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-02-zeigler-royalton-at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-zei
  gler-royalton-at-cobden
 TRANSP:TRANSPARENT
@@ -155,8 +192,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Zeigler-Royalton at Thompsonville
-DESCRIPTION:Forecast: Thompsonville 81% to win\, by about 12 (projected Tho
- mpsonville 58\, Zeigler-Royalton 46). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Thompsonville 87% to win\, by about 17 (projected Tho
+ mpsonville 60\, Zeigler-Royalton 43). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-07-zeigler-royalton-
  at-thompsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-zei
@@ -169,8 +206,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Vienna at Zeigler-Royalton
-DESCRIPTION:Forecast: Vienna 90% to win\, by about 19 (projected Zeigler-Ro
- yalton 42\, Vienna 61). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Vienna 94% to win\, by about 23 (projected Zeigler-Ro
+ yalton 40\, Vienna 63). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-08-vienna-at-zeigler-royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-vie
  nna-at-zeigler-royalton
@@ -182,10 +219,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Sandoval at Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 59% to win\, by about 3 (projected Z
- eigler-Royalton 57\, Sandoval 54). Ratings through Dec. 22. https://aaronn
- eallucas.github.io/sicrystalball/app/#game-2027-01-11-sandoval-at-zeigler-
- royalton
+DESCRIPTION:Forecast: Sandoval 55% to win\, by about 2 (projected Zeigler-R
+ oyalton 54\, Sandoval 56). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-11-sandoval-at-zeigler-royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-san
  doval-at-zeigler-royalton
 TRANSP:TRANSPARENT
@@ -196,10 +232,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Zeigler-Royalton at Christopher
-DESCRIPTION:Forecast: Zeigler-Royalton 67% to win\, by about 6 (projected C
- hristopher 45\, Zeigler-Royalton 51). Ratings through Dec. 22. https://aar
- onneallucas.github.io/sicrystalball/app/#game-2027-01-12-zeigler-royalton-
- at-christopher
+DESCRIPTION:Forecast: Christopher 61% to win\, by about 4 (projected Christ
+ opher 50\, Zeigler-Royalton 46). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-12-zeigler-royalton-at-ch
+ ristopher
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-zei
  gler-royalton-at-christopher
 TRANSP:TRANSPARENT
@@ -210,8 +246,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Zeigler-Royalton at Sesser-Valier
-DESCRIPTION:Forecast: Sesser-Valier 85% to win\, by about 15 (projected Ses
- ser-Valier 61\, Zeigler-Royalton 46). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Sesser-Valier 91% to win\, by about 20 (projected Ses
+ ser-Valier 63\, Zeigler-Royalton 43). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-15-zeigler-royalton-
  at-sesser-valier
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-zei
@@ -224,10 +260,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Dongola at Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 59% to win\, by about 3 (projected Z
- eigler-Royalton 55\, Dongola 52). Ratings through Dec. 22. https://aaronne
- allucas.github.io/sicrystalball/app/#game-2027-01-18-dongola-at-zeigler-ro
- yalton
+DESCRIPTION:Forecast: Dongola 53% to win\, by about 1 (projected Zeigler-Ro
+ yalton 53\, Dongola 54). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-18-dongola-at-zeigler-royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-don
  gola-at-zeigler-royalton
 TRANSP:TRANSPARENT
@@ -238,8 +273,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Shawnee at Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 87% to win\, by about 16 (projected 
- Zeigler-Royalton 61\, Shawnee 44). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Zeigler-Royalton 80% to win\, by about 12 (projected 
+ Zeigler-Royalton 58\, Shawnee 46). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-19-shawnee-at-zeigler-r
  oyalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-sha
@@ -252,8 +287,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Grayville at Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 71% to win\, by about 8 (projected Z
- eigler-Royalton 58\, Grayville 50). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Zeigler-Royalton 63% to win\, by about 4 (projected Z
+ eigler-Royalton 55\, Grayville 51). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-21-grayville-at-zeigle
  r-royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-gra
@@ -266,8 +301,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Vienna at Zeigler-Royalton
-DESCRIPTION:Forecast: Vienna 90% to win\, by about 19 (projected Zeigler-Ro
- yalton 42\, Vienna 61). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Vienna 94% to win\, by about 23 (projected Zeigler-Ro
+ yalton 40\, Vienna 63). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-26-vienna-at-zeigler-royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-vie
  nna-at-zeigler-royalton
@@ -279,8 +314,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Shawnee at Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 87% to win\, by about 16 (projected 
- Zeigler-Royalton 61\, Shawnee 44). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Zeigler-Royalton 80% to win\, by about 12 (projected 
+ Zeigler-Royalton 58\, Shawnee 46). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-28-shawnee-at-zeigler-r
  oyalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-sha
@@ -293,8 +328,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Zeigler-Royalton at Johnston City
-DESCRIPTION:Forecast: Zeigler-Royalton 68% to win\, by about 7 (projected J
- ohnston City 51\, Zeigler-Royalton 58). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: Zeigler-Royalton 55% to win\, by about 2 (projected J
+ ohnston City 54\, Zeigler-Royalton 55). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-29-zeigler-royalto
  n-at-johnston-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-zei
@@ -307,8 +342,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Trico at Zeigler-Royalton
-DESCRIPTION:Forecast: Trico 95% to win\, by about 26 (projected Zeigler-Roy
- alton 38\, Trico 63). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Trico 97% to win\, by about 30 (projected Zeigler-Roy
+ alton 35\, Trico 65). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-05-trico-at-zeigler-royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-tri
  co-at-zeigler-royalton
@@ -320,8 +355,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Zeigler-Royalton at Goreville
-DESCRIPTION:Forecast: Goreville >99% to win\, by about 46 (projected Gorevi
- lle 76\, Zeigler-Royalton 29). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Goreville >99% to win\, by about 50 (projected Gorevi
+ lle 77\, Zeigler-Royalton 27). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-zeigler-royalton-at-gore
  ville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-zei
@@ -334,9 +369,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Zeigler-Royalton at Galatia
-DESCRIPTION:Forecast: Galatia 61% to win\, by about 4 (projected Galatia 55
- \, Zeigler-Royalton 51). Ratings through Dec. 22. https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2027-02-12-zeigler-royalton-at-galatia
+DESCRIPTION:Forecast: Galatia 80% to win\, by about 12 (projected Galatia 5
+ 9\, Zeigler-Royalton 47). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-12-zeigler-royalton-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-zei
  gler-royalton-at-galatia
 TRANSP:TRANSPARENT
@@ -348,8 +383,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Carterville Agape Christian at Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 89% to win\, by about 18 (projected 
- Zeigler-Royalton 60\, Carterville Agape Christian 42). Ratings through Dec
+DESCRIPTION:Forecast: Zeigler-Royalton 82% to win\, by about 13 (projected 
+ Zeigler-Royalton 57\, Carterville Agape Christian 44). Ratings through Dec
  . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-
  carterville-agape-christian-at-zeigler-royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-car
@@ -362,8 +397,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Elverado vs. Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 86% to win\, by about 16 (projected 
- Zeigler-Royalton 61\, Elverado 45). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Zeigler-Royalton 82% to win\, by about 13 (projected 
+ Zeigler-Royalton 59\, Elverado 46). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-16-elverado-at-zeigler
  -royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-elv
@@ -376,10 +411,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Christopher at Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 72% to win\, by about 8 (projected Z
- eigler-Royalton 52\, Christopher 44). Ratings through Dec. 22. https://aar
- onneallucas.github.io/sicrystalball/app/#game-2027-02-19-christopher-at-ze
- igler-royalton
+DESCRIPTION:Forecast: Christopher 56% to win\, by about 2 (projected Zeigle
+ r-Royalton 47\, Christopher 49). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-02-19-christopher-at-zeigler
+ -royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-chr
  istopher-at-zeigler-royalton
 TRANSP:TRANSPARENT

@@ -25,6 +25,42 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-25-mt-zion-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Belleville West 83\, Mt. Zion 51
+DESCRIPTION:Mt. Zion vs. Belleville West https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-25-mt-zion-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-mt-
+ zion-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-mt-zion-at-danville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Danville 71\, Mt. Zion 60
+DESCRIPTION:Mt. Zion vs. Danville https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-27-mt-zion-at-danville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mt-
+ zion-at-danville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-mt-zion-at-dunbar@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Dunbar 62\, Mt. Zion 59
+DESCRIPTION:Mt. Zion vs. Dunbar https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-28-mt-zion-at-dunbar
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mt-
+ zion-at-dunbar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-richland-county-at-mt-zion@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
@@ -54,9 +90,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Mt. Zion at Tolono Unity
-DESCRIPTION:Forecast: Mt. Zion 76% to win\, by about 10 (projected Tolono U
- nity 48\, Mt. Zion 58). Ratings through Dec. 22. https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2027-01-23-mt-zion-at-tolono-unity
+DESCRIPTION:Forecast: Tolono Unity 61% to win\, by about 4 (projected Tolon
+ o Unity 58\, Mt. Zion 54). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-23-mt-zion-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-mt-
  zion-at-tolono-unity
 TRANSP:TRANSPARENT
@@ -67,9 +103,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Mt. Zion at Teutopolis
-DESCRIPTION:Forecast: Teutopolis 56% to win\, by about 2 (projected Teutopo
- lis 55\, Mt. Zion 53). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2027-01-26-mt-zion-at-teutopolis
+DESCRIPTION:Forecast: Teutopolis 93% to win\, by about 22 (projected Teutop
+ olis 67\, Mt. Zion 45). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-26-mt-zion-at-teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-mt-
  zion-at-teutopolis
 TRANSP:TRANSPARENT

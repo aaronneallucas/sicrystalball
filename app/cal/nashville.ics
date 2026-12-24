@@ -25,6 +25,42 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-25-columbia-at-nashville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Nashville 70\, Columbia 57
+DESCRIPTION:Columbia vs. Nashville https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-25-columbia-at-nashville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-col
+ umbia-at-nashville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-nashville-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Mt. Vernon 71\, Nashville 69 (OT)
+DESCRIPTION:Nashville vs. Mt. Vernon https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-27-nashville-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-nas
+ hville-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-breese-mater-dei-at-nashville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Nashville 70\, Breese Mater Dei 50
+DESCRIPTION:Breese Mater Dei vs. Nashville https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-28-breese-mater-dei-at-nashville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-bre
+ ese-mater-dei-at-nashville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-04-nashville-at-staunton@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
@@ -116,8 +152,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Nashville vs. Edwardsville Metro-East Lutheran
-DESCRIPTION:Forecast: Nashville >99% to win\, by about 57 (projected Edward
- sville Metro-East Lutheran 27\, Nashville 85). Ratings through Dec. 22. ht
+DESCRIPTION:Forecast: Nashville >99% to win\, by about 54 (projected Edward
+ sville Metro-East Lutheran 30\, Nashville 84). Ratings through Dec. 22. ht
  tps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-nashvill
  e-at-edwardsville-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-nas
@@ -142,8 +178,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Nashville at Okawville
-DESCRIPTION:Forecast: Nashville 93% to win\, by about 22 (projected Okawvil
- le 45\, Nashville 68). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Nashville 91% to win\, by about 20 (projected Okawvil
+ le 46\, Nashville 67). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-02-nashville-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-nas
  hville-at-okawville
@@ -155,8 +191,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Benton at Nashville
-DESCRIPTION:Forecast: Nashville 95% to win\, by about 26 (projected Nashvil
- le 68\, Benton 42). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Nashville 92% to win\, by about 21 (projected Nashvil
+ le 66\, Benton 45). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-05-benton-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-ben
  ton-at-nashville
@@ -168,8 +204,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Nashville at Pinckneyville
-DESCRIPTION:Forecast: Nashville 94% to win\, by about 25 (projected Pinckne
- yville 43\, Nashville 68). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Nashville 88% to win\, by about 17 (projected Pinckne
+ yville 48\, Nashville 65). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-08-nashville-at-pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-nas
  hville-at-pinckneyville
@@ -181,8 +217,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Greenville at Nashville
-DESCRIPTION:Forecast: Nashville 96% to win\, by about 27 (projected Nashvil
- le 70\, Greenville 42). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Nashville 95% to win\, by about 26 (projected Nashvil
+ le 70\, Greenville 44). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-12-greenville-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-gre
  enville-at-nashville
@@ -194,8 +230,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Nashville at Du Quoin
-DESCRIPTION:Forecast: Nashville 94% to win\, by about 24 (projected Du Quoi
- n 46\, Nashville 70). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Nashville 91% to win\, by about 20 (projected Du Quoi
+ n 50\, Nashville 70). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-15-nashville-at-du-quoin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nas
  hville-at-du-quoin
@@ -207,8 +243,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Anna-Jonesboro at Nashville
-DESCRIPTION:Forecast: Nashville 95% to win\, by about 26 (projected Nashvil
- le 68\, Anna-Jonesboro 42). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Nashville 96% to win\, by about 27 (projected Nashvil
+ le 70\, Anna-Jonesboro 43). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-29-anna-jonesboro-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-ann
  a-jonesboro-at-nashville
@@ -220,8 +256,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Nashville at Warrensburg-Latham
-DESCRIPTION:Forecast: Nashville 63% to win\, by about 5 (projected Warrensb
- urg-Latham 54\, Nashville 59). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Nashville 56% to win\, by about 2 (projected Warrensb
+ urg-Latham 57\, Nashville 59). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-30-nashville-at-warrensburg
  -latham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-nas
@@ -234,8 +270,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Murphysboro at Nashville
-DESCRIPTION:Forecast: Nashville 83% to win\, by about 14 (projected Nashvil
- le 62\, Murphysboro 48). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Nashville 81% to win\, by about 13 (projected Nashvil
+ le 63\, Murphysboro 50). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-02-murphysboro-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mur
  physboro-at-nashville
@@ -247,8 +283,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Nashville at West Frankfort
-DESCRIPTION:Forecast: Nashville 97% to win\, by about 31 (projected West Fr
- ankfort 39\, Nashville 70). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Nashville 96% to win\, by about 28 (projected West Fr
+ ankfort 42\, Nashville 70). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-05-nashville-at-west-frankfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-nas
  hville-at-west-frankfort
@@ -260,8 +296,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Nashville at Benton
-DESCRIPTION:Forecast: Nashville 94% to win\, by about 24 (projected Benton 
- 43\, Nashville 67). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Nashville 90% to win\, by about 19 (projected Benton 
+ 46\, Nashville 65). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-09-nashville-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-nas
  hville-at-benton
@@ -273,8 +309,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Pinckneyville at Nashville
-DESCRIPTION:Forecast: Nashville 96% to win\, by about 27 (projected Nashvil
- le 69\, Pinckneyville 42). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Nashville 90% to win\, by about 19 (projected Nashvil
+ le 66\, Pinckneyville 47). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-12-pinckneyville-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-pin
  ckneyville-at-nashville
@@ -286,8 +322,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Du Quoin at Nashville
-DESCRIPTION:Forecast: Nashville 95% to win\, by about 26 (projected Nashvil
- le 71\, Du Quoin 45). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Nashville 93% to win\, by about 22 (projected Nashvil
+ le 71\, Du Quoin 49). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-16-du-quoin-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-du-
  quoin-at-nashville
@@ -300,7 +336,7 @@ DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Nashville at Effingham St. Anthony
 DESCRIPTION:Forecast: Nashville 66% to win\, by about 6 (projected Effingha
- m St. Anthony 51\, Nashville 57). Ratings through Dec. 22. https://aaronne
+ m St. Anthony 53\, Nashville 59). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-19-nashville-at-effingha
  m-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-nas

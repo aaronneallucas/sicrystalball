@@ -49,6 +49,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-mad
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-11-27-jerseyville-at-madison@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Madison 60\, Jerseyville 54
+DESCRIPTION:Jerseyville vs. Madison https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-27-jerseyville-at-madison
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-jer
+ seyville-at-madison
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-11-28-madison-at-highland@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
@@ -58,6 +70,42 @@ DESCRIPTION:Madison vs. Highland https://aaronneallucas.github.io/sicrystal
  ball/app/#game-2026-11-28-madison-at-highland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mad
  ison-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-madison-at-pawnee@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Pawnee 54\, Madison 53
+DESCRIPTION:Madison at Pawnee https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-01-madison-at-pawnee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mad
+ ison-at-pawnee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-st-louis-mo-normandy-at-madison@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Madison 66\, St. Louis (MO.) Normandy 40
+DESCRIPTION:St. Louis (MO.) Normandy at Madison https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-08-st-louis-mo-normandy-at-madison
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-st-
+ louis-mo-normandy-at-madison
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-st-louis-mo-soldan-at-madison@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Madison 56\, St. Louis (MO.) Soldan 36
+DESCRIPTION:St. Louis (MO.) Soldan at Madison https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-st-louis-mo-soldan-at-madison
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-st-
+ louis-mo-soldan-at-madison
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -90,9 +138,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Madison at Carlyle
-DESCRIPTION:Forecast: Carlyle 85% to win\, by about 15 (projected Carlyle 6
- 3\, Madison 47). Ratings through Dec. 22. https://aaronneallucas.github.io
- /sicrystalball/app/#game-2027-01-05-madison-at-carlyle
+DESCRIPTION:Forecast: Carlyle 71% to win\, by about 8 (projected Carlyle 59
+ \, Madison 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-05-madison-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mad
  ison-at-carlyle
 TRANSP:TRANSPARENT
@@ -103,8 +151,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Madison at Belleville Althoff
-DESCRIPTION:Forecast: Belleville Althoff 97% to win\, by about 30 (projecte
- d Belleville Althoff 70\, Madison 40). Ratings through Dec. 22. https://aa
+DESCRIPTION:Forecast: Belleville Althoff 93% to win\, by about 23 (projecte
+ d Belleville Althoff 67\, Madison 44). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-01-08-madison-at-belle
  ville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mad
@@ -117,10 +165,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:St. Louis (MO.) Sumner at Madison
-DESCRIPTION:Forecast: Madison 74% to win\, by about 9 (projected Madison 59
- \, St. Louis (MO.) Sumner 50). Ratings through Dec. 22. https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2027-01-13-st-louis-mo-sumner-at-ma
- dison
+DESCRIPTION:Forecast: Madison 96% to win\, by about 27 (projected Madison 6
+ 7\, St. Louis (MO.) Sumner 40). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-13-st-louis-mo-sumner-at-m
+ adison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-st-
  louis-mo-sumner-at-madison
 TRANSP:TRANSPARENT
@@ -143,8 +191,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Breese Mater Dei at Madison
-DESCRIPTION:Forecast: Breese Mater Dei 94% to win\, by about 24 (projected 
- Madison 44\, Breese Mater Dei 68). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Breese Mater Dei 87% to win\, by about 16 (projected 
+ Madison 47\, Breese Mater Dei 63). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-26-breese-mater-dei-at-
  madison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-bre
@@ -157,10 +205,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Madison at Lincolnwood/Morrisonville
-DESCRIPTION:Forecast: Madison 68% to win\, by about 6 (projected Lincolnwoo
- d/Morrisonville 47\, Madison 54). Ratings through Dec. 22. https://aaronne
- allucas.github.io/sicrystalball/app/#game-2027-01-29-madison-at-lincolnwoo
- d-morrisonville
+DESCRIPTION:Forecast: Madison 83% to win\, by about 14 (projected Lincolnwo
+ od/Morrisonville 43\, Madison 57). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-29-madison-at-lincolnwo
+ od-morrisonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-mad
  ison-at-lincolnwood-morrisonville
 TRANSP:TRANSPARENT
@@ -171,10 +219,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Madison at St. Louis (MO.) Normandy
-DESCRIPTION:Forecast: St. Louis (MO.) Normandy 87% to win\, by about 16 (pr
- ojected St. Louis (MO.) Normandy 64\, Madison 47). Ratings through Dec. 22
- . https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-madi
- son-at-st-louis-mo-normandy
+DESCRIPTION:Forecast: Madison 80% to win\, by about 12 (projected St. Louis
+  (MO.) Normandy 50\, Madison 62). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-02-madison-at-st-louis-m
+ o-normandy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mad
  ison-at-st-louis-mo-normandy
 TRANSP:TRANSPARENT
@@ -185,8 +233,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Madison at Hardin Calhoun
-DESCRIPTION:Forecast: Hardin Calhoun 97% to win\, by about 29 (projected Ha
- rdin Calhoun 68\, Madison 40). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Hardin Calhoun 94% to win\, by about 23 (projected Ha
+ rdin Calhoun 65\, Madison 42). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-04-madison-at-hardin-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-mad
  ison-at-hardin-calhoun
@@ -198,9 +246,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Lovejoy at Madison
-DESCRIPTION:Forecast: Madison 65% to win\, by about 5 (projected Madison 58
- \, Lovejoy 53). Ratings through Dec. 22. https://aaronneallucas.github.io/
- sicrystalball/app/#game-2027-02-05-lovejoy-at-madison
+DESCRIPTION:Forecast: Madison 88% to win\, by about 17 (projected Madison 6
+ 2\, Lovejoy 45). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-05-lovejoy-at-madison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-lov
  ejoy-at-madison
 TRANSP:TRANSPARENT
@@ -211,8 +259,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Madison at Herrin
-DESCRIPTION:Forecast: Herrin 97% to win\, by about 30 (projected Herrin 72\
- , Madison 42). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Herrin 93% to win\, by about 22 (projected Herrin 68\
+ , Madison 45). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-02-06-madison-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-mad
  ison-at-herrin
@@ -236,8 +284,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Madison at Roxana
-DESCRIPTION:Forecast: Roxana 94% to win\, by about 23 (projected Roxana 67\
- , Madison 44). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Roxana 88% to win\, by about 17 (projected Roxana 64\
+ , Madison 47). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-02-12-madison-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mad
  ison-at-roxana
@@ -249,8 +297,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Madison at Mounds Meridian
-DESCRIPTION:Forecast: Madison 55% to win\, by about 2 (projected Mounds Mer
- idian 56\, Madison 57). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Madison 74% to win\, by about 9 (projected Mounds Mer
+ idian 52\, Madison 61). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-13-madison-at-mounds-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mad
  ison-at-mounds-meridian
@@ -262,8 +310,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Cairo at Madison
-DESCRIPTION:Forecast: Cairo 94% to win\, by about 23 (projected Madison 49\
- , Cairo 72). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Cairo 87% to win\, by about 16 (projected Madison 52\
+ , Cairo 68). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-02-16-cairo-at-madison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cai
  ro-at-madison
@@ -276,8 +324,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Edwardsville Metro-East Lutheran at Madison
-DESCRIPTION:Forecast: Madison 86% to win\, by about 16 (projected Madison 6
- 4\, Edwardsville Metro-East Lutheran 48). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: Madison 92% to win\, by about 22 (projected Madison 6
+ 7\, Edwardsville Metro-East Lutheran 45). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-edwardsville-
  metro-east-lutheran-at-madison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-edw

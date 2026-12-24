@@ -25,13 +25,62 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-danville-at-springfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Springfield 61\, Danville 37
+DESCRIPTION:Danville vs. Springfield https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-23-danville-at-springfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-dan
+ ville-at-springfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-springfield-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Belleville West 72\, Springfield 60
+DESCRIPTION:Springfield vs. Belleville West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-springfield-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-spr
+ ingfield-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-springfield-at-lincoln@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Springfield 45\, Lincoln 42
+DESCRIPTION:Springfield at Lincoln https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-28-springfield-at-lincoln
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-spr
+ ingfield-at-lincoln
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-alton-at-springfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Springfield 78\, Alton 45
+DESCRIPTION:Alton at Springfield https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-01-alton-at-springfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-alt
+ on-at-springfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-30-centralia-at-springfield@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Centralia at Springfield
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-01-30-centralia-at-springfield
+DESCRIPTION:Forecast: Centralia 82% to win\, by about 13 (projected Springf
+ ield 47\, Centralia 60). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-30-centralia-at-springfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-cen
  tralia-at-springfield
 TRANSP:TRANSPARENT

@@ -25,11 +25,59 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-25-rantoul-at-mattoon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Mattoon 68\, Rantoul 55
+DESCRIPTION:Rantoul vs. Mattoon https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-25-rantoul-at-mattoon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-ran
+ toul-at-mattoon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-mattoon-at-chicago-leo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Leo 62\, Mattoon 43
+DESCRIPTION:Mattoon vs. Chicago Leo https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-27-mattoon-at-chicago-leo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mat
+ toon-at-chicago-leo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-mattoon-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Edwardsville 56\, Mattoon 42
+DESCRIPTION:Mattoon vs. Edwardsville https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-28-mattoon-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mat
+ toon-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-mattoon-at-effingham-st-anthony@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Mattoon 60\, Effingham St. Anthony 48
+DESCRIPTION:Mattoon at Effingham St. Anthony https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-28-mattoon-at-effingham-st-anthony
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mat
+ toon-at-effingham-st-anthony
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-mattoon-at-centralia@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Centralia 74\, Mattoon 53
+SUMMARY:Final: Centralia 74\, Mattoon 43
 DESCRIPTION:Mattoon at Centralia https://aaronneallucas.github.io/sicrystal
  ball/app/#game-2026-12-05-mattoon-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mat
@@ -54,8 +102,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T150000
 DTEND;TZID=America/Chicago:20261228T160030
 SUMMARY:Mattoon vs. Oregon
-DESCRIPTION:Forecast: Mattoon 91% to win\, by about 20 (projected Oregon 45
- \, Mattoon 65). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Mattoon 91% to win\, by about 20 (projected Oregon 44
+ \, Mattoon 64). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2026-12-28-mattoon-at-oregon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mat
  toon-at-oregon
@@ -67,7 +115,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Mattoon at Pana
-DESCRIPTION:Forecast: Mattoon 80% to win\, by about 12 (projected Pana 49\,
+DESCRIPTION:Forecast: Mattoon 82% to win\, by about 13 (projected Pana 48\,
   Mattoon 61). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-05-mattoon-at-pana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mat
@@ -80,8 +128,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:St. Joseph-Ogden at Mattoon
-DESCRIPTION:Forecast: St. Joseph-Ogden 56% to win\, by about 2 (projected M
- attoon 55\, St. Joseph-Ogden 57). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: St. Joseph-Ogden 53% to win\, by about 1 (projected M
+ attoon 55\, St. Joseph-Ogden 56). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-16-st-joseph-ogden-at-ma
  ttoon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-st-
@@ -94,8 +142,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Mattoon at Richland County
-DESCRIPTION:Forecast: Mattoon 85% to win\, by about 15 (projected Richland 
- County 48\, Mattoon 63). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Mattoon 91% to win\, by about 21 (projected Richland 
+ County 44\, Mattoon 65). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-02-mattoon-at-richland-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mat
  toon-at-richland-county

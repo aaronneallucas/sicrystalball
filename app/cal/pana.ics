@@ -126,7 +126,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Pana vs. Shelbyville
-DESCRIPTION:Forecast: Shelbyville 63% to win\, by about 5 (projected Shelby
+DESCRIPTION:Forecast: Shelbyville 62% to win\, by about 4 (projected Shelby
  ville 59\, Pana 55). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2026-12-26-pana-at-shelbyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-pan
@@ -139,7 +139,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Pana vs. Altamont
-DESCRIPTION:Forecast: Altamont 75% to win\, by about 10 (projected Altamont
+DESCRIPTION:Forecast: Altamont 76% to win\, by about 10 (projected Altamont
   59\, Pana 49). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2026-12-28-pana-at-altamont
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pan
@@ -152,8 +152,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Pana vs. Greenville
-DESCRIPTION:Forecast: Greenville 60% to win\, by about 4 (projected Greenvi
- lle 58\, Pana 54). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Greenville 55% to win\, by about 2 (projected Greenvi
+ lle 56\, Pana 55). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2026-12-29-pana-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-pan
  a-at-greenville
@@ -165,7 +165,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Nokomis vs. Pana
-DESCRIPTION:Forecast: Pana 69% to win\, by about 7 (projected Pana 57\, Nok
+DESCRIPTION:Forecast: Pana 68% to win\, by about 7 (projected Pana 57\, Nok
  omis 50). Ratings through Dec. 22. https://aaronneallucas.github.io/sicrys
  talball/app/#game-2026-12-29-nokomis-at-pana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-nok
@@ -191,7 +191,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Mattoon at Pana
-DESCRIPTION:Forecast: Mattoon 80% to win\, by about 12 (projected Pana 49\,
+DESCRIPTION:Forecast: Mattoon 82% to win\, by about 13 (projected Pana 48\,
   Mattoon 61). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-05-mattoon-at-pana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mat
@@ -204,8 +204,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Pana at Greenville
-DESCRIPTION:Forecast: Greenville 63% to win\, by about 4 (projected Greenvi
- lle 58\, Pana 54). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Greenville 58% to win\, by about 3 (projected Greenvi
+ lle 57\, Pana 54). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-08-pana-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-pan
  a-at-greenville
@@ -217,7 +217,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Pana at Macon Meridian
-DESCRIPTION:Forecast: Pana 88% to win\, by about 18 (projected Macon Meridi
+DESCRIPTION:Forecast: Pana 88% to win\, by about 17 (projected Macon Meridi
  an 45\, Pana 62). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-12-pana-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-pan
@@ -230,7 +230,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Charleston at Pana
-DESCRIPTION:Forecast: Pana 89% to win\, by about 18 (projected Pana 61\, Ch
+DESCRIPTION:Forecast: Pana 90% to win\, by about 19 (projected Pana 62\, Ch
  arleston 43). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-26-charleston-at-pana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cha
@@ -243,7 +243,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Vandalia at Pana
-DESCRIPTION:Forecast: Vandalia 69% to win\, by about 7 (projected Pana 53\,
+DESCRIPTION:Forecast: Vandalia 73% to win\, by about 8 (projected Pana 52\,
   Vandalia 60). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-29-vandalia-at-pana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-van
@@ -256,7 +256,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Windsor/Stewardson-Strasburg at Pana
-DESCRIPTION:Forecast: Pana 54% to win\, by about 2 (projected Pana 58\, Win
+DESCRIPTION:Forecast: Pana 53% to win\, by about 1 (projected Pana 58\, Win
  dsor/Stewardson-Strasburg 57). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-02-windsor-stewardson-stras
  burg-at-pana
@@ -283,7 +283,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Pana at Taylorville
-DESCRIPTION:Forecast: Taylorville 81% to win\, by about 12 (projected Taylo
+DESCRIPTION:Forecast: Taylorville 81% to win\, by about 13 (projected Taylo
  rville 62\, Pana 49). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-06-pana-at-taylorville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-pan
@@ -296,7 +296,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Piasa Southwestern at Pana
-DESCRIPTION:Forecast: Piasa Southwestern 73% to win\, by about 9 (projected
+DESCRIPTION:Forecast: Piasa Southwestern 73% to win\, by about 8 (projected
   Pana 47\, Piasa Southwestern 55). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-09-piasa-southwestern-a
  t-pana
@@ -310,7 +310,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Pana at Hillsboro
-DESCRIPTION:Forecast: Pana 61% to win\, by about 4 (projected Hillsboro 55\
+DESCRIPTION:Forecast: Pana 71% to win\, by about 8 (projected Hillsboro 51\
  , Pana 59). Ratings through Dec. 22. https://aaronneallucas.github.io/sicr
  ystalball/app/#game-2027-02-12-pana-at-hillsboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-pan
@@ -324,7 +324,7 @@ DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Gillespie at Pana
 DESCRIPTION:Forecast: Pana 98% to win\, by about 34 (projected Pana 68\, Gi
- llespie 34). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+ llespie 35). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-02-16-gillespie-at-pana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gil
  lespie-at-pana

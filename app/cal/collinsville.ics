@@ -25,6 +25,106 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-st-louis-mo-rittenour-at-collinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Collinsville 53\, St. Louis (MO.) Rittenour 36
+DESCRIPTION:St. Louis (MO.) Rittenour vs. Collinsville https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-23-st-louis-mo-rittenour-at-c
+ ollinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-st-
+ louis-mo-rittenour-at-collinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-collinsville-at-jennings-mo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Jennings (MO.) 69\, Collinsville 64
+DESCRIPTION:Collinsville vs. Jennings (MO.) https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-collinsville-at-jennings-mo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-col
+ linsville-at-jennings-mo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-collinsville-at-st-louis-mo-miller-career-academy@sicry
+ stalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: St. Louis (MO.) Miller Career Academy 74\, Collinsville 47
+DESCRIPTION:Collinsville vs. St. Louis (MO.) Miller Career Academy https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-collinsville-a
+ t-st-louis-mo-miller-career-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-col
+ linsville-at-st-louis-mo-miller-career-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-st-louis-mo-sumner-at-collinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Collinsville 78\, St. Louis (MO.) Sumner 35
+DESCRIPTION:St. Louis (MO.) Sumner vs. Collinsville https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-28-st-louis-mo-sumner-at-collins
+ ville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-st-
+ louis-mo-sumner-at-collinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-rochester-at-collinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Collinsville 61\, Rochester 55
+DESCRIPTION:Rochester at Collinsville https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-01-rochester-at-collinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-roc
+ hester-at-collinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-collinsville-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Belleville West 60\, Collinsville 28
+DESCRIPTION:Collinsville at Belleville West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-04-collinsville-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-col
+ linsville-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-collinsville-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Mascoutah 57\, Collinsville 44
+DESCRIPTION:Collinsville at Mascoutah https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-08-collinsville-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-col
+ linsville-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-collinsville-at-east-st-louis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: East St. Louis 94\, Collinsville 66
+DESCRIPTION:Collinsville at East St. Louis https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-11-collinsville-at-east-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-col
+ linsville-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-12-teutopolis-at-collinsville@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261212T140000
@@ -54,8 +154,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Collinsville at Centralia
-DESCRIPTION:Forecast: Centralia 92% to win\, by about 21 (projected Central
- ia 64\, Collinsville 43). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Centralia 98% to win\, by about 33 (projected Central
+ ia 71\, Collinsville 38). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-16-collinsville-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-col
  linsville-at-centralia
@@ -68,8 +168,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Edwardsville Metro-East Lutheran at Collinsville
-DESCRIPTION:Forecast: Collinsville 99% to win\, by about 40 (projected Coll
- insville 76\, Edwardsville Metro-East Lutheran 36). Ratings through Dec. 2
+DESCRIPTION:Forecast: Collinsville 97% to win\, by about 30 (projected Coll
+ insville 72\, Edwardsville Metro-East Lutheran 42). Ratings through Dec. 2
  2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
  ardsville-metro-east-lutheran-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
@@ -82,10 +182,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Belleville Althoff at Collinsville
-DESCRIPTION:Forecast: Belleville Althoff 61% to win\, by about 4 (projected
-  Collinsville 52\, Belleville Althoff 56). Ratings through Dec. 22. https:
- //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-belleville-a
- lthoff-at-collinsville
+DESCRIPTION:Forecast: Belleville Althoff 82% to win\, by about 13 (projecte
+ d Collinsville 50\, Belleville Althoff 63). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-belleville-
+ althoff-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-bel
  leville-althoff-at-collinsville
 TRANSP:TRANSPARENT

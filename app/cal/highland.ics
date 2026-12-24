@@ -74,6 +74,42 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mad
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-highland-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Mascoutah 79\, Highland 58
+DESCRIPTION:Highland at Mascoutah https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-01-highland-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-hig
+ hland-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-carbondale-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Highland 60\, Carbondale 55
+DESCRIPTION:Carbondale at Highland https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-04-carbondale-at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-car
+ bondale-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-highland-at-o-fallon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: O'Fallon 78\, Highland 40
+DESCRIPTION:Highland at O'Fallon https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-05-highland-at-o-fallon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-hig
+ hland-at-o-fallon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-highland-at-breese-mater-dei@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
@@ -86,6 +122,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-hig
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-11-highland-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Mt. Vernon 66\, Highland 48
+DESCRIPTION:Highland at Mt. Vernon https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-11-highland-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-hig
+ hland-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-12-highland-at-breese-central@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
@@ -95,6 +143,18 @@ DESCRIPTION:Highland at Breese Central https://aaronneallucas.github.io/sic
  rystalball/app/#game-2026-12-12-highland-at-breese-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-hig
  hland-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-triad-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Highland 48\, Triad 44 (OT)
+DESCRIPTION:Triad at Highland https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-15-triad-at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-tri
+ ad-at-highland
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -139,9 +199,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Mascoutah vs. Highland
-DESCRIPTION:Forecast: Mascoutah 56% to win\, by about 2 (projected Highland
-  57\, Mascoutah 59). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-12-26-mascoutah-at-highland
+DESCRIPTION:Forecast: Mascoutah 87% to win\, by about 16 (projected Highlan
+ d 51\, Mascoutah 68). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-26-mascoutah-at-highland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mas
  coutah-at-highland
 TRANSP:TRANSPARENT
@@ -152,8 +212,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Highland vs. Waterloo Gibault
-DESCRIPTION:Forecast: Highland 60% to win\, by about 4 (projected Waterloo 
- Gibault 51\, Highland 54). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Highland 68% to win\, by about 7 (projected Waterloo 
+ Gibault 49\, Highland 56). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2026-12-28-highland-at-waterloo-gibault
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-hig
  hland-at-waterloo-gibault
@@ -165,8 +225,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Highland at Wesclin
-DESCRIPTION:Forecast: Wesclin 95% to win\, by about 26 (projected Wesclin 7
- 1\, Highland 44). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Wesclin 94% to win\, by about 24 (projected Wesclin 6
+ 9\, Highland 45). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-02-highland-at-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-hig
  hland-at-wesclin
@@ -178,8 +238,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Highland at Waterloo
-DESCRIPTION:Forecast: Waterloo 55% to win\, by about 2 (projected Waterloo 
- 58\, Highland 57). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Highland 51% to win\, by about 0 (projected Waterloo 
+ 57\, Highland 57). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-16-highland-at-waterloo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hig
  hland-at-waterloo

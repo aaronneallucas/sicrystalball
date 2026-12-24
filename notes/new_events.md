@@ -1,0 +1,41 @@
+# New shootouts and tournaments
+
+Events found in pasted Section 618 scoreboards that are not yet on the site's
+Shootouts or Tournaments pages. Scores for every game listed here are already
+in the database.
+
+## Tournaments
+
+| Event | Dates | Site | Teams | Result |
+|---|---|---|---|---|
+| St. Elmo Holiday Tournament | Dec. 15–19 | St. Elmo/Brownstown | Windsor/Stewardson-Strasburg, Cumberland, Cowden-Herrick/Beecher City, Patoka/Odin, Hillsboro, St. Elmo/Brownstown, Mulberry Grove, Ramsey | Windsor/Stewardson-Strasburg champion; Cumberland 2nd; Cowden-Herrick/Beecher City 3rd. Ramsey vs. Mulberry Grove (7th place) had no score. |
+| Fort Lauderdale (FL) Holiday Tournament | Dec. 17–19 | Fort Lauderdale, Fla. | East St. Louis (only area team) | East St. Louis 2-1: beat Dillard (FL), lost to Holy Cross (NY), beat Coral Springs (FL) |
+
+| Carlyle Kaskaskian Classic | Nov. 28–Dec. 5 | Carlyle | Breese Central, Woodlawn, Pinckneyville, Carlyle, Okawville, Greenville, Hillsboro, Riverview Gardens (MO) | Breese Central champion, Woodlawn 2nd, Pinckneyville 3rd. Pool play Nov. 28–Dec. 4, placement Dec. 5. All 16 games in; pool records match Section 618. |
+| Christopher Turkey Tournament | Nov. 23–28 | Christopher | Waltonville, Webber, New Athens, Thompsonville, Patoka/Odin, Marissa/Coulterville, Christopher, Zeigler-Royalton | Waltonville champion. All 12 games in (Nov. 23–28). |
+| Cumberland Thanksgiving Tournament | Nov. 23–28 | Toledo | Dieterich, Vandalia, Casey-Westfield, Cumberland, Newton, Marshall, ALAH, Okaw Valley | Dieterich champion. All 12 games in (Nov. 23–28). |
+| Effingham St. Anthony Turkey Tournament | Nov. 24–28 | Effingham | Chicago Leo, Edwardsville, Mattoon, Effingham St. Anthony, Effingham, Rantoul | Chicago Leo champion. All 9 games in (pools Nov. 24–27, semis and final Nov. 28); pool records match Section 618. |
+| Lawrence County Capital Classic | ends Nov. 28 | Lawrenceville and Red Hill (two pools) | Teutopolis, Salem, Fairfield, Mt. Carmel, Flora, Red Hill, Richland County, Lawrenceville | Teutopolis champion. All 16 games in (pools Nov. 27–28, placement Nov. 28); pool records match Section 618. |
+| Lincoln/Eaton Round Robin Tournament | Nov. 23–28 | Lincoln | Belleville West, East Peoria, Springfield, Lincoln, Champaign Centennial, Danville, Dunbar, Mt. Zion | Belleville West champion. All games in (Nov. 23–28) except Springfield vs. Mt. Zion (Nov. 24), which had no score; Springfield won it. |
+| Wesclin Tournament | Nov. 24–28 | Trenton | Mt. Vernon, Wesclin, Nashville, Mater Dei, Triad, Columbia | Mt. Vernon champion. All games in (Nov. 24–28) except Mt. Vernon-Nashville (Nov. 27), listed as 61-69 in overtime although Mt. Vernon won. |
+| Alton Tip-Off Classic | Nov. 23–28 (two games a day on Nov. 27–28) | Alton | Alton, Collinsville, Mascoutah, O'Fallon, Miller Career Academy (MO), Sumner (MO), Ritenour (MO), Jennings (MO) | All games in except one garbled O'Fallon vs. Ritenour (MO) line on Nov. 27 with no score. |
+| Crimson Classic at Jacksonville | Nov. 27–28 | Jacksonville | Marion, Dunlap, Jacksonville, Chatham Glenwood | All 5 games in. |
+| Quincy Thanksgiving Tournament | Nov. 27–28 | Quincy | Belleville East, Aurora Marmion, Quincy, Chicago Lindblom | Belleville East's 3 games are in. |
+| Goreville Invitational | Nov. 30–Dec. 5 | Goreville | Goreville, Benton, Cape Notre Dame (MO), Harrisburg, Anna-Jonesboro, Century, Crab Orchard, Johnston City | Goreville champion, Benton 2nd, Cape Notre Dame 3rd. Bracket Nov. 30–Dec. 5. All games in. |
+| Du Quoin Tip-Off Classic | ends Dec. 5 | Du Quoin | Sparta, Murphysboro, Herrin, Du Quoin, Chester, Cairo, Carmi-White County, Sesser-Valier | Sparta champion, Murphysboro 2nd. Already in our score files. |
+| Hamilton County Foxes Invitational | ends Dec. 5 | McLeansboro | NCOE, Gallatin County, Wayne City, West Frankfort, Hamilton County, Edwards County (round robin) | NCOE 5-0 champion. Already in our score files. |
+| Trico Tip-Off Classic (our files: "Trico Pioneer Invitational") | ends Dec. 5 | Campbell Hill | Carterville, Trico, Waterloo Gibault, Red Bud, Steeleville (round robin) | Carterville 4-0 champion. Already in our score files. |
+
+| Marshall County (KY) Hoopfest | Dec. 3 | Benton, Ky. | Pope County, Shawnee | Pope County lost to Hardin New Covenant (KY); Shawnee lost to Paducah CCA (KY). Already in our score files. |
+| Valley Park (MO) Invitational | Dec. 1–4 | Valley Park, Mo. | Valmeyer (only area team) | Valmeyer beat Brentwood (MO) 69-64 on Dec. 1, lost to Veritas Christian (MO) 64-61 on Dec. 4 |
+
+## Shootouts
+
+| Event | Date | Site | Games |
+|---|---|---|---|
+| SSM Health/WMIX Shootout at Mt. Vernon (our files: "Mt. Vernon Shootout") | Dec. 5 | Mt. Vernon | Belleville West-DeSmet (MO), Mt. Vernon-Champaign Central, Murray (KY)-Triad, Nashville-Dieterich, Richland County-Webber. Already in our score files. |
+| Centralia 2K Shootout | Dec. 12 (Dobyns-Bennett also beat Centralia on Dec. 11, listed as non-conference) | Centralia | Collinsville-Teutopolis (OT), Centralia-Blazer (KY), Dobyns-Bennett (TN)-Quincy, Pinckneyville-Pittsfield |
+| Illinois Get Down Shootout at Carbondale | Dec. 11–12 (two days) | Carbondale | Dec. 11: Homewood-Flossmoor-Decatur MacArthur (OT), Lee (AL)-Chicago King, Chicago Lincoln Park-Carbondale. Dec. 12: Chicago King-Mt. Vernon, Metamora-Marion, Peoria-East St. Louis, Waltonville-Carbondale, Murphysboro-Mt. Zion |
+
+Already on the pages (no action): Kaskaskia College Shootout and Greenville
+Shootout (Dec. 19), Marion Shootout (Dec. 22), Dongola Christmas Tournament.

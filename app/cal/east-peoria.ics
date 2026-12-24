@@ -25,13 +25,64 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-champaign-centennial-at-east-peoria@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: East Peoria 59\, Champaign Centennial 28
+DESCRIPTION:Champaign Centennial vs. East Peoria https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-23-champaign-centennial-at-east-peo
+ ria
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-cha
+ mpaign-centennial-at-east-peoria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-dunbar-at-east-peoria@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: East Peoria 75\, Dunbar 48
+DESCRIPTION:Dunbar vs. East Peoria https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-24-dunbar-at-east-peoria
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-dun
+ bar-at-east-peoria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-east-peoria-at-lincoln@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: East Peoria 56\, Lincoln 28
+DESCRIPTION:East Peoria at Lincoln https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-27-east-peoria-at-lincoln
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-eas
+ t-peoria-at-lincoln
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-east-peoria-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Belleville West 74\, East Peoria 68
+DESCRIPTION:East Peoria vs. Belleville West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-28-east-peoria-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-eas
+ t-peoria-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-02-east-peoria-at-tolono-unity@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:East Peoria at Tolono Unity
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-01-02-east-peoria-at-tolono-unity
+DESCRIPTION:Forecast: East Peoria 91% to win\, by about 20 (projected Tolon
+ o Unity 44\, East Peoria 64). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-02-east-peoria-at-tolono-uni
+ ty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-eas
  t-peoria-at-tolono-unity
 TRANSP:TRANSPARENT

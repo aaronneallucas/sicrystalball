@@ -25,6 +25,117 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-27-jennings-mo-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Mascoutah 69\, Jennings (MO.) 64
+DESCRIPTION:Jennings (MO.) vs. Mascoutah https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-jennings-mo-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-jen
+ nings-mo-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-st-louis-mo-sumner-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Mascoutah 94\, St. Louis (MO.) Sumner 21
+DESCRIPTION:St. Louis (MO.) Sumner vs. Mascoutah https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-27-st-louis-mo-sumner-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-st-
+ louis-mo-sumner-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-st-louis-mo-miller-career-academy-at-mascoutah@sicrysta
+ lball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Mascoutah 73\, St. Louis (MO.) Miller Career Academy 69
+DESCRIPTION:St. Louis (MO.) Miller Career Academy vs. Mascoutah https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2026-11-28-st-louis-mo-mille
+ r-career-academy-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-st-
+ louis-mo-miller-career-academy-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-st-louis-mo-rittenour-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Mascoutah 85\, St. Louis (MO.) Rittenour 50
+DESCRIPTION:St. Louis (MO.) Rittenour vs. Mascoutah https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-28-st-louis-mo-rittenour-at-masc
+ outah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-st-
+ louis-mo-rittenour-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-highland-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Mascoutah 79\, Highland 58
+DESCRIPTION:Highland at Mascoutah https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-01-highland-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-hig
+ hland-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-mascoutah-at-east-st-louis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: East St. Louis 69\, Mascoutah 68
+DESCRIPTION:Mascoutah at East St. Louis https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-04-mascoutah-at-east-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mas
+ coutah-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-collinsville-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Mascoutah 57\, Collinsville 44
+DESCRIPTION:Collinsville at Mascoutah https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-08-collinsville-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-col
+ linsville-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-o-fallon-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Mascoutah 64\, O'Fallon 63
+DESCRIPTION:O'Fallon at Mascoutah https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-11-o-fallon-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-o-f
+ allon-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-cahokia-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Mascoutah 52\, Cahokia 48
+DESCRIPTION:Cahokia at Mascoutah https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-15-cahokia-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-cah
+ okia-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-18-mascoutah-at-belleville-west@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
@@ -42,9 +153,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Mascoutah vs. Highland
-DESCRIPTION:Forecast: Mascoutah 56% to win\, by about 2 (projected Highland
-  57\, Mascoutah 59). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-12-26-mascoutah-at-highland
+DESCRIPTION:Forecast: Mascoutah 87% to win\, by about 16 (projected Highlan
+ d 51\, Mascoutah 68). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-26-mascoutah-at-highland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mas
  coutah-at-highland
 TRANSP:TRANSPARENT
@@ -55,10 +166,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Waterloo Gibault vs. Mascoutah
-DESCRIPTION:Forecast: Mascoutah 65% to win\, by about 5 (projected Mascouta
- h 55\, Waterloo Gibault 49). Ratings through Dec. 22. https://aaronnealluc
- as.github.io/sicrystalball/app/#game-2026-12-28-waterloo-gibault-at-mascou
- tah
+DESCRIPTION:Forecast: Mascoutah 93% to win\, by about 23 (projected Mascout
+ ah 66\, Waterloo Gibault 43). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-28-waterloo-gibault-at-masco
+ utah
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wat
  erloo-gibault-at-mascoutah
 TRANSP:TRANSPARENT
@@ -69,9 +180,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Mascoutah at Herrin
-DESCRIPTION:Forecast: Herrin 89% to win\, by about 18 (projected Herrin 67\
- , Mascoutah 49). Ratings through Dec. 22. https://aaronneallucas.github.io
- /sicrystalball/app/#game-2027-02-13-mascoutah-at-herrin
+DESCRIPTION:Forecast: Herrin 52% to win\, by about 1 (projected Herrin 60\,
+  Mascoutah 60). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-02-13-mascoutah-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mas
  coutah-at-herrin
 TRANSP:TRANSPARENT

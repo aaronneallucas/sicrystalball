@@ -37,6 +37,54 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-way
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-11-27-mt-carmel-at-red-hill@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Mt. Carmel 56\, Red Hill 52
+DESCRIPTION:Mt. Carmel at Red Hill https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-27-mt-carmel-at-red-hill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mt-
+ carmel-at-red-hill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-mt-carmel-at-teutopolis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Teutopolis 57\, Mt. Carmel 43
+DESCRIPTION:Mt. Carmel vs. Teutopolis https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-27-mt-carmel-at-teutopolis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mt-
+ carmel-at-teutopolis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-mt-carmel-at-fairfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Fairfield 62\, Mt. Carmel 45
+DESCRIPTION:Mt. Carmel vs. Fairfield https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-28-mt-carmel-at-fairfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mt-
+ carmel-at-fairfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-richland-county-at-mt-carmel@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Mt. Carmel 73\, Richland County 50
+DESCRIPTION:Richland County vs. Mt. Carmel https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-28-richland-county-at-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ric
+ hland-county-at-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-04-marshall-at-mt-carmel@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
@@ -46,6 +94,18 @@ DESCRIPTION:Marshall at Mt. Carmel https://aaronneallucas.github.io/sicryst
  alball/app/#game-2026-12-04-marshall-at-mt-carmel
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mar
  shall-at-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-grayville-at-mt-carmel@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Mt. Carmel 72\, Grayville 22
+DESCRIPTION:Grayville at Mt. Carmel https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-05-grayville-at-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gra
+ yville-at-mt-carmel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -103,9 +163,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T133000
 DTEND;TZID=America/Chicago:20261228T143030
 SUMMARY:Carlyle vs. Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 78% to win\, by about 11 (projected Mt. Ca
- rmel 60\, Carlyle 49). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-28-carlyle-at-mt-carmel
+DESCRIPTION:Forecast: Mt. Carmel 73% to win\, by about 8 (projected Mt. Car
+ mel 59\, Carlyle 51). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-28-carlyle-at-mt-carmel
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-car
  lyle-at-mt-carmel
 TRANSP:TRANSPARENT
@@ -116,8 +176,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Mt. Carmel at Robinson
-DESCRIPTION:Forecast: Mt. Carmel 70% to win\, by about 7 (projected Robinso
- n 53\, Mt. Carmel 60). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Mt. Carmel 62% to win\, by about 4 (projected Robinso
+ n 54\, Mt. Carmel 58). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-08-mt-carmel-at-robinson
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mt-
  carmel-at-robinson
@@ -129,8 +189,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Mt. Carmel at Oblong/Palestine/Hutsonville
-DESCRIPTION:Forecast: Mt. Carmel 99% to win\, by about 39 (projected Oblong
- /Palestine/Hutsonville 33\, Mt. Carmel 72). Ratings through Dec. 22. https
+DESCRIPTION:Forecast: Mt. Carmel 98% to win\, by about 32 (projected Oblong
+ /Palestine/Hutsonville 38\, Mt. Carmel 70). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mt-carmel-a
  t-oblong-palestine-hutsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mt-
@@ -143,8 +203,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Mt. Carmel at Cisne
-DESCRIPTION:Forecast: Mt. Carmel 96% to win\, by about 27 (projected Cisne 
- 42\, Mt. Carmel 69). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Mt. Carmel 94% to win\, by about 23 (projected Cisne 
+ 44\, Mt. Carmel 67). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-12-mt-carmel-at-cisne
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mt-
  carmel-at-cisne
@@ -156,7 +216,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Richland County at Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 87% to win\, by about 17 (projected Mt. Ca
+DESCRIPTION:Forecast: Mt. Carmel 88% to win\, by about 17 (projected Mt. Ca
  rmel 63\, Richland County 46). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-15-richland-county-at-mt-ca
  rmel
@@ -170,8 +230,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Newton at Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 83% to win\, by about 14 (projected Mt. Ca
- rmel 60\, Newton 47). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Mt. Carmel 77% to win\, by about 11 (projected Mt. Ca
+ rmel 58\, Newton 47). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-19-newton-at-mt-carmel
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-new
  ton-at-mt-carmel
@@ -183,8 +243,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Mt. Carmel vs. Hamilton County
-DESCRIPTION:Forecast: Mt. Carmel 89% to win\, by about 18 (projected Hamilt
- on County 43\, Mt. Carmel 61). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Mt. Carmel 85% to win\, by about 15 (projected Hamilt
+ on County 45\, Mt. Carmel 59). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-02-mt-carmel-at-hamilton-co
  unty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mt-
@@ -197,8 +257,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Casey-Westfield at Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 62% to win\, by about 4 (projected Mt. Car
- mel 55\, Casey-Westfield 50). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Mt. Carmel 55% to win\, by about 2 (projected Mt. Car
+ mel 53\, Casey-Westfield 51). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-05-casey-westfield-at-mt-car
  mel
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-cas
@@ -223,9 +283,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mt. Carmel at Paris
-DESCRIPTION:Forecast: Mt. Carmel 76% to win\, by about 10 (projected Paris 
- 50\, Mt. Carmel 60). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-02-12-mt-carmel-at-paris
+DESCRIPTION:Forecast: Mt. Carmel 68% to win\, by about 6 (projected Paris 5
+ 2\, Mt. Carmel 58). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-12-mt-carmel-at-paris
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mt-
  carmel-at-paris
 TRANSP:TRANSPARENT
@@ -236,10 +296,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Mount Vernon (IN.) at Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 83% to win\, by about 14 (projected Mt. Ca
- rmel 61\, Mount Vernon (IN.) 47). Ratings through Dec. 22. https://aaronne
- allucas.github.io/sicrystalball/app/#game-2027-02-13-mount-vernon-in-at-mt
- -carmel
+DESCRIPTION:Forecast: Mt. Carmel 74% to win\, by about 9 (projected Mt. Car
+ mel 59\, Mount Vernon (IN.) 49). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-02-13-mount-vernon-in-at-mt-
+ carmel
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mou
  nt-vernon-in-at-mt-carmel
 TRANSP:TRANSPARENT
@@ -250,8 +310,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Grayville vs. Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 99% to win\, by about 44 (projected Mt. Ca
- rmel 77\, Grayville 33). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Mt. Carmel 99% to win\, by about 42 (projected Mt. Ca
+ rmel 75\, Grayville 33). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-16-grayville-at-mt-carmel
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gra
  yville-at-mt-carmel
@@ -263,8 +323,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Red Hill at Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 92% to win\, by about 22 (projected Mt. Ca
- rmel 66\, Red Hill 44). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Mt. Carmel 88% to win\, by about 17 (projected Mt. Ca
+ rmel 63\, Red Hill 46). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-19-red-hill-at-mt-carmel
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-red
  -hill-at-mt-carmel

@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dunbar basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-dunbar-at-lincoln@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Lincoln 66\, Dunbar 19
+DESCRIPTION:Dunbar at Lincoln https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-23-dunbar-at-lincoln
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-dun
+ bar-at-lincoln
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-dunbar-at-east-peoria@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: East Peoria 75\, Dunbar 48
+DESCRIPTION:Dunbar vs. East Peoria https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-24-dunbar-at-east-peoria
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-dun
+ bar-at-east-peoria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-dunbar-at-champaign-centennial@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Champaign Centennial 69\, Dunbar 51
+DESCRIPTION:Dunbar vs. Champaign Centennial https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-dunbar-at-champaign-centennial
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-dun
+ bar-at-champaign-centennial
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-mt-zion-at-dunbar@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Dunbar 62\, Mt. Zion 59
+DESCRIPTION:Mt. Zion vs. Dunbar https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-28-mt-zion-at-dunbar
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mt-
+ zion-at-dunbar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

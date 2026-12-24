@@ -25,6 +25,43 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-marissa-coulterville-at-waltonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Waltonville 68\, Marissa/Coulterville 41
+DESCRIPTION:Marissa/Coulterville vs. Waltonville https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-23-marissa-coulterville-at-waltonvi
+ lle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mar
+ issa-coulterville-at-waltonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-thompsonville-at-waltonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Waltonville 53\, Thompsonville 39
+DESCRIPTION:Thompsonville vs. Waltonville https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-25-thompsonville-at-waltonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-tho
+ mpsonville-at-waltonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-webber-township-at-waltonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Waltonville 60\, Webber Township 35
+DESCRIPTION:Webber Township vs. Waltonville https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-28-webber-township-at-waltonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-web
+ ber-township-at-waltonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-04-waltonville-at-fairfield@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
@@ -127,7 +164,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Red Bud vs. Waltonville
-DESCRIPTION:Forecast: Waltonville 93% to win\, by about 23 (projected Walto
+DESCRIPTION:Forecast: Waltonville 93% to win\, by about 22 (projected Walto
  nville 62\, Red Bud 39). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-26-red-bud-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-red
@@ -140,8 +177,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Crab Orchard at Waltonville
-DESCRIPTION:Forecast: Waltonville 95% to win\, by about 25 (projected Walto
- nville 66\, Crab Orchard 41). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Waltonville 96% to win\, by about 27 (projected Walto
+ nville 67\, Crab Orchard 40). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-01-05-crab-orchard-at-waltonvil
  le
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-cra
@@ -154,8 +191,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Waltonville at Webber Township
-DESCRIPTION:Forecast: Waltonville 86% to win\, by about 16 (projected Webbe
- r Township 49\, Waltonville 64). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Waltonville 84% to win\, by about 14 (projected Webbe
+ r Township 48\, Waltonville 62). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-08-waltonville-at-webber-
  township
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-wal
@@ -169,7 +206,7 @@ DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Okawville at Waltonville
 DESCRIPTION:Forecast: Waltonville 68% to win\, by about 7 (projected Walton
- ville 58\, Okawville 51). Ratings through Dec. 22. https://aaronneallucas.
+ ville 57\, Okawville 50). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-12-okawville-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-oka
  wville-at-waltonville
@@ -194,7 +231,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:New Athens at Waltonville
-DESCRIPTION:Forecast: Waltonville 82% to win\, by about 13 (projected Walto
+DESCRIPTION:Forecast: Waltonville 81% to win\, by about 13 (projected Walto
  nville 57\, New Athens 44). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-26-new-athens-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-new
@@ -207,8 +244,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Waltonville at Patoka/Odin
-DESCRIPTION:Forecast: Waltonville 89% to win\, by about 18 (projected Patok
- a/Odin 42\, Waltonville 60). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Waltonville 82% to win\, by about 13 (projected Patok
+ a/Odin 45\, Waltonville 58). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-02-waltonville-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-wal
  tonville-at-patoka-odin
@@ -220,8 +257,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Grayville at Waltonville
-DESCRIPTION:Forecast: Waltonville 99% to win\, by about 45 (projected Walto
- nville 76\, Grayville 31). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Waltonville 99% to win\, by about 46 (projected Walto
+ nville 76\, Grayville 30). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-05-grayville-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-gra
  yville-at-waltonville
@@ -233,8 +270,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Waltonville at Sesser-Valier
-DESCRIPTION:Forecast: Waltonville 92% to win\, by about 22 (projected Sesse
- r-Valier 42\, Waltonville 64). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Waltonville 92% to win\, by about 21 (projected Sesse
+ r-Valier 42\, Waltonville 63). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-waltonville-at-sesser-va
  lier
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-wal
@@ -247,8 +284,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Waltonville at Johnston City
-DESCRIPTION:Forecast: Waltonville 99% to win\, by about 44 (projected Johns
- ton City 32\, Waltonville 76). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Waltonville 99% to win\, by about 43 (projected Johns
+ ton City 32\, Waltonville 75). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-12-waltonville-at-johnston-
  city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-wal

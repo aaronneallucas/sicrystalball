@@ -25,13 +25,49 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-rantoul-at-chicago-leo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Leo 85\, Rantoul 23
+DESCRIPTION:Rantoul vs. Chicago Leo https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-24-rantoul-at-chicago-leo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-ran
+ toul-at-chicago-leo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-rantoul-at-mattoon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Mattoon 68\, Rantoul 55
+DESCRIPTION:Rantoul vs. Mattoon https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-25-rantoul-at-mattoon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-ran
+ toul-at-mattoon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-rantoul-at-effingham@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Effingham 62\, Rantoul 56
+DESCRIPTION:Rantoul vs. Effingham https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-rantoul-at-effingham
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ran
+ toul-at-effingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-19-tolono-unity-at-rantoul@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Tolono Unity at Rantoul
-DESCRIPTION:Forecast: Tolono Unity 58% to win\, by about 3 (projected Ranto
- ul 53\, Tolono Unity 55). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Tolono Unity 70% to win\, by about 7 (projected Ranto
+ ul 52\, Tolono Unity 59). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-19-tolono-unity-at-rantoul
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-tol
  ono-unity-at-rantoul
@@ -43,8 +79,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rantoul at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 87% to win\, by about 17 (projected 
- St. Joseph-Ogden 63\, Rantoul 47). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: St. Joseph-Ogden 93% to win\, by about 23 (projected 
+ St. Joseph-Ogden 68\, Rantoul 45). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-28-rantoul-at-st-joseph
  -ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-ran

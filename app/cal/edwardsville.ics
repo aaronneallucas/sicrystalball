@@ -25,6 +25,91 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-edwardsville-at-effingham-st-anthony@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Edwardsville 59\, Effingham St. Anthony 47
+DESCRIPTION:Edwardsville at Effingham St. Anthony https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-24-edwardsville-at-effingham-st-an
+ thony
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-edw
+ ardsville-at-effingham-st-anthony
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-effingham-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Edwardsville 56\, Effingham 28
+DESCRIPTION:Effingham vs. Edwardsville https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-25-effingham-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-eff
+ ingham-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-edwardsville-at-chicago-leo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Leo 49\, Edwardsville 47
+DESCRIPTION:Edwardsville vs. Chicago Leo https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-28-edwardsville-at-chicago-leo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-edw
+ ardsville-at-chicago-leo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-mattoon-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Edwardsville 56\, Mattoon 42
+DESCRIPTION:Mattoon vs. Edwardsville https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-28-mattoon-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mat
+ toon-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-granite-city-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Edwardsville 66\, Granite City 62
+DESCRIPTION:Granite City at Edwardsville https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-04-granite-city-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-gra
+ nite-city-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-belleville-west-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Edwardsville 57\, Belleville West 48
+DESCRIPTION:Belleville West at Edwardsville https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-08-belleville-west-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-bel
+ leville-west-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-alton-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Edwardsville 76\, Alton 52
+DESCRIPTION:Alton at Edwardsville https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-11-alton-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-alt
+ on-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-18-belleville-east-at-edwardsville@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
@@ -54,8 +139,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Edwardsville at Freeburg
-DESCRIPTION:Forecast: Edwardsville 93% to win\, by about 23 (projected Free
- burg 37\, Edwardsville 60). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Edwardsville 93% to win\, by about 22 (projected Free
+ burg 39\, Edwardsville 61). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-16-edwardsville-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-edw
  ardsville-at-freeburg

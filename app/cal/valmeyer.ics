@@ -37,6 +37,31 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-val
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-brentwood-mo-at-valmeyer@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Valmeyer 69\, Brentwood (MO.) 64
+DESCRIPTION:Brentwood (MO.) vs. Valmeyer https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-01-brentwood-mo-at-valmeyer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-bre
+ ntwood-mo-at-valmeyer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-valmeyer-at-o-fallon-mo-veritas-christian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: O'Fallon (MO.) Veritas Christian 64\, Valmeyer 61
+DESCRIPTION:Valmeyer vs. O'Fallon (MO.) Veritas Christian https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-04-valmeyer-at-o-fallon-mo
+ -veritas-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-val
+ meyer-at-o-fallon-mo-veritas-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-07-dupo-at-valmeyer@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261207
@@ -90,8 +115,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Valmeyer at Piasa Southwestern
-DESCRIPTION:Forecast: Piasa Southwestern 98% to win\, by about 32 (projecte
- d Piasa Southwestern 66\, Valmeyer 34). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: Piasa Southwestern 97% to win\, by about 32 (projecte
+ d Piasa Southwestern 67\, Valmeyer 36). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2026-12-28-valmeyer-at-pia
  sa-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-val
@@ -105,8 +130,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:O'Fallon First Baptist Academy vs. Valmeyer
-DESCRIPTION:Forecast: Valmeyer 87% to win\, by about 17 (projected Valmeyer
-  59\, O'Fallon First Baptist Academy 42). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: Valmeyer 76% to win\, by about 10 (projected Valmeyer
+  56\, O'Fallon First Baptist Academy 45). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-o-fallon-firs
  t-baptist-academy-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-o-f
@@ -119,8 +144,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Dupo vs. Valmeyer
-DESCRIPTION:Forecast: Valmeyer 87% to win\, by about 16 (projected Valmeyer
-  61\, Dupo 44). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Valmeyer 87% to win\, by about 17 (projected Valmeyer
+  62\, Dupo 45). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2026-12-29-dupo-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-dup
  o-at-valmeyer
@@ -132,8 +157,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Valmeyer at Steeleville
-DESCRIPTION:Forecast: Steeleville 61% to win\, by about 4 (projected Steele
- ville 54\, Valmeyer 51). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Steeleville 59% to win\, by about 3 (projected Steele
+ ville 56\, Valmeyer 52). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-05-valmeyer-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-val
  meyer-at-steeleville
@@ -146,7 +171,7 @@ DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Valmeyer at Lebanon
 DESCRIPTION:Forecast: Valmeyer 62% to win\, by about 4 (projected Lebanon 5
- 2\, Valmeyer 56). Ratings through Dec. 22. https://aaronneallucas.github.i
+ 3\, Valmeyer 57). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-08-valmeyer-at-lebanon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-val
  meyer-at-lebanon
@@ -158,8 +183,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Glen Carbon Father McGivney at Valmeyer
-DESCRIPTION:Forecast: Glen Carbon Father McGivney 69% to win\, by about 7 (
- projected Valmeyer 51\, Glen Carbon Father McGivney 58). Ratings through D
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 70% to win\, by about 7 (
+ projected Valmeyer 52\, Glen Carbon Father McGivney 59). Ratings through D
  ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-0
  9-glen-carbon-father-mcgivney-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-gle
@@ -172,8 +197,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Valmeyer at East Alton-Wood River
-DESCRIPTION:Forecast: Valmeyer 59% to win\, by about 3 (projected East Alto
- n-Wood River 50\, Valmeyer 53). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Valmeyer 58% to win\, by about 3 (projected East Alto
+ n-Wood River 51\, Valmeyer 54). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-11-valmeyer-at-east-alton-
  wood-river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-val
@@ -186,8 +211,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Valmeyer at Roxana
-DESCRIPTION:Forecast: Roxana 98% to win\, by about 32 (projected Roxana 71\
- , Valmeyer 39). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Roxana 97% to win\, by about 32 (projected Roxana 72\
+ , Valmeyer 40). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-15-valmeyer-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-val
  meyer-at-roxana
@@ -199,8 +224,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:St. Louis (MO.) Hancock at Valmeyer
-DESCRIPTION:Forecast: St. Louis (MO.) Hancock 84% to win\, by about 14 (pro
- jected Valmeyer 46\, St. Louis (MO.) Hancock 61). Ratings through Dec. 22.
+DESCRIPTION:Forecast: St. Louis (MO.) Hancock 85% to win\, by about 15 (pro
+ jected Valmeyer 48\, St. Louis (MO.) Hancock 63). Ratings through Dec. 22.
   https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-st-lo
  uis-mo-hancock-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-st-
@@ -213,8 +238,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Valmeyer at Hillsboro (MO.) Grandview
-DESCRIPTION:Forecast: Hillsboro (MO.) Grandview 63% to win\, by about 5 (pr
- ojected Hillsboro (MO.) Grandview 56\, Valmeyer 51). Ratings through Dec. 
+DESCRIPTION:Forecast: Hillsboro (MO.) Grandview 63% to win\, by about 4 (pr
+ ojected Hillsboro (MO.) Grandview 57\, Valmeyer 53). Ratings through Dec. 
  22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-va
  lmeyer-at-hillsboro-mo-grandview
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-val
@@ -228,7 +253,7 @@ DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Valmeyer at St. Louis (MO.) Valley Park
 DESCRIPTION:Forecast: St. Louis (MO.) Valley Park 92% to win\, by about 21 
- (projected St. Louis (MO.) Valley Park 64\, Valmeyer 43). Ratings through 
+ (projected St. Louis (MO.) Valley Park 66\, Valmeyer 44). Ratings through 
  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-
  20-valmeyer-at-st-louis-mo-valley-park
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-val
@@ -242,7 +267,7 @@ DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:New Athens at Valmeyer
 DESCRIPTION:Forecast: New Athens 91% to win\, by about 20 (projected Valmey
- er 42\, New Athens 62). Ratings through Dec. 22. https://aaronneallucas.gi
+ er 43\, New Athens 63). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-22-new-athens-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-new
  -athens-at-valmeyer
@@ -254,8 +279,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Maryville Christian at Valmeyer
-DESCRIPTION:Forecast: Maryville Christian 96% to win\, by about 27 (project
- ed Valmeyer 39\, Maryville Christian 65). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: Maryville Christian 95% to win\, by about 26 (project
+ ed Valmeyer 40\, Maryville Christian 66). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-maryville-chr
  istian-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-mar
@@ -268,8 +293,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Valmeyer at Marissa/Coulterville
-DESCRIPTION:Forecast: Marissa/Coulterville 68% to win\, by about 6 (project
- ed Marissa/Coulterville 56\, Valmeyer 50). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: Marissa/Coulterville 63% to win\, by about 5 (project
+ ed Marissa/Coulterville 57\, Valmeyer 52). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-valmeyer-at-
  marissa-coulterville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-val
@@ -282,8 +307,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Waterloo Gibault at Valmeyer
-DESCRIPTION:Forecast: Waterloo Gibault 82% to win\, by about 13 (projected 
- Valmeyer 44\, Waterloo Gibault 57). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Waterloo Gibault 81% to win\, by about 13 (projected 
+ Valmeyer 45\, Waterloo Gibault 58). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-02-waterloo-gibault-at
  -valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-wat
@@ -296,8 +321,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Steeleville at Valmeyer
-DESCRIPTION:Forecast: Steeleville 56% to win\, by about 2 (projected Valmey
- er 52\, Steeleville 53). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Steeleville 54% to win\, by about 1 (projected Valmey
+ er 53\, Steeleville 55). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-05-steeleville-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-ste
  eleville-at-valmeyer
@@ -309,8 +334,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Valmeyer at Mt. Olive
-DESCRIPTION:Forecast: Valmeyer 92% to win\, by about 22 (projected Mt. Oliv
- e 40\, Valmeyer 62). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Valmeyer 92% to win\, by about 21 (projected Mt. Oliv
+ e 42\, Valmeyer 63). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-08-valmeyer-at-mt-olive
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-val
  meyer-at-mt-olive
@@ -323,10 +348,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Valmeyer at O'Fallon First Baptist Academy
-DESCRIPTION:Forecast: Valmeyer 86% to win\, by about 16 (projected O'Fallon
-  First Baptist Academy 43\, Valmeyer 59). Ratings through Dec. 22. https:/
- /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-valmeyer-at-o
- -fallon-first-baptist-academy
+DESCRIPTION:Forecast: Valmeyer 74% to win\, by about 9 (projected O'Fallon 
+ First Baptist Academy 46\, Valmeyer 55). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-valmeyer-at-o-
+ fallon-first-baptist-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-val
  meyer-at-o-fallon-first-baptist-academy
 TRANSP:TRANSPARENT
@@ -337,8 +362,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Valmeyer at Dupo
-DESCRIPTION:Forecast: Valmeyer 85% to win\, by about 15 (projected Dupo 45\
- , Valmeyer 60). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Valmeyer 86% to win\, by about 16 (projected Dupo 46\
+ , Valmeyer 62). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-12-valmeyer-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-val
  meyer-at-dupo
@@ -351,7 +376,7 @@ DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Lebanon at Valmeyer
 DESCRIPTION:Forecast: Valmeyer 67% to win\, by about 6 (projected Valmeyer 
- 57\, Lebanon 51). Ratings through Dec. 22. https://aaronneallucas.github.i
+ 58\, Lebanon 52). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-16-lebanon-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-leb
  anon-at-valmeyer
@@ -363,8 +388,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Valmeyer at Maryville Christian
-DESCRIPTION:Forecast: Maryville Christian 96% to win\, by about 29 (project
- ed Maryville Christian 66\, Valmeyer 38). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: Maryville Christian 96% to win\, by about 28 (project
+ ed Maryville Christian 67\, Valmeyer 39). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-valmeyer-at-m
  aryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-val

@@ -30,7 +30,7 @@ UID:game-2026-11-24-glen-carbon-father-mcgivney-at-granite-city@sicrystalba
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Granite City 88\, Glen Carbon Father McGivney 44
+SUMMARY:Final: Granite City 82\, Glen Carbon Father McGivney 44
 DESCRIPTION:Glen Carbon Father McGivney vs. Granite City https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2026-11-24-glen-carbon-father-mcgiv
  ney-at-granite-city
@@ -89,6 +89,42 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-edw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-04-granite-city-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Edwardsville 66\, Granite City 62
+DESCRIPTION:Granite City at Edwardsville https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-04-granite-city-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-gra
+ nite-city-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-triad-at-granite-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Granite City 63\, Triad 52
+DESCRIPTION:Triad at Granite City https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-08-triad-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-tri
+ ad-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-granite-city-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Belleville West 77\, Granite City 64
+DESCRIPTION:Granite City at Belleville West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-11-granite-city-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-gra
+ nite-city-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-17-mccluer-mo-at-granite-city@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261217
@@ -118,10 +154,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Granite City at Belleville Althoff
-DESCRIPTION:Forecast: Granite City 53% to win\, by about 1 (projected Belle
- ville Althoff 56\, Granite City 57). Ratings through Dec. 22. https://aaro
- nneallucas.github.io/sicrystalball/app/#game-2027-01-26-granite-city-at-be
- lleville-althoff
+DESCRIPTION:Forecast: Belleville Althoff 51% to win\, by about 0 (projected
+  Belleville Althoff 58\, Granite City 58). Ratings through Dec. 22. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-granite-city
+ -at-belleville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-gra
  nite-city-at-belleville-althoff
 TRANSP:TRANSPARENT
@@ -132,7 +168,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Granite City at Freeburg
-DESCRIPTION:Forecast: Granite City 74% to win\, by about 9 (projected Freeb
+DESCRIPTION:Forecast: Granite City 73% to win\, by about 8 (projected Freeb
  urg 50\, Granite City 59). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-16-granite-city-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gra

@@ -25,6 +25,92 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-o-fallon-at-st-louis-mo-miller-career-academy@sicrystal
+ ball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: St. Louis (MO.) Miller Career Academy 81\, O'Fallon 79 (OT)
+DESCRIPTION:O'Fallon vs. St. Louis (MO.) Miller Career Academy https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-11-23-o-fallon-at-st-lou
+ is-mo-miller-career-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-o-f
+ allon-at-st-louis-mo-miller-career-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-jennings-mo-at-o-fallon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: O'Fallon 88\, Jennings (MO.) 87
+DESCRIPTION:Jennings (MO.) vs. O'Fallon https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-28-jennings-mo-at-o-fallon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-jen
+ nings-mo-at-o-fallon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-st-louis-mo-sumner-at-o-fallon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: O'Fallon 73\, St. Louis (MO.) Sumner 34
+DESCRIPTION:St. Louis (MO.) Sumner vs. O'Fallon https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-28-st-louis-mo-sumner-at-o-fallon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-st-
+ louis-mo-sumner-at-o-fallon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-triad-at-o-fallon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: O'Fallon 45\, Triad 41
+DESCRIPTION:Triad at O'Fallon https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-04-triad-at-o-fallon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-tri
+ ad-at-o-fallon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-highland-at-o-fallon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: O'Fallon 78\, Highland 40
+DESCRIPTION:Highland at O'Fallon https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-05-highland-at-o-fallon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-hig
+ hland-at-o-fallon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-o-fallon-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Mascoutah 64\, O'Fallon 63
+DESCRIPTION:O'Fallon at Mascoutah https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-11-o-fallon-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-o-f
+ allon-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-o-fallon-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Mt. Vernon 57\, O'Fallon 50
+DESCRIPTION:O'Fallon at Mt. Vernon https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-15-o-fallon-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-o-f
+ allon-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-freeburg-at-o-fallon@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261219
@@ -42,8 +128,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:O'Fallon at Jerseyville
-DESCRIPTION:Forecast: O'Fallon 97% to win\, by about 31 (projected Jerseyvi
- lle 37\, O'Fallon 68). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: O'Fallon 95% to win\, by about 26 (projected Jerseyvi
+ lle 44\, O'Fallon 69). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-20-o-fallon-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-o-f
  allon-at-jerseyville

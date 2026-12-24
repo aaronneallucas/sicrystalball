@@ -37,6 +37,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-sha
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-11-23-ullin-century-at-galatia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Galatia 68\, Ullin Century 38
+DESCRIPTION:Ullin Century vs. Galatia https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-23-ullin-century-at-galatia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-ull
+ in-century-at-galatia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-11-24-carterville-agape-christian-at-galatia@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
@@ -152,8 +164,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Galatia at Pope County
-DESCRIPTION:Forecast: Galatia 52% to win\, by about 1 (projected Pope Count
- y 51\, Galatia 52). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Galatia 62% to win\, by about 4 (projected Pope Count
+ y 49\, Galatia 54). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-05-galatia-at-pope-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gal
  atia-at-pope-county
@@ -165,8 +177,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Thompsonville at Galatia
-DESCRIPTION:Forecast: Thompsonville 70% to win\, by about 8 (projected Gala
- tia 50\, Thompsonville 57). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Thompsonville 61% to win\, by about 4 (projected Gala
+ tia 51\, Thompsonville 55). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-06-thompsonville-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-tho
  mpsonville-at-galatia
@@ -178,8 +190,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Galatia at Hardin County
-DESCRIPTION:Forecast: Hardin County 91% to win\, by about 20 (projected Har
- din County 64\, Galatia 45). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Hardin County 87% to win\, by about 16 (projected Har
+ din County 63\, Galatia 46). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-11-galatia-at-hardin-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-gal
  atia-at-hardin-county
@@ -191,8 +203,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Crab Orchard at Galatia
-DESCRIPTION:Forecast: Crab Orchard 73% to win\, by about 9 (projected Galat
- ia 51\, Crab Orchard 60). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Crab Orchard 60% to win\, by about 4 (projected Galat
+ ia 54\, Crab Orchard 58). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-15-crab-orchard-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cra
  b-orchard-at-galatia
@@ -204,9 +216,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Cobden vs. Galatia
-DESCRIPTION:Forecast: Cobden 54% to win\, by about 1 (projected Galatia 52\
- , Cobden 53). Ratings through Dec. 22. https://aaronneallucas.github.io/si
- crystalball/app/#game-2027-01-18-cobden-at-galatia
+DESCRIPTION:Forecast: Galatia 54% to win\, by about 1 (projected Galatia 53
+ \, Cobden 52). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2027-01-18-cobden-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-cob
  den-at-galatia
 TRANSP:TRANSPARENT
@@ -217,8 +229,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Galatia vs. Elverado
-DESCRIPTION:Forecast: Galatia 90% to win\, by about 19 (projected Elverado 
- 45\, Galatia 64). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Galatia 94% to win\, by about 24 (projected Elverado 
+ 42\, Galatia 67). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-20-galatia-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-gal
  atia-at-elverado
@@ -230,9 +242,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Galatia vs. Christopher
-DESCRIPTION:Forecast: Galatia 76% to win\, by about 10 (projected Christoph
- er 44\, Galatia 55). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-01-22-galatia-at-christopher
+DESCRIPTION:Forecast: Galatia 71% to win\, by about 8 (projected Christophe
+ r 46\, Galatia 54). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-22-galatia-at-christopher
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-gal
  atia-at-christopher
 TRANSP:TRANSPARENT
@@ -243,8 +255,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Norris City-Omaha-Enfield at Galatia
-DESCRIPTION:Forecast: Norris City-Omaha-Enfield 94% to win\, by about 24 (p
- rojected Galatia 44\, Norris City-Omaha-Enfield 68). Ratings through Dec. 
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 92% to win\, by about 21 (p
+ rojected Galatia 45\, Norris City-Omaha-Enfield 66). Ratings through Dec. 
  22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-no
  rris-city-omaha-enfield-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-nor
@@ -257,8 +269,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Galatia at Gallatin County
-DESCRIPTION:Forecast: Gallatin County 91% to win\, by about 20 (projected G
- allatin County 65\, Galatia 45). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Gallatin County 87% to win\, by about 17 (projected G
+ allatin County 63\, Galatia 46). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-05-galatia-at-gallatin-co
  unty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-gal
@@ -271,8 +283,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Galatia at Elverado
-DESCRIPTION:Forecast: Galatia 88% to win\, by about 18 (projected Elverado 
- 46\, Galatia 63). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Galatia 94% to win\, by about 23 (projected Elverado 
+ 43\, Galatia 66). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-09-galatia-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-gal
  atia-at-elverado
@@ -284,8 +296,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Carterville Agape Christian at Galatia
-DESCRIPTION:Forecast: Galatia 92% to win\, by about 21 (projected Galatia 6
- 3\, Carterville Agape Christian 42). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: Galatia 94% to win\, by about 24 (projected Galatia 6
+ 5\, Carterville Agape Christian 40). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-02-11-carterville-agape-
  christian-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-car
@@ -298,9 +310,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Zeigler-Royalton at Galatia
-DESCRIPTION:Forecast: Galatia 61% to win\, by about 4 (projected Galatia 55
- \, Zeigler-Royalton 51). Ratings through Dec. 22. https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2027-02-12-zeigler-royalton-at-galatia
+DESCRIPTION:Forecast: Galatia 80% to win\, by about 12 (projected Galatia 5
+ 9\, Zeigler-Royalton 47). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-12-zeigler-royalton-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-zei
  gler-royalton-at-galatia
 TRANSP:TRANSPARENT
@@ -311,9 +323,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Galatia at Thompsonville
-DESCRIPTION:Forecast: Thompsonville 75% to win\, by about 10 (projected Tho
- mpsonville 58\, Galatia 49). Ratings through Dec. 22. https://aaronnealluc
- as.github.io/sicrystalball/app/#game-2027-02-16-galatia-at-thompsonville
+DESCRIPTION:Forecast: Thompsonville 66% to win\, by about 6 (projected Thom
+ psonville 56\, Galatia 50). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-02-16-galatia-at-thompsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gal
  atia-at-thompsonville
 TRANSP:TRANSPARENT
@@ -324,9 +336,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Dongola at Galatia
-DESCRIPTION:Forecast: Galatia 67% to win\, by about 6 (projected Galatia 58
- \, Dongola 52). Ratings through Dec. 22. https://aaronneallucas.github.io/
- sicrystalball/app/#game-2027-02-18-dongola-at-galatia
+DESCRIPTION:Forecast: Galatia 75% to win\, by about 10 (projected Galatia 6
+ 0\, Dongola 50). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-18-dongola-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-don
  gola-at-galatia
 TRANSP:TRANSPARENT
@@ -337,8 +349,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Carrier Mills-Stonefort at Galatia
-DESCRIPTION:Forecast: Galatia 98% to win\, by about 33 (projected Galatia 6
- 8\, Carrier Mills-Stonefort 35). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Galatia 98% to win\, by about 36 (projected Galatia 6
+ 9\, Carrier Mills-Stonefort 34). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-19-carrier-mills-stonefor
  t-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-car

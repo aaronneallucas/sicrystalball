@@ -37,6 +37,56 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-wat
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-11-28-okawville-at-pinckneyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Pinckneyville 59\, Okawville 52
+DESCRIPTION:Okawville vs. Pinckneyville https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-28-okawville-at-pinckneyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-oka
+ wville-at-pinckneyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-st-louis-mo-riverview-gardens-at-okawville@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Okawville 73\, St. Louis (MO.) Riverview Gardens 41
+DESCRIPTION:St. Louis (MO.) Riverview Gardens vs. Okawville https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-01-st-louis-mo-riverview
+ -gardens-at-okawville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-st-
+ louis-mo-riverview-gardens-at-okawville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-okawville-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Breese Central 58\, Okawville 32
+DESCRIPTION:Okawville vs. Breese Central https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-02-okawville-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-oka
+ wville-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-greenville-at-okawville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Okawville 52\, Greenville 43
+DESCRIPTION:Greenville vs. Okawville https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-05-greenville-at-okawville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gre
+ enville-at-okawville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-okawville-at-trico@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
@@ -114,8 +164,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T103000
 DTEND;TZID=America/Chicago:20261228T113030
 SUMMARY:Civic Memorial vs. Okawville
-DESCRIPTION:Forecast: Okawville 62% to win\, by about 4 (projected Okawvill
- e 57\, Civic Memorial 53). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Okawville 57% to win\, by about 3 (projected Okawvill
+ e 55\, Civic Memorial 53). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2026-12-28-civic-memorial-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-civ
  ic-memorial-at-okawville
@@ -127,8 +177,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Nashville at Okawville
-DESCRIPTION:Forecast: Nashville 93% to win\, by about 22 (projected Okawvil
- le 45\, Nashville 68). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Nashville 91% to win\, by about 20 (projected Okawvil
+ le 46\, Nashville 67). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-02-nashville-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-nas
  hville-at-okawville
@@ -140,8 +190,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:East Alton-Wood River at Okawville
-DESCRIPTION:Forecast: Okawville 98% to win\, by about 33 (projected Okawvil
- le 71\, East Alton-Wood River 38). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Okawville 97% to win\, by about 32 (projected Okawvil
+ le 69\, East Alton-Wood River 37). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-05-east-alton-wood-rive
  r-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-eas
@@ -154,8 +204,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Carlyle at Okawville
-DESCRIPTION:Forecast: Okawville 67% to win\, by about 6 (projected Okawvill
- e 60\, Carlyle 54). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Okawville 68% to win\, by about 6 (projected Okawvill
+ e 59\, Carlyle 53). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-08-carlyle-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-car
  lyle-at-okawville
@@ -168,7 +218,7 @@ DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Okawville at Waltonville
 DESCRIPTION:Forecast: Waltonville 68% to win\, by about 7 (projected Walton
- ville 58\, Okawville 51). Ratings through Dec. 22. https://aaronneallucas.
+ ville 57\, Okawville 50). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-12-okawville-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-oka
  wville-at-waltonville
@@ -180,8 +230,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Red Bud at Okawville
-DESCRIPTION:Forecast: Okawville 89% to win\, by about 18 (projected Okawvil
- le 64\, Red Bud 46). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Okawville 88% to win\, by about 18 (projected Okawvil
+ le 62\, Red Bud 45). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-15-red-bud-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-red
  -bud-at-okawville
@@ -193,8 +243,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Okawville at East Alton-Wood River
-DESCRIPTION:Forecast: Okawville 97% to win\, by about 31 (projected East Al
- ton-Wood River 39\, Okawville 70). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Okawville 97% to win\, by about 30 (projected East Al
+ ton-Wood River 38\, Okawville 68). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-26-okawville-at-east-al
  ton-wood-river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-oka
@@ -207,8 +257,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Okawville at Chester
-DESCRIPTION:Forecast: Chester 50% to win\, by about 0 (projected Chester 58
- \, Okawville 57). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Chester 52% to win\, by about 1 (projected Chester 57
+ \, Okawville 56). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-29-okawville-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-oka
  wville-at-chester
@@ -220,8 +270,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Lebanon at Okawville
-DESCRIPTION:Forecast: Okawville 98% to win\, by about 34 (projected Okawvil
- le 74\, Lebanon 39). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Okawville 98% to win\, by about 33 (projected Okawvil
+ le 72\, Lebanon 39). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-30-lebanon-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-leb
  anon-at-okawville
@@ -234,7 +284,7 @@ DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Okawville at Red Bud
 DESCRIPTION:Forecast: Okawville 86% to win\, by about 16 (projected Red Bud
-  47\, Okawville 63). Ratings through Dec. 22. https://aaronneallucas.githu
+  46\, Okawville 61). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-02-okawville-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-oka
  wville-at-red-bud
@@ -246,8 +296,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Okawville at Sparta
-DESCRIPTION:Forecast: Sparta 92% to win\, by about 21 (projected Sparta 71\
- , Okawville 50). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Sparta 92% to win\, by about 21 (projected Sparta 70\
+ , Okawville 49). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-okawville-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-oka
  wville-at-sparta
@@ -259,8 +309,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Wesclin at Okawville
-DESCRIPTION:Forecast: Wesclin 84% to win\, by about 14 (projected Okawville
-  51\, Wesclin 65). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Wesclin 85% to win\, by about 15 (projected Okawville
+  49\, Wesclin 64). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-12-wesclin-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-wes
  clin-at-okawville
@@ -272,8 +322,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Okawville at Carlyle
-DESCRIPTION:Forecast: Okawville 62% to win\, by about 4 (projected Carlyle 
- 55\, Okawville 59). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Okawville 63% to win\, by about 4 (projected Carlyle 
+ 54\, Okawville 58). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-16-okawville-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-oka
  wville-at-carlyle
@@ -285,8 +335,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:New Athens at Okawville
-DESCRIPTION:Forecast: Okawville 70% to win\, by about 7 (projected Okawvill
- e 58\, New Athens 51). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Okawville 69% to win\, by about 7 (projected Okawvill
+ e 57\, New Athens 50). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-19-new-athens-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-new
  -athens-at-okawville

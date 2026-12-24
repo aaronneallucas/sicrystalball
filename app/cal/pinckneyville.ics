@@ -25,6 +25,56 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-28-okawville-at-pinckneyville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Pinckneyville 59\, Okawville 52
+DESCRIPTION:Okawville vs. Pinckneyville https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-28-okawville-at-pinckneyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-oka
+ wville-at-pinckneyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-pinckneyville-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Breese Central 50\, Pinckneyville 38
+DESCRIPTION:Pinckneyville vs. Breese Central https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-30-pinckneyville-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-pin
+ ckneyville-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-st-louis-mo-riverview-gardens-at-pinckneyville@sicrysta
+ lball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Pinckneyville 84\, St. Louis (MO.) Riverview Gardens 41
+DESCRIPTION:St. Louis (MO.) Riverview Gardens vs. Pinckneyville https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2026-12-04-st-louis-mo-river
+ view-gardens-at-pinckneyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-st-
+ louis-mo-riverview-gardens-at-pinckneyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-pinckneyville-at-carlyle@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Pinckneyville 62\, Carlyle 48
+DESCRIPTION:Pinckneyville at Carlyle https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-05-pinckneyville-at-carlyle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-pin
+ ckneyville-at-carlyle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-11-pinckneyville-at-west-frankfort@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
@@ -90,8 +140,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T173000
 DTEND;TZID=America/Chicago:20261228T183030
 SUMMARY:Mounds Meridian at Pinckneyville
-DESCRIPTION:Forecast: Pinckneyville 91% to win\, by about 20 (projected Pin
- ckneyville 67\, Mounds Meridian 47). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: Pinckneyville 96% to win\, by about 27 (projected Pin
+ ckneyville 70\, Mounds Meridian 44). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2026-12-28-mounds-meridian-at
  -pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mou
@@ -104,10 +154,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Pinckneyville at Anna-Jonesboro
-DESCRIPTION:Forecast: Anna-Jonesboro 56% to win\, by about 2 (projected Ann
- a-Jonesboro 57\, Pinckneyville 55). Ratings through Dec. 22. https://aaron
- neallucas.github.io/sicrystalball/app/#game-2027-01-05-pinckneyville-at-an
- na-jonesboro
+DESCRIPTION:Forecast: Pinckneyville 68% to win\, by about 6 (projected Anna
+ -Jonesboro 52\, Pinckneyville 59). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-05-pinckneyville-at-ann
+ a-jonesboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-pin
  ckneyville-at-anna-jonesboro
 TRANSP:TRANSPARENT
@@ -118,8 +168,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Nashville at Pinckneyville
-DESCRIPTION:Forecast: Nashville 94% to win\, by about 25 (projected Pinckne
- yville 43\, Nashville 68). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Nashville 88% to win\, by about 17 (projected Pinckne
+ yville 48\, Nashville 65). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-08-nashville-at-pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-nas
  hville-at-pinckneyville
@@ -131,10 +181,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Pinckneyville at Carterville
-DESCRIPTION:Forecast: Carterville 76% to win\, by about 10 (projected Carte
- rville 61\, Pinckneyville 51). Ratings through Dec. 22. https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2027-01-09-pinckneyville-at-carterv
- ille
+DESCRIPTION:Forecast: Carterville 62% to win\, by about 4 (projected Carter
+ ville 58\, Pinckneyville 54). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-09-pinckneyville-at-cartervi
+ lle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-pin
  ckneyville-at-carterville
 TRANSP:TRANSPARENT
@@ -145,9 +195,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Herrin at Pinckneyville
-DESCRIPTION:Forecast: Herrin 77% to win\, by about 11 (projected Pinckneyvi
- lle 52\, Herrin 63). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-01-12-herrin-at-pinckneyville
+DESCRIPTION:Forecast: Herrin 64% to win\, by about 5 (projected Pinckneyvil
+ le 55\, Herrin 60). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-01-12-herrin-at-pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-her
  rin-at-pinckneyville
 TRANSP:TRANSPARENT
@@ -158,9 +208,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Pinckneyville at Benton
-DESCRIPTION:Forecast: Benton 54% to win\, by about 1 (projected Benton 57\,
-  Pinckneyville 55). Ratings through Dec. 22. https://aaronneallucas.github
- .io/sicrystalball/app/#game-2027-01-15-pinckneyville-at-benton
+DESCRIPTION:Forecast: Pinckneyville 51% to win\, by about 0 (projected Bent
+ on 55\, Pinckneyville 55). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-15-pinckneyville-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-pin
  ckneyville-at-benton
 TRANSP:TRANSPARENT
@@ -171,10 +221,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:West Frankfort at Pinckneyville
-DESCRIPTION:Forecast: Pinckneyville 70% to win\, by about 7 (projected Pinc
- kneyville 60\, West Frankfort 52). Ratings through Dec. 22. https://aaronn
- eallucas.github.io/sicrystalball/app/#game-2027-01-29-west-frankfort-at-pi
- nckneyville
+DESCRIPTION:Forecast: Pinckneyville 80% to win\, by about 12 (projected Pin
+ ckneyville 61\, West Frankfort 50). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-01-29-west-frankfort-at-p
+ inckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-wes
  t-frankfort-at-pinckneyville
 TRANSP:TRANSPARENT
@@ -185,9 +235,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Fairfield at Pinckneyville
-DESCRIPTION:Forecast: Fairfield 81% to win\, by about 13 (projected Pinckne
- yville 48\, Fairfield 61). Ratings through Dec. 22. https://aaronneallucas
- .github.io/sicrystalball/app/#game-2027-01-30-fairfield-at-pinckneyville
+DESCRIPTION:Forecast: Fairfield 73% to win\, by about 9 (projected Pinckney
+ ville 49\, Fairfield 58). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-30-fairfield-at-pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-fai
  rfield-at-pinckneyville
 TRANSP:TRANSPARENT
@@ -198,9 +248,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Pinckneyville at Du Quoin
-DESCRIPTION:Forecast: Du Quoin 55% to win\, by about 2 (projected Du Quoin 
- 60\, Pinckneyville 58). Ratings through Dec. 22. https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2027-02-05-pinckneyville-at-du-quoin
+DESCRIPTION:Forecast: Pinckneyville 55% to win\, by about 2 (projected Du Q
+ uoin 58\, Pinckneyville 60). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-05-pinckneyville-at-du-quoin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-pin
  ckneyville-at-du-quoin
 TRANSP:TRANSPARENT
@@ -211,8 +261,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Waterloo Gibault at Pinckneyville
-DESCRIPTION:Forecast: Pinckneyville 80% to win\, by about 12 (projected Pin
- ckneyville 58\, Waterloo Gibault 46). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Pinckneyville 88% to win\, by about 17 (projected Pin
+ ckneyville 60\, Waterloo Gibault 43). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-02-06-waterloo-gibault-
  at-pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-wat
@@ -225,10 +275,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Anna-Jonesboro at Pinckneyville
-DESCRIPTION:Forecast: Anna-Jonesboro 50% to win\, by about 0 (projected Pin
- ckneyville 56\, Anna-Jonesboro 56). Ratings through Dec. 22. https://aaron
- neallucas.github.io/sicrystalball/app/#game-2027-02-09-anna-jonesboro-at-p
- inckneyville
+DESCRIPTION:Forecast: Pinckneyville 73% to win\, by about 8 (projected Pinc
+ kneyville 60\, Anna-Jonesboro 51). Ratings through Dec. 22. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-02-09-anna-jonesboro-at-pi
+ nckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ann
  a-jonesboro-at-pinckneyville
 TRANSP:TRANSPARENT
@@ -239,8 +289,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Pinckneyville at Nashville
-DESCRIPTION:Forecast: Nashville 96% to win\, by about 27 (projected Nashvil
- le 69\, Pinckneyville 42). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Nashville 90% to win\, by about 19 (projected Nashvil
+ le 66\, Pinckneyville 47). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-12-pinckneyville-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-pin
  ckneyville-at-nashville
@@ -252,8 +302,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Benton at Pinckneyville
-DESCRIPTION:Forecast: Pinckneyville 52% to win\, by about 1 (projected Pinc
- kneyville 56\, Benton 56). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Pinckneyville 57% to win\, by about 2 (projected Pinc
+ kneyville 56\, Benton 54). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-19-benton-at-pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ben
  ton-at-pinckneyville

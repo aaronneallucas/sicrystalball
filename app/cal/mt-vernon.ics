@@ -25,6 +25,54 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-columbia-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Mt. Vernon 79\, Columbia 39
+DESCRIPTION:Columbia vs. Mt. Vernon https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-24-columbia-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-col
+ umbia-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-nashville-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Mt. Vernon 71\, Nashville 69 (OT)
+DESCRIPTION:Nashville vs. Mt. Vernon https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-27-nashville-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-nas
+ hville-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-mt-vernon-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Mt. Vernon 62\, Wesclin 58
+DESCRIPTION:Mt. Vernon at Wesclin https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-mt-vernon-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mt-
+ vernon-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-marion-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Mt. Vernon 72\, Marion 59
+DESCRIPTION:Marion at Mt. Vernon https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-04-marion-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mar
+ ion-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-champaign-central-at-mt-vernon@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261205T191500
@@ -34,6 +82,42 @@ DESCRIPTION:Champaign Central at Mt. Vernon https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2026-12-05-champaign-central-at-mt-vernon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-cha
  mpaign-central-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-highland-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Mt. Vernon 66\, Highland 48
+DESCRIPTION:Highland at Mt. Vernon https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-11-highland-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-hig
+ hland-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-mt-vernon-at-chicago-king@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Chicago King 67\, Mt. Vernon 50
+DESCRIPTION:Mt. Vernon vs. Chicago King https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-12-mt-vernon-at-chicago-king
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-mt-
+ vernon-at-chicago-king
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-o-fallon-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Mt. Vernon 57\, O'Fallon 50
+DESCRIPTION:O'Fallon at Mt. Vernon https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-15-o-fallon-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-o-f
+ allon-at-mt-vernon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -78,9 +162,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Murphysboro at Mt. Vernon
-DESCRIPTION:Forecast: Mt. Vernon 70% to win\, by about 7 (projected Mt. Ver
- non 60\, Murphysboro 53). Ratings through Dec. 22. https://aaronneallucas.
- github.io/sicrystalball/app/#game-2027-01-09-murphysboro-at-mt-vernon
+DESCRIPTION:Forecast: Mt. Vernon 77% to win\, by about 10 (projected Mt. Ve
+ rnon 63\, Murphysboro 52). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-09-murphysboro-at-mt-vernon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mur
  physboro-at-mt-vernon
 TRANSP:TRANSPARENT
@@ -91,8 +175,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Richland County at Mt. Vernon
-DESCRIPTION:Forecast: Mt. Vernon 96% to win\, by about 28 (projected Mt. Ve
- rnon 71\, Richland County 43). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Mt. Vernon 98% to win\, by about 33 (projected Mt. Ve
+ rnon 74\, Richland County 41). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-richland-county-at-mt-ve
  rnon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ric
@@ -105,8 +189,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Mt. Vernon at Belleville Althoff
-DESCRIPTION:Forecast: Mt. Vernon 68% to win\, by about 6 (projected Bellevi
- lle Althoff 53\, Mt. Vernon 60). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Mt. Vernon 72% to win\, by about 8 (projected Bellevi
+ lle Althoff 54\, Mt. Vernon 62). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-17-mt-vernon-at-bellevill
  e-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-mt-
@@ -119,8 +203,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Mt. Vernon at Cairo
-DESCRIPTION:Forecast: Mt. Vernon 78% to win\, by about 11 (projected Cairo 
- 57\, Mt. Vernon 67). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Mt. Vernon 81% to win\, by about 13 (projected Cairo 
+ 56\, Mt. Vernon 69). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-19-mt-vernon-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-mt-
  vernon-at-cairo

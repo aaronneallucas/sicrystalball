@@ -25,6 +25,56 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-28-st-louis-mo-riverview-gardens-at-breese-central@sicryst
+ alball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Breese Central 79\, St. Louis (MO.) Riverview Gardens 33
+DESCRIPTION:St. Louis (MO.) Riverview Gardens vs. Breese Central https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2026-11-28-st-louis-mo-rive
+ rview-gardens-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-st-
+ louis-mo-riverview-gardens-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-pinckneyville-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Breese Central 50\, Pinckneyville 38
+DESCRIPTION:Pinckneyville vs. Breese Central https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-30-pinckneyville-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-pin
+ ckneyville-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-okawville-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Breese Central 58\, Okawville 32
+DESCRIPTION:Okawville vs. Breese Central https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-02-okawville-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-oka
+ wville-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-woodlawn-at-breese-central@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Breese Central 52\, Woodlawn 45
+DESCRIPTION:Woodlawn vs. Breese Central https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-05-woodlawn-at-breese-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-woo
+ dlawn-at-breese-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-civic-memorial-at-breese-central@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
@@ -65,7 +115,7 @@ UID:game-2026-12-15-freeburg-at-breese-central@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Breese Central 62\, Freeburg 48
+SUMMARY:Final: Breese Central 62\, Freeburg 28
 DESCRIPTION:Freeburg at Breese Central https://aaronneallucas.github.io/sic
  rystalball/app/#game-2026-12-15-freeburg-at-breese-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-fre
@@ -114,10 +164,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Orchard Farm (MO.) vs. Breese Central
-DESCRIPTION:Forecast: Orchard Farm (MO.) 52% to win\, by about 1 (projected
-  Breese Central 53\, Orchard Farm (MO.) 54). Ratings through Dec. 22. http
- s://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-orchard-fa
- rm-mo-at-breese-central
+DESCRIPTION:Forecast: Breese Central 58% to win\, by about 3 (projected Bre
+ ese Central 54\, Orchard Farm (MO.) 51). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-orchard-farm-m
+ o-at-breese-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-orc
  hard-farm-mo-at-breese-central
 TRANSP:TRANSPARENT
@@ -128,8 +178,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Breese Central vs. Centralia CORL
-DESCRIPTION:Forecast: Breese Central 99% to win\, by about 37 (projected Ce
- ntralia CORL 32\, Breese Central 69). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Breese Central 99% to win\, by about 41 (projected Ce
+ ntralia CORL 29\, Breese Central 70). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2026-12-28-breese-central-at
  -centralia-corl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-bre
@@ -142,9 +192,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Wesclin at Breese Central
-DESCRIPTION:Forecast: Wesclin 56% to win\, by about 2 (projected Breese Cen
- tral 54\, Wesclin 56). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2027-01-05-wesclin-at-breese-central
+DESCRIPTION:Forecast: Breese Central 56% to win\, by about 2 (projected Bre
+ ese Central 55\, Wesclin 52). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-05-wesclin-at-breese-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-wes
  clin-at-breese-central
 TRANSP:TRANSPARENT
@@ -155,8 +205,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Columbia at Breese Central
-DESCRIPTION:Forecast: Breese Central 88% to win\, by about 18 (projected Br
- eese Central 65\, Columbia 48). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Breese Central 93% to win\, by about 23 (projected Br
+ eese Central 66\, Columbia 43). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-08-columbia-at-breese-cent
  ral
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-col
@@ -169,8 +219,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Sparta at Breese Central
-DESCRIPTION:Forecast: Sparta 68% to win\, by about 6 (projected Breese Cent
- ral 54\, Sparta 61). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Sparta 55% to win\, by about 2 (projected Breese Cent
+ ral 55\, Sparta 57). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-12-sparta-at-breese-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-spa
  rta-at-breese-central
@@ -182,8 +232,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Breese Central at Civic Memorial
-DESCRIPTION:Forecast: Breese Central 86% to win\, by about 16 (projected Ci
- vic Memorial 44\, Breese Central 60). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Breese Central 90% to win\, by about 19 (projected Ci
+ vic Memorial 42\, Breese Central 60). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-15-breese-central-at
  -civic-memorial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-bre
@@ -196,10 +246,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Breese Central at Belleville East
-DESCRIPTION:Forecast: Breese Central 66% to win\, by about 6 (projected Bel
- leville East 51\, Breese Central 57). Ratings through Dec. 22. https://aar
- onneallucas.github.io/sicrystalball/app/#game-2027-01-27-breese-central-at
- -belleville-east
+DESCRIPTION:Forecast: Breese Central 88% to win\, by about 18 (projected Be
+ lleville East 45\, Breese Central 63). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-01-27-breese-central-a
+ t-belleville-east
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-bre
  ese-central-at-belleville-east
 TRANSP:TRANSPARENT
@@ -210,8 +260,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Jerseyville at Breese Central
-DESCRIPTION:Forecast: Breese Central 97% to win\, by about 32 (projected Br
- eese Central 68\, Jerseyville 36). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Breese Central 98% to win\, by about 35 (projected Br
+ eese Central 69\, Jerseyville 34). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-29-jerseyville-at-brees
  e-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-jer
@@ -224,8 +274,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Breese Central at Freeburg
-DESCRIPTION:Forecast: Breese Central 76% to win\, by about 10 (projected Fr
- eeburg 46\, Breese Central 56). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Breese Central 86% to win\, by about 16 (projected Fr
+ eeburg 42\, Breese Central 57). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-02-breese-central-at-freeb
  urg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-bre
@@ -238,8 +288,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Breese Central at Centralia
-DESCRIPTION:Forecast: Centralia 83% to win\, by about 14 (projected Central
- ia 60\, Breese Central 46). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Centralia 79% to win\, by about 11 (projected Central
+ ia 57\, Breese Central 46). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-05-breese-central-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-bre
  ese-central-at-centralia
@@ -251,10 +301,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Breese Mater Dei at Breese Central
-DESCRIPTION:Forecast: Breese Central 71% to win\, by about 8 (projected Bre
- ese Central 58\, Breese Mater Dei 51). Ratings through Dec. 22. https://aa
- ronneallucas.github.io/sicrystalball/app/#game-2027-02-09-breese-mater-dei
- -at-breese-central
+DESCRIPTION:Forecast: Breese Central 82% to win\, by about 13 (projected Br
+ eese Central 60\, Breese Mater Dei 47). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-09-breese-mater-de
+ i-at-breese-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-bre
  ese-mater-dei-at-breese-central
 TRANSP:TRANSPARENT
@@ -265,8 +315,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Waterloo at Breese Central
-DESCRIPTION:Forecast: Breese Central 93% to win\, by about 23 (projected Br
- eese Central 66\, Waterloo 43). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Breese Central 95% to win\, by about 26 (projected Br
+ eese Central 67\, Waterloo 40). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-12-waterloo-at-breese-cent
  ral
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-wat
@@ -279,8 +329,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Breese Central at Alton Marquette
-DESCRIPTION:Forecast: Breese Central 53% to win\, by about 1 (projected Alt
- on Marquette 53\, Breese Central 54). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Breese Central 65% to win\, by about 5 (projected Alt
+ on Marquette 50\, Breese Central 55). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-02-16-breese-central-at
  -alton-marquette
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bre
@@ -293,8 +343,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Breese Central at Columbia
-DESCRIPTION:Forecast: Breese Central 86% to win\, by about 16 (projected Co
- lumbia 49\, Breese Central 64). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Breese Central 91% to win\, by about 21 (projected Co
+ lumbia 44\, Breese Central 65). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-19-breese-central-at-colum
  bia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-bre

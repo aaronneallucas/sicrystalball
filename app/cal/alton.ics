@@ -25,6 +25,128 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-jennings-mo-at-alton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Alton 94\, Jennings (MO.) 70
+DESCRIPTION:Jennings (MO.) at Alton https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-23-jennings-mo-at-alton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-jen
+ nings-mo-at-alton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-st-louis-mo-rittenour-at-alton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Alton 81\, St. Louis (MO.) Rittenour 48
+DESCRIPTION:St. Louis (MO.) Rittenour at Alton https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-27-st-louis-mo-rittenour-at-alton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-st-
+ louis-mo-rittenour-at-alton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-st-louis-mo-sumner-at-alton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Alton 84\, St. Louis (MO.) Sumner 22
+DESCRIPTION:St. Louis (MO.) Sumner at Alton https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-st-louis-mo-sumner-at-alton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-st-
+ louis-mo-sumner-at-alton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-st-louis-mo-miller-career-academy-at-alton@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Alton 84\, St. Louis (MO.) Miller Career Academy 79
+DESCRIPTION:St. Louis (MO.) Miller Career Academy at Alton https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-11-28-st-louis-mo-miller-car
+ eer-academy-at-alton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-st-
+ louis-mo-miller-career-academy-at-alton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-alton-at-springfield@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Springfield 78\, Alton 45
+DESCRIPTION:Alton at Springfield https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-01-alton-at-springfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-alt
+ on-at-springfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-alton-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Belleville East 57\, Alton 50
+DESCRIPTION:Alton at Belleville East https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-04-alton-at-belleville-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-alt
+ on-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-alton-at-st-louis-mo-desmet@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: St. Louis (MO.) DeSmet 90\, Alton 56
+DESCRIPTION:Alton at St. Louis (MO.) DeSmet https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-08-alton-at-st-louis-mo-desmet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-alt
+ on-at-st-louis-mo-desmet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-alton-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Edwardsville 76\, Alton 52
+DESCRIPTION:Alton at Edwardsville https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-11-alton-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-alt
+ on-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-alton-at-champaign-centennial@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Champaign Centennial 74\, Alton 69
+DESCRIPTION:Alton at Champaign Centennial https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-12-alton-at-champaign-centennial
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-alt
+ on-at-champaign-centennial
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-alton-at-belleville-althoff@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Belleville Althoff 74\, Alton 66
+DESCRIPTION:Alton at Belleville Althoff https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-15-alton-at-belleville-althoff
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-alt
+ on-at-belleville-althoff
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-18-alton-at-triad@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
@@ -42,8 +164,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Alton at Edwardsville Metro-East Lutheran
-DESCRIPTION:Forecast: Alton 96% to win\, by about 28 (projected Edwardsvill
- e Metro-East Lutheran 42\, Alton 71). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Alton 97% to win\, by about 32 (projected Edwardsvill
+ e Metro-East Lutheran 45\, Alton 77). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-29-alton-at-edwardsv
  ille-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-alt
@@ -56,8 +178,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270206T163000
 DTEND;TZID=America/Chicago:20270206T173030
 SUMMARY:Alton vs. Staunton
-DESCRIPTION:Forecast: Staunton 96% to win\, by about 27 (projected Staunton
-  69\, Alton 42). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Staunton 94% to win\, by about 24 (projected Staunton
+  72\, Alton 48). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-06-alton-at-staunton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-alt
  on-at-staunton

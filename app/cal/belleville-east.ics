@@ -25,6 +25,69 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-27-chicago-lindblom-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Belleville East 77\, Chicago Lindblom 43
+DESCRIPTION:Chicago Lindblom vs. Belleville East https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-27-chicago-lindblom-at-belleville-e
+ ast
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-lindblom-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-belleville-east-at-aurora-marmion@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Aurora Marmion 69\, Belleville East 53
+DESCRIPTION:Belleville East vs. Aurora Marmion https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-28-belleville-east-at-aurora-marmion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-bel
+ leville-east-at-aurora-marmion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-belleville-east-at-quincy@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Quincy 65\, Belleville East 53
+DESCRIPTION:Belleville East at Quincy https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-28-belleville-east-at-quincy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-bel
+ leville-east-at-quincy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-belleville-east-at-st-louis-mo-cardinal-ritter@sicrysta
+ lball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: St. Louis (MO.) Cardinal Ritter 59\, Belleville East 41
+DESCRIPTION:Belleville East at St. Louis (MO.) Cardinal Ritter https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-12-01-belleville-east-at
+ -st-louis-mo-cardinal-ritter
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-bel
+ leville-east-at-st-louis-mo-cardinal-ritter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-alton-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Belleville East 57\, Alton 50
+DESCRIPTION:Alton at Belleville East https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-04-alton-at-belleville-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-alt
+ on-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-belleville-east-at-marion@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261205T180000
@@ -34,6 +97,30 @@ DESCRIPTION:Belleville East at Marion https://aaronneallucas.github.io/sicr
  ystalball/app/#game-2026-12-05-belleville-east-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-bel
  leville-east-at-marion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-belleville-east-at-east-st-louis@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: East St. Louis 89\, Belleville East 71
+DESCRIPTION:Belleville East at East St. Louis https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-belleville-east-at-east-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-bel
+ leville-east-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-triad-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Belleville East 60\, Triad 52
+DESCRIPTION:Triad at Belleville East https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-11-triad-at-belleville-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-tri
+ ad-at-belleville-east
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -67,10 +154,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Belleville Althoff at Belleville East
-DESCRIPTION:Forecast: Belleville Althoff 59% to win\, by about 3 (projected
-  Belleville East 53\, Belleville Althoff 56). Ratings through Dec. 22. htt
- ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bellevill
- e-althoff-at-belleville-east
+DESCRIPTION:Forecast: Belleville Althoff 76% to win\, by about 10 (projecte
+ d Belleville East 52\, Belleville Althoff 62). Ratings through Dec. 22. ht
+ tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bellevil
+ le-althoff-at-belleville-east
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bel
  leville-althoff-at-belleville-east
 TRANSP:TRANSPARENT
@@ -81,10 +168,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Breese Central at Belleville East
-DESCRIPTION:Forecast: Breese Central 66% to win\, by about 6 (projected Bel
- leville East 51\, Breese Central 57). Ratings through Dec. 22. https://aar
- onneallucas.github.io/sicrystalball/app/#game-2027-01-27-breese-central-at
- -belleville-east
+DESCRIPTION:Forecast: Breese Central 88% to win\, by about 18 (projected Be
+ lleville East 45\, Breese Central 63). Ratings through Dec. 22. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-01-27-breese-central-a
+ t-belleville-east
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-bre
  ese-central-at-belleville-east
 TRANSP:TRANSPARENT
@@ -95,8 +182,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Belleville East at Centralia
-DESCRIPTION:Forecast: Centralia 91% to win\, by about 21 (projected Central
- ia 64\, Belleville East 44). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Centralia 97% to win\, by about 30 (projected Central
+ ia 70\, Belleville East 40). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-16-belleville-east-at-central
  ia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bel

@@ -102,7 +102,7 @@ UID:game-2026-12-09-gillespie-at-winchester-west-central@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:Final: Winchester West Central 56\, Gillespie 18
+SUMMARY:Final: Winchester West Central 57\, Gillespie 18
 DESCRIPTION:Gillespie at Winchester West Central https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2026-12-09-gillespie-at-winchester-west-cen
  tral
@@ -127,7 +127,7 @@ UID:game-2026-12-15-gillespie-at-lincolnwood-morrisonville@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Lincolnwood/Morrisonville 43\, Gillespie 32
+SUMMARY:Final: Lincolnwood/Morrisonville 42\, Gillespie 35
 DESCRIPTION:Gillespie at Lincolnwood/Morrisonville https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-15-gillespie-at-lincolnwood-morri
  sonville
@@ -179,7 +179,7 @@ DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:North Greene at Gillespie
 DESCRIPTION:Forecast: North Greene 70% to win\, by about 7 (projected Gille
- spie 44\, North Greene 51). Ratings through Dec. 22. https://aaronnealluca
+ spie 44\, North Greene 52). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-01-north-greene-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-01-nor
  th-greene-at-gillespie
@@ -219,8 +219,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Gillespie at Hillsboro
-DESCRIPTION:Forecast: Hillsboro 97% to win\, by about 29 (projected Hillsbo
- ro 68\, Gillespie 39). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Hillsboro 95% to win\, by about 25 (projected Hillsbo
+ ro 65\, Gillespie 40). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-08-gillespie-at-hillsboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-gil
  lespie-at-hillsboro
@@ -245,8 +245,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Gillespie at Bunker Hill
-DESCRIPTION:Forecast: Bunker Hill 97% to win\, by about 32 (projected Bunke
- r Hill 63\, Gillespie 32). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Bunker Hill 98% to win\, by about 32 (projected Bunke
+ r Hill 64\, Gillespie 32). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-11-gillespie-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-gil
  lespie-at-bunker-hill
@@ -258,8 +258,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:SIUE Charter at Gillespie
-DESCRIPTION:Forecast: SIUE Charter 67% to win\, by about 6 (projected Gille
- spie 48\, SIUE Charter 54). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: SIUE Charter 68% to win\, by about 7 (projected Gille
+ spie 48\, SIUE Charter 55). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-14-siue-charter-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-siu
  e-charter-at-gillespie
@@ -271,7 +271,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:East Alton-Wood River at Gillespie
-DESCRIPTION:Forecast: East Alton-Wood River 68% to win\, by about 6 (projec
+DESCRIPTION:Forecast: East Alton-Wood River 68% to win\, by about 7 (projec
  ted Gillespie 46\, East Alton-Wood River 52). Ratings through Dec. 22. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-east-alto
  n-wood-river-at-gillespie
@@ -299,8 +299,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Greenville at Gillespie
-DESCRIPTION:Forecast: Greenville 98% to win\, by about 36 (projected Gilles
- pie 35\, Greenville 71). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Greenville 98% to win\, by about 34 (projected Gilles
+ pie 35\, Greenville 69). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-29-greenville-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-gre
  enville-at-gillespie
@@ -312,7 +312,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Gillespie at Roxana
-DESCRIPTION:Forecast: Roxana 99% to win\, by about 44 (projected Roxana 74\
+DESCRIPTION:Forecast: Roxana 99% to win\, by about 43 (projected Roxana 74\
  , Gillespie 30). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-02-gillespie-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-gil
@@ -338,7 +338,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Gillespie at North Mac
-DESCRIPTION:Forecast: North Mac 97% to win\, by about 32 (projected North M
+DESCRIPTION:Forecast: North Mac 97% to win\, by about 31 (projected North M
  ac 69\, Gillespie 37). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-09-gillespie-at-north-mac
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-gil
@@ -351,7 +351,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Carlinville at Gillespie
-DESCRIPTION:Forecast: Carlinville 82% to win\, by about 13 (projected Gille
+DESCRIPTION:Forecast: Carlinville 81% to win\, by about 13 (projected Gille
  spie 43\, Carlinville 56). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-12-carlinville-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-car
@@ -364,7 +364,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Mulberry Grove at Gillespie
-DESCRIPTION:Forecast: Gillespie 79% to win\, by about 11 (projected Gillesp
+DESCRIPTION:Forecast: Gillespie 78% to win\, by about 11 (projected Gillesp
  ie 56\, Mulberry Grove 45). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-15-mulberry-grove-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-mul
@@ -378,7 +378,7 @@ DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Gillespie at Pana
 DESCRIPTION:Forecast: Pana 98% to win\, by about 34 (projected Pana 68\, Gi
- llespie 34). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+ llespie 35). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-02-16-gillespie-at-pana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gil
  lespie-at-pana
@@ -390,8 +390,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Vandalia at Gillespie
-DESCRIPTION:Forecast: Vandalia 99% to win\, by about 40 (projected Gillespi
- e 33\, Vandalia 74). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Vandalia 99% to win\, by about 41 (projected Gillespi
+ e 32\, Vandalia 74). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-19-vandalia-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-van
  dalia-at-gillespie

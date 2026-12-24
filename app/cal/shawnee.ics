@@ -103,8 +103,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Final: Paducah (KY.) CCA 63\, Shawnee 46
-DESCRIPTION:Shawnee at Paducah (KY.) CCA https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-03-shawnee-at-paducah-ky-cca
+DESCRIPTION:Shawnee vs. Paducah (KY.) CCA https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-03-shawnee-at-paducah-ky-cca
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-sha
  wnee-at-paducah-ky-cca
 TRANSP:TRANSPARENT
@@ -139,7 +139,7 @@ UID:game-2026-12-11-egyptian-at-shawnee@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Final: Shawnee 66\, Egyptian 49
+SUMMARY:Final: Shawnee 66\, Egyptian 46
 DESCRIPTION:Egyptian at Shawnee https://aaronneallucas.github.io/sicrystalb
  all/app/#game-2026-12-11-egyptian-at-shawnee
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-egy
@@ -176,8 +176,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Shawnee vs. Joppa-Maple Grove
-DESCRIPTION:Forecast: Shawnee 97% to win\, by about 29 (projected Joppa-Map
- le Grove 39\, Shawnee 68). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Shawnee 97% to win\, by about 30 (projected Joppa-Map
+ le Grove 39\, Shawnee 69). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-08-shawnee-at-joppa-maple-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-sha
  wnee-at-joppa-maple-grove
@@ -189,8 +189,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Elverado at Shawnee
-DESCRIPTION:Forecast: Shawnee 54% to win\, by about 1 (projected Shawnee 54
- \, Elverado 53). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Shawnee 60% to win\, by about 4 (projected Shawnee 55
+ \, Elverado 52). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-12-elverado-at-shawnee
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-elv
  erado-at-shawnee
@@ -202,8 +202,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Egyptian at Shawnee
-DESCRIPTION:Forecast: Shawnee 77% to win\, by about 10 (projected Shawnee 5
- 8\, Egyptian 48). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Shawnee 79% to win\, by about 12 (projected Shawnee 5
+ 8\, Egyptian 47). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-16-egyptian-at-shawnee
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-egy
  ptian-at-shawnee
@@ -215,8 +215,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Shawnee vs. Grayville
-DESCRIPTION:Forecast: Grayville 73% to win\, by about 9 (projected Grayvill
- e 59\, Shawnee 50). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Grayville 70% to win\, by about 7 (projected Grayvill
+ e 58\, Shawnee 50). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-18-shawnee-at-grayville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-sha
  wnee-at-grayville
@@ -228,8 +228,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Shawnee at Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 87% to win\, by about 16 (projected 
- Zeigler-Royalton 61\, Shawnee 44). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Zeigler-Royalton 80% to win\, by about 12 (projected 
+ Zeigler-Royalton 58\, Shawnee 46). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-19-shawnee-at-zeigler-r
  oyalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-sha
@@ -255,7 +255,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Cobden at Shawnee
-DESCRIPTION:Forecast: Cobden 90% to win\, by about 19 (projected Shawnee 42
+DESCRIPTION:Forecast: Cobden 90% to win\, by about 19 (projected Shawnee 41
  \, Cobden 61). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-26-cobden-at-shawnee
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cob
@@ -268,8 +268,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Shawnee at Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 87% to win\, by about 16 (projected 
- Zeigler-Royalton 61\, Shawnee 44). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Zeigler-Royalton 80% to win\, by about 12 (projected 
+ Zeigler-Royalton 58\, Shawnee 46). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-28-shawnee-at-zeigler-r
  oyalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-sha
@@ -309,7 +309,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Shawnee at Dongola
-DESCRIPTION:Forecast: Dongola 84% to win\, by about 14 (projected Dongola 6
+DESCRIPTION:Forecast: Dongola 83% to win\, by about 14 (projected Dongola 6
  1\, Shawnee 47). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-shawnee-at-dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-sha
@@ -322,7 +322,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Shawnee at Carterville Agape Christian
-DESCRIPTION:Forecast: Shawnee 52% to win\, by about 1 (projected Cartervill
+DESCRIPTION:Forecast: Shawnee 51% to win\, by about 0 (projected Cartervill
  e Agape Christian 51\, Shawnee 52). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-08-shawnee-at-cartervi
  lle-agape-christian
@@ -336,7 +336,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Shawnee at Pope County
-DESCRIPTION:Forecast: Pope County 89% to win\, by about 18 (projected Pope 
+DESCRIPTION:Forecast: Pope County 88% to win\, by about 18 (projected Pope 
  County 59\, Shawnee 42). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-09-shawnee-at-pope-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-sha
@@ -349,8 +349,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Ullin Century at Shawnee
-DESCRIPTION:Forecast: Ullin Century 97% to win\, by about 30 (projected Sha
- wnee 37\, Ullin Century 67). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Ullin Century 95% to win\, by about 25 (projected Sha
+ wnee 40\, Ullin Century 65). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-09-ullin-century-at-shawnee
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ull
  in-century-at-shawnee
@@ -376,7 +376,7 @@ DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Shawnee at Cobden
 DESCRIPTION:Forecast: Cobden 92% to win\, by about 21 (projected Cobden 62\
- , Shawnee 41). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ , Shawnee 40). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-02-17-shawnee-at-cobden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-sha
  wnee-at-cobden
@@ -388,8 +388,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Shawnee at Ullin Century
-DESCRIPTION:Forecast: Ullin Century 97% to win\, by about 32 (projected Ull
- in Century 68\, Shawnee 36). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Ullin Century 96% to win\, by about 27 (projected Ull
+ in Century 66\, Shawnee 39). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-19-shawnee-at-ullin-century
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-sha
  wnee-at-ullin-century

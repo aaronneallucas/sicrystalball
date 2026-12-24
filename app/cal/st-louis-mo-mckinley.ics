@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Louis (MO.) McKinley basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-st-louis-mo-mckinley-at-carbondale@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Carbondale 75\, St. Louis (MO.) McKinley 45
+DESCRIPTION:St. Louis (MO.) McKinley at Carbondale https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-01-st-louis-mo-mckinley-at-carbon
+ dale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-st-
+ louis-mo-mckinley-at-carbondale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-st-louis-mo-mckinley-at-cahokia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Cahokia 84\, St. Louis (MO.) McKinley 39
+DESCRIPTION:St. Louis (MO.) McKinley at Cahokia https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-03-st-louis-mo-mckinley-at-cahokia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-st-
+ louis-mo-mckinley-at-cahokia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-st-louis-mo-mckinley-at-mounds-meridian@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Mounds Meridian 65\, St. Louis (MO.) McKinley 61
+DESCRIPTION:St. Louis (MO.) McKinley at Mounds Meridian https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-04-st-louis-mo-mckinley-at-m
+ ounds-meridian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-st-
+ louis-mo-mckinley-at-mounds-meridian
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

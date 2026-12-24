@@ -163,9 +163,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Hillsboro vs. Litchfield
-DESCRIPTION:Forecast: Hillsboro 62% to win\, by about 4 (projected Litchfie
- ld 54\, Hillsboro 58). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-28-hillsboro-at-litchfield
+DESCRIPTION:Forecast: Litchfield 50% to win\, by about 0 (projected Litchfi
+ eld 55\, Hillsboro 55). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-28-hillsboro-at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-hil
  lsboro-at-litchfield
 TRANSP:TRANSPARENT
@@ -203,7 +203,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Litchfield at Triad
-DESCRIPTION:Forecast: Triad 90% to win\, by about 19 (projected Triad 64\, 
+DESCRIPTION:Forecast: Triad 88% to win\, by about 17 (projected Triad 61\, 
  Litchfield 44). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-12-litchfield-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-lit
@@ -230,9 +230,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Litchfield at Carlinville
-DESCRIPTION:Forecast: Litchfield 74% to win\, by about 9 (projected Carlinv
- ille 48\, Litchfield 57). Ratings through Dec. 22. https://aaronneallucas.
- github.io/sicrystalball/app/#game-2027-01-29-litchfield-at-carlinville
+DESCRIPTION:Forecast: Litchfield 75% to win\, by about 10 (projected Carlin
+ ville 48\, Litchfield 57). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-29-litchfield-at-carlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-lit
  chfield-at-carlinville
 TRANSP:TRANSPARENT
@@ -243,7 +243,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Litchfield at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 80% to win\, by about 12 (projected Ci
+DESCRIPTION:Forecast: Civic Memorial 81% to win\, by about 13 (projected Ci
  vic Memorial 59\, Litchfield 46). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-01-litchfield-at-civic-m
  emorial
@@ -270,7 +270,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270206T120000
 DTEND;TZID=America/Chicago:20270206T130030
 SUMMARY:Red Bud vs. Litchfield
-DESCRIPTION:Forecast: Litchfield 54% to win\, by about 2 (projected Litchfi
+DESCRIPTION:Forecast: Litchfield 56% to win\, by about 2 (projected Litchfi
  eld 53\, Red Bud 51). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-06-red-bud-at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-red
@@ -283,8 +283,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Litchfield at Vandalia
-DESCRIPTION:Forecast: Vandalia 89% to win\, by about 18 (projected Vandalia
-  65\, Litchfield 47). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Vandalia 90% to win\, by about 19 (projected Vandalia
+  65\, Litchfield 46). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-09-litchfield-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-lit
  chfield-at-vandalia
@@ -296,8 +296,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Litchfield at Greenville
-DESCRIPTION:Forecast: Greenville 82% to win\, by about 13 (projected Greenv
- ille 62\, Litchfield 49). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Greenville 79% to win\, by about 11 (projected Greenv
+ ille 61\, Litchfield 49). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-12-litchfield-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-lit
  chfield-at-greenville
@@ -309,7 +309,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Piasa Southwestern at Litchfield
-DESCRIPTION:Forecast: Piasa Southwestern 88% to win\, by about 18 (projecte
+DESCRIPTION:Forecast: Piasa Southwestern 88% to win\, by about 17 (projecte
  d Litchfield 42\, Piasa Southwestern 59). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-piasa-southwe
  stern-at-litchfield
@@ -323,8 +323,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Litchfield at Hillsboro
-DESCRIPTION:Forecast: Hillsboro 65% to win\, by about 5 (projected Hillsbor
- o 59\, Litchfield 54). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Hillsboro 52% to win\, by about 1 (projected Hillsbor
+ o 55\, Litchfield 54). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-18-litchfield-at-hillsboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-lit
  chfield-at-hillsboro

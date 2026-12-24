@@ -29,7 +29,7 @@ UID:game-2026-11-23-civic-memorial-at-centralia@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Centralia 66\, Civic Memorial 34
+SUMMARY:Final: Centralia 66\, Civic Memorial 37
 DESCRIPTION:Civic Memorial vs. Centralia https://aaronneallucas.github.io/s
  icrystalball/app/#game-2026-11-23-civic-memorial-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-civ
@@ -163,8 +163,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T103000
 DTEND;TZID=America/Chicago:20261228T113030
 SUMMARY:Civic Memorial vs. Okawville
-DESCRIPTION:Forecast: Okawville 62% to win\, by about 4 (projected Okawvill
- e 57\, Civic Memorial 53). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Okawville 57% to win\, by about 3 (projected Okawvill
+ e 55\, Civic Memorial 53). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2026-12-28-civic-memorial-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-civ
  ic-memorial-at-okawville
@@ -176,8 +176,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Breese Mater Dei at Civic Memorial
-DESCRIPTION:Forecast: Breese Mater Dei 74% to win\, by about 9 (projected C
- ivic Memorial 49\, Breese Mater Dei 58). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Breese Mater Dei 68% to win\, by about 6 (projected C
+ ivic Memorial 51\, Breese Mater Dei 57). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-breese-mater-d
  ei-at-civic-memorial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-bre
@@ -190,8 +190,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Civic Memorial at Centralia
-DESCRIPTION:Forecast: Centralia 97% to win\, by about 30 (projected Central
- ia 67\, Civic Memorial 37). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Centralia 97% to win\, by about 31 (projected Central
+ ia 68\, Civic Memorial 36). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-08-civic-memorial-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-civ
  ic-memorial-at-centralia
@@ -203,8 +203,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Columbia at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 53% to win\, by about 1 (projected Civ
- ic Memorial 56\, Columbia 55). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Civic Memorial 57% to win\, by about 3 (projected Civ
+ ic Memorial 56\, Columbia 54). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-12-columbia-at-civic-memori
  al
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-col
@@ -217,8 +217,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Civic Memorial at Effingham
-DESCRIPTION:Forecast: Effingham 67% to win\, by about 6 (projected Effingha
- m 56\, Civic Memorial 49). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Effingham 53% to win\, by about 1 (projected Effingha
+ m 53\, Civic Memorial 52). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-13-civic-memorial-at-effingham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-civ
  ic-memorial-at-effingham
@@ -230,8 +230,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Breese Central at Civic Memorial
-DESCRIPTION:Forecast: Breese Central 86% to win\, by about 16 (projected Ci
- vic Memorial 44\, Breese Central 60). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Breese Central 90% to win\, by about 19 (projected Ci
+ vic Memorial 42\, Breese Central 60). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-15-breese-central-at
  -civic-memorial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-bre
@@ -244,10 +244,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Hillsboro at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 72% to win\, by about 8 (projected Civ
- ic Memorial 59\, Hillsboro 51). Ratings through Dec. 22. https://aaronneal
- lucas.github.io/sicrystalball/app/#game-2027-01-26-hillsboro-at-civic-memo
- rial
+DESCRIPTION:Forecast: Civic Memorial 82% to win\, by about 13 (projected Ci
+ vic Memorial 60\, Hillsboro 47). Ratings through Dec. 22. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-26-hillsboro-at-civic-mem
+ orial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-hil
  lsboro-at-civic-memorial
 TRANSP:TRANSPARENT
@@ -258,8 +258,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Civic Memorial at Freeburg
-DESCRIPTION:Forecast: Freeburg 68% to win\, by about 7 (projected Freeburg 
- 53\, Civic Memorial 47). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Freeburg 63% to win\, by about 4 (projected Freeburg 
+ 52\, Civic Memorial 48). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-29-civic-memorial-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-civ
  ic-memorial-at-freeburg
@@ -271,7 +271,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Litchfield at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 80% to win\, by about 12 (projected Ci
+DESCRIPTION:Forecast: Civic Memorial 81% to win\, by about 13 (projected Ci
  vic Memorial 59\, Litchfield 46). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-01-litchfield-at-civic-m
  emorial
@@ -285,7 +285,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Waterloo at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 67% to win\, by about 6 (projected Civ
+DESCRIPTION:Forecast: Civic Memorial 68% to win\, by about 7 (projected Civ
  ic Memorial 57\, Waterloo 51). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-02-waterloo-at-civic-memori
  al
@@ -299,10 +299,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Civic Memorial at Waterloo Gibault
-DESCRIPTION:Forecast: Civic Memorial 73% to win\, by about 8 (projected Wat
- erloo Gibault 45\, Civic Memorial 53). Ratings through Dec. 22. https://aa
- ronneallucas.github.io/sicrystalball/app/#game-2027-02-05-civic-memorial-a
- t-waterloo-gibault
+DESCRIPTION:Forecast: Civic Memorial 75% to win\, by about 10 (projected Wa
+ terloo Gibault 44\, Civic Memorial 54). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-05-civic-memorial-
+ at-waterloo-gibault
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-civ
  ic-memorial-at-waterloo-gibault
 TRANSP:TRANSPARENT
@@ -314,7 +314,7 @@ DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Civic Memorial at Jerseyville
 DESCRIPTION:Forecast: Civic Memorial 82% to win\, by about 13 (projected Je
- rseyville 45\, Civic Memorial 58). Ratings through Dec. 22. https://aaronn
+ rseyville 45\, Civic Memorial 59). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-12-civic-memorial-at-je
  rseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-civ
@@ -327,8 +327,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Centralia at Civic Memorial
-DESCRIPTION:Forecast: Centralia 96% to win\, by about 28 (projected Civic M
- emorial 38\, Centralia 66). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Centralia 97% to win\, by about 29 (projected Civic M
+ emorial 37\, Centralia 67). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-19-centralia-at-civic-memorial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cen
  tralia-at-civic-memorial

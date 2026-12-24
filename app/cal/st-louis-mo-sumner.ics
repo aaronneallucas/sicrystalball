@@ -25,15 +25,76 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-27-st-louis-mo-sumner-at-alton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Alton 84\, St. Louis (MO.) Sumner 22
+DESCRIPTION:St. Louis (MO.) Sumner at Alton https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-st-louis-mo-sumner-at-alton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-st-
+ louis-mo-sumner-at-alton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-st-louis-mo-sumner-at-mascoutah@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Mascoutah 94\, St. Louis (MO.) Sumner 21
+DESCRIPTION:St. Louis (MO.) Sumner vs. Mascoutah https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-27-st-louis-mo-sumner-at-mascoutah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-st-
+ louis-mo-sumner-at-mascoutah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-st-louis-mo-sumner-at-collinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Collinsville 78\, St. Louis (MO.) Sumner 35
+DESCRIPTION:St. Louis (MO.) Sumner vs. Collinsville https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-28-st-louis-mo-sumner-at-collins
+ ville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-st-
+ louis-mo-sumner-at-collinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-st-louis-mo-sumner-at-o-fallon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: O'Fallon 73\, St. Louis (MO.) Sumner 34
+DESCRIPTION:St. Louis (MO.) Sumner vs. O'Fallon https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-28-st-louis-mo-sumner-at-o-fallon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-st-
+ louis-mo-sumner-at-o-fallon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-st-louis-mo-sumner-at-lovejoy@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Lovejoy 46\, St. Louis (MO.) Sumner 40
+DESCRIPTION:St. Louis (MO.) Sumner at Lovejoy https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-16-st-louis-mo-sumner-at-lovejoy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-st-
+ louis-mo-sumner-at-lovejoy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-13-st-louis-mo-sumner-at-madison@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:St. Louis (MO.) Sumner at Madison
-DESCRIPTION:Forecast: Madison 74% to win\, by about 9 (projected Madison 59
- \, St. Louis (MO.) Sumner 50). Ratings through Dec. 22. https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2027-01-13-st-louis-mo-sumner-at-ma
- dison
+DESCRIPTION:Forecast: Madison 96% to win\, by about 27 (projected Madison 6
+ 7\, St. Louis (MO.) Sumner 40). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-13-st-louis-mo-sumner-at-m
+ adison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-st-
  louis-mo-sumner-at-madison
 TRANSP:TRANSPARENT

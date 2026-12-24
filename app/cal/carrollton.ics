@@ -115,8 +115,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270206T133000
 DTEND;TZID=America/Chicago:20270206T143030
 SUMMARY:Freeburg vs. Carrollton
-DESCRIPTION:Forecast: Freeburg 62% to win\, by about 4 (projected Carrollto
- n 48\, Freeburg 52). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Freeburg 57% to win\, by about 2 (projected Carrollto
+ n 49\, Freeburg 51). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-06-freeburg-at-carrollton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-fre
  eburg-at-carrollton
@@ -128,8 +128,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Carrollton at Jerseyville
-DESCRIPTION:Forecast: Carrollton 84% to win\, by about 15 (projected Jersey
- ville 44\, Carrollton 59). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Carrollton 84% to win\, by about 14 (projected Jersey
+ ville 45\, Carrollton 59). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-09-carrollton-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-car
  rollton-at-jerseyville
@@ -141,7 +141,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Hardin Calhoun at Carrollton
-DESCRIPTION:Forecast: Hardin Calhoun 77% to win\, by about 10 (projected Ca
+DESCRIPTION:Forecast: Hardin Calhoun 77% to win\, by about 11 (projected Ca
  rrollton 47\, Hardin Calhoun 57). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-12-hardin-calhoun-at-car
  rollton
@@ -155,8 +155,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Bunker Hill at Carrollton
-DESCRIPTION:Forecast: Carrollton 70% to win\, by about 7 (projected Carroll
- ton 53\, Bunker Hill 45). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Carrollton 69% to win\, by about 7 (projected Carroll
+ ton 53\, Bunker Hill 46). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-16-bunker-hill-at-carrollton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bun
  ker-hill-at-carrollton

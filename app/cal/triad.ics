@@ -25,6 +25,54 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-triad-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Wesclin 50\, Triad 35
+DESCRIPTION:Triad at Wesclin https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-11-24-triad-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-tri
+ ad-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-25-triad-at-breese-mater-dei@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Breese Mater Dei 55\, Triad 52
+DESCRIPTION:Triad vs. Breese Mater Dei https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-25-triad-at-breese-mater-dei
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-tri
+ ad-at-breese-mater-dei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-columbia-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Triad 50\, Columbia 35
+DESCRIPTION:Columbia vs. Triad https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-28-columbia-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-col
+ umbia-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-triad-at-o-fallon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: O'Fallon 45\, Triad 41
+DESCRIPTION:Triad at O'Fallon https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-04-triad-at-o-fallon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-tri
+ ad-at-o-fallon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-triad-at-murray-ky@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261205T144500
@@ -34,6 +82,42 @@ DESCRIPTION:Triad vs. Murray (KY.) https://aaronneallucas.github.io/sicryst
  alball/app/#game-2026-12-05-triad-at-murray-ky
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-tri
  ad-at-murray-ky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-triad-at-granite-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Granite City 63\, Triad 52
+DESCRIPTION:Triad at Granite City https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-08-triad-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-tri
+ ad-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-triad-at-belleville-east@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Belleville East 60\, Triad 52
+DESCRIPTION:Triad at Belleville East https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-11-triad-at-belleville-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-tri
+ ad-at-belleville-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-triad-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Highland 48\, Triad 44 (OT)
+DESCRIPTION:Triad at Highland https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-15-triad-at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-tri
+ ad-at-highland
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -66,7 +150,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Litchfield at Triad
-DESCRIPTION:Forecast: Triad 90% to win\, by about 19 (projected Triad 64\, 
+DESCRIPTION:Forecast: Triad 88% to win\, by about 17 (projected Triad 61\, 
  Litchfield 44). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-12-litchfield-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-lit
@@ -79,8 +163,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Waterloo at Triad
-DESCRIPTION:Forecast: Triad 82% to win\, by about 13 (projected Triad 62\, 
- Waterloo 49). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: Triad 78% to win\, by about 11 (projected Triad 59\, 
+ Waterloo 48). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-26-waterloo-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-wat
  erloo-at-triad

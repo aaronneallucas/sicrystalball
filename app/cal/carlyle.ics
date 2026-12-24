@@ -25,6 +25,54 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-28-greenville-at-carlyle@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Carlyle 66\, Greenville 54
+DESCRIPTION:Greenville at Carlyle https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-greenville-at-carlyle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-gre
+ enville-at-carlyle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-hillsboro-at-carlyle@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Carlyle 61\, Hillsboro 58
+DESCRIPTION:Hillsboro at Carlyle https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-01-hillsboro-at-carlyle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-hil
+ lsboro-at-carlyle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-woodlawn-at-carlyle@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Woodlawn 70\, Carlyle 48
+DESCRIPTION:Woodlawn at Carlyle https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-02-woodlawn-at-carlyle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-woo
+ dlawn-at-carlyle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-pinckneyville-at-carlyle@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Pinckneyville 62\, Carlyle 48
+DESCRIPTION:Pinckneyville at Carlyle https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-05-pinckneyville-at-carlyle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-pin
+ ckneyville-at-carlyle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-carlyle-at-chester@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
@@ -102,9 +150,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T133000
 DTEND;TZID=America/Chicago:20261228T143030
 SUMMARY:Carlyle vs. Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 78% to win\, by about 11 (projected Mt. Ca
- rmel 60\, Carlyle 49). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-28-carlyle-at-mt-carmel
+DESCRIPTION:Forecast: Mt. Carmel 73% to win\, by about 8 (projected Mt. Car
+ mel 59\, Carlyle 51). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-28-carlyle-at-mt-carmel
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-car
  lyle-at-mt-carmel
 TRANSP:TRANSPARENT
@@ -115,9 +163,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Madison at Carlyle
-DESCRIPTION:Forecast: Carlyle 85% to win\, by about 15 (projected Carlyle 6
- 3\, Madison 47). Ratings through Dec. 22. https://aaronneallucas.github.io
- /sicrystalball/app/#game-2027-01-05-madison-at-carlyle
+DESCRIPTION:Forecast: Carlyle 71% to win\, by about 8 (projected Carlyle 59
+ \, Madison 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-05-madison-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mad
  ison-at-carlyle
 TRANSP:TRANSPARENT
@@ -128,8 +176,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Carlyle at Red Bud
-DESCRIPTION:Forecast: Carlyle 78% to win\, by about 11 (projected Red Bud 4
- 7\, Carlyle 58). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Carlyle 76% to win\, by about 10 (projected Red Bud 4
+ 8\, Carlyle 58). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-05-carlyle-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-car
  lyle-at-red-bud
@@ -141,8 +189,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Carlyle at Okawville
-DESCRIPTION:Forecast: Okawville 67% to win\, by about 6 (projected Okawvill
- e 60\, Carlyle 54). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Okawville 68% to win\, by about 6 (projected Okawvill
+ e 59\, Carlyle 53). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-08-carlyle-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-car
  lyle-at-okawville
@@ -154,9 +202,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Waterloo Gibault at Carlyle
-DESCRIPTION:Forecast: Carlyle 75% to win\, by about 10 (projected Carlyle 5
- 6\, Waterloo Gibault 46). Ratings through Dec. 22. https://aaronneallucas.
- github.io/sicrystalball/app/#game-2027-01-09-waterloo-gibault-at-carlyle
+DESCRIPTION:Forecast: Carlyle 73% to win\, by about 9 (projected Carlyle 56
+ \, Waterloo Gibault 47). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-09-waterloo-gibault-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-wat
  erloo-gibault-at-carlyle
 TRANSP:TRANSPARENT
@@ -167,8 +215,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Carlyle at Red Bud
-DESCRIPTION:Forecast: Carlyle 78% to win\, by about 11 (projected Red Bud 4
- 7\, Carlyle 58). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Carlyle 76% to win\, by about 10 (projected Red Bud 4
+ 8\, Carlyle 58). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-12-carlyle-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-car
  lyle-at-red-bud
@@ -180,8 +228,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:East Alton-Wood River at Carlyle
-DESCRIPTION:Forecast: Carlyle 96% to win\, by about 28 (projected Carlyle 6
- 6\, East Alton-Wood River 38). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Carlyle 95% to win\, by about 26 (projected Carlyle 6
+ 6\, East Alton-Wood River 40). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-15-east-alton-wood-river-at
  -carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-eas
@@ -194,8 +242,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Greenville at Carlyle
-DESCRIPTION:Forecast: Greenville 53% to win\, by about 1 (projected Carlyle
-  56\, Greenville 57). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Greenville 51% to win\, by about 0 (projected Carlyle
+  56\, Greenville 56). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-26-greenville-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-gre
  enville-at-carlyle
@@ -207,7 +255,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Carlyle at Sparta
-DESCRIPTION:Forecast: Sparta 95% to win\, by about 26 (projected Sparta 71\
+DESCRIPTION:Forecast: Sparta 96% to win\, by about 27 (projected Sparta 72\
  , Carlyle 46). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-29-carlyle-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-car
@@ -220,7 +268,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Carlyle at Chester
-DESCRIPTION:Forecast: Chester 65% to win\, by about 5 (projected Chester 58
+DESCRIPTION:Forecast: Chester 67% to win\, by about 6 (projected Chester 59
  \, Carlyle 53). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-02-carlyle-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-car
@@ -233,8 +281,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Carlyle at Wesclin
-DESCRIPTION:Forecast: Wesclin 92% to win\, by about 21 (projected Wesclin 6
- 7\, Carlyle 45). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Wesclin 93% to win\, by about 23 (projected Wesclin 6
+ 8\, Carlyle 45). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-carlyle-at-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-car
  lyle-at-wesclin
@@ -246,8 +294,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Red Bud at Carlyle
-DESCRIPTION:Forecast: Carlyle 81% to win\, by about 13 (projected Carlyle 5
- 9\, Red Bud 46). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Carlyle 80% to win\, by about 12 (projected Carlyle 5
+ 9\, Red Bud 47). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-12-red-bud-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-red
  -bud-at-carlyle
@@ -259,9 +307,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Carlyle at New Athens
-DESCRIPTION:Forecast: Carlyle 51% to win\, by about 0 (projected New Athens
-  53\, Carlyle 53). Ratings through Dec. 22. https://aaronneallucas.github.
- io/sicrystalball/app/#game-2027-02-13-carlyle-at-new-athens
+DESCRIPTION:Forecast: New Athens 51% to win\, by about 0 (projected New Ath
+ ens 54\, Carlyle 53). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-02-13-carlyle-at-new-athens
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-car
  lyle-at-new-athens
 TRANSP:TRANSPARENT
@@ -272,8 +320,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Okawville at Carlyle
-DESCRIPTION:Forecast: Okawville 62% to win\, by about 4 (projected Carlyle 
- 55\, Okawville 59). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Okawville 63% to win\, by about 4 (projected Carlyle 
+ 54\, Okawville 58). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-16-okawville-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-oka
  wville-at-carlyle
@@ -285,8 +333,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Patoka/Odin at Carlyle
-DESCRIPTION:Forecast: Carlyle 75% to win\, by about 9 (projected Carlyle 58
- \, Patoka/Odin 48). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Carlyle 61% to win\, by about 4 (projected Carlyle 56
+ \, Patoka/Odin 52). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-18-patoka-odin-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-pat
  oka-odin-at-carlyle

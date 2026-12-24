@@ -25,14 +25,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-st-louis-mo-soldan-at-freeburg@sicrystalball
+UID:game-2026-11-23-st-louis-mo-soldan-at-freeburg@sicrystalball
 DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Freeburg 54\, St. Louis (MO.) Soldan 18
 DESCRIPTION:St. Louis (MO.) Soldan vs. Freeburg https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-11-24-st-louis-mo-soldan-at-freeburg
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-st-
+ ub.io/sicrystalball/app/#game-2026-11-23-st-louis-mo-soldan-at-freeburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-st-
  louis-mo-soldan-at-freeburg
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -113,7 +113,7 @@ UID:game-2026-12-15-freeburg-at-breese-central@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Breese Central 62\, Freeburg 48
+SUMMARY:Final: Breese Central 62\, Freeburg 28
 DESCRIPTION:Freeburg at Breese Central https://aaronneallucas.github.io/sic
  rystalball/app/#game-2026-12-15-freeburg-at-breese-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-fre
@@ -162,8 +162,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Freeburg at Jerseyville
-DESCRIPTION:Forecast: Freeburg 90% to win\, by about 19 (projected Jerseyvi
- lle 41\, Freeburg 60). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Freeburg 87% to win\, by about 17 (projected Jerseyvi
+ lle 42\, Freeburg 59). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-08-freeburg-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-fre
  eburg-at-jerseyville
@@ -175,8 +175,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Centralia at Freeburg
-DESCRIPTION:Forecast: Centralia 93% to win\, by about 22 (projected Freebur
- g 40\, Centralia 62). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Centralia 95% to win\, by about 26 (projected Freebur
+ g 38\, Centralia 64). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-12-centralia-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cen
  tralia-at-freeburg
@@ -188,8 +188,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Freeburg at Columbia
-DESCRIPTION:Forecast: Freeburg 63% to win\, by about 5 (projected Columbia 
- 52\, Freeburg 57). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Freeburg 62% to win\, by about 4 (projected Columbia 
+ 52\, Freeburg 56). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-15-freeburg-at-columbia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-fre
  eburg-at-columbia
@@ -201,8 +201,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Edwardsville at Freeburg
-DESCRIPTION:Forecast: Edwardsville 93% to win\, by about 23 (projected Free
- burg 37\, Edwardsville 60). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Edwardsville 93% to win\, by about 22 (projected Free
+ burg 39\, Edwardsville 61). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-16-edwardsville-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-edw
  ardsville-at-freeburg
@@ -214,8 +214,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Freeburg at Waterloo Gibault
-DESCRIPTION:Forecast: Freeburg 83% to win\, by about 14 (projected Waterloo
-  Gibault 41\, Freeburg 55). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Freeburg 82% to win\, by about 13 (projected Waterloo
+  Gibault 41\, Freeburg 54). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-26-freeburg-at-waterloo-gibault
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-fre
  eburg-at-waterloo-gibault
@@ -227,8 +227,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Civic Memorial at Freeburg
-DESCRIPTION:Forecast: Freeburg 68% to win\, by about 7 (projected Freeburg 
- 53\, Civic Memorial 47). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Freeburg 63% to win\, by about 4 (projected Freeburg 
+ 52\, Civic Memorial 48). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-29-civic-memorial-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-civ
  ic-memorial-at-freeburg
@@ -240,8 +240,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Breese Central at Freeburg
-DESCRIPTION:Forecast: Breese Central 76% to win\, by about 10 (projected Fr
- eeburg 46\, Breese Central 56). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Breese Central 86% to win\, by about 16 (projected Fr
+ eeburg 42\, Breese Central 57). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-02-breese-central-at-freeb
  urg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-bre
@@ -254,9 +254,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Freeburg at Waterloo
-DESCRIPTION:Forecast: Freeburg 75% to win\, by about 10 (projected Waterloo
-  48\, Freeburg 58). Ratings through Dec. 22. https://aaronneallucas.github
- .io/sicrystalball/app/#game-2027-02-05-freeburg-at-waterloo
+DESCRIPTION:Forecast: Freeburg 72% to win\, by about 8 (projected Waterloo 
+ 48\, Freeburg 56). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-05-freeburg-at-waterloo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-fre
  eburg-at-waterloo
 TRANSP:TRANSPARENT
@@ -267,8 +267,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270206T133000
 DTEND;TZID=America/Chicago:20270206T143030
 SUMMARY:Freeburg vs. Carrollton
-DESCRIPTION:Forecast: Freeburg 62% to win\, by about 4 (projected Carrollto
- n 48\, Freeburg 52). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Freeburg 57% to win\, by about 2 (projected Carrollto
+ n 49\, Freeburg 51). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-06-freeburg-at-carrollton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-fre
  eburg-at-carrollton
@@ -280,8 +280,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Wesclin at Freeburg
-DESCRIPTION:Forecast: Wesclin 81% to win\, by about 13 (projected Freeburg 
- 47\, Wesclin 59). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Wesclin 84% to win\, by about 14 (projected Freeburg 
+ 45\, Wesclin 60). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-09-wesclin-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-wes
  clin-at-freeburg
@@ -293,7 +293,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Granite City at Freeburg
-DESCRIPTION:Forecast: Granite City 74% to win\, by about 9 (projected Freeb
+DESCRIPTION:Forecast: Granite City 73% to win\, by about 8 (projected Freeb
  urg 50\, Granite City 59). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-16-granite-city-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gra
@@ -306,8 +306,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Jerseyville at Freeburg
-DESCRIPTION:Forecast: Freeburg 92% to win\, by about 21 (projected Freeburg
-  61\, Jerseyville 40). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Freeburg 90% to win\, by about 19 (projected Freeburg
+  60\, Jerseyville 41). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-19-jerseyville-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-jer
  seyville-at-freeburg

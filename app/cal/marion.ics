@@ -25,6 +25,54 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-27-marion-at-jacksonville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Marion 67\, Jacksonville 52
+DESCRIPTION:Marion at Jacksonville https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-27-marion-at-jacksonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mar
+ ion-at-jacksonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chatham-glenwood-at-marion@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Marion 54\, Chatham Glenwood 37
+DESCRIPTION:Chatham Glenwood vs. Marion https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-28-chatham-glenwood-at-marion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-cha
+ tham-glenwood-at-marion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-marion-at-dunlap@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Dunlap 60\, Marion 28
+DESCRIPTION:Marion vs. Dunlap https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-28-marion-at-dunlap
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mar
+ ion-at-dunlap
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-marion-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Mt. Vernon 72\, Marion 59
+DESCRIPTION:Marion at Mt. Vernon https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-04-marion-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mar
+ ion-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-belleville-east-at-marion@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261205T180000
@@ -34,6 +82,30 @@ DESCRIPTION:Belleville East at Marion https://aaronneallucas.github.io/sicr
  ystalball/app/#game-2026-12-05-belleville-east-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-bel
  leville-east-at-marion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-marion-at-cahokia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Cahokia 45\, Marion 41
+DESCRIPTION:Marion at Cahokia https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-11-marion-at-cahokia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mar
+ ion-at-cahokia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-marion-at-metamora@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Metamora 50\, Marion 43
+DESCRIPTION:Marion vs. Metamora https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-12-marion-at-metamora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-mar
+ ion-at-metamora
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -78,8 +150,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Marion at Mounds Meridian
-DESCRIPTION:Forecast: Marion 99% to win\, by about 41 (projected Mounds Mer
- idian 37\, Marion 77). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Marion 97% to win\, by about 30 (projected Mounds Mer
+ idian 41\, Marion 71). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-12-marion-at-mounds-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mar
  ion-at-mounds-meridian
@@ -91,9 +163,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Marion at Breese Mater Dei
-DESCRIPTION:Forecast: Marion 82% to win\, by about 13 (projected Breese Mat
- er Dei 50\, Marion 63). Ratings through Dec. 22. https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2027-02-12-marion-at-breese-mater-dei
+DESCRIPTION:Forecast: Marion 57% to win\, by about 2 (projected Breese Mate
+ r Dei 54\, Marion 56). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-12-marion-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
  ion-at-breese-mater-dei
 TRANSP:TRANSPARENT
@@ -104,9 +176,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Herrin at Marion
-DESCRIPTION:Forecast: Marion 79% to win\, by about 11 (projected Marion 63\
- , Herrin 52). Ratings through Dec. 22. https://aaronneallucas.github.io/si
- crystalball/app/#game-2027-02-16-herrin-at-marion
+DESCRIPTION:Forecast: Herrin 50% to win\, by about 0 (projected Marion 56\,
+  Herrin 56). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2027-02-16-herrin-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-her
  rin-at-marion
 TRANSP:TRANSPARENT

@@ -37,6 +37,42 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-joh
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-11-30-johnston-city-at-benton@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Benton 74\, Johnston City 33
+DESCRIPTION:Johnston City vs. Benton https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-30-johnston-city-at-benton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-joh
+ nston-city-at-benton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-johnston-city-at-ullin-century@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Ullin Century 67\, Johnston City 46
+DESCRIPTION:Johnston City vs. Ullin Century https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-03-johnston-city-at-ullin-century
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-joh
+ nston-city-at-ullin-century
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-johnston-city-at-crab-orchard@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Crab Orchard 70\, Johnston City 64
+DESCRIPTION:Johnston City vs. Crab Orchard https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-05-johnston-city-at-crab-orchard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-joh
+ nston-city-at-crab-orchard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-massac-county-at-johnston-city@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
@@ -127,8 +163,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Johnston City at Ullin Century
-DESCRIPTION:Forecast: Ullin Century 94% to win\, by about 24 (projected Ull
- in Century 66\, Johnston City 42). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Ullin Century 90% to win\, by about 19 (projected Ull
+ in Century 64\, Johnston City 45). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-05-johnston-city-at-ull
  in-century
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-joh
@@ -141,10 +177,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Christopher at Johnston City
-DESCRIPTION:Forecast: Johnston City 52% to win\, by about 0 (projected John
- ston City 51\, Christopher 50). Ratings through Dec. 22. https://aaronneal
- lucas.github.io/sicrystalball/app/#game-2027-01-08-christopher-at-johnston
- -city
+DESCRIPTION:Forecast: Christopher 63% to win\, by about 5 (projected Johnst
+ on City 49\, Christopher 54). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-08-christopher-at-johnston-c
+ ity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-chr
  istopher-at-johnston-city
 TRANSP:TRANSPARENT
@@ -155,8 +191,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Webber Township at Johnston City
-DESCRIPTION:Forecast: Webber Township 96% to win\, by about 27 (projected J
- ohnston City 46\, Webber Township 73). Ratings through Dec. 22. https://aa
+DESCRIPTION:Forecast: Webber Township 96% to win\, by about 28 (projected J
+ ohnston City 45\, Webber Township 73). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-01-12-webber-township-
  at-johnston-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-web
@@ -170,7 +206,7 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Trico vs. Johnston City
 DESCRIPTION:Forecast: Trico 98% to win\, by about 34 (projected Johnston Ci
- ty 36\, Trico 70). Ratings through Dec. 22. https://aaronneallucas.github.
+ ty 37\, Trico 70). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-15-trico-at-johnston-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-tri
  co-at-johnston-city
@@ -195,8 +231,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Zeigler-Royalton at Johnston City
-DESCRIPTION:Forecast: Zeigler-Royalton 68% to win\, by about 7 (projected J
- ohnston City 51\, Zeigler-Royalton 58). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: Zeigler-Royalton 55% to win\, by about 2 (projected J
+ ohnston City 54\, Zeigler-Royalton 55). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-29-zeigler-royalto
  n-at-johnston-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-zei
@@ -210,7 +246,7 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Wayne City at Johnston City
 DESCRIPTION:Forecast: Wayne City 95% to win\, by about 26 (projected Johnst
- on City 42\, Wayne City 68). Ratings through Dec. 22. https://aaronnealluc
+ on City 43\, Wayne City 69). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-30-wayne-city-at-johnston-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-way
  ne-city-at-johnston-city
@@ -222,8 +258,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Goreville at Johnston City
-DESCRIPTION:Forecast: Goreville >99% to win\, by about 52 (projected Johnst
- on City 29\, Goreville 81). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Goreville >99% to win\, by about 51 (projected Johnst
+ on City 29\, Goreville 80). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-02-goreville-at-johnston-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-gor
  eville-at-johnston-city
@@ -235,8 +271,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Vienna at Johnston City
-DESCRIPTION:Forecast: Vienna 96% to win\, by about 27 (projected Johnston C
- ity 41\, Vienna 68). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Vienna 95% to win\, by about 26 (projected Johnston C
+ ity 42\, Vienna 68). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-05-vienna-at-johnston-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-vie
  nna-at-johnston-city
@@ -248,8 +284,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Johnston City at Christopher
-DESCRIPTION:Forecast: Christopher 54% to win\, by about 2 (projected Christ
- opher 51\, Johnston City 50). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Christopher 69% to win\, by about 7 (projected Christ
+ opher 55\, Johnston City 48). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-08-johnston-city-at-christop
  her
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-joh
@@ -262,8 +298,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Waltonville at Johnston City
-DESCRIPTION:Forecast: Waltonville 99% to win\, by about 44 (projected Johns
- ton City 32\, Waltonville 76). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Waltonville 99% to win\, by about 43 (projected Johns
+ ton City 32\, Waltonville 75). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-12-waltonville-at-johnston-
  city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-wal
@@ -277,7 +313,7 @@ DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Johnston City at Hamilton County
 DESCRIPTION:Forecast: Hamilton County 96% to win\, by about 28 (projected H
- amilton County 67\, Johnston City 40). Ratings through Dec. 22. https://aa
+ amilton County 68\, Johnston City 40). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-13-johnston-city-at
  -hamilton-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-joh
@@ -290,8 +326,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Johnston City at Goreville
-DESCRIPTION:Forecast: Goreville >99% to win\, by about 54 (projected Gorevi
- lle 82\, Johnston City 28). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Goreville >99% to win\, by about 53 (projected Gorevi
+ lle 81\, Johnston City 28). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-16-johnston-city-at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-joh
  nston-city-at-goreville
@@ -304,7 +340,7 @@ DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Johnston City at Sesser-Valier
 DESCRIPTION:Forecast: Sesser-Valier 93% to win\, by about 23 (projected Ses
- ser-Valier 67\, Johnston City 45). Ratings through Dec. 22. https://aaronn
+ ser-Valier 68\, Johnston City 45). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-18-johnston-city-at-ses
  ser-valier
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-joh

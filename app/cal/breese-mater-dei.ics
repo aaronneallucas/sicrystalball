@@ -25,6 +25,42 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-25-triad-at-breese-mater-dei@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Final: Breese Mater Dei 55\, Triad 52
+DESCRIPTION:Triad vs. Breese Mater Dei https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-25-triad-at-breese-mater-dei
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-tri
+ ad-at-breese-mater-dei
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-breese-mater-dei-at-wesclin@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Wesclin 71\, Breese Mater Dei 52
+DESCRIPTION:Breese Mater Dei at Wesclin https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-breese-mater-dei-at-wesclin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bre
+ ese-mater-dei-at-wesclin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-breese-mater-dei-at-nashville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Nashville 70\, Breese Mater Dei 50
+DESCRIPTION:Breese Mater Dei vs. Nashville https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-28-breese-mater-dei-at-nashville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-bre
+ ese-mater-dei-at-nashville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-01-breese-mater-dei-at-belleville-althoff@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
@@ -157,8 +193,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Glen Carbon Father McGivney at Breese Mater Dei
-DESCRIPTION:Forecast: Breese Mater Dei 95% to win\, by about 26 (projected 
- Breese Mater Dei 69\, Glen Carbon Father McGivney 42). Ratings through Dec
+DESCRIPTION:Forecast: Breese Mater Dei 95% to win\, by about 25 (projected 
+ Breese Mater Dei 68\, Glen Carbon Father McGivney 44). Ratings through Dec
  . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-
  glen-carbon-father-mcgivney-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gle
@@ -171,9 +207,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Wesclin at Breese Mater Dei
-DESCRIPTION:Forecast: Wesclin 73% to win\, by about 9 (projected Breese Mat
- er Dei 52\, Wesclin 61). Ratings through Dec. 22. https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-12-28-wesclin-at-breese-mater-dei
+DESCRIPTION:Forecast: Wesclin 76% to win\, by about 10 (projected Breese Ma
+ ter Dei 51\, Wesclin 62). Ratings through Dec. 22. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-28-wesclin-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wes
  clin-at-breese-mater-dei
 TRANSP:TRANSPARENT
@@ -184,8 +220,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Breese Mater Dei at Civic Memorial
-DESCRIPTION:Forecast: Breese Mater Dei 74% to win\, by about 9 (projected C
- ivic Memorial 49\, Breese Mater Dei 58). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Breese Mater Dei 68% to win\, by about 6 (projected C
+ ivic Memorial 51\, Breese Mater Dei 57). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-breese-mater-d
  ei-at-civic-memorial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-bre
@@ -198,8 +234,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Casey-Westfield at Breese Mater Dei
-DESCRIPTION:Forecast: Breese Mater Dei 62% to win\, by about 4 (projected B
- reese Mater Dei 56\, Casey-Westfield 51). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: Breese Mater Dei 61% to win\, by about 4 (projected B
+ reese Mater Dei 55\, Casey-Westfield 52). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-casey-westfie
  ld-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cas
@@ -212,10 +248,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Effingham St. Anthony at Breese Mater Dei
-DESCRIPTION:Forecast: Effingham St. Anthony 76% to win\, by about 10 (proje
- cted Breese Mater Dei 50\, Effingham St. Anthony 60). Ratings through Dec.
-  22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-e
- ffingham-st-anthony-at-breese-mater-dei
+DESCRIPTION:Forecast: Effingham St. Anthony 73% to win\, by about 9 (projec
+ ted Breese Mater Dei 51\, Effingham St. Anthony 60). Ratings through Dec. 
+ 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-ef
+ fingham-st-anthony-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-eff
  ingham-st-anthony-at-breese-mater-dei
 TRANSP:TRANSPARENT
@@ -226,8 +262,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Breese Mater Dei at Madison
-DESCRIPTION:Forecast: Breese Mater Dei 94% to win\, by about 24 (projected 
- Madison 44\, Breese Mater Dei 68). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Breese Mater Dei 87% to win\, by about 16 (projected 
+ Madison 47\, Breese Mater Dei 63). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-26-breese-mater-dei-at-
  madison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-bre
@@ -240,10 +276,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Teutopolis at Breese Mater Dei
-DESCRIPTION:Forecast: Teutopolis 58% to win\, by about 3 (projected Breese 
- Mater Dei 54\, Teutopolis 57). Ratings through Dec. 22. https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2027-01-29-teutopolis-at-breese-mat
- er-dei
+DESCRIPTION:Forecast: Teutopolis 75% to win\, by about 10 (projected Breese
+  Mater Dei 51\, Teutopolis 61). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-29-teutopolis-at-breese-ma
+ ter-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-teu
  topolis-at-breese-mater-dei
 TRANSP:TRANSPARENT
@@ -254,8 +290,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Breese Mater Dei at Carbondale
-DESCRIPTION:Forecast: Breese Mater Dei 59% to win\, by about 3 (projected C
- arbondale 53\, Breese Mater Dei 56). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: Breese Mater Dei 64% to win\, by about 5 (projected C
+ arbondale 53\, Breese Mater Dei 58). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-01-30-breese-mater-dei-a
  t-carbondale
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-bre
@@ -268,10 +304,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:St. Louis (MO.) St. Mary's at Breese Mater Dei
-DESCRIPTION:Forecast: Breese Mater Dei 55% to win\, by about 2 (projected B
- reese Mater Dei 56\, St. Louis (MO.) St. Mary's 54). Ratings through Dec. 
- 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st
- -louis-mo-st-mary-s-at-breese-mater-dei
+DESCRIPTION:Forecast: St. Louis (MO.) St. Mary's 51% to win\, by about 0 (p
+ rojected Breese Mater Dei 55\, St. Louis (MO.) St. Mary's 56). Ratings thr
+ ough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-202
+ 7-02-03-st-louis-mo-st-mary-s-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st-
  louis-mo-st-mary-s-at-breese-mater-dei
 TRANSP:TRANSPARENT
@@ -282,10 +318,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Breese Mater Dei at Breese Central
-DESCRIPTION:Forecast: Breese Central 71% to win\, by about 8 (projected Bre
- ese Central 58\, Breese Mater Dei 51). Ratings through Dec. 22. https://aa
- ronneallucas.github.io/sicrystalball/app/#game-2027-02-09-breese-mater-dei
- -at-breese-central
+DESCRIPTION:Forecast: Breese Central 82% to win\, by about 13 (projected Br
+ eese Central 60\, Breese Mater Dei 47). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-09-breese-mater-de
+ i-at-breese-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-bre
  ese-mater-dei-at-breese-central
 TRANSP:TRANSPARENT
@@ -297,8 +333,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Edwardsville Metro-East Lutheran at Breese Mater Dei
-DESCRIPTION:Forecast: Breese Mater Dei 99% to win\, by about 41 (projected 
- Breese Mater Dei 77\, Edwardsville Metro-East Lutheran 36). Ratings throug
+DESCRIPTION:Forecast: Breese Mater Dei 99% to win\, by about 39 (projected 
+ Breese Mater Dei 76\, Edwardsville Metro-East Lutheran 38). Ratings throug
  h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
  2-11-edwardsville-metro-east-lutheran-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-edw
@@ -311,9 +347,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Marion at Breese Mater Dei
-DESCRIPTION:Forecast: Marion 82% to win\, by about 13 (projected Breese Mat
- er Dei 50\, Marion 63). Ratings through Dec. 22. https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2027-02-12-marion-at-breese-mater-dei
+DESCRIPTION:Forecast: Marion 57% to win\, by about 2 (projected Breese Mate
+ r Dei 54\, Marion 56). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-12-marion-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
  ion-at-breese-mater-dei
 TRANSP:TRANSPARENT
@@ -325,8 +361,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Edwardsville Metro-East Lutheran at Breese Mater Dei
-DESCRIPTION:Forecast: Breese Mater Dei 99% to win\, by about 41 (projected 
- Breese Mater Dei 77\, Edwardsville Metro-East Lutheran 36). Ratings throug
+DESCRIPTION:Forecast: Breese Mater Dei 99% to win\, by about 39 (projected 
+ Breese Mater Dei 76\, Edwardsville Metro-East Lutheran 38). Ratings throug
  h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
  2-16-edwardsville-metro-east-lutheran-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-edw
@@ -339,10 +375,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Breese Mater Dei at Cahokia
-DESCRIPTION:Forecast: Breese Mater Dei 73% to win\, by about 9 (projected C
- ahokia 52\, Breese Mater Dei 60). Ratings through Dec. 22. https://aaronne
- allucas.github.io/sicrystalball/app/#game-2027-02-18-breese-mater-dei-at-c
- ahokia
+DESCRIPTION:Forecast: Cahokia 60% to win\, by about 4 (projected Cahokia 58
+ \, Breese Mater Dei 55). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-18-breese-mater-dei-at-cahokia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-bre
  ese-mater-dei-at-cahokia
 TRANSP:TRANSPARENT

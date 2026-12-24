@@ -25,6 +25,42 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-23-newton-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Vandalia 66\, Newton 48
+DESCRIPTION:Newton vs. Vandalia https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-23-newton-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-new
+ ton-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-casey-westfield-at-vandalia@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Vandalia 61\, Casey-Westfield 48
+DESCRIPTION:Casey-Westfield vs. Vandalia https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-casey-westfield-at-vandalia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-cas
+ ey-westfield-at-vandalia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-vandalia-at-dieterich@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Dieterich 56\, Vandalia 43
+DESCRIPTION:Vandalia vs. Dieterich https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-28-vandalia-at-dieterich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-van
+ dalia-at-dieterich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-04-vandalia-at-altamont@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
@@ -127,8 +163,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Flora at Vandalia
-DESCRIPTION:Forecast: Vandalia 78% to win\, by about 11 (projected Vandalia
-  62\, Flora 51). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Vandalia 80% to win\, by about 12 (projected Vandalia
+  63\, Flora 51). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2026-12-26-flora-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-flo
  ra-at-vandalia
@@ -140,9 +176,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Cumberland at Vandalia
-DESCRIPTION:Forecast: Vandalia 76% to win\, by about 10 (projected Vandalia
-  60\, Cumberland 50). Ratings through Dec. 22. https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-28-cumberland-at-vandalia
+DESCRIPTION:Forecast: Vandalia 74% to win\, by about 9 (projected Vandalia 
+ 59\, Cumberland 49). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-28-cumberland-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cum
  berland-at-vandalia
 TRANSP:TRANSPARENT
@@ -154,7 +190,7 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Macon Meridian at Vandalia
 DESCRIPTION:Forecast: Vandalia 96% to win\, by about 28 (projected Vandalia
-  70\, Macon Meridian 42). Ratings through Dec. 22. https://aaronneallucas.
+  69\, Macon Meridian 41). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2026-12-28-macon-meridian-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mac
  on-meridian-at-vandalia
@@ -166,9 +202,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Roxana at Vandalia
-DESCRIPTION:Forecast: Roxana 51% to win\, by about 0 (projected Vandalia 57
- \, Roxana 58). Ratings through Dec. 22. https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-29-roxana-at-vandalia
+DESCRIPTION:Forecast: Vandalia 53% to win\, by about 1 (projected Vandalia 
+ 57\, Roxana 57). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-29-roxana-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-rox
  ana-at-vandalia
 TRANSP:TRANSPARENT
@@ -179,9 +215,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Newton at Vandalia
-DESCRIPTION:Forecast: Vandalia 75% to win\, by about 9 (projected Vandalia 
- 61\, Newton 51). Ratings through Dec. 22. https://aaronneallucas.github.io
- /sicrystalball/app/#game-2027-01-05-newton-at-vandalia
+DESCRIPTION:Forecast: Vandalia 79% to win\, by about 11 (projected Vandalia
+  60\, Newton 49). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-05-newton-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-new
  ton-at-vandalia
 TRANSP:TRANSPARENT
@@ -192,8 +228,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Carlinville at Vandalia
-DESCRIPTION:Forecast: Vandalia 96% to win\, by about 28 (projected Vandalia
-  69\, Carlinville 41). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Vandalia 97% to win\, by about 30 (projected Vandalia
+  69\, Carlinville 40). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-08-carlinville-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-car
  linville-at-vandalia
@@ -205,8 +241,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Okaw Valley at Vandalia
-DESCRIPTION:Forecast: Vandalia 98% to win\, by about 36 (projected Vandalia
-  74\, Okaw Valley 38). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Vandalia 99% to win\, by about 39 (projected Vandalia
+  73\, Okaw Valley 35). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-09-okaw-valley-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-oka
  w-valley-at-vandalia
@@ -218,8 +254,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270116T160000
 DTEND;TZID=America/Chicago:20270116T170030
 SUMMARY:Vandalia at St. Elmo/Brownstown
-DESCRIPTION:Forecast: Vandalia 81% to win\, by about 13 (projected St. Elmo
- /Brownstown 53\, Vandalia 66). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Vandalia 86% to win\, by about 16 (projected St. Elmo
+ /Brownstown 51\, Vandalia 67). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-16-vandalia-at-st-elmo-brow
  nstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-van
@@ -232,8 +268,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Vandalia at Charleston
-DESCRIPTION:Forecast: Vandalia 94% to win\, by about 25 (projected Charlest
- on 42\, Vandalia 67). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Vandalia 95% to win\, by about 26 (projected Charlest
+ on 41\, Vandalia 67). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-22-vandalia-at-charleston
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-van
  dalia-at-charleston
@@ -245,9 +281,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:North Clay at Vandalia
-DESCRIPTION:Forecast: Vandalia 73% to win\, by about 9 (projected Vandalia 
- 63\, North Clay 55). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-01-23-north-clay-at-vandalia
+DESCRIPTION:Forecast: Vandalia 77% to win\, by about 10 (projected Vandalia
+  64\, North Clay 53). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-23-north-clay-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-nor
  th-clay-at-vandalia
 TRANSP:TRANSPARENT
@@ -258,9 +294,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Vandalia at Flora
-DESCRIPTION:Forecast: Vandalia 74% to win\, by about 9 (projected Flora 52\
- , Vandalia 61). Ratings through Dec. 22. https://aaronneallucas.github.io/
- sicrystalball/app/#game-2027-01-26-vandalia-at-flora
+DESCRIPTION:Forecast: Vandalia 76% to win\, by about 10 (projected Flora 52
+ \, Vandalia 62). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-26-vandalia-at-flora
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-van
  dalia-at-flora
 TRANSP:TRANSPARENT
@@ -271,7 +307,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Vandalia at Pana
-DESCRIPTION:Forecast: Vandalia 69% to win\, by about 7 (projected Pana 53\,
+DESCRIPTION:Forecast: Vandalia 73% to win\, by about 8 (projected Pana 52\,
   Vandalia 60). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-29-vandalia-at-pana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-van
@@ -284,8 +320,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Vandalia at Greenville
-DESCRIPTION:Forecast: Vandalia 60% to win\, by about 4 (projected Greenvill
- e 57\, Vandalia 60). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Vandalia 68% to win\, by about 7 (projected Greenvill
+ e 54\, Vandalia 60). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-02-vandalia-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-van
  dalia-at-greenville
@@ -297,8 +333,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Sullivan at Vandalia
-DESCRIPTION:Forecast: Vandalia 67% to win\, by about 6 (projected Vandalia 
- 60\, Sullivan 54). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Vandalia 69% to win\, by about 7 (projected Vandalia 
+ 60\, Sullivan 53). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-06-sullivan-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-sul
  livan-at-vandalia
@@ -310,8 +346,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Litchfield at Vandalia
-DESCRIPTION:Forecast: Vandalia 89% to win\, by about 18 (projected Vandalia
-  65\, Litchfield 47). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Vandalia 90% to win\, by about 19 (projected Vandalia
+  65\, Litchfield 46). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-09-litchfield-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-lit
  chfield-at-vandalia
@@ -323,8 +359,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Vandalia at Patoka/Odin
-DESCRIPTION:Forecast: Vandalia 84% to win\, by about 14 (projected Patoka/O
- din 48\, Vandalia 62). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Vandalia 78% to win\, by about 11 (projected Patoka/O
+ din 50\, Vandalia 60). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-11-vandalia-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-van
  dalia-at-patoka-odin
@@ -336,8 +372,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Vandalia at Piasa Southwestern
-DESCRIPTION:Forecast: Piasa Southwestern 57% to win\, by about 2 (projected
-  Piasa Southwestern 54\, Vandalia 52). Ratings through Dec. 22. https://aa
+DESCRIPTION:Forecast: Piasa Southwestern 53% to win\, by about 1 (projected
+  Piasa Southwestern 53\, Vandalia 52). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-12-vandalia-at-pias
  a-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-van
@@ -350,8 +386,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Hillsboro at Vandalia
-DESCRIPTION:Forecast: Vandalia 83% to win\, by about 14 (projected Vandalia
-  66\, Hillsboro 52). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Vandalia 90% to win\, by about 19 (projected Vandalia
+  67\, Hillsboro 47). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-16-hillsboro-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hil
  lsboro-at-vandalia
@@ -363,8 +399,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Vandalia at Gillespie
-DESCRIPTION:Forecast: Vandalia 99% to win\, by about 40 (projected Gillespi
- e 33\, Vandalia 74). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Vandalia 99% to win\, by about 41 (projected Gillespi
+ e 32\, Vandalia 74). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-19-vandalia-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-van
  dalia-at-gillespie
