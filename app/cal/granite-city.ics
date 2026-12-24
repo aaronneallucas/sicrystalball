@@ -89,6 +89,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-edw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-17-mccluer-mo-at-granite-city@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Granite City 68\, McCluer (MO.) 52
+DESCRIPTION:McCluer (MO.) at Granite City https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-17-mccluer-mo-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-mcc
+ luer-mo-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-18-granite-city-at-collinsville@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
@@ -106,8 +118,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Granite City at Belleville Althoff
-DESCRIPTION:Forecast: Granite City 54% to win\, by about 1 (projected Belle
- ville Althoff 56\, Granite City 58). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: Granite City 53% to win\, by about 1 (projected Belle
+ ville Althoff 56\, Granite City 57). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-01-26-granite-city-at-be
  lleville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-gra
@@ -120,8 +132,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Granite City at Freeburg
-DESCRIPTION:Forecast: Granite City 75% to win\, by about 9 (projected Freeb
- urg 49\, Granite City 59). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Granite City 74% to win\, by about 9 (projected Freeb
+ urg 50\, Granite City 59). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-16-granite-city-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gra
  nite-city-at-freeburg

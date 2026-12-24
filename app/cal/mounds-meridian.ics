@@ -151,7 +151,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T173000
 DTEND;TZID=America/Chicago:20261228T183030
 SUMMARY:Mounds Meridian at Pinckneyville
-DESCRIPTION:Forecast: Pinckneyville 91% to win\, by about 21 (projected Pin
+DESCRIPTION:Forecast: Pinckneyville 91% to win\, by about 20 (projected Pin
  ckneyville 67\, Mounds Meridian 47). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2026-12-28-mounds-meridian-at
  -pinckneyville
@@ -165,7 +165,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Carbondale at Mounds Meridian
-DESCRIPTION:Forecast: Carbondale 93% to win\, by about 23 (projected Mounds
+DESCRIPTION:Forecast: Carbondale 93% to win\, by about 22 (projected Mounds
   Meridian 44\, Carbondale 67). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-02-carbondale-at-mounds-mer
  idian
@@ -193,7 +193,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Mounds Meridian at Lovejoy
-DESCRIPTION:Forecast: Mounds Meridian 52% to win\, by about 0 (projected Lo
+DESCRIPTION:Forecast: Mounds Meridian 52% to win\, by about 1 (projected Lo
  vejoy 57\, Mounds Meridian 58). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-09-mounds-meridian-at-love
  joy
@@ -305,7 +305,7 @@ DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Madison at Mounds Meridian
 DESCRIPTION:Forecast: Madison 55% to win\, by about 2 (projected Mounds Mer
- idian 56\, Madison 58). Ratings through Dec. 22. https://aaronneallucas.gi
+ idian 56\, Madison 57). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-13-madison-at-mounds-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mad
  ison-at-mounds-meridian

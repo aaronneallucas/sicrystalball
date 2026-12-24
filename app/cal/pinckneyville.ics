@@ -90,7 +90,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T173000
 DTEND;TZID=America/Chicago:20261228T183030
 SUMMARY:Mounds Meridian at Pinckneyville
-DESCRIPTION:Forecast: Pinckneyville 91% to win\, by about 21 (projected Pin
+DESCRIPTION:Forecast: Pinckneyville 91% to win\, by about 20 (projected Pin
  ckneyville 67\, Mounds Meridian 47). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2026-12-28-mounds-meridian-at
  -pinckneyville
@@ -172,7 +172,7 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:West Frankfort at Pinckneyville
 DESCRIPTION:Forecast: Pinckneyville 70% to win\, by about 7 (projected Pinc
- kneyville 59\, West Frankfort 52). Ratings through Dec. 22. https://aaronn
+ kneyville 60\, West Frankfort 52). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-29-west-frankfort-at-pi
  nckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-wes
@@ -185,7 +185,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Fairfield at Pinckneyville
-DESCRIPTION:Forecast: Fairfield 81% to win\, by about 12 (projected Pinckne
+DESCRIPTION:Forecast: Fairfield 81% to win\, by about 13 (projected Pinckne
  yville 48\, Fairfield 61). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-30-fairfield-at-pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-fai

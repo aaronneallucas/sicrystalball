@@ -149,7 +149,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T190000
 DTEND;TZID=America/Chicago:20261228T200030
 SUMMARY:Maryville Christian vs. Salem
-DESCRIPTION:Forecast: Salem 79% to win\, by about 12 (projected Salem 60\, 
+DESCRIPTION:Forecast: Salem 80% to win\, by about 12 (projected Salem 60\, 
  Maryville Christian 48). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-28-maryville-christian-at-salem
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mar
@@ -178,7 +178,7 @@ DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Glen Carbon Father McGivney at Maryville Christian
 DESCRIPTION:Forecast: Maryville Christian 91% to win\, by about 20 (project
- ed Maryville Christian 63\, Glen Carbon Father McGivney 43). Ratings throu
+ ed Maryville Christian 63\, Glen Carbon Father McGivney 42). Ratings throu
  gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
  01-07-glen-carbon-father-mcgivney-at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-gle
@@ -234,8 +234,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Maryville Christian at Mulberry Grove
-DESCRIPTION:Forecast: Maryville Christian >99% to win\, by about 48 (projec
- ted Mulberry Grove 28\, Maryville Christian 76). Ratings through Dec. 22. 
+DESCRIPTION:Forecast: Maryville Christian >99% to win\, by about 49 (projec
+ ted Mulberry Grove 27\, Maryville Christian 76). Ratings through Dec. 22. 
  https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-maryvi
  lle-christian-at-mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-mar
@@ -248,10 +248,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Maryville Christian at Patoka/Odin
-DESCRIPTION:Forecast: Maryville Christian 72% to win\, by about 8 (projecte
- d Patoka/Odin 47\, Maryville Christian 55). Ratings through Dec. 22. https
- ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-maryville-c
- hristian-at-patoka-odin
+DESCRIPTION:Forecast: Maryville Christian 80% to win\, by about 12 (project
+ ed Patoka/Odin 45\, Maryville Christian 57). Ratings through Dec. 22. http
+ s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-maryville-
+ christian-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-mar
  yville-christian-at-patoka-odin
 TRANSP:TRANSPARENT
@@ -277,7 +277,7 @@ DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Maryville Christian at Valmeyer
 DESCRIPTION:Forecast: Maryville Christian 96% to win\, by about 27 (project
- ed Valmeyer 38\, Maryville Christian 65). Ratings through Dec. 22. https:/
+ ed Valmeyer 39\, Maryville Christian 65). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-maryville-chr
  istian-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-mar
@@ -290,7 +290,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Maryville Christian at Centralia CORL
-DESCRIPTION:Forecast: Maryville Christian 93% to win\, by about 23 (project
+DESCRIPTION:Forecast: Maryville Christian 94% to win\, by about 23 (project
  ed Centralia CORL 38\, Maryville Christian 61). Ratings through Dec. 22. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-maryvil
  le-christian-at-centralia-corl
@@ -320,7 +320,7 @@ DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Edwardsville Metro-East Lutheran at Maryville Christian
 DESCRIPTION:Forecast: Maryville Christian 98% to win\, by about 35 (project
- ed Maryville Christian 71\, Edwardsville Metro-East Lutheran 37). Ratings 
+ ed Maryville Christian 71\, Edwardsville Metro-East Lutheran 36). Ratings 
  through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-
  2027-02-05-edwardsville-metro-east-lutheran-at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-edw
@@ -349,7 +349,7 @@ DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Maryville Christian at Glen Carbon Father McGivney
 DESCRIPTION:Forecast: Maryville Christian 89% to win\, by about 18 (project
- ed Glen Carbon Father McGivney 44\, Maryville Christian 62). Ratings throu
+ ed Glen Carbon Father McGivney 43\, Maryville Christian 62). Ratings throu
  gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
  02-12-maryville-christian-at-glen-carbon-father-mcgivney
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
@@ -375,7 +375,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Bunker Hill at Maryville Christian
-DESCRIPTION:Forecast: Maryville Christian 76% to win\, by about 10 (project
+DESCRIPTION:Forecast: Maryville Christian 75% to win\, by about 10 (project
  ed Maryville Christian 54\, Bunker Hill 44). Ratings through Dec. 22. http
  s://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-bunker-hil
  l-at-maryville-christian
@@ -390,7 +390,7 @@ DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Valmeyer at Maryville Christian
 DESCRIPTION:Forecast: Maryville Christian 96% to win\, by about 29 (project
- ed Maryville Christian 66\, Valmeyer 37). Ratings through Dec. 22. https:/
+ ed Maryville Christian 66\, Valmeyer 38). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-valmeyer-at-m
  aryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-val

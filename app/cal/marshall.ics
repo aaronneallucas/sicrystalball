@@ -103,7 +103,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Marshall at Altamont
-DESCRIPTION:Forecast: Altamont 97% to win\, by about 30 (projected Altamont
+DESCRIPTION:Forecast: Altamont 97% to win\, by about 31 (projected Altamont
   66\, Marshall 36). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-05-marshall-at-altamont
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mar
@@ -144,8 +144,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270116T143000
 DTEND;TZID=America/Chicago:20270116T153030
 SUMMARY:Marshall vs. South Central
-DESCRIPTION:Forecast: South Central 65% to win\, by about 6 (projected Sout
- h Central 54\, Marshall 48). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: South Central 64% to win\, by about 5 (projected Sout
+ h Central 54\, Marshall 49). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-16-marshall-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-mar
  shall-at-south-central
@@ -157,8 +157,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Cumberland vs. Marshall
-DESCRIPTION:Forecast: Cumberland 85% to win\, by about 15 (projected Marsha
- ll 42\, Cumberland 58). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Cumberland 90% to win\, by about 20 (projected Marsha
+ ll 40\, Cumberland 59). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-19-cumberland-at-marshall
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-cum
  berland-at-marshall
@@ -198,7 +198,7 @@ DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Marshall at Newton
 DESCRIPTION:Forecast: Newton 92% to win\, by about 21 (projected Newton 61\
- , Marshall 41). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ , Marshall 40). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-05-marshall-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mar
  shall-at-newton

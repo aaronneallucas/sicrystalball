@@ -75,6 +75,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-neo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-17-patoka-odin-at-cumberland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Cumberland 59\, Patoka/Odin 29
+DESCRIPTION:Patoka/Odin vs. Cumberland https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-17-patoka-odin-at-cumberland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-pat
+ oka-odin-at-cumberland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-cumberland-at-windsor-stewardson-strasburg@sicrystalbal
  l
 DTSTAMP:20261222T120000Z
@@ -106,9 +118,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Cumberland vs. Flora
-DESCRIPTION:Forecast: Flora 58% to win\, by about 3 (projected Flora 54\, C
- umberland 52). Ratings through Dec. 22. https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-26-cumberland-at-flora
+DESCRIPTION:Forecast: Cumberland 54% to win\, by about 1 (projected Flora 5
+ 2\, Cumberland 53). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-26-cumberland-at-flora
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cum
  berland-at-flora
 TRANSP:TRANSPARENT
@@ -119,8 +131,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Roxana vs. Cumberland
-DESCRIPTION:Forecast: Roxana 84% to win\, by about 14 (projected Cumberland
-  46\, Roxana 61). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Roxana 76% to win\, by about 10 (projected Cumberland
+  48\, Roxana 58). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2026-12-28-roxana-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-rox
  ana-at-cumberland
@@ -132,8 +144,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Cumberland at Vandalia
-DESCRIPTION:Forecast: Vandalia 83% to win\, by about 14 (projected Vandalia
-  62\, Cumberland 48). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Vandalia 76% to win\, by about 10 (projected Vandalia
+  60\, Cumberland 50). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2026-12-28-cumberland-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cum
  berland-at-vandalia
@@ -145,8 +157,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Macon Meridian vs. Cumberland
-DESCRIPTION:Forecast: Cumberland 83% to win\, by about 14 (projected Cumber
- land 59\, Macon Meridian 45). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Cumberland 89% to win\, by about 18 (projected Cumber
+ land 60\, Macon Meridian 43). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2026-12-29-macon-meridian-at-cumberl
  and
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-mac
@@ -159,8 +171,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Tri-County at Cumberland
-DESCRIPTION:Forecast: Tri-County 51% to win\, by about 0 (projected Cumberl
- and 57\, Tri-County 57). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Cumberland 61% to win\, by about 4 (projected Cumberl
+ and 59\, Tri-County 55). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-07-tri-county-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-tri
  -county-at-cumberland
@@ -172,8 +184,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Cumberland at Effingham St. Anthony
-DESCRIPTION:Forecast: Effingham St. Anthony 96% to win\, by about 29 (proje
- cted Effingham St. Anthony 67\, Cumberland 38). Ratings through Dec. 22. h
+DESCRIPTION:Forecast: Effingham St. Anthony 94% to win\, by about 25 (proje
+ cted Effingham St. Anthony 64\, Cumberland 40). Ratings through Dec. 22. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-cumberl
  and-at-effingham-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-cum
@@ -186,8 +198,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:St. Elmo/Brownstown at Cumberland
-DESCRIPTION:Forecast: Cumberland 55% to win\, by about 2 (projected Cumberl
- and 56\, St. Elmo/Brownstown 55). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Cumberland 67% to win\, by about 6 (projected Cumberl
+ and 58\, St. Elmo/Brownstown 52). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-12-st-elmo-brownstown-at
  -cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-st-
@@ -200,8 +212,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Cumberland at CHBC
-DESCRIPTION:Forecast: Cumberland 55% to win\, by about 2 (projected CHBC 53
- \, Cumberland 55). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Cumberland 66% to win\, by about 6 (projected CHBC 51
+ \, Cumberland 56). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-15-cumberland-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cum
  berland-at-chbc
@@ -213,10 +225,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Cumberland at Cowden-Herrick/Beecher City
-DESCRIPTION:Forecast: Cumberland 69% to win\, by about 7 (projected Cowden-
- Herrick/Beecher City 52\, Cumberland 59). Ratings through Dec. 22. https:/
- /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cumberland-at
- -cowden-herrick-beecher-city
+DESCRIPTION:Forecast: Cumberland 81% to win\, by about 13 (projected Cowden
+ -Herrick/Beecher City 49\, Cumberland 61). Ratings through Dec. 22. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cumberland-a
+ t-cowden-herrick-beecher-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cum
  berland-at-cowden-herrick-beecher-city
 TRANSP:TRANSPARENT
@@ -227,8 +239,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Cumberland vs. Marshall
-DESCRIPTION:Forecast: Cumberland 85% to win\, by about 15 (projected Marsha
- ll 42\, Cumberland 58). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Cumberland 90% to win\, by about 20 (projected Marsha
+ ll 40\, Cumberland 59). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-19-cumberland-at-marshall
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-cum
  berland-at-marshall
@@ -240,8 +252,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Dieterich at Cumberland
-DESCRIPTION:Forecast: Dieterich 86% to win\, by about 16 (projected Cumberl
- and 45\, Dieterich 61). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Dieterich 80% to win\, by about 12 (projected Cumberl
+ and 46\, Dieterich 58). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-22-dieterich-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-die
  terich-at-cumberland
@@ -253,9 +265,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Cumberland at South Central
-DESCRIPTION:Forecast: Cumberland 73% to win\, by about 9 (projected South C
- entral 48\, Cumberland 57). Ratings through Dec. 22. https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2027-02-02-cumberland-at-south-central
+DESCRIPTION:Forecast: Cumberland 82% to win\, by about 13 (projected South 
+ Central 45\, Cumberland 59). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-02-cumberland-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cum
  berland-at-south-central
 TRANSP:TRANSPARENT
@@ -266,8 +278,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Cumberland at Newton
-DESCRIPTION:Forecast: Newton 65% to win\, by about 5 (projected Newton 55\,
-  Cumberland 49). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Newton 54% to win\, by about 1 (projected Newton 52\,
+  Cumberland 51). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-06-cumberland-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-cum
  berland-at-newton
@@ -280,10 +292,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Windsor/Stewardson-Strasburg at Cumberland
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 58% to win\, by about 3 
- (projected Cumberland 54\, Windsor/Stewardson-Strasburg 57). Ratings throu
- gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
- 02-09-windsor-stewardson-strasburg-at-cumberland
+DESCRIPTION:Forecast: Cumberland 53% to win\, by about 1 (projected Cumberl
+ and 56\, Windsor/Stewardson-Strasburg 55). Ratings through Dec. 22. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-windsor-stew
+ ardson-strasburg-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-win
  dsor-stewardson-strasburg-at-cumberland
 TRANSP:TRANSPARENT
@@ -294,8 +306,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Okaw Valley at Cumberland
-DESCRIPTION:Forecast: Cumberland 93% to win\, by about 23 (projected Cumber
- land 64\, Okaw Valley 40). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Cumberland 96% to win\, by about 27 (projected Cumber
+ land 65\, Okaw Valley 38). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-13-okaw-valley-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-oka
  w-valley-at-cumberland
@@ -307,8 +319,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Martinsville at Cumberland
-DESCRIPTION:Forecast: Cumberland 93% to win\, by about 22 (projected Cumber
- land 63\, Martinsville 41). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Cumberland 95% to win\, by about 26 (projected Cumber
+ land 65\, Martinsville 39). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-16-martinsville-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-mar
  tinsville-at-cumberland
