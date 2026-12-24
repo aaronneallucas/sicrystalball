@@ -116,7 +116,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Vienna vs. Anna-Jonesboro
-DESCRIPTION:Forecast: Anna-Jonesboro 76% to win\, by about 10 (projected An
+DESCRIPTION:Forecast: Anna-Jonesboro 75% to win\, by about 10 (projected An
  na-Jonesboro 58\, Vienna 49). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2026-12-26-vienna-at-anna-jonesboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-vie
@@ -156,7 +156,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Anna-Jonesboro at Harrisburg
-DESCRIPTION:Forecast: Anna-Jonesboro 71% to win\, by about 8 (projected Har
+DESCRIPTION:Forecast: Anna-Jonesboro 68% to win\, by about 6 (projected Har
  risburg 53\, Anna-Jonesboro 60). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-09-anna-jonesboro-at-harr
  isburg
@@ -170,7 +170,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:West Frankfort at Anna-Jonesboro
-DESCRIPTION:Forecast: Anna-Jonesboro 73% to win\, by about 9 (projected Ann
+DESCRIPTION:Forecast: Anna-Jonesboro 73% to win\, by about 8 (projected Ann
  a-Jonesboro 60\, West Frankfort 51). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-01-15-west-frankfort-at-
  anna-jonesboro
@@ -197,7 +197,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Anna-Jonesboro at Nashville
-DESCRIPTION:Forecast: Nashville 95% to win\, by about 25 (projected Nashvil
+DESCRIPTION:Forecast: Nashville 95% to win\, by about 26 (projected Nashvil
  le 68\, Anna-Jonesboro 42). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-29-anna-jonesboro-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-ann
@@ -223,10 +223,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Hardin County at Anna-Jonesboro
-DESCRIPTION:Forecast: Anna-Jonesboro 75% to win\, by about 10 (projected An
- na-Jonesboro 59\, Hardin County 50). Ratings through Dec. 22. https://aaro
- nneallucas.github.io/sicrystalball/app/#game-2027-02-02-hardin-county-at-a
- nna-jonesboro
+DESCRIPTION:Forecast: Anna-Jonesboro 75% to win\, by about 9 (projected Ann
+ a-Jonesboro 59\, Hardin County 50). Ratings through Dec. 22. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-02-hardin-county-at-an
+ na-jonesboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-har
  din-county-at-anna-jonesboro
 TRANSP:TRANSPARENT
@@ -237,7 +237,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Anna-Jonesboro at Benton
-DESCRIPTION:Forecast: Benton 51% to win\, by about 0 (projected Benton 56\,
+DESCRIPTION:Forecast: Benton 50% to win\, by about 0 (projected Benton 56\,
   Anna-Jonesboro 55). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-05-anna-jonesboro-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-ann
@@ -264,7 +264,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Anna-Jonesboro at Pinckneyville
-DESCRIPTION:Forecast: Anna-Jonesboro 51% to win\, by about 0 (projected Pin
+DESCRIPTION:Forecast: Anna-Jonesboro 50% to win\, by about 0 (projected Pin
  ckneyville 56\, Anna-Jonesboro 56). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-09-anna-jonesboro-at-p
  inckneyville
@@ -278,7 +278,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Du Quoin at Anna-Jonesboro
-DESCRIPTION:Forecast: Anna-Jonesboro 53% to win\, by about 1 (projected Ann
+DESCRIPTION:Forecast: Anna-Jonesboro 54% to win\, by about 1 (projected Ann
  a-Jonesboro 59\, Du Quoin 58). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-12-du-quoin-at-anna-jonesbo
  ro
@@ -292,7 +292,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Anna-Jonesboro at West Frankfort
-DESCRIPTION:Forecast: Anna-Jonesboro 68% to win\, by about 7 (projected Wes
+DESCRIPTION:Forecast: Anna-Jonesboro 68% to win\, by about 6 (projected Wes
  t Frankfort 52\, Anna-Jonesboro 59). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-02-19-anna-jonesboro-at-
  west-frankfort

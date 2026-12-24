@@ -124,13 +124,26 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mul
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-18-mulberry-grove-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: St. Elmo/Brownstown 74\, Mulberry Grove 43
+DESCRIPTION:Mulberry Grove at St. Elmo/Brownstown https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-18-mulberry-grove-at-st-elmo-brown
+ stown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mul
+ berry-grove-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-28-mulberry-grove-at-patoka-odin@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Mulberry Grove vs. Patoka/Odin
-DESCRIPTION:Forecast: Patoka/Odin 99% to win\, by about 43 (projected Patok
- a/Odin 74\, Mulberry Grove 31). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Patoka/Odin 99% to win\, by about 40 (projected Patok
+ a/Odin 73\, Mulberry Grove 32). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2026-12-28-mulberry-grove-at-patok
  a-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mul
@@ -143,8 +156,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Mulberry Grove at Lebanon
-DESCRIPTION:Forecast: Lebanon 89% to win\, by about 18 (projected Lebanon 6
- 3\, Mulberry Grove 44). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Lebanon 88% to win\, by about 17 (projected Lebanon 6
+ 3\, Mulberry Grove 45). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-05-mulberry-grove-at-lebanon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mul
  berry-grove-at-lebanon
@@ -156,7 +169,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Mulberry Grove at Ramsey
-DESCRIPTION:Forecast: Ramsey 57% to win\, by about 2 (projected Ramsey 55\,
+DESCRIPTION:Forecast: Ramsey 55% to win\, by about 2 (projected Ramsey 55\,
   Mulberry Grove 53). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-08-mulberry-grove-at-ramsey
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mul
@@ -169,8 +182,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Edinburg/South Fork at Mulberry Grove
-DESCRIPTION:Forecast: Edinburg/South Fork 99% to win\, by about 40 (project
- ed Mulberry Grove 31\, Edinburg/South Fork 72). Ratings through Dec. 22. h
+DESCRIPTION:Forecast: Edinburg/South Fork 99% to win\, by about 39 (project
+ ed Mulberry Grove 32\, Edinburg/South Fork 71). Ratings through Dec. 22. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-edinbur
  g-south-fork-at-mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-edi
@@ -184,8 +197,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Mulberry Grove at Lincolnwood/Morrisonville
-DESCRIPTION:Forecast: Lincolnwood/Morrisonville 94% to win\, by about 25 (p
- rojected Lincolnwood/Morrisonville 62\, Mulberry Grove 37). Ratings throug
+DESCRIPTION:Forecast: Lincolnwood/Morrisonville 94% to win\, by about 24 (p
+ rojected Lincolnwood/Morrisonville 61\, Mulberry Grove 38). Ratings throug
  h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
  1-15-mulberry-grove-at-lincolnwood-morrisonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mul
@@ -198,8 +211,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Maryville Christian at Mulberry Grove
-DESCRIPTION:Forecast: Maryville Christian >99% to win\, by about 49 (projec
- ted Mulberry Grove 27\, Maryville Christian 76). Ratings through Dec. 22. 
+DESCRIPTION:Forecast: Maryville Christian >99% to win\, by about 48 (projec
+ ted Mulberry Grove 28\, Maryville Christian 76). Ratings through Dec. 22. 
  https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-maryvi
  lle-christian-at-mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-mar
@@ -212,8 +225,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:St. Elmo/Brownstown at Mulberry Grove
-DESCRIPTION:Forecast: St. Elmo/Brownstown 99% to win\, by about 38 (project
- ed Mulberry Grove 37\, St. Elmo/Brownstown 75). Ratings through Dec. 22. h
+DESCRIPTION:Forecast: St. Elmo/Brownstown 98% to win\, by about 36 (project
+ ed Mulberry Grove 38\, St. Elmo/Brownstown 75). Ratings through Dec. 22. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-st-elmo
  -brownstown-at-mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-st-
@@ -226,8 +239,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Mulberry Grove at East Alton-Wood River
-DESCRIPTION:Forecast: East Alton-Wood River 90% to win\, by about 20 (proje
- cted East Alton-Wood River 61\, Mulberry Grove 41). Ratings through Dec. 2
+DESCRIPTION:Forecast: East Alton-Wood River 89% to win\, by about 18 (proje
+ cted East Alton-Wood River 61\, Mulberry Grove 42). Ratings through Dec. 2
  2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-mul
  berry-grove-at-east-alton-wood-river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-mul
@@ -240,8 +253,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Centralia CORL at Mulberry Grove
-DESCRIPTION:Forecast: Centralia CORL 95% to win\, by about 25 (projected Mu
- lberry Grove 38\, Centralia CORL 63). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Centralia CORL 94% to win\, by about 24 (projected Mu
+ lberry Grove 39\, Centralia CORL 63). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-26-centralia-corl-at
  -mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cen
@@ -254,7 +267,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Bunker Hill at Mulberry Grove
-DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 40 (projected Mulbe
+DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 39 (projected Mulbe
  rry Grove 30\, Bunker Hill 70). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-28-bunker-hill-at-mulberry
  -grove
@@ -268,8 +281,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Mulberry Grove at CHBC
-DESCRIPTION:Forecast: CHBC 99% to win\, by about 37 (projected CHBC 73\, Mu
- lberry Grove 36). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: CHBC 99% to win\, by about 36 (projected CHBC 73\, Mu
+ lberry Grove 37). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-02-mulberry-grove-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mul
  berry-grove-at-chbc
@@ -282,8 +295,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Mulberry Grove at Cowden-Herrick/Beecher City
-DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 99% to win\, by about 44 
- (projected Cowden-Herrick/Beecher City 77\, Mulberry Grove 33). Ratings th
+DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 97% to win\, by about 31 
+ (projected Cowden-Herrick/Beecher City 72\, Mulberry Grove 41). Ratings th
  rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
  27-02-02-mulberry-grove-at-cowden-herrick-beecher-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mul
@@ -297,8 +310,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Mulberry Grove at Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 99% to win\, by about 42
-  (projected Windsor/Stewardson-Strasburg 77\, Mulberry Grove 35). Ratings 
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 99% to win\, by about 43
+  (projected Windsor/Stewardson-Strasburg 78\, Mulberry Grove 35). Ratings 
  through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-
  2027-02-05-mulberry-grove-at-windsor-stewardson-strasburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mul
@@ -312,8 +325,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:O'Fallon First Baptist Academy at Mulberry Grove
-DESCRIPTION:Forecast: O'Fallon First Baptist Academy 72% to win\, by about 
- 8 (projected Mulberry Grove 47\, O'Fallon First Baptist Academy 55). Ratin
+DESCRIPTION:Forecast: O'Fallon First Baptist Academy 61% to win\, by about 
+ 4 (projected Mulberry Grove 49\, O'Fallon First Baptist Academy 53). Ratin
  gs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#ga
  me-2027-02-08-o-fallon-first-baptist-academy-at-mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-o-f
@@ -326,8 +339,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:South Central at Mulberry Grove
-DESCRIPTION:Forecast: South Central 96% to win\, by about 28 (projected Mul
- berry Grove 39\, South Central 67). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: South Central 96% to win\, by about 27 (projected Mul
+ berry Grove 40\, South Central 67). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-12-south-central-at-mu
  lberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-sou
@@ -340,8 +353,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Mulberry Grove at Gillespie
-DESCRIPTION:Forecast: Gillespie 79% to win\, by about 12 (projected Gillesp
- ie 56\, Mulberry Grove 44). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Gillespie 78% to win\, by about 11 (projected Gillesp
+ ie 56\, Mulberry Grove 45). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-15-mulberry-grove-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-mul
  berry-grove-at-gillespie
@@ -353,9 +366,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Ramsey at Mulberry Grove
-DESCRIPTION:Forecast: Ramsey 51% to win\, by about 0 (projected Mulberry Gr
- ove 54\, Ramsey 54). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-02-19-ramsey-at-mulberry-grove
+DESCRIPTION:Forecast: Mulberry Grove 51% to win\, by about 0 (projected Mul
+ berry Grove 54\, Ramsey 54). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-02-19-ramsey-at-mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ram
  sey-at-mulberry-grove
 TRANSP:TRANSPARENT

@@ -109,13 +109,27 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mt-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-18-mt-olive-at-o-fallon-first-baptist-academy@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Mt. Olive 41\, O'Fallon First Baptist Academy 36
+DESCRIPTION:Mt. Olive at O'Fallon First Baptist Academy https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-18-mt-olive-at-o-fallon-firs
+ t-baptist-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mt-
+ olive-at-o-fallon-first-baptist-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-07-bunker-hill-at-mt-olive@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Bunker Hill at Mt. Olive
-DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 43 (projected Mt. O
- live 27\, Bunker Hill 70). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 41 (projected Mt. O
+ live 28\, Bunker Hill 69). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-07-bunker-hill-at-mt-olive
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-bun
  ker-hill-at-mt-olive
@@ -127,8 +141,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Mt. Olive at Lebanon
-DESCRIPTION:Forecast: Lebanon 91% to win\, by about 21 (projected Lebanon 6
- 3\, Mt. Olive 42). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Lebanon 89% to win\, by about 19 (projected Lebanon 6
+ 1\, Mt. Olive 43). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-12-mt-olive-at-lebanon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mt-
  olive-at-lebanon
@@ -140,8 +154,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:East Alton-Wood River at Mt. Olive
-DESCRIPTION:Forecast: East Alton-Wood River 91% to win\, by about 20 (proje
- cted Mt. Olive 40\, East Alton-Wood River 60). Ratings through Dec. 22. ht
+DESCRIPTION:Forecast: East Alton-Wood River 88% to win\, by about 18 (proje
+ cted Mt. Olive 41\, East Alton-Wood River 58). Ratings through Dec. 22. ht
  tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-east-alt
  on-wood-river-at-mt-olive
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-eas
@@ -154,8 +168,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Valmeyer at Mt. Olive
-DESCRIPTION:Forecast: Valmeyer 94% to win\, by about 24 (projected Mt. Oliv
- e 40\, Valmeyer 64). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Valmeyer 93% to win\, by about 22 (projected Mt. Oliv
+ e 40\, Valmeyer 62). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-08-valmeyer-at-mt-olive
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-val
  meyer-at-mt-olive

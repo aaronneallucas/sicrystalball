@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-18-payson-seymour-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Highland 64\, Payson-Seymour 57
+DESCRIPTION:Payson-Seymour at Highland https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-18-payson-seymour-at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pay
+ son-seymour-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-payson-seymour-at-lovejoy@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261219
@@ -42,8 +54,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Hardin Calhoun at Payson-Seymour
-DESCRIPTION:Forecast: Hardin Calhoun 95% to win\, by about 26 (projected Pa
- yson-Seymour 39\, Hardin Calhoun 65). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Hardin Calhoun 95% to win\, by about 25 (projected Pa
+ yson-Seymour 41\, Hardin Calhoun 66). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-07-hardin-calhoun-at
  -payson-seymour
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-har

@@ -25,13 +25,27 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-18-alton-at-triad@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Triad 61\, Alton 57
+DESCRIPTION:Alton at Triad https://aaronneallucas.github.io/sicrystalball/a
+ pp/#game-2026-12-18-alton-at-triad
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-alt
+ on-at-triad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-29-alton-at-edwardsville-metro-east-lutheran@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Alton at Edwardsville Metro-East Lutheran
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-01-29-alton-at-edwardsville-metro-east-lutheran
+DESCRIPTION:Forecast: Alton 96% to win\, by about 28 (projected Edwardsvill
+ e Metro-East Lutheran 42\, Alton 70). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-01-29-alton-at-edwardsv
+ ille-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-alt
  on-at-edwardsville-metro-east-lutheran
 TRANSP:TRANSPARENT
@@ -42,8 +56,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270206T163000
 DTEND;TZID=America/Chicago:20270206T173030
 SUMMARY:Alton vs. Staunton
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-06-alton-at-staunton
+DESCRIPTION:Forecast: Staunton 96% to win\, by about 27 (projected Staunton
+  69\, Alton 42). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-06-alton-at-staunton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-alt
  on-at-staunton
 TRANSP:TRANSPARENT

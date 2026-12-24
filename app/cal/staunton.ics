@@ -244,8 +244,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270206T163000
 DTEND;TZID=America/Chicago:20270206T173030
 SUMMARY:Alton vs. Staunton
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-06-alton-at-staunton
+DESCRIPTION:Forecast: Staunton 96% to win\, by about 27 (projected Staunton
+  69\, Alton 42). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-06-alton-at-staunton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-alt
  on-at-staunton
 TRANSP:TRANSPARENT

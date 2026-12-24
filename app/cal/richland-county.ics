@@ -116,7 +116,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T180000
 DTEND;TZID=America/Chicago:20261228T190030
 SUMMARY:Chicago Brooks vs. Richland County
-DESCRIPTION:Forecast: Chicago Brooks 56% to win\, by about 2 (projected Ric
+DESCRIPTION:Forecast: Chicago Brooks 55% to win\, by about 2 (projected Ric
  hland County 54\, Chicago Brooks 56). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2026-12-28-chicago-brooks-at
  -richland-county
@@ -130,8 +130,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Effingham at Richland County
-DESCRIPTION:Forecast: Effingham 77% to win\, by about 10 (projected Richlan
- d County 49\, Effingham 60). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Effingham 75% to win\, by about 10 (projected Richlan
+ d County 50\, Effingham 59). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-05-effingham-at-richland-coun
  ty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-eff
@@ -172,7 +172,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Richland County at Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 87% to win\, by about 17 (projected Mt. Ca
+DESCRIPTION:Forecast: Mt. Carmel 87% to win\, by about 16 (projected Mt. Ca
  rmel 63\, Richland County 46). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-15-richland-county-at-mt-ca
  rmel
@@ -213,8 +213,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Mattoon at Richland County
-DESCRIPTION:Forecast: Mattoon 87% to win\, by about 16 (projected Richland 
- County 47\, Mattoon 64). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Mattoon 85% to win\, by about 15 (projected Richland 
+ County 48\, Mattoon 63). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-02-mattoon-at-richland-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mat
  toon-at-richland-county
@@ -240,8 +240,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Richland County at Mt. Vernon
-DESCRIPTION:Forecast: Mt. Vernon 95% to win\, by about 26 (projected Mt. Ve
- rnon 69\, Richland County 43). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Mt. Vernon 96% to win\, by about 28 (projected Mt. Ve
+ rnon 71\, Richland County 43). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-richland-county-at-mt-ve
  rnon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ric
@@ -267,7 +267,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Richland County at Dieterich
-DESCRIPTION:Forecast: Dieterich 86% to win\, by about 16 (projected Dieteri
+DESCRIPTION:Forecast: Dieterich 87% to win\, by about 16 (projected Dieteri
  ch 63\, Richland County 47). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-13-richland-county-at-dieteri
  ch
@@ -294,8 +294,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Richland County at Teutopolis
-DESCRIPTION:Forecast: Teutopolis 93% to win\, by about 22 (projected Teutop
- olis 67\, Richland County 44). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Teutopolis 91% to win\, by about 20 (projected Teutop
+ olis 66\, Richland County 45). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-19-richland-county-at-teuto
  polis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ric

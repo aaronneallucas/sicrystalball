@@ -174,7 +174,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Cisne vs. South Central
-DESCRIPTION:Forecast: South Central 53% to win\, by about 1 (projected Sout
+DESCRIPTION:Forecast: South Central 52% to win\, by about 1 (projected Sout
  h Central 56\, Cisne 55). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2026-12-28-cisne-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cis
@@ -200,9 +200,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:South Central at Cisne
-DESCRIPTION:Forecast: South Central 50% to win\, by about 0 (projected Cisn
- e 55\, South Central 56). Ratings through Dec. 22. https://aaronneallucas.
- github.io/sicrystalball/app/#game-2027-01-08-south-central-at-cisne
+DESCRIPTION:Forecast: Cisne 51% to win\, by about 0 (projected Cisne 56\, S
+ outh Central 55). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-08-south-central-at-cisne
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-sou
  th-central-at-cisne
 TRANSP:TRANSPARENT
@@ -213,7 +213,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Cisne at Hamilton County
-DESCRIPTION:Forecast: Hamilton County 77% to win\, by about 11 (projected H
+DESCRIPTION:Forecast: Hamilton County 77% to win\, by about 10 (projected H
  amilton County 59\, Cisne 49). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-09-cisne-at-hamilton-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-cis
@@ -265,9 +265,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Cisne at Red Hill
-DESCRIPTION:Forecast: Red Hill 75% to win\, by about 10 (projected Red Hill
-  61\, Cisne 52). Ratings through Dec. 22. https://aaronneallucas.github.io
- /sicrystalball/app/#game-2027-01-19-cisne-at-red-hill
+DESCRIPTION:Forecast: Red Hill 74% to win\, by about 9 (projected Red Hill 
+ 61\, Cisne 52). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2027-01-19-cisne-at-red-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-cis
  ne-at-red-hill
 TRANSP:TRANSPARENT
@@ -291,8 +291,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Cisne at Patoka/Odin
-DESCRIPTION:Forecast: Patoka/Odin 86% to win\, by about 16 (projected Patok
- a/Odin 62\, Cisne 47). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Patoka/Odin 83% to win\, by about 14 (projected Patok
+ a/Odin 61\, Cisne 48). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-29-cisne-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-cis
  ne-at-patoka-odin
@@ -344,7 +344,7 @@ DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Waltonville at Cisne
 DESCRIPTION:Forecast: Waltonville 96% to win\, by about 27 (projected Cisne
-  40\, Waltonville 68). Ratings through Dec. 22. https://aaronneallucas.git
+  41\, Waltonville 67). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-16-waltonville-at-cisne
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-wal
  tonville-at-cisne

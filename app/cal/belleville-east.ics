@@ -50,13 +50,25 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-bel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-18-belleville-east-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Edwardsville 53\, Belleville East 37
+DESCRIPTION:Belleville East at Edwardsville https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-18-belleville-east-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-bel
+ leville-east-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-13-belleville-althoff-at-belleville-east@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Belleville Althoff at Belleville East
-DESCRIPTION:Forecast: Belleville Althoff 70% to win\, by about 7 (projected
-  Belleville East 52\, Belleville Althoff 60). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: Belleville Althoff 59% to win\, by about 3 (projected
+  Belleville East 53\, Belleville Althoff 56). Ratings through Dec. 22. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bellevill
  e-althoff-at-belleville-east
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bel
@@ -69,10 +81,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Breese Central at Belleville East
-DESCRIPTION:Forecast: Breese Central 77% to win\, by about 10 (projected Be
- lleville East 50\, Breese Central 60). Ratings through Dec. 22. https://aa
- ronneallucas.github.io/sicrystalball/app/#game-2027-01-27-breese-central-a
- t-belleville-east
+DESCRIPTION:Forecast: Breese Central 67% to win\, by about 6 (projected Bel
+ leville East 51\, Breese Central 57). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-01-27-breese-central-at
+ -belleville-east
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-bre
  ese-central-at-belleville-east
 TRANSP:TRANSPARENT
@@ -83,8 +95,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Belleville East at Centralia
-DESCRIPTION:Forecast: Centralia 95% to win\, by about 25 (projected Central
- ia 68\, Belleville East 42). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Centralia 92% to win\, by about 21 (projected Central
+ ia 64\, Belleville East 44). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-16-belleville-east-at-central
  ia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bel

@@ -25,14 +25,26 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-18-mascoutah-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Belleville West 66\, Mascoutah 60 (OT)
+DESCRIPTION:Mascoutah at Belleville West https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-18-mascoutah-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mas
+ coutah-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-26-mascoutah-at-highland@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Mascoutah vs. Highland
-DESCRIPTION:Forecast: Mascoutah 84% to win\, by about 15 (projected Highlan
- d 49\, Mascoutah 63). Ratings through Dec. 22. https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-26-mascoutah-at-highland
+DESCRIPTION:Forecast: Mascoutah 55% to win\, by about 2 (projected Highland
+  57\, Mascoutah 58). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-26-mascoutah-at-highland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mas
  coutah-at-highland
 TRANSP:TRANSPARENT
@@ -43,10 +55,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Waterloo Gibault vs. Mascoutah
-DESCRIPTION:Forecast: Mascoutah 89% to win\, by about 19 (projected Mascout
- ah 60\, Waterloo Gibault 41). Ratings through Dec. 22. https://aaronneallu
- cas.github.io/sicrystalball/app/#game-2026-12-28-waterloo-gibault-at-masco
- utah
+DESCRIPTION:Forecast: Mascoutah 65% to win\, by about 5 (projected Mascouta
+ h 55\, Waterloo Gibault 49). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-28-waterloo-gibault-at-mascou
+ tah
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wat
  erloo-gibault-at-mascoutah
 TRANSP:TRANSPARENT
@@ -57,9 +69,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Mascoutah at Herrin
-DESCRIPTION:Forecast: Herrin 65% to win\, by about 6 (projected Herrin 59\,
-  Mascoutah 54). Ratings through Dec. 22. https://aaronneallucas.github.io/
- sicrystalball/app/#game-2027-02-13-mascoutah-at-herrin
+DESCRIPTION:Forecast: Herrin 89% to win\, by about 18 (projected Herrin 67\
+ , Mascoutah 49). Ratings through Dec. 22. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-13-mascoutah-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mas
  coutah-at-herrin
 TRANSP:TRANSPARENT

@@ -141,10 +141,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Waterloo Gibault vs. Mascoutah
-DESCRIPTION:Forecast: Mascoutah 89% to win\, by about 19 (projected Mascout
- ah 60\, Waterloo Gibault 41). Ratings through Dec. 22. https://aaronneallu
- cas.github.io/sicrystalball/app/#game-2026-12-28-waterloo-gibault-at-masco
- utah
+DESCRIPTION:Forecast: Mascoutah 65% to win\, by about 5 (projected Mascouta
+ h 55\, Waterloo Gibault 49). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-28-waterloo-gibault-at-mascou
+ tah
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wat
  erloo-gibault-at-mascoutah
 TRANSP:TRANSPARENT
@@ -155,8 +155,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Highland vs. Waterloo Gibault
-DESCRIPTION:Forecast: Highland 61% to win\, by about 4 (projected Waterloo 
- Gibault 50\, Highland 54). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Highland 60% to win\, by about 4 (projected Waterloo 
+ Gibault 51\, Highland 54). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2026-12-28-highland-at-waterloo-gibault
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-hig
  hland-at-waterloo-gibault
@@ -168,8 +168,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Waterloo Gibault at Cahokia
-DESCRIPTION:Forecast: Cahokia 82% to win\, by about 13 (projected Cahokia 5
- 7\, Waterloo Gibault 44). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Cahokia 77% to win\, by about 11 (projected Cahokia 5
+ 7\, Waterloo Gibault 46). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-05-waterloo-gibault-at-cahokia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-wat
  erloo-gibault-at-cahokia
@@ -195,9 +195,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Waterloo Gibault at Carlyle
-DESCRIPTION:Forecast: Carlyle 75% to win\, by about 10 (projected Carlyle 5
- 6\, Waterloo Gibault 46). Ratings through Dec. 22. https://aaronneallucas.
- github.io/sicrystalball/app/#game-2027-01-09-waterloo-gibault-at-carlyle
+DESCRIPTION:Forecast: Carlyle 75% to win\, by about 9 (projected Carlyle 56
+ \, Waterloo Gibault 46). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-01-09-waterloo-gibault-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-wat
  erloo-gibault-at-carlyle
 TRANSP:TRANSPARENT
@@ -208,7 +208,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Steeleville at Waterloo Gibault
-DESCRIPTION:Forecast: Waterloo Gibault 80% to win\, by about 12 (projected 
+DESCRIPTION:Forecast: Waterloo Gibault 81% to win\, by about 12 (projected 
  Waterloo Gibault 56\, Steeleville 43). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-01-15-steeleville-at-w
  aterloo-gibault
@@ -262,7 +262,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Waterloo Gibault at Red Bud
-DESCRIPTION:Forecast: Waterloo Gibault 56% to win\, by about 2 (projected R
+DESCRIPTION:Forecast: Waterloo Gibault 57% to win\, by about 2 (projected R
  ed Bud 48\, Waterloo Gibault 50). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-30-waterloo-gibault-at-r
  ed-bud
@@ -290,7 +290,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Civic Memorial at Waterloo Gibault
-DESCRIPTION:Forecast: Civic Memorial 72% to win\, by about 8 (projected Wat
+DESCRIPTION:Forecast: Civic Memorial 73% to win\, by about 8 (projected Wat
  erloo Gibault 45\, Civic Memorial 53). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-05-civic-memorial-a
  t-waterloo-gibault
@@ -319,7 +319,7 @@ DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Waterloo Gibault vs. Chester
 DESCRIPTION:Forecast: Chester 81% to win\, by about 13 (projected Chester 5
- 8\, Waterloo Gibault 45). Ratings through Dec. 22. https://aaronneallucas.
+ 8\, Waterloo Gibault 46). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-09-waterloo-gibault-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-wat
  erloo-gibault-at-chester
@@ -331,7 +331,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Festus (MO.) St. Pius X at Waterloo Gibault
-DESCRIPTION:Forecast: Waterloo Gibault 81% to win\, by about 13 (projected 
+DESCRIPTION:Forecast: Waterloo Gibault 82% to win\, by about 13 (projected 
  Waterloo Gibault 57\, Festus (MO.) St. Pius X 44). Ratings through Dec. 22
  . https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-fest
  us-mo-st-pius-x-at-waterloo-gibault
@@ -346,7 +346,7 @@ DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Waterloo Gibault at Columbia
 DESCRIPTION:Forecast: Columbia 77% to win\, by about 10 (projected Columbia
-  59\, Waterloo Gibault 48). Ratings through Dec. 22. https://aaronnealluca
+  59\, Waterloo Gibault 49). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-16-waterloo-gibault-at-columbia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-wat
  erloo-gibault-at-columbia

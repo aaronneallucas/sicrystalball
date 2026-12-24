@@ -38,6 +38,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-st-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-18-mascoutah-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Belleville West 66\, Mascoutah 60 (OT)
+DESCRIPTION:Mascoutah at Belleville West https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-18-mascoutah-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mas
+ coutah-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-belleville-west-at-webster-groves-mo@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261219

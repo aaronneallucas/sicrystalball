@@ -137,6 +137,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-st-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-18-mulberry-grove-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: St. Elmo/Brownstown 74\, Mulberry Grove 43
+DESCRIPTION:Mulberry Grove at St. Elmo/Brownstown https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-18-mulberry-grove-at-st-elmo-brown
+ stown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mul
+ berry-grove-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-hillsboro-at-st-elmo-brownstown@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261219
@@ -155,7 +168,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Oblong/Palestine/Hutsonville at St. Elmo/Brownstown
-DESCRIPTION:Forecast: St. Elmo/Brownstown 95% to win\, by about 26 (project
+DESCRIPTION:Forecast: St. Elmo/Brownstown 95% to win\, by about 25 (project
  ed St. Elmo/Brownstown 68\, Oblong/Palestine/Hutsonville 43). Ratings thro
  ugh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027
  -01-05-oblong-palestine-hutsonville-at-st-elmo-brownstown
@@ -169,8 +182,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Okaw Valley at St. Elmo/Brownstown
-DESCRIPTION:Forecast: St. Elmo/Brownstown 93% to win\, by about 23 (project
- ed St. Elmo/Brownstown 68\, Okaw Valley 45). Ratings through Dec. 22. http
+DESCRIPTION:Forecast: St. Elmo/Brownstown 93% to win\, by about 22 (project
+ ed St. Elmo/Brownstown 67\, Okaw Valley 45). Ratings through Dec. 22. http
  s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-okaw-valle
  y-at-st-elmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-oka
@@ -184,8 +197,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:St. Elmo/Brownstown at Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 58% to win\, by about 3 
- (projected Windsor/Stewardson-Strasburg 61\, St. Elmo/Brownstown 58). Rati
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 66% to win\, by about 6 
+ (projected Windsor/Stewardson-Strasburg 63\, St. Elmo/Brownstown 57). Rati
  ngs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#g
  ame-2027-01-08-st-elmo-brownstown-at-windsor-stewardson-strasburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-st-
@@ -198,7 +211,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:St. Elmo/Brownstown at Cumberland
-DESCRIPTION:Forecast: Cumberland 52% to win\, by about 1 (projected Cumberl
+DESCRIPTION:Forecast: Cumberland 55% to win\, by about 2 (projected Cumberl
  and 56\, St. Elmo/Brownstown 55). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-12-st-elmo-brownstown-at
  -cumberland
@@ -212,8 +225,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Patoka/Odin at St. Elmo/Brownstown
-DESCRIPTION:Forecast: Patoka/Odin 59% to win\, by about 3 (projected St. El
- mo/Brownstown 54\, Patoka/Odin 57). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Patoka/Odin 55% to win\, by about 2 (projected St. El
+ mo/Brownstown 55\, Patoka/Odin 57). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-15-patoka-odin-at-st-e
  lmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-pat
@@ -226,8 +239,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270116T160000
 DTEND;TZID=America/Chicago:20270116T170030
 SUMMARY:Vandalia at St. Elmo/Brownstown
-DESCRIPTION:Forecast: Vandalia 80% to win\, by about 12 (projected St. Elmo
- /Brownstown 53\, Vandalia 65). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Vandalia 81% to win\, by about 13 (projected St. Elmo
+ /Brownstown 53\, Vandalia 66). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-16-vandalia-at-st-elmo-brow
  nstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-van
@@ -240,8 +253,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Martinsville at St. Elmo/Brownstown
-DESCRIPTION:Forecast: St. Elmo/Brownstown 93% to win\, by about 22 (project
- ed St. Elmo/Brownstown 67\, Martinsville 45). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: St. Elmo/Brownstown 92% to win\, by about 21 (project
+ ed St. Elmo/Brownstown 67\, Martinsville 46). Ratings through Dec. 22. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-martinsvi
  lle-at-st-elmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-mar
@@ -254,8 +267,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:St. Elmo/Brownstown at Mulberry Grove
-DESCRIPTION:Forecast: St. Elmo/Brownstown 99% to win\, by about 38 (project
- ed Mulberry Grove 37\, St. Elmo/Brownstown 75). Ratings through Dec. 22. h
+DESCRIPTION:Forecast: St. Elmo/Brownstown 98% to win\, by about 36 (project
+ ed Mulberry Grove 38\, St. Elmo/Brownstown 75). Ratings through Dec. 22. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-st-elmo
  -brownstown-at-mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-st-
@@ -268,7 +281,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Dieterich at St. Elmo/Brownstown
-DESCRIPTION:Forecast: Dieterich 86% to win\, by about 16 (projected St. Elm
+DESCRIPTION:Forecast: Dieterich 87% to win\, by about 17 (projected St. Elm
  o/Brownstown 49\, Dieterich 65). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-02-dieterich-at-st-elmo-b
  rownstown
@@ -282,7 +295,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:St. Elmo/Brownstown at Edinburg/South Fork
-DESCRIPTION:Forecast: Edinburg/South Fork 60% to win\, by about 4 (projecte
+DESCRIPTION:Forecast: Edinburg/South Fork 61% to win\, by about 4 (projecte
  d Edinburg/South Fork 57\, St. Elmo/Brownstown 53). Ratings through Dec. 2
  2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st-
  elmo-brownstown-at-edinburg-south-fork
@@ -296,7 +309,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:South Central at St. Elmo/Brownstown
-DESCRIPTION:Forecast: St. Elmo/Brownstown 77% to win\, by about 10 (project
+DESCRIPTION:Forecast: St. Elmo/Brownstown 76% to win\, by about 10 (project
  ed St. Elmo/Brownstown 62\, South Central 52). Ratings through Dec. 22. ht
  tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-south-ce
  ntral-at-st-elmo-brownstown
@@ -310,8 +323,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:St. Elmo/Brownstown at Sandoval
-DESCRIPTION:Forecast: St. Elmo/Brownstown 91% to win\, by about 21 (project
- ed Sandoval 49\, St. Elmo/Brownstown 70). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: St. Elmo/Brownstown 91% to win\, by about 20 (project
+ ed Sandoval 49\, St. Elmo/Brownstown 69). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-st-elmo-brown
  stown-at-sandoval
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-st-
@@ -324,7 +337,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Altamont at St. Elmo/Brownstown
-DESCRIPTION:Forecast: Altamont 82% to win\, by about 13 (projected St. Elmo
+DESCRIPTION:Forecast: Altamont 83% to win\, by about 14 (projected St. Elmo
  /Brownstown 50\, Altamont 63). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-12-altamont-at-st-elmo-brow
  nstown
@@ -339,7 +352,7 @@ DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:St. Elmo/Brownstown at Ramsey
 DESCRIPTION:Forecast: St. Elmo/Brownstown 98% to win\, by about 36 (project
- ed Ramsey 40\, St. Elmo/Brownstown 76). Ratings through Dec. 22. https://a
+ ed Ramsey 40\, St. Elmo/Brownstown 75). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-02-16-st-elmo-brownst
  own-at-ramsey
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-st-
@@ -352,8 +365,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:CHBC at St. Elmo/Brownstown
-DESCRIPTION:Forecast: St. Elmo/Brownstown 61% to win\, by about 4 (projecte
- d St. Elmo/Brownstown 60\, CHBC 56). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: St. Elmo/Brownstown 58% to win\, by about 3 (projecte
+ d St. Elmo/Brownstown 60\, CHBC 57). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-02-19-chbc-at-st-elmo-br
  ownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-chb
@@ -367,10 +380,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Cowden-Herrick/Beecher City at St. Elmo/Brownstown
-DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 59% to win\, by about 3 (
- projected St. Elmo/Brownstown 57\, Cowden-Herrick/Beecher City 60). Rating
- s through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#gam
- e-2027-02-19-cowden-herrick-beecher-city-at-st-elmo-brownstown
+DESCRIPTION:Forecast: St. Elmo/Brownstown 72% to win\, by about 8 (projecte
+ d St. Elmo/Brownstown 64\, Cowden-Herrick/Beecher City 55). Ratings throug
+ h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
+ 2-19-cowden-herrick-beecher-city-at-st-elmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cow
  den-herrick-beecher-city-at-st-elmo-brownstown
 TRANSP:TRANSPARENT

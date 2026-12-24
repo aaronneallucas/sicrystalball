@@ -98,6 +98,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-hig
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-18-payson-seymour-at-highland@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Highland 64\, Payson-Seymour 57
+DESCRIPTION:Payson-Seymour at Highland https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-18-payson-seymour-at-highland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pay
+ son-seymour-at-highland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-highland-at-greenville@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261219T163000
@@ -127,9 +139,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Mascoutah vs. Highland
-DESCRIPTION:Forecast: Mascoutah 84% to win\, by about 15 (projected Highlan
- d 49\, Mascoutah 63). Ratings through Dec. 22. https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-26-mascoutah-at-highland
+DESCRIPTION:Forecast: Mascoutah 55% to win\, by about 2 (projected Highland
+  57\, Mascoutah 58). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-26-mascoutah-at-highland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mas
  coutah-at-highland
 TRANSP:TRANSPARENT
@@ -140,8 +152,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Highland vs. Waterloo Gibault
-DESCRIPTION:Forecast: Highland 61% to win\, by about 4 (projected Waterloo 
- Gibault 50\, Highland 54). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Highland 60% to win\, by about 4 (projected Waterloo 
+ Gibault 51\, Highland 54). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2026-12-28-highland-at-waterloo-gibault
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-hig
  hland-at-waterloo-gibault
@@ -154,7 +166,7 @@ DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Highland at Wesclin
 DESCRIPTION:Forecast: Wesclin 95% to win\, by about 26 (projected Wesclin 7
- 0\, Highland 44). Ratings through Dec. 22. https://aaronneallucas.github.i
+ 1\, Highland 44). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-02-highland-at-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-hig
  hland-at-wesclin
@@ -166,7 +178,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Highland at Waterloo
-DESCRIPTION:Forecast: Waterloo 54% to win\, by about 1 (projected Waterloo 
+DESCRIPTION:Forecast: Waterloo 55% to win\, by about 2 (projected Waterloo 
  58\, Highland 57). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-16-highland-at-waterloo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hig

@@ -37,6 +37,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-bel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-18-carbondale-at-marion@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Marion 71\, Carbondale 37
+DESCRIPTION:Carbondale at Marion https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-18-carbondale-at-marion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-car
+ bondale-at-marion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-harrisburg-at-marion@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261219
@@ -66,8 +78,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Marion at Mounds Meridian
-DESCRIPTION:Forecast: Marion 98% to win\, by about 34 (projected Mounds Mer
- idian 40\, Marion 74). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Marion 99% to win\, by about 41 (projected Mounds Mer
+ idian 37\, Marion 77). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-12-marion-at-mounds-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mar
  ion-at-mounds-meridian
@@ -79,9 +91,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Marion at Breese Mater Dei
-DESCRIPTION:Forecast: Marion 68% to win\, by about 6 (projected Breese Mate
- r Dei 53\, Marion 59). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2027-02-12-marion-at-breese-mater-dei
+DESCRIPTION:Forecast: Marion 82% to win\, by about 13 (projected Breese Mat
+ er Dei 50\, Marion 63). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-02-12-marion-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
  ion-at-breese-mater-dei
 TRANSP:TRANSPARENT
@@ -92,9 +104,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Herrin at Marion
-DESCRIPTION:Forecast: Marion 62% to win\, by about 4 (projected Marion 60\,
-  Herrin 55). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
- rystalball/app/#game-2027-02-16-herrin-at-marion
+DESCRIPTION:Forecast: Marion 79% to win\, by about 11 (projected Marion 63\
+ , Herrin 52). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2027-02-16-herrin-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-her
  rin-at-marion
 TRANSP:TRANSPARENT

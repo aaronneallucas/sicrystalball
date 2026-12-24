@@ -144,7 +144,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270116T143000
 DTEND;TZID=America/Chicago:20270116T153030
 SUMMARY:Marshall vs. South Central
-DESCRIPTION:Forecast: South Central 66% to win\, by about 6 (projected Sout
+DESCRIPTION:Forecast: South Central 65% to win\, by about 6 (projected Sout
  h Central 54\, Marshall 48). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-16-marshall-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-mar
@@ -158,7 +158,7 @@ DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Cumberland vs. Marshall
 DESCRIPTION:Forecast: Cumberland 85% to win\, by about 15 (projected Marsha
- ll 43\, Cumberland 57). Ratings through Dec. 22. https://aaronneallucas.gi
+ ll 42\, Cumberland 58). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-19-cumberland-at-marshall
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-cum
  berland-at-marshall
@@ -239,8 +239,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Marshall at Teutopolis
-DESCRIPTION:Forecast: Teutopolis 99% to win\, by about 39 (projected Teutop
- olis 72\, Marshall 33). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Teutopolis 99% to win\, by about 37 (projected Teutop
+ olis 71\, Marshall 34). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-12-marshall-at-teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
  shall-at-teutopolis

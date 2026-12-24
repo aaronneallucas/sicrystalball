@@ -562,13 +562,16 @@ season,date,home,away,home_score,away_score,winner,site,ot,score_source,site_sou
 2026-27,2026-12-18,,,,,Alton Marquette,unknown,,A Baseline View,,,Alton Marquette,76,Edwardsville Metro-East Lutheran,32
 2026-27,2026-12-18,Anna-Jonesboro,Benton,63,46,Anna-Jonesboro,home,,A Baseline View,A Baseline View schedule,match,Anna-Jonesboro,63,Benton,46
 2026-27,2026-12-18,Belleville Althoff,Maryville Christian,42,39,Belleville Althoff,home,,A Baseline View,IHSA,match,Belleville Althoff,42,Maryville Christian,39
+2026-27,2026-12-18,Belleville West,Mascoutah,66,60,Belleville West,home,OT,A Baseline View,IHSA (Belleville West HS),match,Belleville West,66,Mascoutah,60
 2026-27,2026-12-18,,,,,Cairo,unknown,,A Baseline View,,,Cairo,88,Fulton County (KY.),60
 2026-27,2026-12-18,Carlinville,Pana,32,47,Pana,home,,A Baseline View,IHSA (Carlinville High School),match,Carlinville,32,Pana,47
 2026-27,2026-12-18,Carlyle,Wesclin,42,63,Wesclin,home,,A Baseline View,IHSA (MEGA NIGHT),,Carlyle,42,Wesclin,63
 2026-27,2026-12-18,Carrier Mills-Stonefort,Pope County,23,50,Pope County,home,,A Baseline View,IHSA,match,Carrier Mills-Stonefort,23,Pope County,50
 2026-27,2026-12-18,,,,,Centralia,unknown,,A Baseline View,,,Centralia,68,Breese Central,34
 2026-27,2026-12-18,,,,,Chester,unknown,,A Baseline View,,,Chester,52,Red Bud,25
+2026-27,2026-12-18,Collinsville,Granite City,45,64,Granite City,home,,A Baseline View,IHSA (Collinsville High School),match,Collinsville,45,Granite City,64
 2026-27,2026-12-18,,,,,Dongola,unknown,,A Baseline View,,,Dongola,63,Eagle Ridge (MO.),39
+2026-27,2026-12-18,,,,,Edwardsville,unknown,,A Baseline View,,,Edwardsville,53,Belleville East,37
 2026-27,2026-12-18,Effingham St. Anthony,Dieterich,56,41,Effingham St. Anthony,home,,A Baseline View,IHSA,match,Effingham St. Anthony,56,Dieterich,41
 2026-27,2026-12-18,Fairfield,Casey-Westfield,60,54,Fairfield,home,,A Baseline View,IHSA,match,Fairfield,60,Casey-Westfield,54
 2026-27,2026-12-18,Flora,Eldorado,63,49,Flora,home,,A Baseline View,IHSA,match,Flora,63,Eldorado,49
@@ -579,12 +582,16 @@ season,date,home,away,home_score,away_score,winner,site,ot,score_source,site_sou
 2026-27,2026-12-18,,,,,Greenville,unknown,,A Baseline View,,,Greenville,75,Hillsboro,50
 2026-27,2026-12-18,,,,,Hamilton County,unknown,,A Baseline View,,,Hamilton County,48,Carmi-White County,35
 2026-27,2026-12-18,Harrisburg,Massac County,62,76,Massac County,home,,A Baseline View,A Baseline View schedule,match,Harrisburg,62,Massac County,76
+2026-27,2026-12-18,Highland,Payson-Seymour,64,57,Highland,home,,A Baseline View,IHSA,match,Highland,64,Payson-Seymour,57
+2026-27,2026-12-18,,,,,Holy Cross (NY.),neutral,,A Baseline View,,,Holy Cross (NY.),66,East St. Louis,64
 2026-27,2026-12-18,,,,,Jerseyville,neutral,,A Baseline View,IHSA (Jersey Community High School),match,Jerseyville,66,Columbia,60
 2026-27,2026-12-18,Joppa-Maple Grove,Carterville Agape Christian,34,72,Carterville Agape Christian,home,,A Baseline View,IHSA,,Joppa-Maple Grove,34,Carterville Agape Christian,72
 2026-27,2026-12-18,Lebanon,Marissa/Coulterville,54,51,Lebanon,home,,A Baseline View,IHSA,match,Lebanon,54,Marissa/Coulterville,51
 2026-27,2026-12-18,,,,,Macon Meridian,unknown,,A Baseline View,,,Macon Meridian,48,Tri-City/Sangamon Valley,45
+2026-27,2026-12-18,Marion,Carbondale,71,37,Marion,home,,A Baseline View,IHSA (Marion High School),match,Marion,71,Carbondale,37
 2026-27,2026-12-18,Marshall,Lawrenceville,31,47,Lawrenceville,home,,A Baseline View,IHSA,match,Marshall,31,Lawrenceville,47
 2026-27,2026-12-18,,,,,Mounds Meridian,unknown,,A Baseline View,,,Mounds Meridian,63,Shawnee,37
+2026-27,2026-12-18,Mt. Vernon,Cahokia,77,49,Mt. Vernon,home,,A Baseline View,IHSA,match,Mt. Vernon,77,Cahokia,49
 2026-27,2026-12-18,Murphysboro,Herrin,50,40,Murphysboro,home,,A Baseline View,A Baseline View schedule,match,Murphysboro,50,Herrin,40
 2026-27,2026-12-18,Nashville,West Frankfort,64,43,Nashville,home,,A Baseline View,A Baseline View schedule,,Nashville,64,West Frankfort,43
 2026-27,2026-12-18,New Athens,Dupo,62,32,New Athens,home,,A Baseline View,IHSA,,New Athens,62,Dupo,32
@@ -593,6 +600,7 @@ season,date,home,away,home_score,away_score,winner,site,ot,score_source,site_sou
 2026-27,2026-12-18,Norris City-Omaha-Enfield,Hardin County,70,53,Norris City-Omaha-Enfield,home,,A Baseline View,IHSA,match,Norris City-Omaha-Enfield,70,Hardin County,53
 2026-27,2026-12-18,,,,,North Clay,unknown,,A Baseline View,,,North Clay,70,Webber Township,64
 2026-27,2026-12-18,North Mac,Vandalia,58,60,Vandalia,home,,A Baseline View,IHSA,match,North Mac,58,Vandalia,60
+2026-27,2026-12-18,O'Fallon First Baptist Academy,Mt. Olive,36,41,Mt. Olive,home,,A Baseline View,IHSA,match,O'Fallon First Baptist Academy,36,Mt. Olive,41
 2026-27,2026-12-18,Okaw Valley,Central A&M,35,68,Central A&M,home,,A Baseline View,IHSA,match,Okaw Valley,35,Central A&M,68
 2026-27,2026-12-18,Okawville,Sparta,56,78,Sparta,home,,A Baseline View,IHSA,match,Okawville,56,Sparta,78
 2026-27,2026-12-18,Paris,Richland County,51,48,Paris,home,,A Baseline View,IHSA,match,Paris,51,Richland County,48
@@ -600,16 +608,20 @@ season,date,home,away,home_score,away_score,winner,site,ot,score_source,site_sou
 2026-27,2026-12-18,Roxana,Lovejoy,80,55,Roxana,home,,A Baseline View,IHSA,match,Roxana,80,Lovejoy,55
 2026-27,2026-12-18,Salem,Carterville,67,52,Salem,home,,A Baseline View,A Baseline View schedule,match,Salem,67,Carterville,52
 2026-27,2026-12-18,Sesser-Valier,Christopher,52,26,Sesser-Valier,home,,A Baseline View,IHSA,match,Sesser-Valier,52,Christopher,26
+2026-27,2026-12-18,Shelbyville,Sullivan,57,60,Sullivan,home,,A Baseline View,IHSA,match,Shelbyville,57,Sullivan,60
 2026-27,2026-12-18,South Central,Martinsville,71,52,South Central,home,,A Baseline View,IHSA,match,South Central,71,Martinsville,52
 2026-27,2026-12-18,Springfield Calvary,Bunker Hill,30,61,Bunker Hill,home,,A Baseline View,IHSA (Calvary Academy),match,Springfield Calvary,30,Bunker Hill,61
+2026-27,2026-12-18,St. Elmo/Brownstown,Mulberry Grove,74,43,St. Elmo/Brownstown,home,,A Baseline View,A Baseline View schedule,match,St. Elmo/Brownstown,74,Mulberry Grove,43
 2026-27,2026-12-18,,,,,St. Joseph-Ogden,unknown,,A Baseline View,,,St. Joseph-Ogden,60,Normal U-High,53
 2026-27,2026-12-18,Staunton,Litchfield,89,30,Staunton,home,,A Baseline View,IHSA (Staunton Ball Fields),match,Staunton,89,Litchfield,30
 2026-27,2026-12-18,Tolono Unity,Pleasant Plains,59,47,Tolono Unity,home,,A Baseline View,IHSA (** @Osborn Gym - Unity HS **),match,Tolono Unity,59,Pleasant Plains,47
+2026-27,2026-12-18,,,,,Triad,unknown,,A Baseline View,,,Triad,61,Alton,57
 2026-27,2026-12-18,Tuscola,Altamont,71,78,Altamont,home,,A Baseline View,IHSA,match,Tuscola,71,Altamont,78
 2026-27,2026-12-18,Ullin Century,Elverado,81,54,Ullin Century,home,,A Baseline View,IHSA,match,Ullin Century,81,Elverado,54
 2026-27,2026-12-18,,,,,Waltonville,unknown,,A Baseline View,,,Waltonville,54,Woodlawn,51
 2026-27,2026-12-18,Waterloo Gibault,Breese Mater Dei,35,49,Breese Mater Dei,home,,A Baseline View,IHSA,match,Waterloo Gibault,35,Breese Mater Dei,49
 2026-27,2026-12-18,,,,,Wayne City,unknown,,A Baseline View,,,Wayne City,63,Grayville,34
+2026-27,2026-12-18,,,,,Windsor/Stewardson-Strasburg,neutral,,A Baseline View,,,Windsor/Stewardson-Strasburg,79,Cowden-Herrick/Beecher City,50
 2026-27,2026-12-18,Zeigler-Royalton,Johnston City,69,50,Zeigler-Royalton,home,,A Baseline View,IHSA,match,Zeigler-Royalton,69,Johnston City,50
 2026-27,2026-12-19,Arthur Okaw Christian,Macon Meridian,68,65,Arthur Okaw Christian,home,,A Baseline View,A Baseline View schedule,,Arthur Okaw Christian,68,Macon Meridian,65
 2026-27,2026-12-19,,,,,Breese Mater Dei,neutral,,A Baseline View,,,Breese Mater Dei,67,Richland County,46

@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-18-belleville-east-at-edwardsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Edwardsville 53\, Belleville East 37
+DESCRIPTION:Belleville East at Edwardsville https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-18-belleville-east-at-edwardsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-bel
+ leville-east-at-edwardsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-teutopolis-at-edwardsville@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261219T180000
@@ -42,8 +54,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Edwardsville at Freeburg
-DESCRIPTION:Forecast: Edwardsville 95% to win\, by about 26 (projected Free
- burg 36\, Edwardsville 62). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Edwardsville 93% to win\, by about 23 (projected Free
+ burg 37\, Edwardsville 60). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-16-edwardsville-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-edw
  ardsville-at-freeburg

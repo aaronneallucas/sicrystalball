@@ -37,6 +37,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-cha
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-18-cahokia-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Mt. Vernon 77\, Cahokia 49
+DESCRIPTION:Cahokia at Mt. Vernon https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-18-cahokia-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-cah
+ okia-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-breese-central-at-mt-vernon@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261219T183000
@@ -66,8 +78,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Murphysboro at Mt. Vernon
-DESCRIPTION:Forecast: Mt. Vernon 66% to win\, by about 6 (projected Mt. Ver
- non 59\, Murphysboro 53). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Mt. Vernon 70% to win\, by about 7 (projected Mt. Ver
+ non 60\, Murphysboro 53). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-09-murphysboro-at-mt-vernon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mur
  physboro-at-mt-vernon
@@ -79,8 +91,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Richland County at Mt. Vernon
-DESCRIPTION:Forecast: Mt. Vernon 95% to win\, by about 26 (projected Mt. Ve
- rnon 69\, Richland County 43). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Mt. Vernon 96% to win\, by about 28 (projected Mt. Ve
+ rnon 71\, Richland County 43). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-richland-county-at-mt-ve
  rnon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ric
@@ -93,8 +105,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Mt. Vernon at Belleville Althoff
-DESCRIPTION:Forecast: Mt. Vernon 64% to win\, by about 5 (projected Bellevi
- lle Althoff 53\, Mt. Vernon 59). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Mt. Vernon 68% to win\, by about 6 (projected Bellevi
+ lle Althoff 53\, Mt. Vernon 60). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-17-mt-vernon-at-bellevill
  e-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-mt-
@@ -107,9 +119,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Mt. Vernon at Cairo
-DESCRIPTION:Forecast: Mt. Vernon 74% to win\, by about 9 (projected Cairo 5
- 7\, Mt. Vernon 66). Ratings through Dec. 22. https://aaronneallucas.github
- .io/sicrystalball/app/#game-2027-02-19-mt-vernon-at-cairo
+DESCRIPTION:Forecast: Mt. Vernon 78% to win\, by about 11 (projected Cairo 
+ 57\, Mt. Vernon 67). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-02-19-mt-vernon-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-mt-
  vernon-at-cairo
 TRANSP:TRANSPARENT

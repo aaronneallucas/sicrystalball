@@ -183,7 +183,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Dupo at East Alton-Wood River
-DESCRIPTION:Forecast: East Alton-Wood River 82% to win\, by about 13 (proje
+DESCRIPTION:Forecast: East Alton-Wood River 81% to win\, by about 13 (proje
  cted East Alton-Wood River 57\, Dupo 44). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-dupo-at-east-
  alton-wood-river
@@ -212,7 +212,7 @@ DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:East Alton-Wood River at Wesclin
 DESCRIPTION:Forecast: Wesclin >99% to win\, by about 48 (projected Wesclin 
- 77\, East Alton-Wood River 29). Ratings through Dec. 22. https://aaronneal
+ 78\, East Alton-Wood River 29). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-12-east-alton-wood-river-a
  t-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-eas
@@ -226,7 +226,7 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:East Alton-Wood River at Carlyle
 DESCRIPTION:Forecast: Carlyle 96% to win\, by about 28 (projected Carlyle 6
- 6\, East Alton-Wood River 39). Ratings through Dec. 22. https://aaronneall
+ 6\, East Alton-Wood River 38). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-15-east-alton-wood-river-at
  -carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-eas
@@ -239,10 +239,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:East Alton-Wood River at Lebanon
-DESCRIPTION:Forecast: East Alton-Wood River 50% to win\, by about 0 (projec
- ted Lebanon 52\, East Alton-Wood River 52). Ratings through Dec. 22. https
- ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-east-alton-
- wood-river-at-lebanon
+DESCRIPTION:Forecast: Lebanon 50% to win\, by about 0 (projected Lebanon 52
+ \, East Alton-Wood River 52). Ratings through Dec. 22. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-01-20-east-alton-wood-river-at-
+ lebanon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-eas
  t-alton-wood-river-at-lebanon
 TRANSP:TRANSPARENT
@@ -267,8 +267,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Mulberry Grove at East Alton-Wood River
-DESCRIPTION:Forecast: East Alton-Wood River 90% to win\, by about 20 (proje
- cted East Alton-Wood River 61\, Mulberry Grove 41). Ratings through Dec. 2
+DESCRIPTION:Forecast: East Alton-Wood River 89% to win\, by about 18 (proje
+ cted East Alton-Wood River 61\, Mulberry Grove 42). Ratings through Dec. 2
  2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-mul
  berry-grove-at-east-alton-wood-river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-mul
@@ -295,8 +295,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:East Alton-Wood River at Gillespie
-DESCRIPTION:Forecast: East Alton-Wood River 69% to win\, by about 7 (projec
- ted Gillespie 45\, East Alton-Wood River 52). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: East Alton-Wood River 68% to win\, by about 6 (projec
+ ted Gillespie 46\, East Alton-Wood River 52). Ratings through Dec. 22. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-east-alto
  n-wood-river-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-eas
@@ -309,8 +309,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:East Alton-Wood River at Mt. Olive
-DESCRIPTION:Forecast: East Alton-Wood River 91% to win\, by about 20 (proje
- cted Mt. Olive 40\, East Alton-Wood River 60). Ratings through Dec. 22. ht
+DESCRIPTION:Forecast: East Alton-Wood River 88% to win\, by about 18 (proje
+ cted Mt. Olive 41\, East Alton-Wood River 58). Ratings through Dec. 22. ht
  tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-east-alt
  on-wood-river-at-mt-olive
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-eas
@@ -323,7 +323,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Sparta at East Alton-Wood River
-DESCRIPTION:Forecast: Sparta >99% to win\, by about 50 (projected East Alto
+DESCRIPTION:Forecast: Sparta >99% to win\, by about 51 (projected East Alto
  n-Wood River 31\, Sparta 81). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-02-sparta-at-east-alton-wood
  -river
@@ -353,7 +353,7 @@ DTSTART;TZID=America/Chicago:20270206T193000
 DTEND;TZID=America/Chicago:20270206T203030
 SUMMARY:Piasa Southwestern at East Alton-Wood River
 DESCRIPTION:Forecast: Piasa Southwestern 98% to win\, by about 34 (projecte
- d East Alton-Wood River 32\, Piasa Southwestern 66). Ratings through Dec. 
+ d East Alton-Wood River 31\, Piasa Southwestern 66). Ratings through Dec. 
  22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-pi
  asa-southwestern-at-east-alton-wood-river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-pia
@@ -366,7 +366,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Red Bud at East Alton-Wood River
-DESCRIPTION:Forecast: Red Bud 83% to win\, by about 14 (projected East Alto
+DESCRIPTION:Forecast: Red Bud 84% to win\, by about 14 (projected East Alto
  n-Wood River 43\, Red Bud 57). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-red-bud-at-east-alton-wo
  od-river
@@ -381,8 +381,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:East Alton-Wood River at Marissa/Coulterville
-DESCRIPTION:Forecast: Marissa/Coulterville 77% to win\, by about 10 (projec
- ted Marissa/Coulterville 56\, East Alton-Wood River 46). Ratings through D
+DESCRIPTION:Forecast: Marissa/Coulterville 77% to win\, by about 11 (projec
+ ted Marissa/Coulterville 57\, East Alton-Wood River 46). Ratings through D
  ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-1
  0-east-alton-wood-river-at-marissa-coulterville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-eas
@@ -395,7 +395,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Ramsey at East Alton-Wood River
-DESCRIPTION:Forecast: East Alton-Wood River 89% to win\, by about 18 (proje
+DESCRIPTION:Forecast: East Alton-Wood River 88% to win\, by about 18 (proje
  cted East Alton-Wood River 62\, Ramsey 44). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-ramsey-at-e
  ast-alton-wood-river

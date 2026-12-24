@@ -25,6 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-18-cahokia-at-mt-vernon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Mt. Vernon 77\, Cahokia 49
+DESCRIPTION:Cahokia at Mt. Vernon https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-18-cahokia-at-mt-vernon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-cah
+ okia-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-cahokia-at-centralia@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261219T200000
@@ -54,8 +66,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Waterloo Gibault at Cahokia
-DESCRIPTION:Forecast: Cahokia 82% to win\, by about 13 (projected Cahokia 5
- 7\, Waterloo Gibault 44). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Cahokia 77% to win\, by about 11 (projected Cahokia 5
+ 7\, Waterloo Gibault 46). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-05-waterloo-gibault-at-cahokia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-wat
  erloo-gibault-at-cahokia
@@ -67,8 +79,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Cahokia at Jerseyville
-DESCRIPTION:Forecast: Cahokia 86% to win\, by about 16 (projected Jerseyvil
- le 45\, Cahokia 60). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Cahokia 82% to win\, by about 13 (projected Jerseyvil
+ le 47\, Cahokia 60). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-18-cahokia-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-cah
  okia-at-jerseyville
@@ -80,8 +92,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Cahokia at Waterloo
-DESCRIPTION:Forecast: Cahokia 69% to win\, by about 7 (projected Waterloo 5
- 2\, Cahokia 59). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Cahokia 62% to win\, by about 4 (projected Waterloo 5
+ 4\, Cahokia 58). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-09-cahokia-at-waterloo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-cah
  okia-at-waterloo
@@ -93,8 +105,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Breese Mater Dei at Cahokia
-DESCRIPTION:Forecast: Breese Mater Dei 66% to win\, by about 6 (projected C
- ahokia 52\, Breese Mater Dei 58). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Breese Mater Dei 73% to win\, by about 9 (projected C
+ ahokia 52\, Breese Mater Dei 60). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-18-breese-mater-dei-at-c
  ahokia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-bre

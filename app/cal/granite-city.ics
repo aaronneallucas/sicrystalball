@@ -89,15 +89,27 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-edw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-18-granite-city-at-collinsville@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Granite City 64\, Collinsville 45
+DESCRIPTION:Granite City at Collinsville https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-18-granite-city-at-collinsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-gra
+ nite-city-at-collinsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-26-granite-city-at-belleville-althoff@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Granite City at Belleville Althoff
-DESCRIPTION:Forecast: Belleville Althoff 52% to win\, by about 0 (projected
-  Belleville Althoff 57\, Granite City 57). Ratings through Dec. 22. https:
- //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-granite-city
- -at-belleville-althoff
+DESCRIPTION:Forecast: Granite City 54% to win\, by about 1 (projected Belle
+ ville Althoff 56\, Granite City 58). Ratings through Dec. 22. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-26-granite-city-at-be
+ lleville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-gra
  nite-city-at-belleville-althoff
 TRANSP:TRANSPARENT
@@ -108,8 +120,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Granite City at Freeburg
-DESCRIPTION:Forecast: Granite City 70% to win\, by about 7 (projected Freeb
- urg 51\, Granite City 58). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Granite City 75% to win\, by about 9 (projected Freeb
+ urg 49\, Granite City 59). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-16-granite-city-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gra
  nite-city-at-freeburg

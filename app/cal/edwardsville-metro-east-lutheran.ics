@@ -145,8 +145,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Jerseyville at Edwardsville Metro-East Lutheran
-DESCRIPTION:Forecast: Jerseyville 84% to win\, by about 15 (projected Edwar
- dsville Metro-East Lutheran 47\, Jerseyville 62). Ratings through Dec. 22.
+DESCRIPTION:Forecast: Jerseyville 84% to win\, by about 14 (projected Edwar
+ dsville Metro-East Lutheran 47\, Jerseyville 61). Ratings through Dec. 22.
   https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-jerse
  yville-at-edwardsville-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-jer
@@ -175,7 +175,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Sparta at Edwardsville Metro-East Lutheran
-DESCRIPTION:Forecast: Sparta >99% to win\, by about 53 (projected Edwardsvi
+DESCRIPTION:Forecast: Sparta >99% to win\, by about 52 (projected Edwardsvi
  lle Metro-East Lutheran 33\, Sparta 86). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-sparta-at-edwa
  rdsville-metro-east-lutheran
@@ -205,7 +205,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Centralia CORL at Edwardsville Metro-East Lutheran
-DESCRIPTION:Forecast: Centralia CORL 74% to win\, by about 9 (projected Edw
+DESCRIPTION:Forecast: Centralia CORL 73% to win\, by about 8 (projected Edw
  ardsville Metro-East Lutheran 49\, Centralia CORL 57). Ratings through Dec
  . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-
  centralia-corl-at-edwardsville-metro-east-lutheran
@@ -235,10 +235,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Edwardsville Metro-East Lutheran at Collinsville
-DESCRIPTION:Forecast: Collinsville >99% to win\, by about 49 (projected Col
- linsville 80\, Edwardsville Metro-East Lutheran 31). Ratings through Dec. 
- 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-ed
- wardsville-metro-east-lutheran-at-collinsville
+DESCRIPTION:Forecast: Collinsville 99% to win\, by about 40 (projected Coll
+ insville 75\, Edwardsville Metro-East Lutheran 36). Ratings through Dec. 2
+ 2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
+ ardsville-metro-east-lutheran-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
  ardsville-metro-east-lutheran-at-collinsville
 TRANSP:TRANSPARENT
@@ -249,8 +249,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Alton at Edwardsville Metro-East Lutheran
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-01-29-alton-at-edwardsville-metro-east-lutheran
+DESCRIPTION:Forecast: Alton 96% to win\, by about 28 (projected Edwardsvill
+ e Metro-East Lutheran 42\, Alton 70). Ratings through Dec. 22. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-01-29-alton-at-edwardsv
+ ille-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-alt
  on-at-edwardsville-metro-east-lutheran
 TRANSP:TRANSPARENT
@@ -294,7 +296,7 @@ DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Edwardsville Metro-East Lutheran at Maryville Christian
 DESCRIPTION:Forecast: Maryville Christian 98% to win\, by about 35 (project
- ed Maryville Christian 71\, Edwardsville Metro-East Lutheran 36). Ratings 
+ ed Maryville Christian 71\, Edwardsville Metro-East Lutheran 37). Ratings 
  through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-
  2027-02-05-edwardsville-metro-east-lutheran-at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-edw
@@ -324,7 +326,7 @@ DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Edwardsville Metro-East Lutheran at Breese Mater Dei
 DESCRIPTION:Forecast: Breese Mater Dei 99% to win\, by about 40 (projected 
- Breese Mater Dei 77\, Edwardsville Metro-East Lutheran 37). Ratings throug
+ Breese Mater Dei 77\, Edwardsville Metro-East Lutheran 36). Ratings throug
  h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
  2-11-edwardsville-metro-east-lutheran-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-edw
@@ -354,7 +356,7 @@ DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Edwardsville Metro-East Lutheran at Breese Mater Dei
 DESCRIPTION:Forecast: Breese Mater Dei 99% to win\, by about 40 (projected 
- Breese Mater Dei 77\, Edwardsville Metro-East Lutheran 37). Ratings throug
+ Breese Mater Dei 77\, Edwardsville Metro-East Lutheran 36). Ratings throug
  h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-0
  2-16-edwardsville-metro-east-lutheran-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-edw
