@@ -18,56 +18,93 @@ rng = np.random.default_rng(20261220)
 
 def pair(d, a, b): return (d,) + tuple(sorted((a, b)))
 
-# Finished tournaments from earlier this season: results are in scores/p11232026_tournaments.txt, where
-# "## neutral NAME" blocks hold neutral-site games and "A @ Host" lines mark the host's home games.
-FINISHED_HOSTS = {"Centralia Christ Our Rock Lutheran": "CORL Turkey Fest", "Cerro Gordo/Bement": "Cerro Gordo Turkey Tournament",
-    "Cobden": "Cobden Thanksgiving Tournament", "Danville Schlarman": "Danville Schlarman Topper Classic", "Du Quoin": "Du Quoin Tip-Off Classic",
+# Finished tournaments: every "## neutral NAME" block in the score files that isn't a shootout, plus the host
+# school's own games ("A @ Host" lines) that belong to it. A host game counts toward an event when its date falls
+# inside the event's dates and both teams are in the event (the host by name or by its other games).
+FINISHED_HOSTS = {"Centralia Christ Our Rock Lutheran": "CORL Turkeyfest", "Cerro Gordo/Bement": "Cerro Gordo Turkey Tournament",
+    "Cobden": "Gene Dammerman Cobden Classic", "Danville Schlarman": "Danville Schlarman Topper Classic", "Du Quoin": "Du Quoin Tip-Off Classic",
     "Hamilton County": "Hamilton County Foxes Invitational", "Mt. Pulaski": "Mt. Pulaski Thanksgiving Tournament", "Mulberry Grove": "Mulberry Grove Turkey Tournament",
-    "Neoga": "Neoga Mary Sur Thanksgiving Shootout", "New Berlin": "New Berlin Turkey Tournament", "North Greene": "North Greene Spartan Classic",
-    "Roxana": "Roxana Hoopsgiving Classic", "Trico": "Trico Pioneer Invitational", "Vienna": "Vienna The Classic Turkey Tournament"}
-FINISHED_FILES = ["p11232026_tournaments.txt"]
+    "New Berlin": "New Berlin Turkey Tournament", "North Greene": "North Greene Spartan Classic",
+    "Roxana": "Roxana Hoopsgiving Classic", "Trico": "Trico Tip-Off Classic", "Vienna": "Vienna The Classic Turkey Tournament",
+    "Alton": "Alton Tip-Off Classic", "Carlyle": "Carlyle Kaskaskian Classic", "Christopher": "Christopher Turkey Tournament",
+    "Cumberland": "Cumberland Thanksgiving Tournament", "Effingham St. Anthony": "Effingham St. Anthony Turkey Tournament",
+    "Goreville": "Goreville Invitational", "Jacksonville": "Crimson Classic at Jacksonville", "Lawrenceville": "Lawrence County Capital Classic",
+    "Red Hill": "Lawrence County Capital Classic", "Lincoln": "Lincoln/Eaton Round Robin Tournament", "Quincy": "Quincy Thanksgiving Tournament",
+    "St. Elmo/Brownstown": "St. Elmo Holiday Tournament", "Wesclin": "Wesclin Tournament"}
+# names in the score files -> the names the events go by (Section 618's)
+EVENT_NAMES = {"Trico Pioneer Invitational": "Trico Tip-Off Classic", "Cobden Thanksgiving Tournament": "Gene Dammerman Cobden Classic",
+    "CORL Turkey Fest": "CORL Turkeyfest", "Washington TOC": "Washington (MO.) Tournament of Champions"}
+# events where only the area teams' games are in the data
+PARTIAL = {"Fort Lauderdale (FL.) Holiday Tournament", "Valley Park (MO.) Invitational", "Quincy Thanksgiving Tournament", "Washington (MO.) Tournament of Champions"}
+SKIP_EVENTS = {"Showcase"}
+FINISH_FILE = os.path.join(ROOT, "sims", "finished_places.json")   # final placings, where the tournament published them
 
-def completed_tournaments(canon):
-    import re
+def completed_tournaments(canon, skip=()):
+    import re, glob, json as _j
     line_re = re.compile(r"^(.+?)\s+(\d+),\s*(.+?)\s+(\d+)(?:\s*\((\d?OT)\))?\s*$")
-    T = {}
-    for fn in FINISHED_FILES:
-        date = None; block = None; host_next = None
-        for raw in open(os.path.join(ROOT, "scores", fn)):
+    def nm(raw):
+        n = re.sub(r"\s*\(at .*\)$", "", raw).strip(); n = re.sub(r"^At\s+", "", n)
+        return EVENT_NAMES.get(n, n)
+    T, hostg = {}, []
+    for path in sorted(glob.glob(os.path.join(ROOT, "scores", "p*.txt"))):
+        date = None; block = None; last = None; host_next = None
+        for raw in open(path):
             l = raw.strip()
             if not l: continue
             if l.startswith("# "):
-                m, d, y = l[2:].split("/"); date = f"{y}-{m}-{d}"; continue
-            if l.startswith("## neutral"): block = re.sub(r"\s*\(at .*\)$", "", l[len("## neutral"):].strip()); continue
-            if l.startswith("## end"): block = None; continue
+                m, d, y = l[2:].split("/"); date = f"{y}-{m}-{d}"; last = None; continue
+            if l.startswith("## neutral"):
+                block = nm(l[len("## neutral"):]); continue
+            if l.startswith("## end"): last = block; block = None; continue
             if " @ " in l and "," not in l:
                 host_next = canon(l.split(" @ ")[1].strip()); continue
             m = line_re.match(l)
             if not m: continue
             a, as_, b, bs = canon(m.group(1)), int(m.group(2)), canon(m.group(3)), int(m.group(4))
-            if block: name, host = block, None
-            elif host_next and host_next in (a, b): name, host = FINISHED_HOSTS.get(host_next), host_next
-            else: continue
+            ot = m.group(5) or ""
+            if block:
+                if re.search(r"shootout|hoopfest", block, re.I) or block in SKIP_EVENTS or block in skip: continue
+                T.setdefault(block, {"name": block, "games": []})["games"].append({"date": date, "a": a, "b": b, "as": as_, "bs": bs, "host": None, "ot": ot})
+            elif host_next and host_next in (a, b):
+                hostg.append(({"date": date, "a": a, "b": b, "as": as_, "bs": bs, "host": host_next, "ot": ot}, last))
             host_next = None
-            if not name: continue
-            t = T.setdefault(name, {"name": name, "games": []})
-            t["games"].append({"date": date, "a": a, "b": b, "as": as_, "bs": bs, "host": host})
+    # dates and teams of each event from its neutral games, then attach host games
+    span = {n: (min(g["date"] for g in t["games"]), max(g["date"] for g in t["games"]), {x for g in t["games"] for x in (g["a"], g["b"])}) for n, t in T.items()}
+    hosted = {canon(k): v for k, v in FINISHED_HOSTS.items()}
+    from datetime import date as _d
+    def near(d, lo, hi, slack=1):
+        f = lambda s: _d(*map(int, s.split("-")))
+        return (f(lo) - f(d)).days <= slack and (f(d) - f(hi)).days <= slack
+    for g, last in hostg:
+        h = g["host"]; opp = g["b"] if g["a"] == h else g["a"]
+        cands = [n for n, (lo, hi, ts) in span.items() if near(g["date"], lo, hi) and opp in ts and (h in ts or hosted.get(h) == n or n == last)]
+        if not cands: continue
+        n = next((c for c in cands if hosted.get(h) == c), None) or (last if last in cands else cands[0])
+        if not any({x["a"], x["b"]} == {g["a"], g["b"]} and x["date"] == g["date"] for x in T[n]["games"]):
+            T[n]["games"].append(g)
+    places = _j.load(open(FINISH_FILE)) if os.path.exists(FINISH_FILE) else {}
+    host_of = {}
+    for k, v in FINISHED_HOSTS.items(): host_of.setdefault(v, canon(k))
     out = []
-    host_of = {v: canon(k) for k, v in FINISHED_HOSTS.items()}
     for name, t in T.items():
         gs = sorted(t["games"], key=lambda g: g["date"])
         rec = {}
         for g in gs:
             w, l = (g["a"], g["b"]) if g["as"] > g["bs"] else (g["b"], g["a"])
             rec.setdefault(w, [0, 0])[0] += 1; rec.setdefault(l, [0, 0])[1] += 1
+        pl = [canon(x) for x in places.get(name, [])]
+        order = {tm: i for i, tm in enumerate(pl)}
         slug = "done-" + "".join(ch.lower() if ch.isalnum() else "-" for ch in name).strip("-")
-        out.append({"slug": slug, "name": name, "host": host_of.get(name, ""), "start": gs[0]["date"], "end": gs[-1]["date"],
-                    "games": gs, "records": {k: v for k, v in sorted(rec.items(), key=lambda kv: (-kv[1][0], kv[1][1]))}})
+        host = host_of.get(name) or next((g["host"] for g in gs if g["host"]), "")
+        out.append({"slug": slug, "name": name, "host": host, "start": gs[0]["date"], "end": gs[-1]["date"], "partial": name in PARTIAL,
+                    "games": gs, "places": pl,
+                    "records": {k: v for k, v in sorted(rec.items(), key=lambda kv: (order.get(kv[0], 99), -kv[1][0], kv[1][1]))}})
     return sorted(out, key=lambda t: (t["end"], t["name"]), reverse=True)
 
 # Shootouts: one-day events of unrelated games at one site. Played ones come from "## neutral NAME" blocks in the
 # score files whose name says Shootout or Hoopfest (plus the host's own game on the "A @ Host" line right after
 # the block); upcoming ones come from the top of schedules_other/shootouts.txt.
+SHOOTOUT_RENAME = {"Mt. Vernon Shootout": "SSM Health/WMIX Shootout at Mt. Vernon", "Marshall County (KY.) Hoopfest": "Marshall County (KY.) Hoopfest"}
 SHOOTOUT_NAMES = {("2026-12-22", "Marion"): "Marion Southern Illinois Shootout", ("2027-01-16", "St. Elmo/Brownstown"): "St. Elmo Shootout",
                   ("2027-02-06", "East Alton-Wood River"): "East Alton-Wood River State Farm Shootout"}
 def shootouts(canon):
@@ -77,8 +114,9 @@ def shootouts(canon):
     clean = lambda n: re.sub(r"^At\s+", "", re.sub(r"\s*@\s*.*$", "", n)).strip()
     S = {}
     def get(date, name, host=None):
-        k = (date, clean(name).lower())
-        if k not in S: S[k] = {"name": clean(name), "date": date, "host": host, "games": []}
+        name = SHOOTOUT_RENAME.get(clean(name), clean(name))
+        k = (date, name.lower())
+        if k not in S: S[k] = {"name": name, "date": date, "host": host, "games": []}
         if host and not S[k]["host"]: S[k]["host"] = host
         return S[k]
     for path in sorted(glob.glob(os.path.join(ROOT, "scores", "p*.txt"))):
@@ -411,7 +449,7 @@ def main():
         slug = "title-" + "".join(ch.lower() if ch.isalnum() else "-" for ch in name).strip("-")
         out["titles"].append({"slug": slug, "conf": u["conf"], "div": u["div"], "by_div": u["by_div"], "teams": rows,
                               "games_left": games_left, "shared_any": round(float((nt > 1).mean()), 4)})
-    out["completed"] = completed_tournaments(canon)
+    out["completed"] = completed_tournaments(canon, skip={t["name"] for t in all_tours} | {"Dongola Christmas Tournament"})
     out["shootouts"] = shootouts(canon)
     # tip times: schedules_other/times.txt, plus any "time" on a tournament game with both teams known
     times = {}

@@ -1798,6 +1798,39 @@ const titleName = t => t.div ? `${confName(t.conf)} ${t.conf === "SIRR" ? `${t.d
 const p1t = x => x >= 0.995 && x < 1 ? ">99%" : x > 0 && x < 0.005 ? "<1%" : `${Math.round(x * 100)}%`;
 const p1 = x => x === 0 ? "" : x === 1 ? `<span class="lock" title="Locked in: already decided" aria-label="Locked in">✓</span>` : p1t(x);
 const shade = x => `background:color-mix(in srgb, var(--band) ${Math.round(Math.min(1, x) * 85)}%, transparent);color:${x > 0.75 ? "#fff" : "var(--ink)"};font-weight:${x > 0.3 ? 700 : 400}`;
+const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+// every tournament and shootout a team plays in this season: finished ones with record and finish, current ones with odds
+function teamEvents(t) {
+  const S = D.sims || {}, out = [];
+  for (const e of S.completed || []) {
+    if (!(t in e.records)) continue;
+    const [w, l] = e.records[t], pl = (e.places || []).indexOf(t);
+    out.push({href: "#sim-" + e.slug, name: e.name, start: e.start, end: e.end, rec: `${w}-${l}`,
+      fin: pl === 0 ? "Champion" : pl > 0 ? ordinal(pl + 1) : (e.places || []).length === 1 ? "" : "", done: true});
+  }
+  for (const so of S.shootouts || []) {
+    const g = so.games.find(g => g.a === t || g.b === t); if (!g) continue;
+    const played = "as" in g, opp = g.a === t ? g.b : g.a, mine = g.a === t ? g.as : g.bs, theirs = g.a === t ? g.bs : g.as;
+    out.push({href: "#sim-" + so.slug, name: so.name, start: so.date, end: so.date, rec: played ? `${mine > theirs ? "W" : "L"} ${mine}–${theirs}` : "",
+      fin: played ? `vs. ${opp}` : `vs. ${opp} (upcoming)`, done: played, shoot: true});
+  }
+  for (const tr of S.tournaments || []) {
+    const r = tr.teams.find(x => x.team === t); if (!r) continue;
+    const days = (tr.games || []).map(g => g.date).sort();
+    const res = D.games.filter(g => (g.home === t || g.away === t) && days.length && g.date >= days[0] && g.date <= days[days.length - 1]
+      && (tr.games || []).some(x => pair2(x.date, x.a, x.b) === pair2(g.date, g.home, g.away)));
+    const w = res.filter(g => (g.home === t) === (g.hs > g.as)).length;
+    const odds = tr.kind === "rr" ? r.best : r.place ? r.place[0] : r.champ;
+    out.push({href: "#sim-" + tr.slug, name: tr.short || tr.name, start: days[0] || "", end: days[days.length - 1] || "", rec: res.length ? `${w}-${res.length - w}` : "",
+      fin: odds === 1 ? "Champion" : odds === 0 ? "" : `${pcT(odds)} to win it`, done: false});
+  }
+  return out.sort((a, b) => a.start.localeCompare(b.start));
+}
+function teamEventsHTML(t) {
+  const ev = teamEvents(t); if (!ev.length) return "";
+  return `<h3 style="font-size:26px;margin:22px 0 8px">Tournaments and shootouts</h3>
+    <div class="scroll"><table class="tev"><thead><tr><th>Event</th><th>Dates</th><th class="n">Record</th><th>Finish</th></tr></thead><tbody>${ev.map(e => `<tr${e.done ? "" : ' class="upc"'}><td><a href="${e.href}">${esc(e.name)}</a></td><td>${short(e.start)}${e.end && e.end !== e.start ? `–${short(e.end)}` : ""}</td><td class="n">${esc(e.rec)}</td><td>${e.fin === "Champion" ? `<b>Champion</b>` : esc(e.fin)}</td></tr>`).join("")}</tbody></table></div>`;
+}
 function renderSims() {
   const S = D.sims;
   if (!S) { $("simLede").textContent = "No simulations have been run yet."; return; }
@@ -1812,10 +1845,10 @@ function renderSims() {
   // completed: this season's earlier tournaments, plus listed ones whose last day has passed
   const doneListed = [...S.tournaments, ...(S.pending || [])].filter(t => lastDay(t) < today);
   const done = [...(S.completed || []).map(t => ({slug: t.slug, name: t.name, start: t.start, end: t.end, host: t.host, n: t.games.length,
-      best: Object.entries(t.records)[0]})), ...doneListed.map(t => ({slug: t.slug, name: t.short || t.name, start: firstDay(t), end: lastDay(t), host: t.host, n: t.games.length}))]
+      best: Object.entries(t.records)[0], champ: t.places?.[0]})), ...doneListed.map(t => ({slug: t.slug, name: t.short || t.name, start: firstDay(t), end: lastDay(t), host: t.host, n: t.games.length}))]
     .sort((a, b) => b.end.localeCompare(a.end) || a.name.localeCompare(b.name));
-  $("simDoneNote").textContent = `${done.length} tournament${done.length === 1 ? "" : "s"} finished so far this season, newest first. Each page shows every boys varsity result A Baseline View posted, with what the model gave each team beforehand.`;
-  $("simDone").innerHTML = done.map(t => `<a href="#sim-${t.slug}"><b>${esc(t.name)}</b><span>${short(t.start)}${t.end !== t.start ? `–${short(t.end)}` : ""} · ${t.host ? `at ${esc(t.host)} · ` : ""}${t.n} game${t.n === 1 ? "" : "s"}${t.best ? ` · best record: ${esc(t.best[0])} ${t.best[1][0]}-${t.best[1][1]}` : ""}</span></a>`).join("");
+  $("simDoneNote").textContent = `${done.length} tournament${done.length === 1 ? "" : "s"} finished so far this season, newest first. Each page shows every boys varsity result in the data, with what the model gave each team beforehand.`;
+  $("simDone").innerHTML = done.map(t => `<a href="#sim-${t.slug}"><b>${esc(t.name)}</b><span>${short(t.start)}${t.end !== t.start ? `–${short(t.end)}` : ""} · ${t.host ? `at ${esc(t.host)} · ` : ""}${t.n} game${t.n === 1 ? "" : "s"}${t.champ ? ` · champion: ${esc(t.champ)}` : t.best ? ` · best record: ${esc(t.best[0])} ${t.best[1][0]}-${t.best[1][1]}` : ""}</span></a>`).join("");
   renderSimTest();
   { const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
     const sos = S.shootouts || [], card = t => { const pl = t.games.filter(g => "as" in g).length;
@@ -2138,11 +2171,12 @@ function renderSimPage0(slug) {
         ${id ? `<div style="margin-top:6px"><a href="#${id}" style="font-size:13px">Game page →</a></div>` : ""}</div>`;
     });
     const days = [...new Set(td.games.map(g => g.date))];
-    const recs = Object.entries(td.records);
+    const recs = Object.entries(td.records), plc = new Map((td.places || []).map((t, i) => [t, i + 1]));
     body.innerHTML = `${back}<h2>${esc(td.name)}</h2><p class="lede">${fmt(td.start)}${td.end !== td.start ? ` to ${fmt(td.end)}` : ""}${td.host ? ` · hosted by ${teamBtn(td.host)}` : ""} · finished.</p>
       <div class="figs" style="margin-top:12px"><div><b>${td.games.length}</b><span>games with results</span></div>${graded ? `<div><b>${right}-${graded - right}</b><span>favorites' record (backtest)</span></div><div><b>${(bs / graded).toFixed(3)}</b><span>Brier score</span></div>` : ""}</div>
-      <div class="panel" style="margin-top:16px"><h3>Records in this tournament</h3><p class="note">From the results A Baseline View posted; placement games count like any other game. The model's chances here are backtest forecasts, made only from games played before each one.</p>
-      <div class="scroll"><table><thead><tr><th>Team</th><th class="n">Tournament record</th><th class="n">Rating now</th></tr></thead><tbody>${recs.map(([t, [w, l]]) => `<tr><td><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}</td><td class="n">${w}-${l}</td><td class="n">${t in R ? Math.round(rating(t)) : ""}</td></tr>`).join("")}</tbody></table></div></div>
+      ${td.partial ? `<p class="note" style="margin-top:10px">Only the games of the area teams in this tournament are in the data, so the records below don't show the whole field.</p>` : ""}
+      <div class="panel" style="margin-top:16px"><h3>${td.places?.length > 1 ? "Final standings" : "Records in this tournament"}</h3><p class="note">${td.places?.length > 1 ? "Finish as the tournament reported it; teams without a listed place follow by record." : td.places?.length ? "Champion as the tournament reported it; other teams by record." : "Teams by record."} Placement games count like any other game. The model's chances below are backtest forecasts, made only from games played before each one.</p>
+      <div class="scroll"><table><thead><tr>${td.places?.length ? `<th class="n">Finish</th>` : ""}<th>Team</th><th class="n">Tournament record</th><th class="n">Rating now</th></tr></thead><tbody>${recs.map(([t, [w, l]]) => `<tr>${td.places?.length ? `<td class="n">${plc.has(t) ? (plc.get(t) === 1 ? "<b>Champion</b>" : ordinal(plc.get(t))) : ""}</td>` : ""}<td><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)}</td><td class="n">${w}-${l}</td><td class="n">${t in R ? Math.round(rating(t)) : ""}</td></tr>`).join("")}</tbody></table></div></div>
       <div class="panel" style="margin-top:18px"><h3>Every result</h3><div class="bracket">${days.map(d => `<div><h4>${fmt(d)}</h4>${td.games.map((g, i) => g.date === d ? cards[i] : "").join("")}</div>`).join("")}</div></div>`;
     return;
   }
@@ -2231,6 +2265,7 @@ function renderTeamPage(h) {
       <button type="button" role="tab" data-tp="res" aria-selected="false">Results${played.length ? ` <small>${played.length}</small>` : ""}</button></div>
     <div class="tpanel" data-panel="over">
     ${up.length || played.length ? `<div class="tpnext">${up.length ? `<div><h3 class="tph">Next game</h3><div class="gcards one">${card(up[0], up[0])}</div></div>` : ""}${played.length ? `<div><h3 class="tph">Last game</h3><div class="hcards">${histCard(played[0])}</div></div>` : ""}</div>` : ""}
+    ${teamEventsHTML(t)}
     <h3 style="font-size:26px;margin:22px 0 8px">Rating</h3>
     <div class="mu" style="margin-bottom:6px"><div><label for="tpView">Chart</label><select id="tpView"><option value="one">This season</option><option value="hist">All seasons</option></select></div></div>
     <svg id="tpChart" role="img" aria-label="${esc(t)} rating over time"></svg><div class="legend" id="tpLegend"></div>
@@ -3403,6 +3438,7 @@ body.embedded{margin:0;background:transparent}
 .tph{font-size:22px;margin:4px 0 8px}
 .tpnext{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:8px}
 .gcards.one{grid-template-columns:1fr}
+.tev tr.upc td{color:var(--mute)}.tev tr.upc td a{color:var(--ink)}
 </style>
 </body>
 </html>

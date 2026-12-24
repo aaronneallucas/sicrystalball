@@ -1,7 +1,8 @@
 # New shootouts and tournaments
 
-Events found in pasted Section 618 scoreboards that are not yet on the site's
-Shootouts or Tournaments pages. Scores for every game listed here are already
+Events found in pasted Section 618 scoreboards. As of Dec. 24 all of them are on the site:
+finished tournaments under Simulations > Completed tournaments (with final placings from
+sims/finished_places.json where published) and shootouts under Shootouts. Scores for every game listed here are already
 in the database.
 
 ## Tournaments

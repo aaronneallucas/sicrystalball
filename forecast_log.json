@@ -50812,7 +50812,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5789,
+  "p": 0.5788,
   "margin": 2.8,
   "hs_pred": 54,
   "as_pred": 51
@@ -50887,7 +50887,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.2289,
+  "p": 0.2288,
   "margin": -10.6,
   "hs_pred": 52,
   "as_pred": 62
@@ -50932,7 +50932,7 @@
   "conf": false,
   "neutral": true,
   "rated": false,
-  "p": 0.5973,
+  "p": 0.5976,
   "margin": 3.4,
   "hs_pred": 56,
   "as_pred": 53
@@ -50962,7 +50962,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.3652,
+  "p": 0.3653,
   "margin": -4.8,
   "hs_pred": 51,
   "as_pred": 56
@@ -50977,7 +50977,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7798,
+  "p": 0.7799,
   "margin": 11.0,
   "hs_pred": 61,
   "as_pred": 50
@@ -51022,7 +51022,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6006,
+  "p": 0.6005,
   "margin": 3.5,
   "hs_pred": 57,
   "as_pred": 53
@@ -51037,7 +51037,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7539,
+  "p": 0.754,
   "margin": 9.7,
   "hs_pred": 58,
   "as_pred": 48
@@ -51052,7 +51052,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6237,
+  "p": 0.6236,
   "margin": 4.4,
   "hs_pred": 59,
   "as_pred": 55
@@ -51067,7 +51067,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4225,
+  "p": 0.4223,
   "margin": -2.7,
   "hs_pred": 51,
   "as_pred": 54
@@ -51127,7 +51127,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7988,
+  "p": 0.799,
   "margin": 12.0,
   "hs_pred": 63,
   "as_pred": 51
@@ -51158,7 +51158,7 @@
   "neutral": true,
   "rated": true,
   "p": 0.9995,
-  "margin": 65.9,
+  "margin": 65.8,
   "hs_pred": 85,
   "as_pred": 19
  },
@@ -51172,14 +51172,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6936,
+  "p": 0.6933,
   "margin": 7.1,
   "hs_pred": 57,
   "as_pred": 50
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2026-12-26",
   "home": "Benton",
@@ -51187,14 +51187,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.8274,
-  "margin": 13.6,
+  "p": 0.8281,
+  "margin": 13.7,
   "hs_pred": 59,
   "as_pred": 45
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2026-12-26",
   "home": "Norris City-Omaha-Enfield",
@@ -51202,14 +51202,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6466,
+  "p": 0.6446,
   "margin": 5.2,
   "hs_pred": 59,
-  "as_pred": 53
+  "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2026-12-26",
   "home": "Fairfield",
@@ -51217,14 +51217,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.9245,
-  "margin": 21.8,
+  "p": 0.9253,
+  "margin": 21.9,
   "hs_pred": 64,
   "as_pred": 42
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2026-12-26",
   "home": "Massac County",
@@ -51232,8 +51232,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7679,
-  "margin": 10.4,
+  "p": 0.77,
+  "margin": 10.5,
   "hs_pred": 62,
   "as_pred": 51
  },
@@ -51247,7 +51247,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1571,
+  "p": 0.1573,
   "margin": -14.6,
   "hs_pred": 49,
   "as_pred": 64
@@ -51262,7 +51262,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.9828,
+  "p": 0.9829,
   "margin": 35.2,
   "hs_pred": 72,
   "as_pred": 37
@@ -51277,10 +51277,10 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.9279,
+  "p": 0.9278,
   "margin": 22.2,
   "hs_pred": 62,
-  "as_pred": 39
+  "as_pred": 40
  },
  {
   "made": "2026-12-24",
@@ -51322,7 +51322,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6772,
+  "p": 0.6771,
   "margin": 6.4,
   "hs_pred": 60,
   "as_pred": 53
@@ -51397,7 +51397,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2353,
+  "p": 0.2352,
   "margin": -10.2,
   "hs_pred": 51,
   "as_pred": 62
@@ -51487,7 +51487,7 @@
   "conf": false,
   "neutral": true,
   "rated": false,
-  "p": 0.6943,
+  "p": 0.6942,
   "margin": 7.1,
   "hs_pred": 60,
   "as_pred": 53
@@ -51502,7 +51502,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7602,
+  "p": 0.7601,
   "margin": 10.0,
   "hs_pred": 59,
   "as_pred": 49
@@ -51547,7 +51547,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4648,
+  "p": 0.4649,
   "margin": -1.2,
   "hs_pred": 50,
   "as_pred": 51
@@ -51577,7 +51577,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9481,
+  "p": 0.9482,
   "margin": 25.2,
   "hs_pred": 70,
   "as_pred": 45
@@ -51637,7 +51637,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.051,
+  "p": 0.0511,
   "margin": -25.4,
   "hs_pred": 43,
   "as_pred": 68
@@ -51667,7 +51667,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5361,
+  "p": 0.5362,
   "margin": 1.3,
   "hs_pred": 54,
   "as_pred": 53
@@ -51697,7 +51697,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4219,
+  "p": 0.4218,
   "margin": -2.7,
   "hs_pred": 51,
   "as_pred": 54
@@ -51727,7 +51727,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.2765,
+  "p": 0.2764,
   "margin": -8.4,
   "hs_pred": 49,
   "as_pred": 57
@@ -51772,7 +51772,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7815,
+  "p": 0.7817,
   "margin": 11.1,
   "hs_pred": 61,
   "as_pred": 50
@@ -51787,7 +51787,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7641,
+  "p": 0.764,
   "margin": 10.2,
   "hs_pred": 59,
   "as_pred": 49
@@ -51802,7 +51802,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7439,
+  "p": 0.744,
   "margin": 9.3,
   "hs_pred": 59,
   "as_pred": 49
@@ -51862,7 +51862,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6825,
+  "p": 0.6824,
   "margin": 6.6,
   "hs_pred": 52,
   "as_pred": 45
@@ -51944,7 +51944,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2026-12-28",
   "home": "Ullin Century",
@@ -51952,8 +51952,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7489,
-  "margin": 9.5,
+  "p": 0.751,
+  "margin": 9.6,
   "hs_pred": 55,
   "as_pred": 45
  },
@@ -51968,13 +51968,13 @@
   "neutral": true,
   "rated": true,
   "p": 0.998,
-  "margin": 54.1,
+  "margin": 54.0,
   "hs_pred": 87,
   "as_pred": 33
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2026-12-28",
   "home": "Egyptian",
@@ -51982,14 +51982,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.0784,
-  "margin": -21.4,
+  "p": 0.0796,
+  "margin": -21.3,
   "hs_pred": 41,
   "as_pred": 63
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2026-12-28",
   "home": "Cobden",
@@ -51997,7 +51997,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.822,
+  "p": 0.8226,
   "margin": 13.3,
   "hs_pred": 60,
   "as_pred": 47
@@ -52027,7 +52027,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.8173,
+  "p": 0.8169,
   "margin": 13.0,
   "hs_pred": 62,
   "as_pred": 49
@@ -52042,7 +52042,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5118,
+  "p": 0.5121,
   "margin": 0.4,
   "hs_pred": 56,
   "as_pred": 55
@@ -52057,14 +52057,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9637,
-  "margin": 28.5,
+  "p": 0.9635,
+  "margin": 28.4,
   "hs_pred": 69,
   "as_pred": 40
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2026-12-28",
   "home": "Edwards County",
@@ -52072,8 +52072,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5375,
-  "margin": 1.3,
+  "p": 0.5396,
+  "margin": 1.4,
   "hs_pred": 59,
   "as_pred": 58
  },
@@ -52102,7 +52102,7 @@
   "conf": false,
   "neutral": true,
   "rated": false,
-  "p": 0.2564,
+  "p": 0.2565,
   "margin": -9.2,
   "hs_pred": 51,
   "as_pred": 60
@@ -52117,7 +52117,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5738,
+  "p": 0.5737,
   "margin": 2.6,
   "hs_pred": 55,
   "as_pred": 53
@@ -52147,7 +52147,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7252,
+  "p": 0.7251,
   "margin": 8.4,
   "hs_pred": 59,
   "as_pred": 51
@@ -52177,8 +52177,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9557,
-  "margin": 26.7,
+  "p": 0.9552,
+  "margin": 26.6,
   "hs_pred": 70,
   "as_pred": 44
  },
@@ -52192,7 +52192,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7799,
+  "p": 0.7798,
   "margin": 11.0,
   "hs_pred": 59,
   "as_pred": 48
@@ -52222,7 +52222,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4994,
+  "p": 0.4993,
   "margin": -0.0,
   "hs_pred": 54,
   "as_pred": 54
@@ -52282,7 +52282,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4123,
+  "p": 0.4122,
   "margin": -3.1,
   "hs_pred": 51,
   "as_pred": 55
@@ -52297,7 +52297,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.313,
+  "p": 0.3129,
   "margin": -6.8,
   "hs_pred": 51,
   "as_pred": 58
@@ -52327,7 +52327,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4934,
+  "p": 0.4933,
   "margin": -0.2,
   "hs_pred": 55,
   "as_pred": 55
@@ -52387,7 +52387,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.1706,
+  "p": 0.1705,
   "margin": -13.7,
   "hs_pred": 45,
   "as_pred": 59
@@ -52402,7 +52402,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.9006,
+  "p": 0.9005,
   "margin": 19.1,
   "hs_pred": 61,
   "as_pred": 42
@@ -52432,7 +52432,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.1311,
+  "p": 0.1313,
   "margin": -16.4,
   "hs_pred": 46,
   "as_pred": 62
@@ -52462,7 +52462,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6616,
+  "p": 0.6615,
   "margin": 5.8,
   "hs_pred": 60,
   "as_pred": 54
@@ -52507,14 +52507,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.992,
+  "p": 0.9921,
   "margin": 41.9,
   "hs_pred": 67,
   "as_pred": 25
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2026-12-31",
   "home": "Elverado",
@@ -52522,8 +52522,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1939,
-  "margin": -12.4,
+  "p": 0.196,
+  "margin": -12.3,
   "hs_pred": 47,
   "as_pred": 59
  },
@@ -52537,7 +52537,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3012,
+  "p": 0.3011,
   "margin": -7.3,
   "hs_pred": 44,
   "as_pred": 52
@@ -52552,7 +52552,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.138,
+  "p": 0.1377,
   "margin": -15.9,
   "hs_pred": 48,
   "as_pred": 64
@@ -52567,7 +52567,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0868,
+  "p": 0.0869,
   "margin": -20.4,
   "hs_pred": 46,
   "as_pred": 67
@@ -52582,14 +52582,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7142,
+  "p": 0.7144,
   "margin": 8.0,
   "hs_pred": 61,
   "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-02",
   "home": "Cobden",
@@ -52597,7 +52597,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7698,
+  "p": 0.7704,
   "margin": 10.5,
   "hs_pred": 56,
   "as_pred": 45
@@ -52634,7 +52634,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-02",
   "home": "Wayne City",
@@ -52642,8 +52642,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5334,
-  "margin": 1.2,
+  "p": 0.532,
+  "margin": 1.1,
   "hs_pred": 55,
   "as_pred": 54
  },
@@ -52664,7 +52664,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-02",
   "home": "Mounds Meridian",
@@ -52672,8 +52672,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0864,
-  "margin": -20.5,
+  "p": 0.0873,
+  "margin": -20.4,
   "hs_pred": 46,
   "as_pred": 66
  },
@@ -52702,7 +52702,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1149,
+  "p": 0.115,
   "margin": -17.7,
   "hs_pred": 47,
   "as_pred": 64
@@ -52784,7 +52784,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-04",
   "home": "Paducah (KY.) CCA",
@@ -52792,10 +52792,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9432,
-  "margin": 24.4,
+  "p": 0.9443,
+  "margin": 24.6,
   "hs_pred": 63,
-  "as_pred": 39
+  "as_pred": 38
  },
  {
   "made": "2026-12-24",
@@ -52807,14 +52807,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3221,
+  "p": 0.3224,
   "margin": -6.5,
   "hs_pred": 52,
   "as_pred": 59
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-05",
   "home": "Du Quoin",
@@ -52822,7 +52822,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7393,
+  "p": 0.74,
   "margin": 9.1,
   "hs_pred": 63,
   "as_pred": 54
@@ -52837,7 +52837,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7394,
+  "p": 0.7395,
   "margin": 9.1,
   "hs_pred": 63,
   "as_pred": 54
@@ -52867,14 +52867,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5779,
+  "p": 0.578,
   "margin": 2.7,
   "hs_pred": 57,
   "as_pred": 55
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-05",
   "home": "Carterville",
@@ -52882,14 +52882,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3303,
+  "p": 0.3311,
   "margin": -6.1,
   "hs_pred": 51,
   "as_pred": 57
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-05",
   "home": "Carmi-White County",
@@ -52897,8 +52897,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1357,
-  "margin": -16.1,
+  "p": 0.1369,
+  "margin": -16.0,
   "hs_pred": 44,
   "as_pred": 60
  },
@@ -52912,7 +52912,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9775,
+  "p": 0.9776,
   "margin": 32.8,
   "hs_pred": 73,
   "as_pred": 40
@@ -52927,7 +52927,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9065,
+  "p": 0.9066,
   "margin": 19.7,
   "hs_pred": 66,
   "as_pred": 46
@@ -52957,14 +52957,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8998,
+  "p": 0.9003,
   "margin": 19.1,
   "hs_pred": 64,
   "as_pred": 45
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-05",
   "home": "Sesser-Valier",
@@ -52972,8 +52972,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.3538,
-  "margin": -5.2,
+  "p": 0.3532,
+  "margin": -5.3,
   "hs_pred": 51,
   "as_pred": 56
  },
@@ -52987,7 +52987,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5629,
+  "p": 0.5628,
   "margin": 2.2,
   "hs_pred": 55,
   "as_pred": 52
@@ -53077,7 +53077,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.24,
+  "p": 0.2401,
   "margin": -10.0,
   "hs_pred": 48,
   "as_pred": 58
@@ -53122,7 +53122,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5948,
+  "p": 0.5947,
   "margin": 3.3,
   "hs_pred": 56,
   "as_pred": 52
@@ -53138,7 +53138,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.0104,
-  "margin": -39.5,
+  "margin": -39.6,
   "hs_pred": 34,
   "as_pred": 74
  },
@@ -53167,7 +53167,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9808,
+  "p": 0.9809,
   "margin": 34.2,
   "hs_pred": 66,
   "as_pred": 31
@@ -53182,14 +53182,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9564,
-  "margin": 26.8,
+  "p": 0.9568,
+  "margin": 26.9,
   "hs_pred": 67,
   "as_pred": 40
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-05",
   "home": "Pope County",
@@ -53197,14 +53197,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3838,
-  "margin": -4.1,
-  "hs_pred": 49,
-  "as_pred": 54
+  "p": 0.4044,
+  "margin": -3.4,
+  "hs_pred": 50,
+  "as_pred": 53
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-05",
   "home": "Thompsonville",
@@ -53212,8 +53212,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1329,
-  "margin": -16.3,
+  "p": 0.134,
+  "margin": -16.2,
   "hs_pred": 46,
   "as_pred": 62
  },
@@ -53242,7 +53242,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6184,
+  "p": 0.6182,
   "margin": 4.2,
   "hs_pred": 53,
   "as_pred": 49
@@ -53317,7 +53317,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7996,
+  "p": 0.7995,
   "margin": 12.0,
   "hs_pred": 60,
   "as_pred": 48
@@ -53332,7 +53332,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2474,
+  "p": 0.2473,
   "margin": -9.7,
   "hs_pred": 50,
   "as_pred": 59
@@ -53362,14 +53362,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8086,
+  "p": 0.8085,
   "margin": 12.5,
   "hs_pred": 65,
   "as_pred": 52
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-05",
   "home": "Red Hill",
@@ -53377,8 +53377,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4868,
-  "margin": -0.5,
+  "p": 0.488,
+  "margin": -0.4,
   "hs_pred": 54,
   "as_pred": 55
  },
@@ -53392,7 +53392,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9034,
+  "p": 0.9033,
   "margin": 19.4,
   "hs_pred": 67,
   "as_pred": 48
@@ -53504,7 +53504,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-05",
   "home": "Dongola",
@@ -53512,8 +53512,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2846,
-  "margin": -8.0,
+  "p": 0.2792,
+  "margin": -8.2,
   "hs_pred": 49,
   "as_pred": 57
  },
@@ -53527,7 +53527,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0508,
+  "p": 0.0509,
   "margin": -25.4,
   "hs_pred": 43,
   "as_pred": 69
@@ -53632,7 +53632,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3029,
+  "p": 0.303,
   "margin": -7.2,
   "hs_pred": 50,
   "as_pred": 57
@@ -53684,7 +53684,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-06",
   "home": "Christopher",
@@ -53692,8 +53692,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8807,
-  "margin": 17.4,
+  "p": 0.8792,
+  "margin": 17.2,
   "hs_pred": 58,
   "as_pred": 41
  },
@@ -53722,7 +53722,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1112,
+  "p": 0.1111,
   "margin": -18.1,
   "hs_pred": 44,
   "as_pred": 62
@@ -53744,7 +53744,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-06",
   "home": "Galatia",
@@ -53752,8 +53752,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3885,
-  "margin": -3.9,
+  "p": 0.3678,
+  "margin": -4.7,
   "hs_pred": 51,
   "as_pred": 55
  },
@@ -53782,7 +53782,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2313,
+  "p": 0.2312,
   "margin": -10.4,
   "hs_pred": 48,
   "as_pred": 59
@@ -53804,7 +53804,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-07",
   "home": "Thompsonville",
@@ -53812,7 +53812,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8741,
+  "p": 0.8735,
   "margin": 16.8,
   "hs_pred": 60,
   "as_pred": 43
@@ -53827,14 +53827,14 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.5699,
+  "p": 0.5698,
   "margin": 2.4,
   "hs_pred": 57,
   "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-07",
   "home": "Pope County",
@@ -53842,8 +53842,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0908,
-  "margin": -20.0,
+  "p": 0.0915,
+  "margin": -19.9,
   "hs_pred": 41,
   "as_pred": 61
  },
@@ -53872,14 +53872,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6509,
+  "p": 0.6508,
   "margin": 5.4,
   "hs_pred": 59,
   "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-07",
   "home": "Mayfield (KY.) Northside Baptist",
@@ -53887,10 +53887,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2245,
-  "margin": -10.8,
+  "p": 0.2214,
+  "margin": -10.9,
   "hs_pred": 48,
-  "as_pred": 58
+  "as_pred": 59
  },
  {
   "made": "2026-12-24",
@@ -53932,7 +53932,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.6754,
+  "p": 0.6755,
   "margin": 6.4,
   "hs_pred": 61,
   "as_pred": 54
@@ -53947,9 +53947,9 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.657,
+  "p": 0.6567,
   "margin": 5.6,
-  "hs_pred": 62,
+  "hs_pred": 61,
   "as_pred": 56
  },
  {
@@ -53962,7 +53962,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.4675,
+  "p": 0.4676,
   "margin": -1.1,
   "hs_pred": 57,
   "as_pred": 58
@@ -53977,7 +53977,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.9183,
+  "p": 0.9184,
   "margin": 21.0,
   "hs_pred": 66,
   "as_pred": 45
@@ -53999,7 +53999,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "West Frankfort",
@@ -54007,14 +54007,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2738,
+  "p": 0.273,
   "margin": -8.5,
   "hs_pred": 50,
   "as_pred": 59
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "Carmi-White County",
@@ -54022,14 +54022,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.53,
+  "p": 0.5292,
   "margin": 1.0,
   "hs_pred": 54,
   "as_pred": 53
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "Edwards County",
@@ -54037,7 +54037,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2303,
+  "p": 0.2298,
   "margin": -10.5,
   "hs_pred": 53,
   "as_pred": 63
@@ -54082,8 +54082,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9017,
-  "margin": 19.3,
+  "p": 0.9014,
+  "margin": 19.2,
   "hs_pred": 60,
   "as_pred": 41
  },
@@ -54097,7 +54097,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0649,
+  "p": 0.0648,
   "margin": -23.2,
   "hs_pred": 40,
   "as_pred": 63
@@ -54157,7 +54157,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6781,
+  "p": 0.678,
   "margin": 6.5,
   "hs_pred": 59,
   "as_pred": 53
@@ -54217,7 +54217,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8927,
+  "p": 0.8926,
   "margin": 18.4,
   "hs_pred": 61,
   "as_pred": 43
@@ -54247,7 +54247,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3285,
+  "p": 0.3286,
   "margin": -6.2,
   "hs_pred": 56,
   "as_pred": 62
@@ -54277,14 +54277,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5226,
+  "p": 0.5225,
   "margin": 0.8,
   "hs_pred": 55,
   "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "Patoka/Odin",
@@ -54292,7 +54292,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6209,
+  "p": 0.6222,
   "margin": 4.3,
   "hs_pred": 55,
   "as_pred": 51
@@ -54314,7 +54314,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:48Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "Gallatin County",
@@ -54323,7 +54323,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9973,
-  "margin": 51.5,
+  "margin": 51.3,
   "hs_pred": 77,
   "as_pred": 25
  },
@@ -54337,14 +54337,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8954,
+  "p": 0.8953,
   "margin": 18.6,
   "hs_pred": 66,
   "as_pred": 47
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "Thompsonville",
@@ -54352,8 +54352,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2493,
-  "margin": -9.6,
+  "p": 0.2508,
+  "margin": -9.5,
   "hs_pred": 48,
   "as_pred": 57
  },
@@ -54427,7 +54427,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3751,
+  "p": 0.3752,
   "margin": -4.4,
   "hs_pred": 54,
   "as_pred": 58
@@ -54442,7 +54442,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5672,
+  "p": 0.5671,
   "margin": 2.3,
   "hs_pred": 54,
   "as_pred": 52
@@ -54457,7 +54457,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.517,
+  "p": 0.5167,
   "margin": 0.6,
   "hs_pred": 56,
   "as_pred": 55
@@ -54472,7 +54472,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7495,
+  "p": 0.7494,
   "margin": 9.5,
   "hs_pred": 60,
   "as_pred": 50
@@ -54487,7 +54487,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1603,
+  "p": 0.1606,
   "margin": -14.4,
   "hs_pred": 48,
   "as_pred": 62
@@ -54517,7 +54517,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4436,
+  "p": 0.4435,
   "margin": -2.0,
   "hs_pred": 58,
   "as_pred": 60
@@ -54562,7 +54562,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5812,
+  "p": 0.5811,
   "margin": 2.8,
   "hs_pred": 57,
   "as_pred": 54
@@ -54599,7 +54599,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "Dongola",
@@ -54607,7 +54607,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8548,
+  "p": 0.8541,
   "margin": 15.4,
   "hs_pred": 60,
   "as_pred": 45
@@ -54622,14 +54622,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3658,
+  "p": 0.3654,
   "margin": -4.8,
   "hs_pred": 48,
   "as_pred": 53
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "Joppa-Maple Grove",
@@ -54637,10 +54637,10 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.0305,
-  "margin": -30.1,
+  "p": 0.0279,
+  "margin": -30.8,
   "hs_pred": 39,
-  "as_pred": 69
+  "as_pred": 70
  },
  {
   "made": "2026-12-24",
@@ -54682,7 +54682,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0237,
+  "p": 0.0236,
   "margin": -32.3,
   "hs_pred": 44,
   "as_pred": 76
@@ -54787,7 +54787,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2736,
+  "p": 0.2737,
   "margin": -8.5,
   "hs_pred": 50,
   "as_pred": 59
@@ -54817,14 +54817,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.6246,
+  "p": 0.6249,
   "margin": 4.4,
   "hs_pred": 58,
   "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-09",
   "home": "Harrisburg",
@@ -54832,8 +54832,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3592,
-  "margin": -5.0,
+  "p": 0.3586,
+  "margin": -5.1,
   "hs_pred": 53,
   "as_pred": 58
  },
@@ -54847,7 +54847,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7584,
+  "p": 0.7585,
   "margin": 9.9,
   "hs_pred": 65,
   "as_pred": 55
@@ -54862,7 +54862,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8029,
+  "p": 0.8027,
   "margin": 12.2,
   "hs_pred": 59,
   "as_pred": 47
@@ -54877,14 +54877,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7656,
+  "p": 0.7657,
   "margin": 10.3,
   "hs_pred": 63,
   "as_pred": 52
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-09",
   "home": "Hamilton County",
@@ -54892,7 +54892,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.768,
+  "p": 0.7674,
   "margin": 10.4,
   "hs_pred": 59,
   "as_pred": 49
@@ -54907,7 +54907,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0586,
+  "p": 0.0589,
   "margin": -24.1,
   "hs_pred": 40,
   "as_pred": 64
@@ -54922,7 +54922,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8189,
+  "p": 0.819,
   "margin": 13.1,
   "hs_pred": 59,
   "as_pred": 46
@@ -54937,7 +54937,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.5699,
+  "p": 0.5698,
   "margin": 2.4,
   "hs_pred": 57,
   "as_pred": 54
@@ -54952,7 +54952,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7338,
+  "p": 0.7337,
   "margin": 8.8,
   "hs_pred": 56,
   "as_pred": 47
@@ -54982,7 +54982,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3032,
+  "p": 0.3033,
   "margin": -7.2,
   "hs_pred": 52,
   "as_pred": 59
@@ -55004,7 +55004,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-09",
   "home": "South Central",
@@ -55012,8 +55012,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2786,
-  "margin": -8.3,
+  "p": 0.2796,
+  "margin": -8.2,
   "hs_pred": 50,
   "as_pred": 58
  },
@@ -55057,7 +55057,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7618,
+  "p": 0.7619,
   "margin": 10.1,
   "hs_pred": 60,
   "as_pred": 50
@@ -55079,7 +55079,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-09",
   "home": "Lovejoy",
@@ -55087,8 +55087,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3689,
-  "margin": -4.7,
+  "p": 0.3663,
+  "margin": -4.8,
   "hs_pred": 54,
   "as_pred": 58
  },
@@ -55118,13 +55118,13 @@
   "neutral": false,
   "rated": true,
   "p": 0.9982,
-  "margin": 55.1,
+  "margin": 55.0,
   "hs_pred": 87,
   "as_pred": 32
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-11",
   "home": "West Frankfort",
@@ -55132,7 +55132,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.1316,
+  "p": 0.1311,
   "margin": -16.4,
   "hs_pred": 47,
   "as_pred": 64
@@ -55148,7 +55148,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9812,
-  "margin": 34.4,
+  "margin": 34.3,
   "hs_pred": 69,
   "as_pred": 35
  },
@@ -55162,7 +55162,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.448,
+  "p": 0.4484,
   "margin": -1.8,
   "hs_pred": 54,
   "as_pred": 56
@@ -55177,7 +55177,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4221,
+  "p": 0.422,
   "margin": -2.7,
   "hs_pred": 51,
   "as_pred": 54
@@ -55192,14 +55192,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0103,
+  "p": 0.0102,
   "margin": -39.7,
   "hs_pred": 32,
   "as_pred": 72
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-11",
   "home": "Hardin County",
@@ -55207,14 +55207,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8701,
-  "margin": 16.5,
+  "p": 0.8788,
+  "margin": 17.2,
   "hs_pred": 63,
   "as_pred": 46
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-11",
   "home": "Thompsonville",
@@ -55222,10 +55222,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6995,
+  "p": 0.6979,
   "margin": 7.3,
   "hs_pred": 54,
-  "as_pred": 46
+  "as_pred": 47
  },
  {
   "made": "2026-12-24",
@@ -55274,7 +55274,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-11",
   "home": "Egyptian",
@@ -55282,8 +55282,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.9044,
-  "margin": 19.5,
+  "p": 0.9054,
+  "margin": 19.6,
   "hs_pred": 64,
   "as_pred": 44
  },
@@ -55312,7 +55312,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2472,
+  "p": 0.2469,
   "margin": -9.7,
   "hs_pred": 54,
   "as_pred": 64
@@ -55342,7 +55342,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3568,
+  "p": 0.3566,
   "margin": -5.1,
   "hs_pred": 55,
   "as_pred": 60
@@ -55357,7 +55357,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9543,
+  "p": 0.9542,
   "margin": 26.4,
   "hs_pred": 70,
   "as_pred": 44
@@ -55372,7 +55372,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1212,
+  "p": 0.1216,
   "margin": -17.2,
   "hs_pred": 48,
   "as_pred": 65
@@ -55417,7 +55417,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.332,
+  "p": 0.3321,
   "margin": -6.1,
   "hs_pred": 52,
   "as_pred": 58
@@ -55432,7 +55432,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9577,
+  "p": 0.9576,
   "margin": 27.1,
   "hs_pred": 67,
   "as_pred": 40
@@ -55447,7 +55447,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.15,
+  "p": 0.1499,
   "margin": -15.1,
   "hs_pred": 48,
   "as_pred": 63
@@ -55462,7 +55462,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6129,
+  "p": 0.6126,
   "margin": 4.0,
   "hs_pred": 50,
   "as_pred": 46
@@ -55477,8 +55477,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9737,
-  "margin": 31.4,
+  "p": 0.9736,
+  "margin": 31.3,
   "hs_pred": 69,
   "as_pred": 38
  },
@@ -55492,7 +55492,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0396,
+  "p": 0.0395,
   "margin": -27.7,
   "hs_pred": 45,
   "as_pred": 73
@@ -55507,7 +55507,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7122,
+  "p": 0.7118,
   "margin": 7.9,
   "hs_pred": 55,
   "as_pred": 47
@@ -55582,7 +55582,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.24,
+  "p": 0.2401,
   "margin": -10.0,
   "hs_pred": 48,
   "as_pred": 58
@@ -55612,7 +55612,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6841,
+  "p": 0.6838,
   "margin": 6.7,
   "hs_pred": 57,
   "as_pred": 50
@@ -55688,7 +55688,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.8611,
-  "margin": 15.9,
+  "margin": 15.8,
   "hs_pred": 60,
   "as_pred": 44
  },
@@ -55709,7 +55709,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:32Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-12",
   "home": "Carrier Mills-Stonefort",
@@ -55717,8 +55717,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0122,
-  "margin": -38.2,
+  "p": 0.0124,
+  "margin": -38.0,
   "hs_pred": 33,
   "as_pred": 71
  },
@@ -55732,7 +55732,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.046,
+  "p": 0.0463,
   "margin": -26.3,
   "hs_pred": 39,
   "as_pred": 66
@@ -55807,7 +55807,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.829,
+  "p": 0.8289,
   "margin": 13.7,
   "hs_pred": 62,
   "as_pred": 49
@@ -55822,7 +55822,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0647,
+  "p": 0.0646,
   "margin": -23.2,
   "hs_pred": 44,
   "as_pred": 67
@@ -55852,7 +55852,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1301,
+  "p": 0.1302,
   "margin": -16.5,
   "hs_pred": 47,
   "as_pred": 63
@@ -55867,7 +55867,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3077,
+  "p": 0.3078,
   "margin": -7.0,
   "hs_pred": 50,
   "as_pred": 57
@@ -55949,7 +55949,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-12",
   "home": "Carterville Agape Christian",
@@ -55957,9 +55957,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0844,
-  "margin": -20.7,
-  "hs_pred": 39,
+  "p": 0.0852,
+  "margin": -20.6,
+  "hs_pred": 40,
   "as_pred": 60
  },
  {
@@ -55972,14 +55972,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8351,
+  "p": 0.8347,
   "margin": 14.1,
   "hs_pred": 60,
   "as_pred": 46
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-12",
   "home": "Egyptian",
@@ -55987,14 +55987,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8131,
-  "margin": 12.8,
-  "hs_pred": 59,
+  "p": 0.8158,
+  "margin": 12.9,
+  "hs_pred": 60,
   "as_pred": 47
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-12",
   "home": "Shawnee",
@@ -56002,10 +56002,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5995,
-  "margin": 3.5,
-  "hs_pred": 55,
-  "as_pred": 52
+  "p": 0.6191,
+  "margin": 4.2,
+  "hs_pred": 56,
+  "as_pred": 51
  },
  {
   "made": "2026-12-24",
@@ -56017,8 +56017,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0315,
-  "margin": -29.7,
+  "p": 0.0319,
+  "margin": -29.6,
   "hs_pred": 41,
   "as_pred": 71
  },
@@ -56047,7 +56047,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.0525,
+  "p": 0.0524,
   "margin": -25.1,
   "hs_pred": 40,
   "as_pred": 65
@@ -56077,7 +56077,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6859,
+  "p": 0.686,
   "margin": 6.8,
   "hs_pred": 59,
   "as_pred": 52
@@ -56092,7 +56092,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5323,
+  "p": 0.5322,
   "margin": 1.1,
   "hs_pred": 53,
   "as_pred": 52
@@ -56122,7 +56122,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9587,
+  "p": 0.9586,
   "margin": 27.3,
   "hs_pred": 67,
   "as_pred": 40
@@ -56152,7 +56152,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5989,
+  "p": 0.5987,
   "margin": 3.5,
   "hs_pred": 53,
   "as_pred": 50
@@ -56168,7 +56168,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.99,
-  "margin": 40.0,
+  "margin": 39.9,
   "hs_pred": 71,
   "as_pred": 31
  },
@@ -56197,7 +56197,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3996,
+  "p": 0.3999,
   "margin": -3.5,
   "hs_pred": 50,
   "as_pred": 54
@@ -56219,7 +56219,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-14",
   "home": "Dongola",
@@ -56227,9 +56227,9 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.9379,
-  "margin": 23.6,
-  "hs_pred": 66,
+  "p": 0.9373,
+  "margin": 23.5,
+  "hs_pred": 65,
   "as_pred": 42
  },
  {
@@ -56264,7 +56264,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-15",
   "home": "Anna-Jonesboro",
@@ -56272,8 +56272,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.6242,
-  "margin": 4.4,
+  "p": 0.6254,
+  "margin": 4.5,
   "hs_pred": 58,
   "as_pred": 53
  },
@@ -56287,7 +56287,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.4885,
+  "p": 0.4886,
   "margin": -0.4,
   "hs_pred": 55,
   "as_pred": 55
@@ -56302,7 +56302,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.44,
+  "p": 0.4402,
   "margin": -2.1,
   "hs_pred": 55,
   "as_pred": 57
@@ -56332,7 +56332,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.105,
+  "p": 0.1048,
   "margin": -18.6,
   "hs_pred": 48,
   "as_pred": 67
@@ -56363,13 +56363,13 @@
   "neutral": false,
   "rated": true,
   "p": 0.9899,
-  "margin": 39.8,
+  "margin": 39.9,
   "hs_pred": 71,
   "as_pred": 31
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-15",
   "home": "Eldorado",
@@ -56377,14 +56377,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3309,
+  "p": 0.3317,
   "margin": -6.1,
   "hs_pred": 55,
   "as_pred": 62
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-15",
   "home": "Flora",
@@ -56392,8 +56392,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6539,
-  "margin": 5.5,
+  "p": 0.6548,
+  "margin": 5.6,
   "hs_pred": 56,
   "as_pred": 50
  },
@@ -56424,7 +56424,7 @@
   "rated": true,
   "p": 0.0199,
   "margin": -33.9,
-  "hs_pred": 37,
+  "hs_pred": 36,
   "as_pred": 70
  },
  {
@@ -56437,7 +56437,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9086,
+  "p": 0.9085,
   "margin": 19.9,
   "hs_pred": 63,
   "as_pred": 43
@@ -56452,7 +56452,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1014,
+  "p": 0.1015,
   "margin": -18.9,
   "hs_pred": 42,
   "as_pred": 60
@@ -56482,7 +56482,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3839,
+  "p": 0.3838,
   "margin": -4.1,
   "hs_pred": 52,
   "as_pred": 56
@@ -56497,7 +56497,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9539,
+  "p": 0.9538,
   "margin": 26.3,
   "hs_pred": 66,
   "as_pred": 40
@@ -56512,7 +56512,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8821,
+  "p": 0.882,
   "margin": 17.5,
   "hs_pred": 62,
   "as_pred": 45
@@ -56542,8 +56542,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0963,
-  "margin": -19.4,
+  "p": 0.0962,
+  "margin": -19.5,
   "hs_pred": 43,
   "as_pred": 62
  },
@@ -56587,7 +56587,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2997,
+  "p": 0.2998,
   "margin": -7.4,
   "hs_pred": 50,
   "as_pred": 58
@@ -56602,7 +56602,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9326,
+  "p": 0.9327,
   "margin": 22.8,
   "hs_pred": 61,
   "as_pred": 38
@@ -56617,7 +56617,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3863,
+  "p": 0.3862,
   "margin": -4.0,
   "hs_pred": 54,
   "as_pred": 58
@@ -56648,13 +56648,13 @@
   "neutral": false,
   "rated": true,
   "p": 0.0016,
-  "margin": -55.8,
+  "margin": -55.7,
   "hs_pred": 24,
   "as_pred": 80
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-15",
   "home": "Galatia",
@@ -56662,14 +56662,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3984,
-  "margin": -3.6,
+  "p": 0.3795,
+  "margin": -4.3,
   "hs_pred": 54,
   "as_pred": 58
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:49Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-15",
   "home": "Pope County",
@@ -56677,7 +56677,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0945,
+  "p": 0.0951,
   "margin": -19.6,
   "hs_pred": 41,
   "as_pred": 61
@@ -56737,7 +56737,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0255,
+  "p": 0.0256,
   "margin": -31.6,
   "hs_pred": 34,
   "as_pred": 65
@@ -56752,7 +56752,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2246,
+  "p": 0.2245,
   "margin": -10.8,
   "hs_pred": 46,
   "as_pred": 57
@@ -56767,7 +56767,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8773,
+  "p": 0.8772,
   "margin": 17.1,
   "hs_pred": 63,
   "as_pred": 46
@@ -56782,7 +56782,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1448,
+  "p": 0.1447,
   "margin": -15.4,
   "hs_pred": 48,
   "as_pred": 63
@@ -56812,7 +56812,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8971,
+  "p": 0.8969,
   "margin": 18.8,
   "hs_pred": 66,
   "as_pred": 47
@@ -56827,14 +56827,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9412,
+  "p": 0.9413,
   "margin": 24.1,
   "hs_pred": 72,
   "as_pred": 48
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-15",
   "home": "Wayne City",
@@ -56842,7 +56842,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1331,
+  "p": 0.1326,
   "margin": -16.3,
   "hs_pred": 44,
   "as_pred": 60
@@ -56857,7 +56857,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7836,
+  "p": 0.7837,
   "margin": 11.2,
   "hs_pred": 62,
   "as_pred": 51
@@ -56872,7 +56872,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.387,
+  "p": 0.3872,
   "margin": -4.0,
   "hs_pred": 50,
   "as_pred": 54
@@ -56902,7 +56902,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2692,
+  "p": 0.2693,
   "margin": -8.7,
   "hs_pred": 51,
   "as_pred": 60
@@ -56939,7 +56939,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-15",
   "home": "Elverado",
@@ -56947,8 +56947,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0747,
-  "margin": -21.9,
+  "p": 0.0754,
+  "margin": -21.8,
   "hs_pred": 41,
   "as_pred": 63
  },
@@ -57037,7 +57037,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6549,
+  "p": 0.655,
   "margin": 5.6,
   "hs_pred": 54,
   "as_pred": 48
@@ -57052,7 +57052,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4371,
+  "p": 0.437,
   "margin": -2.2,
   "hs_pred": 52,
   "as_pred": 54
@@ -57082,7 +57082,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3314,
+  "p": 0.3317,
   "margin": -6.1,
   "hs_pred": 51,
   "as_pred": 57
@@ -57097,14 +57097,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6628,
+  "p": 0.6626,
   "margin": 5.9,
   "hs_pred": 59,
   "as_pred": 53
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-16",
   "home": "Gallatin County",
@@ -57112,8 +57112,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5724,
-  "margin": 2.5,
+  "p": 0.5696,
+  "margin": 2.4,
   "hs_pred": 56,
   "as_pred": 54
  },
@@ -57127,7 +57127,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0784,
+  "p": 0.0783,
   "margin": -21.4,
   "hs_pred": 46,
   "as_pred": 68
@@ -57142,7 +57142,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.0393,
+  "p": 0.0392,
   "margin": -27.8,
   "hs_pred": 42,
   "as_pred": 70
@@ -57172,7 +57172,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0735,
+  "p": 0.0736,
   "margin": -22.0,
   "hs_pred": 39,
   "as_pred": 61
@@ -57232,7 +57232,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7493,
+  "p": 0.7497,
   "margin": 9.5,
   "hs_pred": 61,
   "as_pred": 52
@@ -57247,7 +57247,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6227,
+  "p": 0.623,
   "margin": 4.4,
   "hs_pred": 60,
   "as_pred": 55
@@ -57262,7 +57262,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.0724,
+  "p": 0.0723,
   "margin": -22.2,
   "hs_pred": 46,
   "as_pred": 68
@@ -57277,7 +57277,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8564,
+  "p": 0.8565,
   "margin": 15.5,
   "hs_pred": 65,
   "as_pred": 49
@@ -57292,14 +57292,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1121,
+  "p": 0.1122,
   "margin": -18.0,
   "hs_pred": 46,
   "as_pred": 64
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-16",
   "home": "Shawnee",
@@ -57307,9 +57307,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7906,
-  "margin": 11.5,
-  "hs_pred": 58,
+  "p": 0.8032,
+  "margin": 12.2,
+  "hs_pred": 59,
   "as_pred": 47
  },
  {
@@ -57322,7 +57322,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8405,
+  "p": 0.8406,
   "margin": 14.4,
   "hs_pred": 60,
   "as_pred": 45
@@ -57367,7 +57367,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5384,
+  "p": 0.5385,
   "margin": 1.3,
   "hs_pred": 51,
   "as_pred": 50
@@ -57397,7 +57397,7 @@
   "conf": false,
   "neutral": true,
   "rated": false,
-  "p": 0.3057,
+  "p": 0.3058,
   "margin": -7.1,
   "hs_pred": 53,
   "as_pred": 60
@@ -57412,7 +57412,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.2852,
+  "p": 0.2853,
   "margin": -8.0,
   "hs_pred": 52,
   "as_pred": 60
@@ -57427,7 +57427,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1374,
+  "p": 0.1373,
   "margin": -16.0,
   "hs_pred": 51,
   "as_pred": 67
@@ -57464,7 +57464,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-18",
   "home": "Grayville",
@@ -57472,14 +57472,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7008,
-  "margin": 7.4,
-  "hs_pred": 58,
-  "as_pred": 50
+  "p": 0.6804,
+  "margin": 6.6,
+  "hs_pred": 57,
+  "as_pred": 51
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-18",
   "home": "Galatia",
@@ -57487,14 +57487,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5402,
-  "margin": 1.4,
+  "p": 0.5164,
+  "margin": 0.6,
   "hs_pred": 53,
   "as_pred": 52
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-18",
   "home": "Zeigler-Royalton",
@@ -57502,7 +57502,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4662,
+  "p": 0.4643,
   "margin": -1.2,
   "hs_pred": 53,
   "as_pred": 54
@@ -57517,7 +57517,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8841,
+  "p": 0.8842,
   "margin": 17.7,
   "hs_pred": 64,
   "as_pred": 46
@@ -57562,7 +57562,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0628,
+  "p": 0.0627,
   "margin": -23.5,
   "hs_pred": 44,
   "as_pred": 67
@@ -57577,8 +57577,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9709,
-  "margin": 30.5,
+  "p": 0.9707,
+  "margin": 30.4,
   "hs_pred": 63,
   "as_pred": 33
  },
@@ -57622,7 +57622,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8762,
+  "p": 0.8763,
   "margin": 17.0,
   "hs_pred": 64,
   "as_pred": 47
@@ -57652,7 +57652,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7735,
+  "p": 0.7734,
   "margin": 10.7,
   "hs_pred": 58,
   "as_pred": 47
@@ -57667,7 +57667,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7429,
+  "p": 0.7431,
   "margin": 9.2,
   "hs_pred": 61,
   "as_pred": 52
@@ -57682,7 +57682,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.284,
+  "p": 0.2841,
   "margin": -8.0,
   "hs_pred": 49,
   "as_pred": 57
@@ -57712,7 +57712,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3063,
+  "p": 0.3061,
   "margin": -7.1,
   "hs_pred": 51,
   "as_pred": 58
@@ -57727,7 +57727,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5284,
+  "p": 0.5282,
   "margin": 1.0,
   "hs_pred": 60,
   "as_pred": 59
@@ -57772,7 +57772,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8866,
+  "p": 0.8865,
   "margin": 17.9,
   "hs_pred": 63,
   "as_pred": 45
@@ -57787,7 +57787,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8217,
+  "p": 0.8218,
   "margin": 13.3,
   "hs_pred": 59,
   "as_pred": 46
@@ -57817,7 +57817,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1117,
+  "p": 0.1118,
   "margin": -18.0,
   "hs_pred": 46,
   "as_pred": 64
@@ -57854,7 +57854,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-19",
   "home": "Dongola",
@@ -57862,14 +57862,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6572,
+  "p": 0.659,
   "margin": 5.7,
   "hs_pred": 58,
   "as_pred": 52
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-19",
   "home": "Zeigler-Royalton",
@@ -57877,14 +57877,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7968,
-  "margin": 11.9,
+  "p": 0.7809,
+  "margin": 11.0,
   "hs_pred": 58,
-  "as_pred": 46
+  "as_pred": 47
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-19",
   "home": "Christopher",
@@ -57892,8 +57892,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.8681,
-  "margin": 16.4,
+  "p": 0.8664,
+  "margin": 16.2,
   "hs_pred": 58,
   "as_pred": 42
  },
@@ -57959,7 +57959,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-20",
   "home": "Cobden",
@@ -57967,14 +57967,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6787,
+  "p": 0.6797,
   "margin": 6.5,
   "hs_pred": 51,
   "as_pred": 44
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-20",
   "home": "Elverado",
@@ -57982,10 +57982,10 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.0577,
-  "margin": -24.3,
-  "hs_pred": 42,
-  "as_pred": 67
+  "p": 0.0637,
+  "margin": -23.3,
+  "hs_pred": 43,
+  "as_pred": 66
  },
  {
   "made": "2026-12-24",
@@ -58034,7 +58034,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-21",
   "home": "Shawnee",
@@ -58042,9 +58042,9 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.1821,
-  "margin": -13.0,
-  "hs_pred": 47,
+  "p": 0.1956,
+  "margin": -12.3,
+  "hs_pred": 48,
   "as_pred": 60
  },
  {
@@ -58057,7 +58057,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.626,
+  "p": 0.6261,
   "margin": 4.5,
   "hs_pred": 55,
   "as_pred": 51
@@ -58117,7 +58117,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3123,
+  "p": 0.3122,
   "margin": -6.9,
   "hs_pred": 53,
   "as_pred": 59
@@ -58132,7 +58132,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6077,
+  "p": 0.6078,
   "margin": 3.8,
   "hs_pred": 52,
   "as_pred": 49
@@ -58177,7 +58177,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5179,
+  "p": 0.5182,
   "margin": 0.6,
   "hs_pred": 55,
   "as_pred": 54
@@ -58192,7 +58192,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9631,
+  "p": 0.9629,
   "margin": 28.3,
   "hs_pred": 67,
   "as_pred": 38
@@ -58207,7 +58207,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1632,
+  "p": 0.1631,
   "margin": -14.2,
   "hs_pred": 45,
   "as_pred": 60
@@ -58222,7 +58222,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6869,
+  "p": 0.6868,
   "margin": 6.8,
   "hs_pred": 60,
   "as_pred": 53
@@ -58252,8 +58252,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9212,
-  "margin": 21.4,
+  "p": 0.9211,
+  "margin": 21.3,
   "hs_pred": 68,
   "as_pred": 47
  },
@@ -58267,7 +58267,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.2354,
+  "p": 0.2353,
   "margin": -10.2,
   "hs_pred": 49,
   "as_pred": 59
@@ -58327,7 +58327,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.0525,
+  "p": 0.0524,
   "margin": -25.1,
   "hs_pred": 40,
   "as_pred": 65
@@ -58357,7 +58357,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8363,
+  "p": 0.8362,
   "margin": 14.2,
   "hs_pred": 62,
   "as_pred": 48
@@ -58372,7 +58372,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6852,
+  "p": 0.6851,
   "margin": 6.8,
   "hs_pred": 58,
   "as_pred": 51
@@ -58394,7 +58394,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-22",
   "home": "Elverado",
@@ -58402,14 +58402,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.0671,
-  "margin": -22.9,
+  "p": 0.0677,
+  "margin": -22.8,
   "hs_pred": 40,
   "as_pred": 63
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-22",
   "home": "Christopher",
@@ -58417,14 +58417,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.2872,
-  "margin": -7.9,
-  "hs_pred": 46,
+  "p": 0.3063,
+  "margin": -7.1,
+  "hs_pred": 47,
   "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-23",
   "home": "West Frankfort",
@@ -58432,7 +58432,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.137,
+  "p": 0.1364,
   "margin": -16.0,
   "hs_pred": 49,
   "as_pred": 65
@@ -58462,7 +58462,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.9242,
+  "p": 0.9241,
   "margin": 21.7,
   "hs_pred": 69,
   "as_pred": 47
@@ -58477,7 +58477,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7685,
+  "p": 0.7686,
   "margin": 10.4,
   "hs_pred": 64,
   "as_pred": 53
@@ -58514,7 +58514,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-25",
   "home": "Chester",
@@ -58522,7 +58522,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7235,
+  "p": 0.7243,
   "margin": 8.4,
   "hs_pred": 60,
   "as_pred": 52
@@ -58559,7 +58559,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-25",
   "home": "Elverado",
@@ -58567,14 +58567,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7389,
+  "p": 0.738,
   "margin": 9.0,
   "hs_pred": 58,
   "as_pred": 49
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-25",
   "home": "Cairo",
@@ -58582,7 +58582,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6704,
+  "p": 0.671,
   "margin": 6.2,
   "hs_pred": 63,
   "as_pred": 57
@@ -58597,7 +58597,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8862,
+  "p": 0.8861,
   "margin": 17.8,
   "hs_pred": 65,
   "as_pred": 48
@@ -58612,14 +58612,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7138,
+  "p": 0.7139,
   "margin": 7.9,
   "hs_pred": 60,
   "as_pred": 52
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-26",
   "home": "Harrisburg",
@@ -58627,14 +58627,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.572,
+  "p": 0.5728,
   "margin": 2.5,
   "hs_pred": 54,
   "as_pred": 52
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-26",
   "home": "Murphysboro",
@@ -58642,8 +58642,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6548,
-  "margin": 5.6,
+  "p": 0.6541,
+  "margin": 5.5,
   "hs_pred": 63,
   "as_pred": 58
  },
@@ -58657,14 +58657,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3936,
+  "p": 0.3935,
   "margin": -3.8,
   "hs_pred": 55,
   "as_pred": 58
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-26",
   "home": "Patoka/Odin",
@@ -58672,8 +58672,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7902,
-  "margin": 11.5,
+  "p": 0.7909,
+  "margin": 11.6,
   "hs_pred": 62,
   "as_pred": 50
  },
@@ -58687,7 +58687,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2408,
+  "p": 0.2405,
   "margin": -10.0,
   "hs_pred": 52,
   "as_pred": 62
@@ -58702,7 +58702,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0649,
+  "p": 0.0648,
   "margin": -23.2,
   "hs_pred": 40,
   "as_pred": 63
@@ -58732,7 +58732,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.6763,
+  "p": 0.6762,
   "margin": 6.4,
   "hs_pred": 60,
   "as_pred": 53
@@ -58822,7 +58822,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8136,
+  "p": 0.8133,
   "margin": 12.8,
   "hs_pred": 57,
   "as_pred": 44
@@ -58837,7 +58837,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5145,
+  "p": 0.5146,
   "margin": 0.5,
   "hs_pred": 56,
   "as_pred": 56
@@ -58852,7 +58852,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0621,
+  "p": 0.062,
   "margin": -23.6,
   "hs_pred": 39,
   "as_pred": 63
@@ -58904,7 +58904,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-26",
   "home": "Wayne City",
@@ -58912,7 +58912,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4743,
+  "p": 0.4727,
   "margin": -0.9,
   "hs_pred": 57,
   "as_pred": 57
@@ -58942,7 +58942,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3161,
+  "p": 0.316,
   "margin": -6.7,
   "hs_pred": 46,
   "as_pred": 52
@@ -58987,7 +58987,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0576,
+  "p": 0.0577,
   "margin": -24.3,
   "hs_pred": 42,
   "as_pred": 66
@@ -59002,14 +59002,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9871,
-  "margin": 37.7,
+  "p": 0.9869,
+  "margin": 37.6,
   "hs_pred": 71,
   "as_pred": 33
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-26",
   "home": "Shawnee",
@@ -59017,14 +59017,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0972,
-  "margin": -19.4,
-  "hs_pred": 41,
-  "as_pred": 61
+  "p": 0.1056,
+  "margin": -18.6,
+  "hs_pred": 42,
+  "as_pred": 60
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-26",
   "home": "Mounds Meridian",
@@ -59032,9 +59032,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7969,
+  "p": 0.7975,
   "margin": 11.9,
-  "hs_pred": 62,
+  "hs_pred": 63,
   "as_pred": 51
  },
  {
@@ -59047,8 +59047,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.964,
-  "margin": 28.5,
+  "p": 0.9642,
+  "margin": 28.6,
   "hs_pred": 69,
   "as_pred": 41
  },
@@ -59062,7 +59062,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2487,
+  "p": 0.2488,
   "margin": -9.6,
   "hs_pred": 47,
   "as_pred": 57
@@ -59122,7 +59122,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1345,
+  "p": 0.1346,
   "margin": -16.2,
   "hs_pred": 47,
   "as_pred": 63
@@ -59197,7 +59197,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3969,
+  "p": 0.3965,
   "margin": -3.6,
   "hs_pred": 52,
   "as_pred": 56
@@ -59249,7 +59249,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-28",
   "home": "Zeigler-Royalton",
@@ -59257,10 +59257,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7968,
-  "margin": 11.9,
+  "p": 0.7809,
+  "margin": 11.0,
   "hs_pred": 58,
-  "as_pred": 46
+  "as_pred": 47
  },
  {
   "made": "2026-12-24",
@@ -59309,7 +59309,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-28",
   "home": "Carterville Agape Christian",
@@ -59317,7 +59317,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1762,
+  "p": 0.177,
   "margin": -13.4,
   "hs_pred": 46,
   "as_pred": 59
@@ -59347,7 +59347,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5312,
+  "p": 0.5313,
   "margin": 1.1,
   "hs_pred": 55,
   "as_pred": 54
@@ -59362,7 +59362,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5691,
+  "p": 0.5692,
   "margin": 2.4,
   "hs_pred": 59,
   "as_pred": 57
@@ -59377,8 +59377,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.0841,
-  "margin": -20.7,
+  "p": 0.084,
+  "margin": -20.8,
   "hs_pred": 46,
   "as_pred": 67
  },
@@ -59422,14 +59422,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.956,
+  "p": 0.9559,
   "margin": 26.7,
   "hs_pred": 70,
   "as_pred": 43
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-29",
   "home": "Pinckneyville",
@@ -59437,14 +59437,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7968,
+  "p": 0.7975,
   "margin": 11.9,
   "hs_pred": 61,
   "as_pred": 50
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-29",
   "home": "Grayville",
@@ -59452,8 +59452,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1976,
-  "margin": -12.2,
+  "p": 0.1982,
+  "margin": -12.1,
   "hs_pred": 47,
   "as_pred": 59
  },
@@ -59467,14 +59467,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3279,
+  "p": 0.3283,
   "margin": -6.2,
   "hs_pred": 54,
   "as_pred": 60
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-29",
   "home": "Hamilton County",
@@ -59482,8 +59482,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8501,
-  "margin": 15.1,
+  "p": 0.8495,
+  "margin": 15.0,
   "hs_pred": 61,
   "as_pred": 46
  },
@@ -59497,14 +59497,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0891,
+  "p": 0.0889,
   "margin": -20.2,
   "hs_pred": 39,
   "as_pred": 59
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-29",
   "home": "Goreville",
@@ -59512,7 +59512,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6657,
+  "p": 0.6651,
   "margin": 6.0,
   "hs_pred": 56,
   "as_pred": 50
@@ -59527,7 +59527,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4483,
+  "p": 0.4481,
   "margin": -1.8,
   "hs_pred": 54,
   "as_pred": 55
@@ -59542,7 +59542,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2178,
+  "p": 0.2177,
   "margin": -11.1,
   "hs_pred": 47,
   "as_pred": 58
@@ -59618,7 +59618,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.5187,
-  "margin": 0.6,
+  "margin": 0.7,
   "hs_pred": 57,
   "as_pred": 56
  },
@@ -59677,7 +59677,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6281,
+  "p": 0.6283,
   "margin": 4.6,
   "hs_pred": 57,
   "as_pred": 52
@@ -59692,7 +59692,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9055,
+  "p": 0.9054,
   "margin": 19.6,
   "hs_pred": 61,
   "as_pred": 42
@@ -59707,7 +59707,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.833,
+  "p": 0.8333,
   "margin": 14.0,
   "hs_pred": 62,
   "as_pred": 48
@@ -59737,7 +59737,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7801,
+  "p": 0.7799,
   "margin": 11.0,
   "hs_pred": 60,
   "as_pred": 49
@@ -59812,7 +59812,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2742,
+  "p": 0.2743,
   "margin": -8.5,
   "hs_pred": 52,
   "as_pred": 60
@@ -59827,14 +59827,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9637,
-  "margin": 28.5,
+  "p": 0.9634,
+  "margin": 28.4,
   "hs_pred": 65,
   "as_pred": 37
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-29",
   "home": "Shawnee",
@@ -59842,14 +59842,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1999,
-  "margin": -12.0,
+  "p": 0.2143,
+  "margin": -11.3,
   "hs_pred": 48,
-  "as_pred": 60
+  "as_pred": 59
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-29",
   "home": "Paducah (KY.) CCA",
@@ -59857,8 +59857,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9978,
-  "margin": 53.1,
+  "p": 0.9979,
+  "margin": 53.3,
   "hs_pred": 80,
   "as_pred": 27
  },
@@ -59887,7 +59887,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6112,
+  "p": 0.6113,
   "margin": 3.9,
   "hs_pred": 54,
   "as_pred": 50
@@ -59902,7 +59902,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0261,
+  "p": 0.026,
   "margin": -31.5,
   "hs_pred": 45,
   "as_pred": 77
@@ -59977,7 +59977,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.6616,
+  "p": 0.6617,
   "margin": 5.8,
   "hs_pred": 58,
   "as_pred": 52
@@ -59992,7 +59992,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0633,
+  "p": 0.0634,
   "margin": -23.4,
   "hs_pred": 47,
   "as_pred": 70
@@ -60007,7 +60007,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4431,
+  "p": 0.4432,
   "margin": -2.0,
   "hs_pred": 57,
   "as_pred": 59
@@ -60022,14 +60022,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2664,
+  "p": 0.2665,
   "margin": -8.8,
   "hs_pred": 49,
   "as_pred": 58
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-30",
   "home": "Massac County",
@@ -60037,14 +60037,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4173,
+  "p": 0.4166,
   "margin": -2.9,
   "hs_pred": 61,
   "as_pred": 64
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-30",
   "home": "Hamilton County",
@@ -60052,8 +60052,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3999,
-  "margin": -3.5,
+  "p": 0.399,
+  "margin": -3.6,
   "hs_pred": 51,
   "as_pred": 55
  },
@@ -60067,7 +60067,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7351,
+  "p": 0.7353,
   "margin": 8.9,
   "hs_pred": 53,
   "as_pred": 44
@@ -60082,14 +60082,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0488,
+  "p": 0.049,
   "margin": -25.8,
   "hs_pred": 43,
   "as_pred": 69
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-01-30",
   "home": "Vienna",
@@ -60097,8 +60097,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6721,
-  "margin": 6.2,
+  "p": 0.6727,
+  "margin": 6.3,
   "hs_pred": 57,
   "as_pred": 50
  },
@@ -60127,7 +60127,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4079,
+  "p": 0.408,
   "margin": -3.2,
   "hs_pred": 50,
   "as_pred": 54
@@ -60157,7 +60157,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4369,
+  "p": 0.437,
   "margin": -2.2,
   "hs_pred": 48,
   "as_pred": 50
@@ -60172,7 +60172,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5439,
+  "p": 0.5442,
   "margin": 1.5,
   "hs_pred": 52,
   "as_pred": 50
@@ -60187,7 +60187,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5607,
+  "p": 0.5605,
   "margin": 2.1,
   "hs_pred": 51,
   "as_pred": 49
@@ -60232,7 +60232,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7806,
+  "p": 0.7803,
   "margin": 11.0,
   "hs_pred": 67,
   "as_pred": 56
@@ -60247,7 +60247,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3608,
+  "p": 0.3609,
   "margin": -5.0,
   "hs_pred": 53,
   "as_pred": 58
@@ -60262,7 +60262,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2871,
+  "p": 0.2872,
   "margin": -7.9,
   "hs_pred": 50,
   "as_pred": 58
@@ -60277,8 +60277,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8484,
-  "margin": 15.0,
+  "p": 0.848,
+  "margin": 14.9,
   "hs_pred": 67,
   "as_pred": 52
  },
@@ -60307,14 +60307,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.9349,
+  "p": 0.9348,
   "margin": 23.1,
   "hs_pred": 66,
   "as_pred": 43
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-01",
   "home": "Carrier Mills-Stonefort",
@@ -60322,10 +60322,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2039,
-  "margin": -11.8,
+  "p": 0.1891,
+  "margin": -12.6,
   "hs_pred": 44,
-  "as_pred": 56
+  "as_pred": 57
  },
  {
   "made": "2026-12-24",
@@ -60344,7 +60344,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-01",
   "home": "Egyptian",
@@ -60352,8 +60352,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2803,
-  "margin": -8.2,
+  "p": 0.2813,
+  "margin": -8.1,
   "hs_pred": 47,
   "as_pred": 55
  },
@@ -60367,7 +60367,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2181,
+  "p": 0.2178,
   "margin": -11.1,
   "hs_pred": 49,
   "as_pred": 60
@@ -60404,7 +60404,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-02",
   "home": "West Frankfort",
@@ -60412,14 +60412,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2864,
-  "margin": -7.9,
+  "p": 0.2856,
+  "margin": -8.0,
   "hs_pred": 53,
   "as_pred": 61
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-02",
   "home": "Anna-Jonesboro",
@@ -60427,8 +60427,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6629,
-  "margin": 5.9,
+  "p": 0.6657,
+  "margin": 6.0,
   "hs_pred": 58,
   "as_pred": 52
  },
@@ -60442,7 +60442,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9238,
+  "p": 0.9237,
   "margin": 21.7,
   "hs_pred": 66,
   "as_pred": 45
@@ -60457,7 +60457,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.717,
+  "p": 0.7169,
   "margin": 8.1,
   "hs_pred": 59,
   "as_pred": 51
@@ -60472,8 +60472,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0624,
-  "margin": -23.5,
+  "p": 0.0622,
+  "margin": -23.6,
   "hs_pred": 41,
   "as_pred": 65
  },
@@ -60487,14 +60487,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2252,
+  "p": 0.225,
   "margin": -10.7,
   "hs_pred": 49,
   "as_pred": 60
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-02",
   "home": "Hamilton County",
@@ -60502,7 +60502,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.1539,
+  "p": 0.1533,
   "margin": -14.8,
   "hs_pred": 45,
   "as_pred": 59
@@ -60517,7 +60517,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0425,
+  "p": 0.0424,
   "margin": -27.1,
   "hs_pred": 34,
   "as_pred": 61
@@ -60637,7 +60637,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.144,
+  "p": 0.1441,
   "margin": -15.5,
   "hs_pred": 46,
   "as_pred": 61
@@ -60674,7 +60674,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-02",
   "home": "Steeleville",
@@ -60682,8 +60682,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5678,
-  "margin": 2.4,
+  "p": 0.567,
+  "margin": 2.3,
   "hs_pred": 52,
   "as_pred": 50
  },
@@ -60727,7 +60727,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6608,
+  "p": 0.6606,
   "margin": 5.8,
   "hs_pred": 57,
   "as_pred": 51
@@ -60757,7 +60757,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1831,
+  "p": 0.1833,
   "margin": -13.0,
   "hs_pred": 45,
   "as_pred": 58
@@ -60772,7 +60772,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0815,
+  "p": 0.0814,
   "margin": -21.0,
   "hs_pred": 40,
   "as_pred": 61
@@ -60794,7 +60794,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:48Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-02",
   "home": "Carrier Mills-Stonefort",
@@ -60802,14 +60802,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0033,
-  "margin": -49.5,
+  "p": 0.0034,
+  "margin": -49.3,
   "hs_pred": 26,
   "as_pred": 76
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-02",
   "home": "Thompsonville",
@@ -60817,14 +60817,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5391,
+  "p": 0.5412,
   "margin": 1.4,
   "hs_pred": 55,
   "as_pred": 53
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-02",
   "home": "Galatia",
@@ -60832,10 +60832,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0799,
-  "margin": -21.2,
+  "p": 0.0743,
+  "margin": -21.9,
   "hs_pred": 45,
-  "as_pred": 66
+  "as_pred": 67
  },
  {
   "made": "2026-12-24",
@@ -60907,7 +60907,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4493,
+  "p": 0.449,
   "margin": -1.8,
   "hs_pred": 54,
   "as_pred": 56
@@ -60937,7 +60937,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0857,
+  "p": 0.0856,
   "margin": -20.6,
   "hs_pred": 44,
   "as_pred": 65
@@ -60952,7 +60952,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8938,
+  "p": 0.8937,
   "margin": 18.5,
   "hs_pred": 64,
   "as_pred": 46
@@ -60967,7 +60967,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1477,
+  "p": 0.1476,
   "margin": -15.2,
   "hs_pred": 44,
   "as_pred": 59
@@ -60982,7 +60982,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3348,
+  "p": 0.3349,
   "margin": -6.0,
   "hs_pred": 54,
   "as_pred": 60
@@ -60997,7 +60997,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5274,
+  "p": 0.5275,
   "margin": 1.0,
   "hs_pred": 58,
   "as_pred": 57
@@ -61034,7 +61034,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-02",
   "home": "Cobden",
@@ -61042,7 +61042,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4267,
+  "p": 0.4248,
   "margin": -2.6,
   "hs_pred": 53,
   "as_pred": 55
@@ -61064,7 +61064,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-02",
   "home": "Egyptian",
@@ -61072,7 +61072,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3079,
+  "p": 0.3089,
   "margin": -7.0,
   "hs_pred": 50,
   "as_pred": 57
@@ -61192,7 +61192,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4281,
+  "p": 0.4283,
   "margin": -2.5,
   "hs_pred": 54,
   "as_pred": 57
@@ -61207,7 +61207,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6759,
+  "p": 0.676,
   "margin": 6.4,
   "hs_pred": 58,
   "as_pred": 52
@@ -61222,7 +61222,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2607,
+  "p": 0.2604,
   "margin": -9.1,
   "hs_pred": 45,
   "as_pred": 54
@@ -61267,7 +61267,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4889,
+  "p": 0.4888,
   "margin": -0.4,
   "hs_pred": 55,
   "as_pred": 56
@@ -61297,14 +61297,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9907,
+  "p": 0.9906,
   "margin": 40.5,
-  "hs_pred": 70,
+  "hs_pred": 69,
   "as_pred": 29
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:49Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-04",
   "home": "Pope County",
@@ -61312,8 +61312,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2688,
-  "margin": -8.7,
+  "p": 0.2701,
+  "margin": -8.6,
   "hs_pred": 48,
   "as_pred": 57
  },
@@ -61327,8 +61327,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9704,
-  "margin": 30.3,
+  "p": 0.9701,
+  "margin": 30.2,
   "hs_pred": 71,
   "as_pred": 41
  },
@@ -61357,7 +61357,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.6928,
+  "p": 0.6926,
   "margin": 7.1,
   "hs_pred": 58,
   "as_pred": 51
@@ -61372,7 +61372,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3916,
+  "p": 0.3918,
   "margin": -3.8,
   "hs_pred": 54,
   "as_pred": 58
@@ -61402,7 +61402,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5172,
+  "p": 0.5174,
   "margin": 0.6,
   "hs_pred": 57,
   "as_pred": 57
@@ -61417,8 +61417,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.8092,
-  "margin": 12.5,
+  "p": 0.8095,
+  "margin": 12.6,
   "hs_pred": 64,
   "as_pred": 51
  },
@@ -61432,8 +61432,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.0377,
-  "margin": -28.1,
+  "p": 0.0375,
+  "margin": -28.2,
   "hs_pred": 42,
   "as_pred": 70
  },
@@ -61447,7 +61447,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9048,
+  "p": 0.905,
   "margin": 19.6,
   "hs_pred": 63,
   "as_pred": 43
@@ -61462,8 +61462,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.3099,
-  "margin": -7.0,
+  "p": 0.3101,
+  "margin": -6.9,
   "hs_pred": 52,
   "as_pred": 59
  },
@@ -61507,7 +61507,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0478,
+  "p": 0.0477,
   "margin": -26.0,
   "hs_pred": 42,
   "as_pred": 68
@@ -61642,7 +61642,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.919,
+  "p": 0.9191,
   "margin": 21.1,
   "hs_pred": 70,
   "as_pred": 49
@@ -61658,7 +61658,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.0142,
-  "margin": -36.9,
+  "margin": -36.8,
   "hs_pred": 33,
   "as_pred": 70
  },
@@ -61672,7 +61672,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.753,
+  "p": 0.7532,
   "margin": 9.7,
   "hs_pred": 59,
   "as_pred": 49
@@ -61747,7 +61747,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4021,
+  "p": 0.402,
   "margin": -3.4,
   "hs_pred": 52,
   "as_pred": 56
@@ -61762,14 +61762,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7275,
+  "p": 0.7276,
   "margin": 8.5,
   "hs_pred": 61,
   "as_pred": 52
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-05",
   "home": "Crab Orchard",
@@ -61777,14 +61777,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9688,
-  "margin": 29.8,
+  "p": 0.968,
+  "margin": 29.6,
   "hs_pred": 70,
   "as_pred": 41
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-05",
   "home": "Gallatin County",
@@ -61792,14 +61792,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8749,
-  "margin": 16.9,
-  "hs_pred": 63,
+  "p": 0.8832,
+  "margin": 17.6,
+  "hs_pred": 64,
   "as_pred": 46
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-05",
   "home": "Norris City-Omaha-Enfield",
@@ -61807,8 +61807,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7203,
-  "margin": 8.2,
+  "p": 0.7174,
+  "margin": 8.1,
   "hs_pred": 62,
   "as_pred": 54
  },
@@ -61867,7 +61867,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5512,
+  "p": 0.5511,
   "margin": 1.8,
   "hs_pred": 53,
   "as_pred": 51
@@ -61882,8 +61882,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3774,
-  "margin": -4.3,
+  "p": 0.3773,
+  "margin": -4.4,
   "hs_pred": 51,
   "as_pred": 56
  },
@@ -61912,7 +61912,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5848,
+  "p": 0.5847,
   "margin": 3.0,
   "hs_pred": 59,
   "as_pred": 56
@@ -61927,7 +61927,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9725,
+  "p": 0.9726,
   "margin": 31.0,
   "hs_pred": 72,
   "as_pred": 41
@@ -61943,7 +61943,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9949,
-  "margin": 45.8,
+  "margin": 45.7,
   "hs_pred": 76,
   "as_pred": 30
  },
@@ -62017,7 +62017,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3466,
+  "p": 0.3465,
   "margin": -5.5,
   "hs_pred": 54,
   "as_pred": 60
@@ -62039,7 +62039,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-05",
   "home": "Ullin Century",
@@ -62047,7 +62047,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5915,
+  "p": 0.59,
   "margin": 3.2,
   "hs_pred": 57,
   "as_pred": 53
@@ -62069,7 +62069,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-05",
   "home": "Dongola",
@@ -62077,9 +62077,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8344,
-  "margin": 14.0,
-  "hs_pred": 61,
+  "p": 0.8219,
+  "margin": 13.3,
+  "hs_pred": 60,
   "as_pred": 47
  },
  {
@@ -62197,7 +62197,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2426,
+  "p": 0.2427,
   "margin": -9.9,
   "hs_pred": 51,
   "as_pred": 61
@@ -62219,7 +62219,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-06",
   "home": "Sesser-Valier",
@@ -62227,7 +62227,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2866,
+  "p": 0.2874,
   "margin": -7.9,
   "hs_pred": 51,
   "as_pred": 59
@@ -62257,7 +62257,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9305,
+  "p": 0.9301,
   "margin": 22.5,
   "hs_pred": 67,
   "as_pred": 44
@@ -62272,7 +62272,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1455,
+  "p": 0.1454,
   "margin": -15.4,
   "hs_pred": 47,
   "as_pred": 62
@@ -62287,14 +62287,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0954,
-  "margin": -19.5,
+  "p": 0.0951,
+  "margin": -19.6,
   "hs_pred": 43,
   "as_pred": 62
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-06",
   "home": "Gallatin County",
@@ -62302,10 +62302,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6146,
-  "margin": 4.1,
-  "hs_pred": 55,
-  "as_pred": 50
+  "p": 0.6126,
+  "margin": 4.0,
+  "hs_pred": 54,
+  "as_pred": 51
  },
  {
   "made": "2026-12-24",
@@ -62317,14 +62317,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0908,
+  "p": 0.0912,
   "margin": -20.0,
   "hs_pred": 40,
   "as_pred": 60
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-06",
   "home": "Goreville",
@@ -62332,7 +62332,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.3244,
+  "p": 0.3237,
   "margin": -6.4,
   "hs_pred": 54,
   "as_pred": 60
@@ -62407,7 +62407,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1218,
+  "p": 0.1219,
   "margin": -17.2,
   "hs_pred": 48,
   "as_pred": 65
@@ -62467,7 +62467,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8126,
+  "p": 0.8127,
   "margin": 12.7,
   "hs_pred": 62,
   "as_pred": 49
@@ -62497,7 +62497,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6542,
+  "p": 0.6541,
   "margin": 5.5,
   "hs_pred": 56,
   "as_pred": 50
@@ -62512,7 +62512,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6217,
+  "p": 0.6216,
   "margin": 4.3,
   "hs_pred": 55,
   "as_pred": 51
@@ -62542,7 +62542,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.56,
+  "p": 0.5599,
   "margin": 2.1,
   "hs_pred": 53,
   "as_pred": 51
@@ -62647,14 +62647,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2337,
+  "p": 0.2336,
   "margin": -10.3,
   "hs_pred": 44,
   "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-08",
   "home": "Hardin County",
@@ -62662,14 +62662,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8018,
-  "margin": 12.1,
+  "p": 0.7989,
+  "margin": 12.0,
   "hs_pred": 59,
   "as_pred": 47
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-08",
   "home": "Elverado",
@@ -62677,14 +62677,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0374,
-  "margin": -28.2,
+  "p": 0.0381,
+  "margin": -28.0,
   "hs_pred": 38,
   "as_pred": 67
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-08",
   "home": "Carterville Agape Christian",
@@ -62692,14 +62692,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4899,
-  "margin": -0.4,
+  "p": 0.4693,
+  "margin": -1.1,
   "hs_pred": 51,
   "as_pred": 52
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-08",
   "home": "Steeleville",
@@ -62707,14 +62707,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5678,
-  "margin": 2.4,
+  "p": 0.567,
+  "margin": 2.3,
   "hs_pred": 52,
   "as_pred": 50
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-08",
   "home": "Mayfield (KY.) Northside Baptist",
@@ -62722,7 +62722,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7324,
+  "p": 0.7312,
   "margin": 8.7,
   "hs_pred": 59,
   "as_pred": 50
@@ -62752,7 +62752,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.8872,
+  "p": 0.8874,
   "margin": 17.9,
   "hs_pred": 65,
   "as_pred": 47
@@ -62767,7 +62767,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3073,
+  "p": 0.3072,
   "margin": -7.1,
   "hs_pred": 55,
   "as_pred": 62
@@ -62797,14 +62797,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.726,
+  "p": 0.7257,
   "margin": 8.5,
   "hs_pred": 60,
   "as_pred": 51
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "West Frankfort",
@@ -62812,14 +62812,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3075,
+  "p": 0.3066,
   "margin": -7.1,
   "hs_pred": 55,
   "as_pred": 62
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Eldorado",
@@ -62827,7 +62827,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5275,
+  "p": 0.5283,
   "margin": 1.0,
   "hs_pred": 54,
   "as_pred": 53
@@ -62842,7 +62842,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.808,
+  "p": 0.8084,
   "margin": 12.5,
   "hs_pred": 64,
   "as_pred": 52
@@ -62857,7 +62857,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9513,
+  "p": 0.9515,
   "margin": 25.8,
   "hs_pred": 64,
   "as_pred": 38
@@ -62872,7 +62872,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.997,
+  "p": 0.9969,
   "margin": 50.3,
   "hs_pred": 77,
   "as_pred": 27
@@ -62894,7 +62894,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Norris City-Omaha-Enfield",
@@ -62902,8 +62902,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7584,
-  "margin": 9.9,
+  "p": 0.7555,
+  "margin": 9.8,
   "hs_pred": 59,
   "as_pred": 49
  },
@@ -62947,7 +62947,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1622,
+  "p": 0.1623,
   "margin": -14.3,
   "hs_pred": 45,
   "as_pred": 60
@@ -62977,7 +62977,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1566,
+  "p": 0.1565,
   "margin": -14.6,
   "hs_pred": 49,
   "as_pred": 64
@@ -63007,7 +63007,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1779,
+  "p": 0.1778,
   "margin": -13.3,
   "hs_pred": 44,
   "as_pred": 57
@@ -63022,7 +63022,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3836,
+  "p": 0.3837,
   "margin": -4.1,
   "hs_pred": 48,
   "as_pred": 52
@@ -63082,7 +63082,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.5664,
+  "p": 0.5663,
   "margin": 2.3,
   "hs_pred": 54,
   "as_pred": 52
@@ -63112,14 +63112,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1067,
+  "p": 0.1066,
   "margin": -18.5,
   "hs_pred": 50,
   "as_pred": 69
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:32Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Crab Orchard",
@@ -63127,14 +63127,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9903,
-  "margin": 40.2,
+  "p": 0.9901,
+  "margin": 40.0,
   "hs_pred": 72,
   "as_pred": 32
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Elverado",
@@ -63142,14 +63142,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0643,
-  "margin": -23.3,
+  "p": 0.0709,
+  "margin": -22.3,
   "hs_pred": 43,
   "as_pred": 66
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Gallatin County",
@@ -63157,14 +63157,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7984,
-  "margin": 12.0,
+  "p": 0.7968,
+  "margin": 11.9,
   "hs_pred": 59,
   "as_pred": 47
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Dongola",
@@ -63172,14 +63172,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0645,
-  "margin": -23.2,
+  "p": 0.0658,
+  "margin": -23.0,
   "hs_pred": 43,
   "as_pred": 66
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Pope County",
@@ -63187,8 +63187,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.884,
-  "margin": 17.6,
+  "p": 0.8732,
+  "margin": 16.8,
   "hs_pred": 59,
   "as_pred": 42
  },
@@ -63277,8 +63277,8 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.8265,
-  "margin": 13.6,
+  "p": 0.8264,
+  "margin": 13.5,
   "hs_pred": 61,
   "as_pred": 47
  },
@@ -63352,14 +63352,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0237,
+  "p": 0.0238,
   "margin": -32.3,
   "hs_pred": 41,
   "as_pred": 73
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Wayne City",
@@ -63367,8 +63367,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0977,
-  "margin": -19.3,
+  "p": 0.0972,
+  "margin": -19.4,
   "hs_pred": 45,
   "as_pred": 64
  },
@@ -63494,7 +63494,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Shawnee",
@@ -63502,14 +63502,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0525,
-  "margin": -25.1,
+  "p": 0.0572,
+  "margin": -24.3,
   "hs_pred": 40,
   "as_pred": 65
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Joppa-Maple Grove",
@@ -63517,8 +63517,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0028,
-  "margin": -51.1,
+  "p": 0.0027,
+  "margin": -51.3,
   "hs_pred": 28,
   "as_pred": 79
  },
@@ -63562,7 +63562,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0752,
+  "p": 0.0751,
   "margin": -21.8,
   "hs_pred": 41,
   "as_pred": 63
@@ -63592,7 +63592,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.453,
+  "p": 0.4529,
   "margin": -1.6,
   "hs_pred": 53,
   "as_pred": 55
@@ -63667,14 +63667,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2561,
+  "p": 0.256,
   "margin": -9.3,
   "hs_pred": 50,
   "as_pred": 59
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-10",
   "home": "Edwards County",
@@ -63682,8 +63682,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2818,
-  "margin": -8.1,
+  "p": 0.2808,
+  "margin": -8.2,
   "hs_pred": 56,
   "as_pred": 64
  },
@@ -63697,7 +63697,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7219,
+  "p": 0.7221,
   "margin": 8.3,
   "hs_pred": 56,
   "as_pred": 47
@@ -63742,7 +63742,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1473,
+  "p": 0.1472,
   "margin": -15.3,
   "hs_pred": 44,
   "as_pred": 59
@@ -63757,7 +63757,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.1708,
+  "p": 0.1705,
   "margin": -13.7,
   "hs_pred": 53,
   "as_pred": 67
@@ -63772,8 +63772,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0329,
-  "margin": -29.4,
+  "p": 0.033,
+  "margin": -29.3,
   "hs_pred": 39,
   "as_pred": 68
  },
@@ -63809,7 +63809,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-11",
   "home": "Galatia",
@@ -63817,14 +63817,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9413,
-  "margin": 24.1,
-  "hs_pred": 65,
-  "as_pred": 40
+  "p": 0.9352,
+  "margin": 23.2,
+  "hs_pred": 64,
+  "as_pred": 41
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-11",
   "home": "Norris City-Omaha-Enfield",
@@ -63832,14 +63832,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8914,
-  "margin": 18.3,
+  "p": 0.8905,
+  "margin": 18.2,
   "hs_pred": 63,
   "as_pred": 45
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-11",
   "home": "Pope County",
@@ -63847,8 +63847,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2734,
-  "margin": -8.5,
+  "p": 0.2712,
+  "margin": -8.6,
   "hs_pred": 46,
   "as_pred": 54
  },
@@ -63892,7 +63892,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1462,
+  "p": 0.1461,
   "margin": -15.3,
   "hs_pred": 47,
   "as_pred": 62
@@ -63907,14 +63907,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3966,
+  "p": 0.3969,
   "margin": -3.6,
   "hs_pred": 57,
-  "as_pred": 61
+  "as_pred": 60
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-12",
   "home": "Benton",
@@ -63922,7 +63922,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7695,
+  "p": 0.7703,
   "margin": 10.5,
   "hs_pred": 60,
   "as_pred": 49
@@ -63937,7 +63937,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.1008,
+  "p": 0.1006,
   "margin": -19.0,
   "hs_pred": 46,
   "as_pred": 65
@@ -63952,7 +63952,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.377,
+  "p": 0.3768,
   "margin": -4.4,
   "hs_pred": 55,
   "as_pred": 60
@@ -63982,7 +63982,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5892,
+  "p": 0.589,
   "margin": 3.1,
   "hs_pred": 59,
   "as_pred": 56
@@ -63997,7 +63997,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1824,
+  "p": 0.1826,
   "margin": -13.0,
   "hs_pred": 44,
   "as_pred": 57
@@ -64027,7 +64027,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1165,
+  "p": 0.1166,
   "margin": -17.6,
   "hs_pred": 47,
   "as_pred": 65
@@ -64042,7 +64042,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0825,
+  "p": 0.0824,
   "margin": -20.9,
   "hs_pred": 45,
   "as_pred": 66
@@ -64057,7 +64057,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9279,
+  "p": 0.9281,
   "margin": 22.2,
   "hs_pred": 60,
   "as_pred": 38
@@ -64094,7 +64094,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-12",
   "home": "Galatia",
@@ -64102,10 +64102,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7971,
-  "margin": 11.9,
+  "p": 0.7818,
+  "margin": 11.1,
   "hs_pred": 59,
-  "as_pred": 47
+  "as_pred": 48
  },
  {
   "made": "2026-12-24",
@@ -64177,7 +64177,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0963,
+  "p": 0.0962,
   "margin": -19.5,
   "hs_pred": 50,
   "as_pred": 69
@@ -64192,8 +64192,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8996,
-  "margin": 19.0,
+  "p": 0.8997,
+  "margin": 19.1,
   "hs_pred": 62,
   "as_pred": 43
  },
@@ -64252,7 +64252,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4937,
+  "p": 0.4934,
   "margin": -0.2,
   "hs_pred": 52,
   "as_pred": 53
@@ -64282,7 +64282,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8173,
+  "p": 0.8171,
   "margin": 13.0,
   "hs_pred": 62,
   "as_pred": 49
@@ -64328,8 +64328,8 @@
   "neutral": false,
   "rated": true,
   "p": 0.9972,
-  "margin": 51.1,
-  "hs_pred": 77,
+  "margin": 51.0,
+  "hs_pred": 76,
   "as_pred": 25
  },
  {
@@ -64342,14 +64342,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1282,
+  "p": 0.1283,
   "margin": -16.6,
   "hs_pred": 48,
   "as_pred": 65
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:49Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-12",
   "home": "Gallatin County",
@@ -64357,8 +64357,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9265,
-  "margin": 22.0,
+  "p": 0.9259,
+  "margin": 21.9,
   "hs_pred": 62,
   "as_pred": 40
  },
@@ -64402,7 +64402,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1091,
+  "p": 0.109,
   "margin": -18.2,
   "hs_pred": 44,
   "as_pred": 62
@@ -64447,7 +64447,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3235,
+  "p": 0.3237,
   "margin": -6.4,
   "hs_pred": 52,
   "as_pred": 58
@@ -64492,7 +64492,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2498,
+  "p": 0.2497,
   "margin": -9.6,
   "hs_pred": 52,
   "as_pred": 62
@@ -64507,7 +64507,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0891,
+  "p": 0.0895,
   "margin": -20.2,
   "hs_pred": 46,
   "as_pred": 67
@@ -64567,7 +64567,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2904,
+  "p": 0.2903,
   "margin": -7.8,
   "hs_pred": 51,
   "as_pred": 59
@@ -64597,7 +64597,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5279,
+  "p": 0.528,
   "margin": 1.0,
   "hs_pred": 53,
   "as_pred": 52
@@ -64612,8 +64612,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9683,
-  "margin": 29.7,
+  "p": 0.9685,
+  "margin": 29.8,
   "hs_pred": 68,
   "as_pred": 38
  },
@@ -64627,8 +64627,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9752,
-  "margin": 31.9,
+  "p": 0.9749,
+  "margin": 31.8,
   "hs_pred": 67,
   "as_pred": 35
  },
@@ -64687,7 +64687,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7346,
+  "p": 0.7345,
   "margin": 8.8,
   "hs_pred": 58,
   "as_pred": 49
@@ -64747,7 +64747,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7188,
+  "p": 0.7187,
   "margin": 8.1,
   "hs_pred": 64,
   "as_pred": 56
@@ -64762,7 +64762,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8363,
+  "p": 0.8364,
   "margin": 14.2,
   "hs_pred": 61,
   "as_pred": 47
@@ -64792,7 +64792,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7937,
+  "p": 0.7936,
   "margin": 11.7,
   "hs_pred": 57,
   "as_pred": 45
@@ -64807,7 +64807,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5036,
+  "p": 0.5035,
   "margin": 0.1,
   "hs_pred": 61,
   "as_pred": 60
@@ -64852,7 +64852,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9597,
+  "p": 0.9595,
   "margin": 27.5,
   "hs_pred": 68,
   "as_pred": 40
@@ -64897,14 +64897,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2451,
+  "p": 0.2452,
   "margin": -9.8,
   "hs_pred": 51,
   "as_pred": 60
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-13",
   "home": "Hardin County",
@@ -64912,8 +64912,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5432,
-  "margin": 1.5,
+  "p": 0.54,
+  "margin": 1.4,
   "hs_pred": 58,
   "as_pred": 56
  },
@@ -64942,7 +64942,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7435,
+  "p": 0.7433,
   "margin": 9.2,
   "hs_pred": 59,
   "as_pred": 49
@@ -64958,7 +64958,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.2675,
-  "margin": -8.8,
+  "margin": -8.7,
   "hs_pred": 51,
   "as_pred": 60
  },
@@ -64972,7 +64972,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.621,
+  "p": 0.6212,
   "margin": 4.3,
   "hs_pred": 61,
   "as_pred": 57
@@ -65009,7 +65009,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-13",
   "home": "Mounds Meridian",
@@ -65017,8 +65017,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2557,
-  "margin": -9.3,
+  "p": 0.2578,
+  "margin": -9.2,
   "hs_pred": 52,
   "as_pred": 61
  },
@@ -65032,7 +65032,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9811,
+  "p": 0.9812,
   "margin": 34.3,
   "hs_pred": 77,
   "as_pred": 43
@@ -65062,14 +65062,14 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.1805,
+  "p": 0.1804,
   "margin": -13.1,
   "hs_pred": 47,
   "as_pred": 60
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-15",
   "home": "Eldorado",
@@ -65077,14 +65077,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.365,
-  "margin": -4.8,
+  "p": 0.3678,
+  "margin": -4.7,
   "hs_pred": 54,
   "as_pred": 59
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-15",
   "home": "Zeigler-Royalton",
@@ -65092,8 +65092,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8208,
-  "margin": 13.2,
+  "p": 0.8189,
+  "margin": 13.1,
   "hs_pred": 57,
   "as_pred": 44
  },
@@ -65122,7 +65122,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7826,
+  "p": 0.7827,
   "margin": 11.1,
   "hs_pred": 56,
   "as_pred": 45
@@ -65138,7 +65138,7 @@
   "neutral": false,
   "rated": false,
   "p": 0.9996,
-  "margin": 67.9,
+  "margin": 67.8,
   "hs_pred": 89,
   "as_pred": 21
  },
@@ -65159,7 +65159,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-16",
   "home": "Benton",
@@ -65167,14 +65167,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8432,
-  "margin": 14.6,
+  "p": 0.8438,
+  "margin": 14.7,
   "hs_pred": 59,
   "as_pred": 45
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-16",
   "home": "Vienna",
@@ -65182,8 +65182,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4232,
-  "margin": -2.7,
+  "p": 0.4248,
+  "margin": -2.6,
   "hs_pred": 52,
   "as_pred": 55
  },
@@ -65197,7 +65197,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4983,
+  "p": 0.4982,
   "margin": -0.1,
   "hs_pred": 56,
   "as_pred": 56
@@ -65219,7 +65219,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-16",
   "home": "Carmi-White County",
@@ -65227,14 +65227,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3237,
+  "p": 0.323,
   "margin": -6.4,
   "hs_pred": 48,
   "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-16",
   "home": "Edwards County",
@@ -65242,7 +65242,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.718,
+  "p": 0.7172,
   "margin": 8.1,
   "hs_pred": 63,
   "as_pred": 54
@@ -65302,14 +65302,14 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.3847,
+  "p": 0.3848,
   "margin": -4.1,
   "hs_pred": 50,
   "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-16",
   "home": "Zeigler-Royalton",
@@ -65317,8 +65317,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.8234,
-  "margin": 13.4,
+  "p": 0.8215,
+  "margin": 13.3,
   "hs_pred": 59,
   "as_pred": 46
  },
@@ -65422,7 +65422,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3741,
+  "p": 0.3742,
   "margin": -4.5,
   "hs_pred": 54,
   "as_pred": 58
@@ -65482,7 +65482,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6694,
+  "p": 0.6695,
   "margin": 6.1,
   "hs_pred": 58,
   "as_pred": 52
@@ -65497,7 +65497,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1314,
+  "p": 0.1315,
   "margin": -16.4,
   "hs_pred": 44,
   "as_pred": 60
@@ -65528,7 +65528,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9681,
-  "margin": 29.6,
+  "margin": 29.7,
   "hs_pred": 66,
   "as_pred": 36
  },
@@ -65542,7 +65542,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4887,
+  "p": 0.4889,
   "margin": -0.4,
   "hs_pred": 56,
   "as_pred": 56
@@ -65573,13 +65573,13 @@
   "neutral": false,
   "rated": true,
   "p": 0.9987,
-  "margin": 57.8,
+  "margin": 57.7,
   "hs_pred": 81,
   "as_pred": 23
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-16",
   "home": "Thompsonville",
@@ -65587,8 +65587,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6646,
-  "margin": 5.9,
+  "p": 0.6839,
+  "margin": 6.7,
   "hs_pred": 56,
   "as_pred": 50
  },
@@ -65602,14 +65602,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5396,
+  "p": 0.5392,
   "margin": 1.4,
   "hs_pred": 55,
   "as_pred": 54
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-16",
   "home": "Shawnee",
@@ -65617,14 +65617,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1417,
-  "margin": -15.6,
+  "p": 0.1546,
+  "margin": -14.8,
   "hs_pred": 43,
   "as_pred": 58
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-16",
   "home": "Centralia CORL",
@@ -65632,8 +65632,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.211,
-  "margin": -11.5,
+  "p": 0.2119,
+  "margin": -11.4,
   "hs_pred": 46,
   "as_pred": 57
  },
@@ -65767,7 +65767,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7741,
+  "p": 0.774,
   "margin": 10.7,
   "hs_pred": 60,
   "as_pred": 49
@@ -65812,7 +65812,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4117,
+  "p": 0.4118,
   "margin": -3.1,
   "hs_pred": 56,
   "as_pred": 59
@@ -65857,7 +65857,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6858,
+  "p": 0.6861,
   "margin": 6.8,
   "hs_pred": 54,
   "as_pred": 47
@@ -65917,7 +65917,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.132,
+  "p": 0.1316,
   "margin": -16.4,
   "hs_pred": 52,
   "as_pred": 68
@@ -65962,7 +65962,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.0525,
+  "p": 0.0524,
   "margin": -25.1,
   "hs_pred": 40,
   "as_pred": 65
@@ -66022,14 +66022,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2596,
+  "p": 0.2595,
   "margin": -9.1,
   "hs_pred": 50,
   "as_pred": 59
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-17",
   "home": "Fulton City (KY.)",
@@ -66037,8 +66037,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1331,
-  "margin": -16.3,
+  "p": 0.1338,
+  "margin": -16.2,
   "hs_pred": 43,
   "as_pred": 59
  },
@@ -66067,14 +66067,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8123,
+  "p": 0.8122,
   "margin": 12.7,
   "hs_pred": 63,
   "as_pred": 50
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-17",
   "home": "Cobden",
@@ -66082,10 +66082,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9212,
-  "margin": 21.4,
-  "hs_pred": 62,
-  "as_pred": 40
+  "p": 0.9142,
+  "margin": 20.6,
+  "hs_pred": 61,
+  "as_pred": 41
  },
  {
   "made": "2026-12-24",
@@ -66097,7 +66097,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.9147,
+  "p": 0.9149,
   "margin": 20.6,
   "hs_pred": 68,
   "as_pred": 47
@@ -66127,7 +66127,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.608,
+  "p": 0.6079,
   "margin": 3.8,
   "hs_pred": 56,
   "as_pred": 52
@@ -66142,7 +66142,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6577,
+  "p": 0.6575,
   "margin": 5.7,
   "hs_pred": 57,
   "as_pred": 51
@@ -66164,7 +66164,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-18",
   "home": "Galatia",
@@ -66172,10 +66172,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7536,
-  "margin": 9.7,
-  "hs_pred": 60,
-  "as_pred": 50
+  "p": 0.7345,
+  "margin": 8.8,
+  "hs_pred": 59,
+  "as_pred": 51
  },
  {
   "made": "2026-12-24",
@@ -66187,14 +66187,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2337,
+  "p": 0.2339,
   "margin": -10.3,
   "hs_pred": 51,
   "as_pred": 61
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-18",
   "home": "Wayne City",
@@ -66202,8 +66202,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2822,
-  "margin": -8.1,
+  "p": 0.2838,
+  "margin": -8.0,
   "hs_pred": 51,
   "as_pred": 59
  },
@@ -66218,7 +66218,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.0052,
-  "margin": -45.7,
+  "margin": -45.6,
   "hs_pred": 29,
   "as_pred": 75
  },
@@ -66277,7 +66277,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6005,
+  "p": 0.6007,
   "margin": 3.5,
   "hs_pred": 58,
   "as_pred": 55
@@ -66292,7 +66292,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2032,
+  "p": 0.2033,
   "margin": -11.9,
   "hs_pred": 48,
   "as_pred": 60
@@ -66307,7 +66307,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.3544,
+  "p": 0.3545,
   "margin": -5.2,
   "hs_pred": 50,
   "as_pred": 55
@@ -66337,7 +66337,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.6157,
+  "p": 0.6155,
   "margin": 4.1,
   "hs_pred": 58,
   "as_pred": 54
@@ -66352,7 +66352,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5686,
+  "p": 0.5685,
   "margin": 2.4,
   "hs_pred": 56,
   "as_pred": 54
@@ -66367,14 +66367,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7839,
+  "p": 0.7838,
   "margin": 11.2,
   "hs_pred": 63,
   "as_pred": 52
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-19",
   "home": "West Frankfort",
@@ -66382,14 +66382,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.4312,
-  "margin": -2.4,
+  "p": 0.4299,
+  "margin": -2.5,
   "hs_pred": 54,
   "as_pred": 57
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-19",
   "home": "Du Quoin",
@@ -66397,7 +66397,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8204,
+  "p": 0.821,
   "margin": 13.2,
   "hs_pred": 63,
   "as_pred": 50
@@ -66427,14 +66427,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0127,
-  "margin": -37.8,
+  "p": 0.0126,
+  "margin": -37.9,
   "hs_pred": 32,
   "as_pred": 70
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:49Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-19",
   "home": "Cisne",
@@ -66442,7 +66442,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4586,
+  "p": 0.4592,
   "margin": -1.4,
   "hs_pred": 58,
   "as_pred": 60
@@ -66457,7 +66457,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5112,
+  "p": 0.5109,
   "margin": 0.4,
   "hs_pred": 54,
   "as_pred": 53
@@ -66472,7 +66472,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4429,
+  "p": 0.4432,
   "margin": -2.0,
   "hs_pred": 47,
   "as_pred": 49
@@ -66487,8 +66487,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1207,
-  "margin": -17.3,
+  "p": 0.121,
+  "margin": -17.2,
   "hs_pred": 42,
   "as_pred": 59
  },
@@ -66592,7 +66592,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5194,
+  "p": 0.5193,
   "margin": 0.7,
   "hs_pred": 59,
   "as_pred": 59
@@ -66607,7 +66607,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.9447,
+  "p": 0.9448,
   "margin": 24.7,
   "hs_pred": 66,
   "as_pred": 41
@@ -66622,7 +66622,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5349,
+  "p": 0.535,
   "margin": 1.2,
   "hs_pred": 55,
   "as_pred": 54
@@ -66637,7 +66637,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.4229,
+  "p": 0.4227,
   "margin": -2.7,
   "hs_pred": 56,
   "as_pred": 58
@@ -66659,7 +66659,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:51Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-19",
   "home": "Galatia",
@@ -66667,8 +66667,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9836,
-  "margin": 35.6,
+  "p": 0.9821,
+  "margin": 34.8,
   "hs_pred": 69,
   "as_pred": 34
  },
@@ -66697,7 +66697,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1825,
+  "p": 0.1824,
   "margin": -13.0,
   "hs_pred": 48,
   "as_pred": 61
@@ -66787,7 +66787,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7607,
+  "p": 0.7606,
   "margin": 10.0,
   "hs_pred": 61,
   "as_pred": 51
@@ -66847,7 +66847,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3192,
+  "p": 0.3191,
   "margin": -6.6,
   "hs_pred": 49,
   "as_pred": 55
@@ -66869,7 +66869,7 @@
  },
  {
   "made": "2026-12-24",
-  "made_at": "2026-12-24T20:54Z",
+  "made_at": "2026-12-24T21:01Z",
   "data_through": "2026-12-22",
   "date": "2027-02-19",
   "home": "Ullin Century",
@@ -66877,8 +66877,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9579,
-  "margin": 27.1,
+  "p": 0.9541,
+  "margin": 26.3,
   "hs_pred": 66,
   "as_pred": 39
  },
@@ -66892,7 +66892,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1856,
+  "p": 0.186,
   "margin": -12.8,
   "hs_pred": 56,
   "as_pred": 69
@@ -66967,7 +66967,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1051,
+  "p": 0.1052,
   "margin": -18.6,
   "hs_pred": 45,
   "as_pred": 64
@@ -66982,7 +66982,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9529,
+  "p": 0.9527,
   "margin": 26.1,
   "hs_pred": 65,
   "as_pred": 39
