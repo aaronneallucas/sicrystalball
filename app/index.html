@@ -58,7 +58,7 @@ header p{margin:8px 0 14px;font-size:17px;opacity:.95}
   <p style="margin:2px 0 6px;font-weight:600;opacity:.85">Southern Illinois basketball forecasts</p>
   <p id="sub">Boys basketball, 2026-27. Loading results…</p>
   <nav class="tabs scroll" aria-label="Sections">
-    <a href="#next">Next games</a><a href="#standings">Standings</a><a href="#ratings">Ratings</a><a href="#teams">Teams</a><a href="#shootouts">Shootouts</a><a href="#simulations">Simulations</a><a href="#record">Model record</a><a href="#history">History</a><a href="#rankings">Rankings</a><a href="#newsroom">Newsroom</a><a href="#about">How it works</a>
+    <a href="#next">Next games</a><a href="#standings">Standings</a><a href="#teams">Teams</a><a href="#shootouts">Shootouts</a><a href="#simulations">Simulations</a><a href="#record">Model record</a><a href="#history">History</a><a href="#rankings">Rankings</a><a href="#newsroom">Newsroom</a><a href="#about">How it works</a>
   </nav>
 </div></header>
 
@@ -126,7 +126,7 @@ header p{margin:8px 0 14px;font-size:17px;opacity:.95}
 .res td:first-child{white-space:nowrap;color:var(--mute)}
 .w{color:var(--ok);font-weight:700}.l{color:var(--bad);font-weight:700}
 </style>
-<section class="band" id="ratings" hidden><div class="wrap">
+<section class="band" id="ratings" hidden data-retired="merged into Rankings"><div class="wrap">
   <h2>Ratings</h2>
   <p class="lede">Every day, each team's rating is refit from all of this season's games at once, so every result is judged against what we now know about the opponent. Last season's rating is the starting point. A 100-point edge is worth <span id="ppe">–</span> points on the scoreboard.</p>
   <div class="rgrid">
@@ -415,7 +415,8 @@ footer a{color:inherit}
 <section class="band" id="rankings" hidden><div class="wrap">
   <h2>Power rankings</h2>
   <p class="lede" id="rkLede"></p>
-  <div class="mu" style="margin-bottom:12px"><div><label for="rkEd">Edition</label><select id="rkEd"></select></div><div><label for="rkScope">Teams</label><select id="rkScope"></select></div></div>
+  <div class="mu" style="margin-bottom:12px"><div><label for="rkEd">Edition</label><select id="rkEd"></select></div><div><label for="rkScope">Teams</label><select id="rkScope"></select></div>
+    <div style="flex:1;min-width:160px"><label for="rkFind">Find a team</label><input id="rkFind" type="search" placeholder="Type a school" autocomplete="off"></div></div>
   <div id="rkBody"></div>
   <p><button type="button" id="rkAll" data-on="0" hidden></button></p>
 </div></section>
@@ -536,7 +537,7 @@ footer a{color:inherit}
     <h3>Questions</h3>
     <div class="qa">
       <details><summary>What if a score is wrong or missing?</summary><p>Corrections are made as soon as they're found, and everything is rebuilt. Forecasts already saved stay exactly as they were; only later forecasts use the corrected data. A game whose score hasn't come in yet is listed under "Waiting on scores" on Next games.</p></details>
-      <details><summary>Why are some out-of-area teams rated?</summary><p>Every team that appears in a score is rated, because the games against them are real evidence. Teams with only a handful of games in the data have rough ratings; the Ratings tab shows how many games each team has.</p></details>
+      <details><summary>Why are some out-of-area teams rated?</summary><p>Every team that appears in a score is rated, because the games against them are real evidence. Teams with only a handful of games in the data have rough ratings; each team page shows how many games it has.</p></details>
       <details><summary>Why are there no 2023-24 games?</summary><p>No copy of that season's scores could be found. The model bridges the gap by pulling ratings toward 1500 twice.</p></details>
     </div>
   </div>
@@ -812,7 +813,7 @@ function renderGames() {
   if (!team) list = list.filter(({f}) => gameFits(scope, f.home, f.away, f.neutral));
   const total = list.length;
   list = list.sort((a, b) => byDate(a.f, b.f)).slice(0, team ? 40 : NLIMIT);
-  $("games").innerHTML = list.map(({f, vs}) => card(f, f, {extra: (f.rated ? "" : " · one team has no results yet") + ` · ${vs.length > 1 ? `version ${vs.length}` : "saved"} ${short(f.made)}${trail(vs)}`})).join("")
+  $("games").innerHTML = list.map(({f, vs}) => card(f, f, {extra: f.rated ? "" : " · one team has no results yet"})).join("")
     || `<p class="lede">No upcoming games on file for this choice.</p>`;
   $("gCount").textContent = total ? `${total.toLocaleString()} upcoming game${total === 1 ? "" : "s"}${total > list.length ? `, showing the next ${list.length}` : ""}.` : "";
   $("gMore").hidden = !!team || total <= list.length;
@@ -2224,22 +2225,39 @@ function renderTeamPage(h) {
     <div class="thead"><i style="background:${col(t)}"></i><h2>${esc(t)}</h2></div>
     <p class="lede" style="margin-bottom:18px">${esc(confTxt)}</p>
     <div class="figs"><div><b>${Math.round(rating(t))}</b><span>${rank ? `Rating, #${rank} of ${all.length}` : `Rating, unranked until ${MINGP} games`}</span></div><div><b>${w}-${l}</b><span>This season</span></div>${up.length ? `<div><b>${up.length}</b><span>Upcoming games on file</span></div>` : ""}</div>
+    <div class="ttabs" role="tablist" aria-label="${esc(t)} sections">
+      <button type="button" role="tab" data-tp="over" aria-selected="true">Overview</button>
+      <button type="button" role="tab" data-tp="up" aria-selected="false">Upcoming${up.length ? ` <small>${up.length}</small>` : ""}</button>
+      <button type="button" role="tab" data-tp="res" aria-selected="false">Results${played.length ? ` <small>${played.length}</small>` : ""}</button></div>
+    <div class="tpanel" data-panel="over">
+    ${up.length || played.length ? `<div class="tpnext">${up.length ? `<div><h3 class="tph">Next game</h3><div class="gcards one">${card(up[0], up[0])}</div></div>` : ""}${played.length ? `<div><h3 class="tph">Last game</h3><div class="hcards">${histCard(played[0])}</div></div>` : ""}</div>` : ""}
     <h3 style="font-size:26px;margin:22px 0 8px">Rating</h3>
     <div class="mu" style="margin-bottom:6px"><div><label for="tpView">Chart</label><select id="tpView"><option value="one">This season</option><option value="hist">All seasons</option></select></div></div>
     <svg id="tpChart" role="img" aria-label="${esc(t)} rating over time"></svg><div class="legend" id="tpLegend"></div>
-    <h3 style="font-size:26px;margin:28px 0 8px">Upcoming</h3>
+    <h3 style="font-size:26px;margin:28px 0 8px">Past seasons</h3>
+    ${past ? `<div class="scroll"><table class="stack"><thead><tr><th>Season</th><th class="n">Record in the data</th><th class="n">Points for-against per game</th><th class="n">Final rating</th><th class="n">Peak rating</th></tr></thead><tbody>${past}</tbody></table></div><p class="note" style="margin-top:6px">${SEASON_NOTE}</p>` : `<p class="note">No games from earlier seasons in the data.</p>`}
+    </div>
+    <div class="tpanel" data-panel="up" hidden>
+    <h3 class="tph">Upcoming games</h3>
     ${up.length ? `<div class="gcards">${up.map(f => card(f, f)).join("")}</div>` : `<p class="note">No upcoming games on file. Schedules come from A Baseline View's pages for the River-to-River and the 11 other leagues plus independents on its standings page; other teams' games appear once they're played.</p>`}
     ${events.length ? `<p class="note" style="margin-top:10px">Tournaments: ${events.map(e => `${esc(e.event)} (${short(e.date)})`).join("; ")}</p>` : ""}
-    <h3 style="font-size:26px;margin:28px 0 8px">Results this season</h3>
+    </div>
+    <div class="tpanel" data-panel="res" hidden>
+    <h3 class="tph">Results this season</h3>
     ${played.length ? `<div class="hcards">${played.map(histCard).join("")}</div>` : `<p class="note">No games this season in the data yet.</p>`}
-    <h3 style="font-size:26px;margin:28px 0 8px">Past seasons</h3>
-    ${past ? `<div class="scroll"><table class="stack"><thead><tr><th>Season</th><th class="n">Record in the data</th><th class="n">Points for-against per game</th><th class="n">Final rating</th><th class="n">Peak rating</th></tr></thead><tbody>${past}</tbody></table></div><p class="note" style="margin-top:6px">${SEASON_NOTE}</p>` : `<p class="note">No games from earlier seasons in the data.</p>`}`;
+    </div>`;
+  for (const b of body.querySelectorAll("[data-tp]")) b.addEventListener("click", () => {
+    for (const x of body.querySelectorAll("[data-tp]")) x.setAttribute("aria-selected", String(x === b));
+    for (const pn of body.querySelectorAll("[data-panel]")) pn.hidden = pn.dataset.panel !== b.dataset.tp;
+    if (b.dataset.tp === "over") drawTeamPageChart();
+  });
   $("tpView").addEventListener("change", drawTeamPageChart);
   drawTeamPageChart();
 }
 
-const TABS = ["next", "standings", "ratings", "rankings", "teams", "shootouts", "simulations", "record", "history", "newsroom", "about"];
+const TABS = ["next", "standings", "rankings", "teams", "shootouts", "simulations", "record", "history", "newsroom", "about"];
 function show() {
+  if (location.hash === "#ratings") { history.replaceState(null, "", "#rankings"); }
   const h = location.hash.slice(1), isGame = h.startsWith("game-"), isTeam = h.startsWith("team-"), isSim = h.startsWith("sim-");
   const id = isGame ? "game" : isTeam ? "team" : isSim ? "sim" : TABS.includes(h) ? h : "next";
   for (const t of [...TABS, "game", "team", "sim"]) $(t).hidden = t !== id;
@@ -2249,7 +2267,6 @@ function show() {
   for (const a of document.querySelectorAll(".tabs a")) {
     if (a.getAttribute("href") === "#" + (id === "team" ? "teams" : id === "sim" ? (h.startsWith("sim-so-") ? "shootouts" : "simulations") : id)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   }
-  if (id === "ratings") drawChart();
   if (id === "record") { drawCalib(); drawConv(); drawBold(); drawLead(); }
   if (id === "history") renderHistory();
   if (id === "rankings") renderRankings();
@@ -2358,7 +2375,7 @@ const ICON = {
 };
 const svgI = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
 const TITLES = {next: "Next games", standings: "Standings", ratings: "Ratings", teams: "Teams", shootouts: "Shootouts", simulations: "Simulations", record: "Model record", history: "History", about: "About", rankings: "Rankings", newsroom: "Newsroom"};
-const BAR = ["next", "teams", "simulations", "history"], MORE = ["standings", "ratings", "rankings", "shootouts", "record", "newsroom", "about"];
+const BAR = ["next", "teams", "simulations", "history"], MORE = ["standings", "rankings", "shootouts", "record", "newsroom", "about"];
 const themeNow = () => store.get("cb:theme", "auto");
 for (const t of TABS) $(t).classList.add("mainpage");
 
@@ -2371,7 +2388,7 @@ document.body.insertAdjacentHTML("beforeend", `
   <div id="ptr"><i></i><span>Pull to refresh</span></div>`);
 
 // ---- wide screens: slim sticky bar with every section and the appearance switch ----
-const DTABS = ["next", "standings", "ratings", "rankings", "teams", "shootouts", "simulations", "record", "history", "newsroom", "about"];
+const DTABS = ["next", "standings", "rankings", "teams", "shootouts", "simulations", "record", "history", "newsroom", "about"];
 document.querySelector("header.band").insertAdjacentHTML("beforebegin", `<nav id="dbar" aria-label="Sections"><a class="brand" href="#next"><img src="icons/icon-192.png" alt="" width="28" height="28"><span>Aaron's Crystal Ball</span></a>
   <div class="dl">${DTABS.map(k => `<a href="#${k}" data-db="${k}">${svgI(k === "next" ? "next" : k)}<span>${k === "about" ? "About" : TITLES[k]}</span></a>`).join("")}</div>
   <button type="button" id="dTheme" aria-label="Appearance"></button></nav>`);
@@ -2532,7 +2549,7 @@ renderGames = function () {
   let list = allUp.map(vs => vs[vs.length - 1]);
   if (team) list = list.filter(f => f.home === team || f.away === team); else list = list.filter(f => gameFits(scope, f.home, f.away, f.neutral));
   const vsOf = new Map(allUp.map(vs => [gkey(vs[0]), vs]));
-  const cardOf = f => { const vs = vsOf.get(gkey(f)) || [f]; return card(f, f, {extra: (f.rated ? "" : " · one team has no results yet") + ` · ${vs.length > 1 ? `version ${vs.length}` : "saved"} ${short(f.made)}${trail(vs)}`}); };
+  const cardOf = f => { const vs = vsOf.get(gkey(f)) || [f]; return card(f, f, {extra: f.rated ? "" : " · one team has no results yet"}); };
   const tsort = (a, b) => tMin(timeOf(a.date, a.home, a.away)) - tMin(timeOf(b.date, b.home, b.away));
   // starred teams' next games, above the day strip
   let favHtml = "";
@@ -2543,7 +2560,7 @@ renderGames = function () {
       for (const t of [...FAVS].sort()) { const f = all.find(x => x.home === t || x.away === t); if (f && !seen.has(gkey(f))) { seen.add(gkey(f)); rows.push(f); } }
       rows.sort(byDate);
       favHtml = `<h3>Your teams</h3>${rows.length ? (m ? rows.map(f => mRow(f, true)).join("") : `<div class="gcards">${rows.map(cardOf).join("")}</div>`) : `<p class="note">No upcoming games on file for your starred teams.</p>`}`;
-    } else favHtml = `<a class="mprompt" href="#teams" style="color:inherit;text-decoration:none"><b>☆</b><span><b style="font-size:16px;color:var(--ink)">Star teams to see them first.</b><br>Open any team and tap Star, or use the stars on the Ratings and Teams pages.</span></a>`;
+    } else favHtml = `<a class="mprompt" href="#teams" style="color:inherit;text-decoration:none"><b>☆</b><span><b style="font-size:16px;color:var(--ink)">Star teams to see them first.</b><br>Open any team and tap Star, or use the stars on the Rankings and Teams pages.</span></a>`;
   }
   const days = [...new Set(list.map(f => f.date))].sort(), today = chiToday();
   if (!days.includes(MDAY)) MDAY = days.find(d => d >= today) || days[0] || null;
@@ -2635,8 +2652,11 @@ function decorateTeam() {
     <div class="tbf"><div><b>${w}-${l}</b><span>This season</span></div><div><b>${Math.round(rating(t))}</b><span>${all.includes(t) ? `Rating, #${all.indexOf(t) + 1}` : `Rating, unranked until ${MINGP} games`}</span></div>
     <span class="tbb"><button type="button" id="tbStar" aria-pressed="${isFav(t)}"><span>${isFav(t) ? "★ Starred" : "☆ Star"}</span></button>
     <button type="button" id="tbCal"><span>Add to calendar</span></button></span></div></div>`);
-  const gc = isM() && b.querySelector(".gcards");
-  if (gc) { const up = [...versions().values()].filter(vs => vs[0].date > D.updated && (vs[0].home === t || vs[0].away === t)).map(vs => vs[vs.length - 1]).sort(byDate); gc.outerHTML = `<div>${up.map(f => mRow(f, true)).join("")}</div>`; }
+  if (isM()) {
+    const up = [...versions().values()].filter(vs => vs[0].date > D.updated && (vs[0].home === t || vs[0].away === t)).map(vs => vs[vs.length - 1]).sort(byDate);
+    const one = b.querySelector(".gcards.one"); if (one && up.length) one.outerHTML = `<div>${mRow(up[0], true)}</div>`;
+    const gc = b.querySelector('[data-panel="up"] .gcards'); if (gc) gc.outerHTML = `<div>${up.map(f => mRow(f, true)).join("")}</div>`;
+  }
   $("tbCal").addEventListener("click", () => openCal(t));
   $("tbStar").addEventListener("click", e => { toggleFav(t); const on = isFav(t); e.currentTarget.setAttribute("aria-pressed", String(on)); e.currentTarget.firstElementChild.textContent = on ? "★ Starred" : "☆ Star"; renderGames(); });
 }
@@ -2686,7 +2706,9 @@ function editions() {
   const days = D.hind?.[CUR]?.days || []; if (!days.length) return [];
   const out = []; let d = dt(days[0]); d.setDate(d.getDate() + ((7 - d.getDay()) % 7));
   while (ymd(d) <= D.updated) { out.push(ymd(d)); d.setDate(d.getDate() + 7); }
-  return out.reverse();
+  out.reverse();
+  if (out[0] !== D.updated) out.unshift(D.updated);   // the latest results, between weekly editions
+  return out;
 }
 function rankAt(cut) {
   const ts = Object.keys(R).filter(t => { const [w, l] = recTo(t, cut); return w + l >= MINGP; });
@@ -2703,12 +2725,15 @@ let RK_ED = null;
 function renderRankings() {
   const eds = editions(); if (!eds.length) { $("rkBody").innerHTML = `<p class="lede">Rankings start after the first week.</p>`; return; }
   if (!eds.includes(RK_ED)) RK_ED = eds[0];
-  if (!$("rkEd").options.length) { $("rkEd").innerHTML = eds.map(e => `<option value="${e}">Week ending ${short(e)}</option>`).join(""); $("rkScope").innerHTML = teamScopeOpts("All teams"); }
+  const isWeek = e => dt(e).getDay() === 0;
+  if (!$("rkEd").options.length) { $("rkEd").innerHTML = eds.map((e, i) => `<option value="${e}">${i === 0 && !isWeek(e) ? `Latest, through ${short(e)}` : `Week ending ${short(e)}`}</option>`).join(""); $("rkScope").innerHTML = teamScopeOpts("All teams"); }
   $("rkEd").value = RK_ED;
   const prev = addDays(RK_ED, -7), now = rankAt(RK_ED), was = rankAt(prev), scope = $("rkScope").value, all = $("rkAll").dataset.on === "1";
   let ts = now.order;
   if (scope !== "all") ts = ts.filter(t => confOf(t).some(x => x.c === scope.slice(2)));
-  const shown = all ? ts : ts.slice(0, 25);
+  const q = $("rkFind").value.trim().toLowerCase();
+  if (q) ts = ts.filter(t => t.toLowerCase().includes(q));
+  const shown = all || q ? ts : ts.slice(0, 25);
   const note = t => {
     const wk = gamesOf(t, RK_ED).filter(g => g.date > prev).sort((a, b) => a.date < b.date ? -1 : 1), bits = [];
     const my = now.pos.get(t);
@@ -2724,11 +2749,11 @@ function renderRankings() {
   $("rkBody").innerHTML = shown.map(t => {
     const p = now.pos.get(t), q = was.pos.get(t), mv = q ? q - p : null, [w, l] = recTo(t, RK_ED), dr = now.r.get(t) - (was.r.get(t) ?? ratingAsOf(CUR, t, prev));
     return `<div class="pr"><b class="prk">${p}</b><span class="prm ${mv > 0 ? "up" : mv < 0 ? "dn" : ""}" title="${q ? `#${q} a week earlier` : "Not ranked a week earlier"}">${mv === null ? "new" : mv > 0 ? "▲" + mv : mv < 0 ? "▼" + -mv : "–"}</span>
-      <div class="prt"><div class="prn"><i class="sw" style="background:${col(t)}"></i>${teamBtn(t)} <small>${w}-${l}${confLabel(t) ? " · " + esc(confLabel(t)) : ""}</small></div><p>${note(t)}</p></div>
+      <div class="prt"><div class="prn">${starBtn(t)}<i class="sw" style="background:${col(t)}"></i>${teamBtn(t)} <small>${w}-${l}${confLabel(t) ? " · " + esc(confLabel(t)) : ""}</small></div><p>${note(t)}</p></div>
       <div class="prr"><b>${Math.round(now.r.get(t))}</b><small class="${dr >= 0.5 ? "up" : dr <= -0.5 ? "dn" : ""}">${dr >= 0.5 ? "+" : dr <= -0.5 ? "−" : "±"}${Math.abs(Math.round(dr))}</small></div></div>`;
-  }).join("") || `<p class="lede">No ranked teams for this choice.</p>`;
-  $("rkAll").hidden = ts.length <= 25; $("rkAll").textContent = all ? "Show the top 25" : `Show all ${ts.length}`;
-  $("rkLede").innerHTML = `Teams ranked by rating, through games on Sunday, ${short(RK_ED)}. Arrows compare with a week earlier (${short(prev)}); a team is ranked once it has played ${MINGP} games.`;
+  }).join("") || `<p class="lede">${q ? `No ranked team matches "${esc(q)}". Teams are ranked once they've played ${MINGP} games; every team has its own page under Teams.` : "No ranked teams for this choice."}</p>`;
+  $("rkAll").hidden = !!q || ts.length <= 25; $("rkAll").textContent = all ? "Show the top 25" : `Show all ${ts.length}`;
+  $("rkLede").innerHTML = `Every team ranked by its rating, through games on ${fmt(RK_ED)}. The rating is refit each day from all of this season's games, starting from last season's rating; a 100-point edge is worth about ${Math.round(100 * PPE)} points on the scoreboard. Arrows compare with a week earlier (${short(prev)}). A team is ranked once it has played ${MINGP} games; open any team for its rating chart and games.`;
 }
 // ---- story leads ----
 function lastPreTip() {
@@ -2792,6 +2817,7 @@ function renderNewsroom() {
 let LEADS = [];
 $("rkEd").addEventListener("change", () => { RK_ED = $("rkEd").value; renderRankings(); });
 $("rkScope").addEventListener("change", renderRankings);
+$("rkFind").addEventListener("input", renderRankings);
 $("rkAll").addEventListener("click", () => { $("rkAll").dataset.on = $("rkAll").dataset.on === "1" ? "0" : "1"; renderRankings(); });
 const CITE = "Source: Aaron's Crystal Ball (aaronneallucas.github.io/sicrystalball), CC BY 4.0.";
 document.addEventListener("click", e => {
@@ -3350,7 +3376,7 @@ text.halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:r
 .pr{display:grid;grid-template-columns:2.2em 3em 1fr auto;gap:4px 10px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
 .pr .prk{font:800 24px/1.1 "Barlow Condensed",sans-serif;text-align:right}
 .pr .prm{font-size:13px;font-weight:700;color:var(--mute);padding-top:5px}.prm.up,.prr small.up{color:#2e9d57}.prm.dn,.prr small.dn{color:#c2402a}
-.pr .prn{font-weight:700;font-size:17px}.pr .prn small{font-weight:400;color:var(--mute);font-size:13px}
+.pr .prn{font-weight:700;font-size:17px}.pr .prn .star{margin-right:4px}.pr .prn small{font-weight:400;color:var(--mute);font-size:13px}
 .pr p{margin:3px 0 0;font-size:14px}.pr .prres{display:block;color:var(--mute);font-size:13px;margin-top:2px}.pr .prres a{color:inherit}
 .pr .prr{text-align:right}.pr .prr b{display:block;font:800 22px/1.1 "Barlow Condensed",sans-serif}.pr .prr small{font-size:13px;color:var(--mute)}
 #rkAll{margin-top:10px}
@@ -3370,6 +3396,13 @@ body.embedded{margin:0;background:transparent}
 .embr{display:flex;align-items:center;gap:8px;height:40px;font-size:16px;border-bottom:1px solid #eee}.embr i{width:12px;height:12px;flex:none;border-radius:2px}.embr span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.embr span.b{font-weight:700}.embr b{font:800 22px/1 "Barlow Condensed","Arial Narrow",sans-serif}
 .embbar{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:10px 0 2px}.embbar i{display:block;height:100%}
 .emb p{margin:8px 0 0;font-size:14px;color:#4a4650}.emb .embf{font-size:12px;color:#77727c}
+.ttabs{display:flex;gap:4px;border-bottom:2px solid var(--line);margin:18px 0 16px;overflow-x:auto;scrollbar-width:none}
+.ttabs button{flex:none;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:10px 14px;font-weight:700;font-size:16px;color:var(--mute);cursor:pointer;min-height:44px}
+.ttabs button small{font-weight:600;font-size:12px;background:var(--soft);color:var(--mute);border-radius:10px;padding:1px 7px;margin-left:4px}
+.ttabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--band)}
+.tph{font-size:22px;margin:4px 0 8px}
+.tpnext{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:8px}
+.gcards.one{grid-template-columns:1fr}
 </style>
 </body>
 </html>
