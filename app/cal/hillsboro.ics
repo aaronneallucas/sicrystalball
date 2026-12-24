@@ -86,13 +86,25 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-hil
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-19-hillsboro-at-st-elmo-brownstown@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Hillsboro 76\, St. Elmo/Brownstown 68
+DESCRIPTION:Hillsboro at St. Elmo/Brownstown https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-19-hillsboro-at-st-elmo-brownstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-hil
+ lsboro-at-st-elmo-brownstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-28-hillsboro-at-litchfield@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Hillsboro vs. Litchfield
-DESCRIPTION:Forecast: Hillsboro 59% to win\, by about 3 (projected Litchfie
- ld 54\, Hillsboro 57). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Hillsboro 64% to win\, by about 5 (projected Litchfie
+ ld 54\, Hillsboro 59). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2026-12-28-hillsboro-at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-hil
  lsboro-at-litchfield
@@ -104,8 +116,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Alton Marquette at Hillsboro
-DESCRIPTION:Forecast: Alton Marquette 92% to win\, by about 22 (projected H
- illsboro 45\, Alton Marquette 66). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Alton Marquette 91% to win\, by about 20 (projected H
+ illsboro 46\, Alton Marquette 66). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-05-alton-marquette-at-h
  illsboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-alt
@@ -118,8 +130,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Gillespie at Hillsboro
-DESCRIPTION:Forecast: Hillsboro 96% to win\, by about 28 (projected Hillsbo
- ro 67\, Gillespie 38). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Hillsboro 97% to win\, by about 30 (projected Hillsbo
+ ro 69\, Gillespie 38). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-08-gillespie-at-hillsboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-gil
  lespie-at-hillsboro
@@ -131,8 +143,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Altamont at Hillsboro
-DESCRIPTION:Forecast: Altamont 84% to win\, by about 14 (projected Hillsbor
- o 48\, Altamont 62). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Altamont 80% to win\, by about 12 (projected Hillsbor
+ o 50\, Altamont 62). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-16-altamont-at-hillsboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-alt
  amont-at-hillsboro
@@ -144,8 +156,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Hillsboro at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 74% to win\, by about 9 (projected Civ
- ic Memorial 59\, Hillsboro 50). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Civic Memorial 70% to win\, by about 7 (projected Civ
+ ic Memorial 59\, Hillsboro 51). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-26-hillsboro-at-civic-memo
  rial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-hil
@@ -158,8 +170,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Hillsboro at Staunton
-DESCRIPTION:Forecast: Staunton 98% to win\, by about 36 (projected Staunton
-  74\, Hillsboro 38). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Staunton 98% to win\, by about 34 (projected Staunton
+  74\, Hillsboro 40). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-29-hillsboro-at-staunton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-hil
  lsboro-at-staunton
@@ -171,8 +183,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:North Mac at Hillsboro
-DESCRIPTION:Forecast: North Mac 56% to win\, by about 2 (projected Hillsbor
- o 56\, North Mac 59). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: North Mac 51% to win\, by about 0 (projected Hillsbor
+ o 58\, North Mac 59). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-05-north-mac-at-hillsboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-nor
  th-mac-at-hillsboro
@@ -184,8 +196,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Hillsboro at Nokomis
-DESCRIPTION:Forecast: Hillsboro 51% to win\, by about 0 (projected Nokomis 
- 54\, Hillsboro 55). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Hillsboro 56% to win\, by about 2 (projected Nokomis 
+ 54\, Hillsboro 56). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-06-hillsboro-at-nokomis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-hil
  lsboro-at-nokomis
@@ -197,8 +209,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Hillsboro at Carlinville
-DESCRIPTION:Forecast: Hillsboro 80% to win\, by about 12 (projected Carlinv
- ille 48\, Hillsboro 60). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Hillsboro 83% to win\, by about 14 (projected Carlinv
+ ille 48\, Hillsboro 62). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-09-hillsboro-at-carlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-hil
  lsboro-at-carlinville
@@ -210,7 +222,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Pana at Hillsboro
-DESCRIPTION:Forecast: Pana 64% to win\, by about 5 (projected Hillsboro 53\
+DESCRIPTION:Forecast: Pana 59% to win\, by about 3 (projected Hillsboro 55\
  , Pana 58). Ratings through Dec. 22. https://aaronneallucas.github.io/sicr
  ystalball/app/#game-2027-02-12-pana-at-hillsboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-pan
@@ -223,8 +235,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Hillsboro at Vandalia
-DESCRIPTION:Forecast: Vandalia 84% to win\, by about 14 (projected Vandalia
-  65\, Hillsboro 51). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Vandalia 81% to win\, by about 13 (projected Vandalia
+  65\, Hillsboro 53). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-16-hillsboro-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hil
  lsboro-at-vandalia
@@ -236,8 +248,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Litchfield at Hillsboro
-DESCRIPTION:Forecast: Hillsboro 62% to win\, by about 4 (projected Hillsbor
- o 57\, Litchfield 53). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Hillsboro 67% to win\, by about 6 (projected Hillsbor
+ o 59\, Litchfield 53). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-18-litchfield-at-hillsboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-lit
  chfield-at-hillsboro

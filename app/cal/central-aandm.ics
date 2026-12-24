@@ -157,7 +157,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Neoga at Central A&M
-DESCRIPTION:Forecast: Central A&M 77% to win\, by about 10 (projected Centr
+DESCRIPTION:Forecast: Central A&M 77% to win\, by about 11 (projected Centr
  al A&M 60\, Neoga 50). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-09-neoga-at-central-a-m
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-neo
@@ -211,7 +211,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Central A&M at Neoga
-DESCRIPTION:Forecast: Central A&M 72% to win\, by about 8 (projected Neoga 
+DESCRIPTION:Forecast: Central A&M 73% to win\, by about 9 (projected Neoga 
  51\, Central A&M 59). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-22-central-a-m-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cen
@@ -238,7 +238,7 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Ramsey at Central A&M
 DESCRIPTION:Forecast: Central A&M 99% to win\, by about 45 (projected Centr
- al A&M 77\, Ramsey 32). Ratings through Dec. 22. https://aaronneallucas.gi
+ al A&M 78\, Ramsey 32). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-29-ramsey-at-central-a-m
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-ram
  sey-at-central-a-m
@@ -250,7 +250,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Shelbyville at Central A&M
-DESCRIPTION:Forecast: Shelbyville 57% to win\, by about 2 (projected Centra
+DESCRIPTION:Forecast: Shelbyville 56% to win\, by about 2 (projected Centra
  l A&M 56\, Shelbyville 58). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-09-shelbyville-at-central-a-m
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-she
@@ -305,8 +305,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Central A&M at Cowden-Herrick/Beecher City
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-16-central-a-m-at-cowden-herrick-beecher-city
+DESCRIPTION:Forecast: Central A&M 56% to win\, by about 2 (projected Cowden
+ -Herrick/Beecher City 55\, Central A&M 57). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-central-a-m
+ -at-cowden-herrick-beecher-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cen
  tral-a-m-at-cowden-herrick-beecher-city
 TRANSP:TRANSPARENT

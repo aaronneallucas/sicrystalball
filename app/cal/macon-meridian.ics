@@ -131,8 +131,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Macon Meridian vs. Cumberland
-DESCRIPTION:Forecast: Cumberland 84% to win\, by about 14 (projected Cumber
- land 58\, Macon Meridian 44). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Cumberland 83% to win\, by about 14 (projected Cumber
+ land 59\, Macon Meridian 45). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2026-12-29-macon-meridian-at-cumberl
  and
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-mac
@@ -145,7 +145,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Flora vs. Macon Meridian
-DESCRIPTION:Forecast: Flora 88% to win\, by about 17 (projected Macon Merid
+DESCRIPTION:Forecast: Flora 87% to win\, by about 17 (projected Macon Merid
  ian 45\, Flora 62). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2026-12-29-flora-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-flo
@@ -255,7 +255,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Shelbyville at Macon Meridian
-DESCRIPTION:Forecast: Shelbyville 94% to win\, by about 23 (projected Macon
+DESCRIPTION:Forecast: Shelbyville 93% to win\, by about 23 (projected Macon
   Meridian 44\, Shelbyville 68). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-26-shelbyville-at-macon-me
  ridian
@@ -270,7 +270,7 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Macon Meridian at Nokomis
 DESCRIPTION:Forecast: Nokomis 81% to win\, by about 13 (projected Nokomis 5
- 8\, Macon Meridian 46). Ratings through Dec. 22. https://aaronneallucas.gi
+ 9\, Macon Meridian 46). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-29-macon-meridian-at-nokomis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-mac
  on-meridian-at-nokomis
@@ -283,7 +283,7 @@ DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Tuscola at Macon Meridian
 DESCRIPTION:Forecast: Tuscola 95% to win\, by about 26 (projected Macon Mer
- idian 41\, Tuscola 67). Ratings through Dec. 22. https://aaronneallucas.gi
+ idian 42\, Tuscola 67). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-09-tuscola-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-tus
  cola-at-macon-meridian
@@ -309,8 +309,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Cowden-Herrick/Beecher City at Macon Meridian
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-13-cowden-herrick-beecher-city-at-macon-meridian
+DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 87% to win\, by about 17 
+ (projected Macon Meridian 47\, Cowden-Herrick/Beecher City 63). Ratings th
+ rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+ 27-02-13-cowden-herrick-beecher-city-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-cow
  den-herrick-beecher-city-at-macon-meridian
 TRANSP:TRANSPARENT

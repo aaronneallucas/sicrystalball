@@ -73,6 +73,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-red
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-19-patoka-odin-at-cowden-herrick-beecher-city@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Cowden-Herrick/Beecher City 66\, Patoka/Odin 64
+DESCRIPTION:Patoka/Odin vs. Cowden-Herrick/Beecher City https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-19-patoka-odin-at-cowden-her
+ rick-beecher-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-pat
+ oka-odin-at-cowden-herrick-beecher-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-22-patoka-odin-at-woodlawn@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
@@ -91,7 +105,7 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Mulberry Grove vs. Patoka/Odin
 DESCRIPTION:Forecast: Patoka/Odin 99% to win\, by about 43 (projected Patok
- a/Odin 73\, Mulberry Grove 30). Ratings through Dec. 22. https://aaronneal
+ a/Odin 74\, Mulberry Grove 31). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2026-12-28-mulberry-grove-at-patok
  a-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mul
@@ -105,7 +119,7 @@ DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Patoka/Odin at Grayville
 DESCRIPTION:Forecast: Patoka/Odin 97% to win\, by about 30 (projected Grayv
- ille 38\, Patoka/Odin 68). Ratings through Dec. 22. https://aaronneallucas
+ ille 39\, Patoka/Odin 69). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-04-patoka-odin-at-grayville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-pat
  oka-odin-at-grayville
@@ -117,8 +131,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Patoka/Odin at Ramsey
-DESCRIPTION:Forecast: Patoka/Odin 99% to win\, by about 41 (projected Ramse
- y 32\, Patoka/Odin 73). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Patoka/Odin 99% to win\, by about 40 (projected Ramse
+ y 33\, Patoka/Odin 74). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-05-patoka-odin-at-ramsey
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-pat
  oka-odin-at-ramsey
@@ -130,8 +144,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Wayne City at Patoka/Odin
-DESCRIPTION:Forecast: Patoka/Odin 66% to win\, by about 6 (projected Patoka
- /Odin 55\, Wayne City 49). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Patoka/Odin 65% to win\, by about 5 (projected Patoka
+ /Odin 56\, Wayne City 50). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-08-wayne-city-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-way
  ne-city-at-patoka-odin
@@ -143,8 +157,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Patoka/Odin at Dieterich
-DESCRIPTION:Forecast: Dieterich 82% to win\, by about 13 (projected Dieteri
- ch 58\, Patoka/Odin 45). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Dieterich 82% to win\, by about 14 (projected Dieteri
+ ch 60\, Patoka/Odin 46). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-12-patoka-odin-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-pat
  oka-odin-at-dieterich
@@ -156,8 +170,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Patoka/Odin at St. Elmo/Brownstown
-DESCRIPTION:Forecast: Patoka/Odin 58% to win\, by about 3 (projected St. El
- mo/Brownstown 53\, Patoka/Odin 56). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Patoka/Odin 59% to win\, by about 3 (projected St. El
+ mo/Brownstown 54\, Patoka/Odin 57). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-15-patoka-odin-at-st-e
  lmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-pat
@@ -171,7 +185,7 @@ DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Patoka/Odin at Sandoval
 DESCRIPTION:Forecast: Patoka/Odin 95% to win\, by about 25 (projected Sando
- val 42\, Patoka/Odin 67). Ratings through Dec. 22. https://aaronneallucas.
+ val 43\, Patoka/Odin 68). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-19-patoka-odin-at-sandoval
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-pat
  oka-odin-at-sandoval
@@ -183,8 +197,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Maryville Christian at Patoka/Odin
-DESCRIPTION:Forecast: Maryville Christian 66% to win\, by about 6 (projecte
- d Patoka/Odin 47\, Maryville Christian 53). Ratings through Dec. 22. https
+DESCRIPTION:Forecast: Maryville Christian 67% to win\, by about 6 (projecte
+ d Patoka/Odin 48\, Maryville Christian 54). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-maryville-c
  hristian-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-mar
@@ -197,8 +211,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Edwards County at Patoka/Odin
-DESCRIPTION:Forecast: Patoka/Odin 82% to win\, by about 13 (projected Patok
- a/Odin 62\, Edwards County 48). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Patoka/Odin 81% to win\, by about 13 (projected Patok
+ a/Odin 62\, Edwards County 50). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-26-edwards-county-at-patok
  a-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
@@ -212,7 +226,7 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Cisne at Patoka/Odin
 DESCRIPTION:Forecast: Patoka/Odin 86% to win\, by about 16 (projected Patok
- a/Odin 62\, Cisne 46). Ratings through Dec. 22. https://aaronneallucas.git
+ a/Odin 62\, Cisne 47). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-29-cisne-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-cis
  ne-at-patoka-odin
@@ -224,8 +238,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Waltonville at Patoka/Odin
-DESCRIPTION:Forecast: Waltonville 80% to win\, by about 12 (projected Patok
- a/Odin 44\, Waltonville 56). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Waltonville 81% to win\, by about 12 (projected Patok
+ a/Odin 45\, Waltonville 57). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-02-waltonville-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-wal
  tonville-at-patoka-odin
@@ -238,7 +252,7 @@ DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:North Clay vs. Patoka/Odin
 DESCRIPTION:Forecast: North Clay 52% to win\, by about 1 (projected Patoka/
- Odin 54\, North Clay 55). Ratings through Dec. 22. https://aaronneallucas.
+ Odin 55\, North Clay 56). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-03-north-clay-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-nor
  th-clay-at-patoka-odin
@@ -250,8 +264,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Patoka/Odin at Neoga
-DESCRIPTION:Forecast: Patoka/Odin 67% to win\, by about 6 (projected Neoga 
- 50\, Patoka/Odin 56). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Patoka/Odin 66% to win\, by about 6 (projected Neoga 
+ 51\, Patoka/Odin 57). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-05-patoka-odin-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-pat
  oka-odin-at-neoga
@@ -263,8 +277,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:CHBC at Patoka/Odin
-DESCRIPTION:Forecast: Patoka/Odin 73% to win\, by about 9 (projected Patoka
- /Odin 58\, CHBC 49). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Patoka/Odin 72% to win\, by about 8 (projected Patoka
+ /Odin 58\, CHBC 50). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-09-chbc-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-chb
  c-at-patoka-odin
@@ -277,8 +291,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Cowden-Herrick/Beecher City at Patoka/Odin
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-09-cowden-herrick-beecher-city-at-patoka-odin
+DESCRIPTION:Forecast: Patoka/Odin 53% to win\, by about 1 (projected Patoka
+ /Odin 55\, Cowden-Herrick/Beecher City 54). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-cowden-herr
+ ick-beecher-city-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-cow
  den-herrick-beecher-city-at-patoka-odin
 TRANSP:TRANSPARENT
@@ -289,8 +305,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Vandalia at Patoka/Odin
-DESCRIPTION:Forecast: Vandalia 69% to win\, by about 7 (projected Patoka/Od
- in 51\, Vandalia 58). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Vandalia 71% to win\, by about 8 (projected Patoka/Od
+ in 52\, Vandalia 59). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-11-vandalia-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-van
  dalia-at-patoka-odin
@@ -302,8 +318,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Patoka/Odin at Martinsville
-DESCRIPTION:Forecast: Patoka/Odin 94% to win\, by about 25 (projected Marti
- nsville 39\, Patoka/Odin 64). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Patoka/Odin 94% to win\, by about 24 (projected Marti
+ nsville 40\, Patoka/Odin 64). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-15-patoka-odin-at-martinsvil
  le
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-pat
@@ -316,8 +332,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Patoka/Odin at Webber Township
-DESCRIPTION:Forecast: Patoka/Odin 59% to win\, by about 3 (projected Webber
-  Township 55\, Patoka/Odin 58). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Patoka/Odin 58% to win\, by about 3 (projected Webber
+  Township 56\, Patoka/Odin 58). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-16-patoka-odin-at-webber-t
  ownship
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-pat
@@ -330,8 +346,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Patoka/Odin at Carlyle
-DESCRIPTION:Forecast: Carlyle 58% to win\, by about 3 (projected Carlyle 54
- \, Patoka/Odin 51). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Carlyle 59% to win\, by about 3 (projected Carlyle 55
+ \, Patoka/Odin 52). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-18-patoka-odin-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-pat
  oka-odin-at-carlyle

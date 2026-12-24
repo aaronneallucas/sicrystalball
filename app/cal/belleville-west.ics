@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Belleville West basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-05-st-louis-mo-desmet-at-belleville-west@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;TZID=America/Chicago:20261205T174500
+DTEND;TZID=America/Chicago:20261205T184530
+SUMMARY:Final: Belleville West 60\, St. Louis (MO.) DeSmet 58
+DESCRIPTION:St. Louis (MO.) DeSmet vs. Belleville West https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-05-st-louis-mo-desmet-at-bell
+ eville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-st-
+ louis-mo-desmet-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-belleville-west-at-webster-groves-mo@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Webster Groves (MO.) 77\, Belleville West 57
+DESCRIPTION:Belleville West at Webster Groves (MO.) https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-19-belleville-west-at-webster-gr
+ oves-mo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-bel
+ leville-west-at-webster-groves-mo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-belleville-west-at-st-louis-mo-chaminade@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: St. Louis (MO.) Chaminade 72\, Belleville West 63
+DESCRIPTION:Belleville West at St. Louis (MO.) Chaminade https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-22-belleville-west-at-st-lo
+ uis-mo-chaminade
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-bel
+ leville-west-at-st-louis-mo-chaminade
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -132,6 +132,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-win
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-19-cumberland-at-windsor-stewardson-strasburg@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Windsor/Stewardson-Strasburg 60\, Cumberland 56
+DESCRIPTION:Cumberland vs. Windsor/Stewardson-Strasburg https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-19-cumberland-at-windsor-ste
+ wardson-strasburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-cum
+ berland-at-windsor-stewardson-strasburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-28-windsor-stewardson-strasburg-at-martinsville@sicrystalb
  all
 DTSTAMP:20261222T120000Z
@@ -152,7 +166,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Heritage vs. Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 78% to win\, by about 11
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 79% to win\, by about 11
   (projected Windsor/Stewardson-Strasburg 61\, Heritage 50). Ratings throug
  h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-1
  2-28-heritage-at-windsor-stewardson-strasburg
@@ -167,8 +181,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Windsor/Stewardson-Strasburg at Tri-County
-DESCRIPTION:Forecast: Tri-County 52% to win\, by about 1 (projected Tri-Cou
- nty 62\, Windsor/Stewardson-Strasburg 61). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: Tri-County 51% to win\, by about 0 (projected Tri-Cou
+ nty 61\, Windsor/Stewardson-Strasburg 61). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-windsor-stew
  ardson-strasburg-at-tri-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-win
@@ -181,7 +195,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Neoga at Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 64% to win\, by about 5 
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 65% to win\, by about 5 
  (projected Windsor/Stewardson-Strasburg 60\, Neoga 55). Ratings through De
  c. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05
  -neoga-at-windsor-stewardson-strasburg
@@ -196,8 +210,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:St. Elmo/Brownstown at Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 55% to win\, by about 2 
- (projected Windsor/Stewardson-Strasburg 60\, St. Elmo/Brownstown 58). Rati
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 58% to win\, by about 3 
+ (projected Windsor/Stewardson-Strasburg 61\, St. Elmo/Brownstown 58). Rati
  ngs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#g
  ame-2027-01-08-st-elmo-brownstown-at-windsor-stewardson-strasburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-st-
@@ -211,8 +225,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:South Central at Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 80% to win\, by about 12
-  (projected Windsor/Stewardson-Strasburg 63\, South Central 51). Ratings t
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 81% to win\, by about 12
+  (projected Windsor/Stewardson-Strasburg 63\, South Central 50). Ratings t
  hrough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2
  027-01-12-south-central-at-windsor-stewardson-strasburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-sou
@@ -226,7 +240,7 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Ramsey at Windsor/Stewardson-Strasburg
 DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 99% to win\, by about 40
-  (projected Windsor/Stewardson-Strasburg 78\, Ramsey 38). Ratings through 
+  (projected Windsor/Stewardson-Strasburg 78\, Ramsey 37). Ratings through 
  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-
  15-ramsey-at-windsor-stewardson-strasburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-ram
@@ -240,8 +254,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Windsor/Stewardson-Strasburg at North Clay
-DESCRIPTION:Forecast: North Clay 63% to win\, by about 4 (projected North C
- lay 62\, Windsor/Stewardson-Strasburg 57). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: North Clay 61% to win\, by about 4 (projected North C
+ lay 61\, Windsor/Stewardson-Strasburg 57). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-windsor-stew
  ardson-strasburg-at-north-clay
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-win
@@ -284,8 +298,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Mulberry Grove at Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 99% to win\, by about 41
-  (projected Windsor/Stewardson-Strasburg 77\, Mulberry Grove 36). Ratings 
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 99% to win\, by about 42
+  (projected Windsor/Stewardson-Strasburg 77\, Mulberry Grove 35). Ratings 
  through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-
  2027-02-05-mulberry-grove-at-windsor-stewardson-strasburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mul
@@ -299,8 +313,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Windsor/Stewardson-Strasburg at Cumberland
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 51% to win\, by about 0 
- (projected Cumberland 55\, Windsor/Stewardson-Strasburg 55). Ratings throu
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 53% to win\, by about 1 
+ (projected Cumberland 55\, Windsor/Stewardson-Strasburg 56). Ratings throu
  gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
  02-09-windsor-stewardson-strasburg-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-win
@@ -313,7 +327,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Windsor/Stewardson-Strasburg at CHBC
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 60% to win\, by about 4 
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 61% to win\, by about 4 
  (projected CHBC 56\, Windsor/Stewardson-Strasburg 60). Ratings through Dec
  . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-
  windsor-stewardson-strasburg-at-chbc
@@ -327,7 +341,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Altamont at Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Altamont 79% to win\, by about 12 (projected Windsor/
+DESCRIPTION:Forecast: Altamont 78% to win\, by about 11 (projected Windsor/
  Stewardson-Strasburg 51\, Altamont 62). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-02-19-altamont-at-win
  dsor-stewardson-strasburg

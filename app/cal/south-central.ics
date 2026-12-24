@@ -179,7 +179,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Wayne City at South Central
-DESCRIPTION:Forecast: Wayne City 71% to win\, by about 8 (projected South C
+DESCRIPTION:Forecast: Wayne City 72% to win\, by about 8 (projected South C
  entral 50\, Wayne City 58). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-09-wayne-city-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-way
@@ -193,8 +193,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:South Central at Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 80% to win\, by about 12
-  (projected Windsor/Stewardson-Strasburg 63\, South Central 51). Ratings t
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 81% to win\, by about 12
+  (projected Windsor/Stewardson-Strasburg 63\, South Central 50). Ratings t
  hrough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2
  027-01-12-south-central-at-windsor-stewardson-strasburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-sou
@@ -234,7 +234,7 @@ DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Neoga at South Central
 DESCRIPTION:Forecast: Neoga 66% to win\, by about 6 (projected South Centra
- l 52\, Neoga 57). Ratings through Dec. 22. https://aaronneallucas.github.i
+ l 52\, Neoga 58). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-19-neoga-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-neo
  ga-at-south-central
@@ -246,8 +246,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:CHBC at South Central
-DESCRIPTION:Forecast: CHBC 65% to win\, by about 5 (projected South Central
-  53\, CHBC 58). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: CHBC 65% to win\, by about 6 (projected South Central
+  52\, CHBC 58). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-22-chbc-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-chb
  c-at-south-central
@@ -260,8 +260,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Cowden-Herrick/Beecher City at South Central
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-01-22-cowden-herrick-beecher-city-at-south-central
+DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 81% to win\, by about 12 
+ (projected South Central 49\, Cowden-Herrick/Beecher City 62). Ratings thr
+ ough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-202
+ 7-01-22-cowden-herrick-beecher-city-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cow
  den-herrick-beecher-city-at-south-central
 TRANSP:TRANSPARENT
@@ -272,8 +274,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Cumberland at South Central
-DESCRIPTION:Forecast: Cumberland 73% to win\, by about 8 (projected South C
- entral 48\, Cumberland 56). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Cumberland 72% to win\, by about 8 (projected South C
+ entral 48\, Cumberland 57). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-02-cumberland-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cum
  berland-at-south-central
@@ -285,8 +287,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:South Central at St. Elmo/Brownstown
-DESCRIPTION:Forecast: St. Elmo/Brownstown 78% to win\, by about 11 (project
- ed St. Elmo/Brownstown 62\, South Central 51). Ratings through Dec. 22. ht
+DESCRIPTION:Forecast: St. Elmo/Brownstown 77% to win\, by about 10 (project
+ ed St. Elmo/Brownstown 62\, South Central 52). Ratings through Dec. 22. ht
  tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-south-ce
  ntral-at-st-elmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-sou

@@ -93,7 +93,7 @@ DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Shelbyville vs. Nokomis
 DESCRIPTION:Forecast: Shelbyville 81% to win\, by about 12 (projected Nokom
- is 49\, Shelbyville 62). Ratings through Dec. 22. https://aaronneallucas.g
+ is 50\, Shelbyville 62). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-26-shelbyville-at-nokomis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-she
  lbyville-at-nokomis
@@ -118,8 +118,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Shelbyville vs. Greenville
-DESCRIPTION:Forecast: Shelbyville 56% to win\, by about 2 (projected Greenv
- ille 58\, Shelbyville 60). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Shelbyville 55% to win\, by about 2 (projected Greenv
+ ille 58\, Shelbyville 59). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2026-12-28-shelbyville-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-she
  lbyville-at-greenville
@@ -144,7 +144,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Shelbyville at Tuscola
-DESCRIPTION:Forecast: Tuscola 60% to win\, by about 4 (projected Tuscola 60
+DESCRIPTION:Forecast: Tuscola 61% to win\, by about 4 (projected Tuscola 60
  \, Shelbyville 56). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-08-shelbyville-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-she
@@ -157,7 +157,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270116T173000
 DTEND;TZID=America/Chicago:20270116T183030
 SUMMARY:Dieterich vs. Shelbyville
-DESCRIPTION:Forecast: Dieterich 67% to win\, by about 6 (projected Shelbyvi
+DESCRIPTION:Forecast: Dieterich 68% to win\, by about 6 (projected Shelbyvi
  lle 54\, Dieterich 60). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-16-dieterich-at-shelbyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-die
@@ -197,7 +197,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Shelbyville at Macon Meridian
-DESCRIPTION:Forecast: Shelbyville 94% to win\, by about 23 (projected Macon
+DESCRIPTION:Forecast: Shelbyville 93% to win\, by about 23 (projected Macon
   Meridian 44\, Shelbyville 68). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-26-shelbyville-at-macon-me
  ridian
@@ -211,7 +211,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Shelbyville at Central A&M
-DESCRIPTION:Forecast: Shelbyville 57% to win\, by about 2 (projected Centra
+DESCRIPTION:Forecast: Shelbyville 56% to win\, by about 2 (projected Centra
  l A&M 56\, Shelbyville 58). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-09-shelbyville-at-central-a-m
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-she

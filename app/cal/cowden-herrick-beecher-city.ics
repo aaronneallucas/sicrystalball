@@ -25,14 +25,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-19-patoka-odin-at-cowden-herrick-beecher-city@sicrystalbal
+ l
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Cowden-Herrick/Beecher City 66\, Patoka/Odin 64
+DESCRIPTION:Patoka/Odin vs. Cowden-Herrick/Beecher City https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-19-patoka-odin-at-cowden-her
+ rick-beecher-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-pat
+ oka-odin-at-cowden-herrick-beecher-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-12-cowden-herrick-beecher-city-at-martinsville@sicrystalba
  ll
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Cowden-Herrick/Beecher City at Martinsville
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-01-12-cowden-herrick-beecher-city-at-martinsville
+DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 94% to win\, by about 24 
+ (projected Martinsville 43\, Cowden-Herrick/Beecher City 67). Ratings thro
+ ugh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027
+ -01-12-cowden-herrick-beecher-city-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cow
  den-herrick-beecher-city-at-martinsville
 TRANSP:TRANSPARENT
@@ -43,8 +59,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Cumberland at Cowden-Herrick/Beecher City
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-01-15-cumberland-at-cowden-herrick-beecher-city
+DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 65% to win\, by about 5 (
+ projected Cowden-Herrick/Beecher City 57\, Cumberland 52). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+ -15-cumberland-at-cowden-herrick-beecher-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cum
  berland-at-cowden-herrick-beecher-city
 TRANSP:TRANSPARENT
@@ -55,8 +73,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Cowden-Herrick/Beecher City at Sandoval
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-01-16-cowden-herrick-beecher-city-at-sandoval
+DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 94% to win\, by about 25 
+ (projected Sandoval 46\, Cowden-Herrick/Beecher City 71). Ratings through 
+ Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-
+ 16-cowden-herrick-beecher-city-at-sandoval
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-cow
  den-herrick-beecher-city-at-sandoval
 TRANSP:TRANSPARENT
@@ -68,8 +88,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Cowden-Herrick/Beecher City at South Central
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-01-22-cowden-herrick-beecher-city-at-south-central
+DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 81% to win\, by about 12 
+ (projected South Central 49\, Cowden-Herrick/Beecher City 62). Ratings thr
+ ough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-202
+ 7-01-22-cowden-herrick-beecher-city-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cow
  den-herrick-beecher-city-at-south-central
 TRANSP:TRANSPARENT
@@ -81,8 +103,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Mulberry Grove at Cowden-Herrick/Beecher City
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-02-mulberry-grove-at-cowden-herrick-beecher-city
+DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 99% to win\, by about 44 
+ (projected Cowden-Herrick/Beecher City 77\, Mulberry Grove 33). Ratings th
+ rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+ 27-02-02-mulberry-grove-at-cowden-herrick-beecher-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mul
  berry-grove-at-cowden-herrick-beecher-city
 TRANSP:TRANSPARENT
@@ -94,8 +118,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Cowden-Herrick/Beecher City at Patoka/Odin
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-09-cowden-herrick-beecher-city-at-patoka-odin
+DESCRIPTION:Forecast: Patoka/Odin 53% to win\, by about 1 (projected Patoka
+ /Odin 55\, Cowden-Herrick/Beecher City 54). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-cowden-herr
+ ick-beecher-city-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-cow
  den-herrick-beecher-city-at-patoka-odin
 TRANSP:TRANSPARENT
@@ -107,8 +133,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Cowden-Herrick/Beecher City at Macon Meridian
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-13-cowden-herrick-beecher-city-at-macon-meridian
+DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 87% to win\, by about 17 
+ (projected Macon Meridian 47\, Cowden-Herrick/Beecher City 63). Ratings th
+ rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+ 27-02-13-cowden-herrick-beecher-city-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-cow
  den-herrick-beecher-city-at-macon-meridian
 TRANSP:TRANSPARENT
@@ -120,8 +148,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Central A&M at Cowden-Herrick/Beecher City
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-16-central-a-m-at-cowden-herrick-beecher-city
+DESCRIPTION:Forecast: Central A&M 56% to win\, by about 2 (projected Cowden
+ -Herrick/Beecher City 55\, Central A&M 57). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-central-a-m
+ -at-cowden-herrick-beecher-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cen
  tral-a-m-at-cowden-herrick-beecher-city
 TRANSP:TRANSPARENT
@@ -133,8 +163,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Cowden-Herrick/Beecher City at St. Elmo/Brownstown
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-02-19-cowden-herrick-beecher-city-at-st-elmo-brownstown
+DESCRIPTION:Forecast: Cowden-Herrick/Beecher City 59% to win\, by about 3 (
+ projected St. Elmo/Brownstown 57\, Cowden-Herrick/Beecher City 60). Rating
+ s through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#gam
+ e-2027-02-19-cowden-herrick-beecher-city-at-st-elmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cow
  den-herrick-beecher-city-at-st-elmo-brownstown
 TRANSP:TRANSPARENT
