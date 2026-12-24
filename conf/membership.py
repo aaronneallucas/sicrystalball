@@ -15,5 +15,11 @@ M = {
  "National Trail": {"": ["Effingham St. Anthony","Altamont","Dieterich","North Clay","Cumberland","CHBC","Neoga","South Central","Windsor/Stewardson-Strasburg","St. Elmo/Brownstown"]},
  "South Central": {"": ["Staunton","Pana","Greenville","Piasa Southwestern","Vandalia","Litchfield","Hillsboro","North Mac","Gillespie","Carlinville"]},
  "South Egyptian": {"": ["Ullin Century","Cobden","Mounds Meridian","Carterville Agape Christian","Dongola","Shawnee","Elverado","Joppa-Maple Grove","Egyptian"]},
+ # added Dec. 24 from the score files; membership from Wikipedia and Section 618 (2026-27). No schedules yet, so standings only
+ "Southwestern": {"": ["Alton","Belleville East","Belleville West","Collinsville","East St. Louis","Edwardsville","Granite City","Mascoutah","O'Fallon","Triad"]},
+ "South Seven": {"": ["Cahokia","Carbondale","Highland","Marion","Mt. Vernon"]},
  "Independents": {"": ["Arcola","Breese Mater Dei","Bunker Hill","Cairo","Central A&M","Hardin Calhoun","Macon Meridian","Nokomis","Oblong/Palestine/Hutsonville","Okaw Valley","Roxana","St. Joseph-Ogden","Teutopolis","Tolono Unity","Tuscola","Waterloo Gibault"]},
 }
+
+# leagues with results but no remaining schedule: shown in Standings, left out of title simulations and the title backtest
+STANDINGS_ONLY = {"Southwestern", "South Seven"}

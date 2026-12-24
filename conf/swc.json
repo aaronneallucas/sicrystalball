@@ -1,0 +1,74 @@
+[
+ {
+  "team": "Alton",
+  "conference": "Southwestern",
+  "colors": [
+   "#c8102e",
+   "#8a8d8f"
+  ]
+ },
+ {
+  "team": "Belleville East",
+  "conference": "Southwestern",
+  "colors": [
+   "#13294b",
+   "#9bcbeb"
+  ]
+ },
+ {
+  "team": "Belleville West",
+  "conference": "Southwestern",
+  "colors": [
+   "#7a0019",
+   "#fdfdfd"
+  ]
+ },
+ {
+  "team": "Collinsville",
+  "conference": "Southwestern",
+  "colors": [
+   "#4b2e83",
+   "#fdfdfd"
+  ]
+ },
+ {
+  "team": "East St. Louis",
+  "conference": "Southwestern",
+  "colors": [
+   "#f47a20",
+   "#00539f"
+  ]
+ },
+ {
+  "team": "Edwardsville",
+  "conference": "Southwestern",
+  "colors": [
+   "#f47a20",
+   "#111111"
+  ]
+ },
+ {
+  "team": "Granite City",
+  "conference": "Southwestern",
+  "colors": [
+   "#c8102e",
+   "#111111"
+  ]
+ },
+ {
+  "team": "O'Fallon",
+  "conference": "Southwestern",
+  "colors": [
+   "#003da5",
+   "#ffc72c"
+  ]
+ },
+ {
+  "team": "Triad",
+  "conference": "Southwestern",
+  "colors": [
+   "#c8102e",
+   "#111111"
+  ]
+ }
+]

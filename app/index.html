@@ -530,7 +530,7 @@ footer a{color:inherit}
       <li>Schedules cover the River-to-River and, since Dec. 19, the other leagues and independents on A Baseline View's standings page. A game both schools list within 4 days of each other counts once; when both list it as a home game, it's treated as neutral.</li>
       <li>For most games between two non-conference teams the home team isn't known, so they count as neutral-site games.</li>
       <li>Tip times come from tournament and shootout pages. Regular-season schedules usually don't list them, so many games show a date only.</li>
-      <li>Leagues and divisions come from A Baseline View's standings page; River-to-River divisions follow who plays whom twice (Mississippi: Anna-Jonesboro, Benton, Du Quoin, Nashville, Pinckneyville, West Frankfort. Ohio: Carterville, Harrisburg, Herrin, Massac County, Murphysboro, Salem). Colors come from the schedule-page banners; teams outside those leagues show in grey.</li>
+      <li>Leagues and divisions come from A Baseline View's standings page, plus the Southwestern Conference and South Seven, added Dec. 24 from the scores in the data with 2026-27 membership from Wikipedia and Section 618. Those two have no remaining schedules here yet, so they get standings but no title odds. River-to-River divisions follow who plays whom twice (Mississippi: Anna-Jonesboro, Benton, Du Quoin, Nashville, Pinckneyville, West Frankfort. Ohio: Carterville, Harrisburg, Herrin, Massac County, Murphysboro, Salem). Colors come from the schedule-page banners (for the Southwestern and South Seven schools, from the schools' listed colors); teams outside those leagues show in grey.</li>
     </ul>
     <details class="math"><summary>Technical data notes</summary><p class="note">Details from building this season's data: schedule conflicts and how they were resolved, games where sources disagreed, and similar.</p>
     <ul id="issues"></ul></details>
@@ -899,14 +899,14 @@ function confTable(conf) {
       ${multi ? `<td class="n">${r[t].dw}-${r[t].dl}</td>` : ""}<td class="n">${r[t].lw}-${r[t].ll}</td><td class="n">${r[t].w}-${r[t].l}</td>
       <td class="n">${t in R ? Math.round(rating(t)) : "–"}</td></tr>`).join("");
     const title = conf.name === "Independents" ? "Independents and others" : dv.name ? `${conf.name}: ${dv.name}` : conf.name;
-    return `<div><h3 style="font-size:26px;margin-bottom:8px">${esc(title)}</h3><div class="scroll"><table class="stack">
+    return `<div><h3 style="font-size:26px;margin-bottom:8px">${esc(title)}</h3>${conf.standings_only ? `<p class="note" style="margin-top:-4px">Results only: we don't have this league's remaining schedule yet, so there are no title odds.</p>` : ""}<div class="scroll"><table class="stack">
       <thead><tr><th>Team</th>${multi ? `<th class="n">Division</th>` : ""}<th class="n">${conf.name === "Independents" ? "Vs. group" : "League"}</th><th class="n">Overall</th><th class="n">Rating</th></tr></thead>
       <tbody>${rows}</tbody></table></div></div>`;
   }).join("");
 }
 function renderOtherStandings(pick) {
   const list = pick === "all" ? D.conferences.filter(c => c.name !== "SIRR") : D.conferences.filter(c => c.name === pick);
-  $("stLede").textContent = "Records this season from the games in the data. League record counts every game between two members that wasn't at a tournament site, so it can include a non-league meeting and miss games A Baseline View hasn't posted. Check A Baseline View's standings page before quoting one.";
+  $("stLede").textContent = "Records this season from the games in the data. League record counts every game between two members that wasn't at a tournament site, so it can include a non-league meeting and miss games we don't have. Check the league's own standings before quoting one.";
   $("divs").innerHTML = list.map(confTable).join("");
   const two = Object.entries(CONF).filter(([, xs]) => xs.length > 1).map(([t, xs]) => `${t} (${xs.map(x => x.c).join(", ")})`);
   $("stNote").textContent = two.length ? `Listed in two leagues on A Baseline View's standings page: ${two.join("; ")}.` : "";
@@ -934,7 +934,7 @@ function renderRtab() {
     return `<tr><td>${rank.get(t)}</td><td><i class="sw" style="background:${col(t)}"></i><button class="tm" data-t="${esc(t)}" title="Show ${esc(t)} on the chart">${esc(t)}</button>${starBtn(t)}<a class="tpl" href="#${tslug(t)}" aria-label="Open ${esc(t)}'s team page" title="Team page">Page →</a>${confOf(t).length ? ` <span style="color:var(--mute);font-size:14px">${esc(scope === "c:SIRR" ? SIRR[t] : confLabel(t).replace(/^(Mississippi|Ohio)$/, "SIRR $1"))}</span>` : ""}</td><td class="n">${Math.round(rating(t))}</td><td class="n">${w + l ? `${w}-${l}` : "–"}</td><td class="n">${n}</td></tr>`;
   }).join("") || `<tr><td colspan="5" style="color:var(--mute)">No team matches “${esc(q)}”.</td></tr>`;
   markRtab();
-  $("rNote").textContent = `${scope.startsWith("c:") ? "Rank is within this conference. " : ""}Teams are listed once they've played ${MINGP} games this season${few ? `; ${few} team${few === 1 ? " hasn't" : "s haven't"} yet and ${few === 1 ? "isn't" : "aren't"} shown (${few === 1 ? "its rating is" : "their ratings are"} still on ${few === 1 ? "its team page" : "their team pages"})` : ""}.${scope === "all" ? " Conference labels cover the leagues on A Baseline View's standings page." : ""}`;
+  $("rNote").textContent = `${scope.startsWith("c:") ? "Rank is within this conference. " : ""}Teams are listed once they've played ${MINGP} games this season${few ? `; ${few} team${few === 1 ? " hasn't" : "s haven't"} yet and ${few === 1 ? "isn't" : "aren't"} shown (${few === 1 ? "its rating is" : "their ratings are"} still on ${few === 1 ? "its team page" : "their team pages"})` : ""}.${scope === "all" ? " Conference labels cover the leagues on the Standings tab." : ""}`;
 }
 function renderRatings(rec) {
   const ts = Object.keys(SIRR).sort((a, b) => rating(b) - rating(a));
@@ -2227,7 +2227,7 @@ function renderTeams() {
     if (ts.length) h += `<h3 class="tconf">${esc(c.name === "SIRR" ? "River-to-River" : c.name === "Independents" ? "Independents and others" : c.name)}</h3><div class="tgrid">${ts.map(teamTile).join("")}</div>`;
   }
   const rest = Object.keys(R).filter(t => !listed.has(t) && !SIRR[t] && hit(t)).sort();
-  if (rest.length) h += `<h3 class="tconf">Other teams in the data</h3><p class="note" style="margin-top:-4px">Schools outside the leagues on A Baseline View's standings page, mostly opponents in tournaments and statewide pastes. Many have only a few games.</p><div class="tgrid">${rest.map(teamTile).join("")}</div>`;
+  if (rest.length) h += `<h3 class="tconf">Other teams in the data</h3><p class="note" style="margin-top:-4px">Schools outside the leagues on the Standings tab, mostly opponents in tournaments and statewide pastes. Many have only a few games.</p><div class="tgrid">${rest.map(teamTile).join("")}</div>`;
   $("tlist").innerHTML = h || `<p class="lede">No team matches “${esc(q)}”.</p>`;
 }
 function drawTeamPageChart() {

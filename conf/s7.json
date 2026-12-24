@@ -1,0 +1,42 @@
+[
+ {
+  "team": "Cahokia",
+  "conference": "South Seven",
+  "colors": [
+   "#0033a0",
+   "#fdfdfd"
+  ]
+ },
+ {
+  "team": "Carbondale",
+  "conference": "South Seven",
+  "colors": [
+   "#111111",
+   "#fdfdfd"
+  ]
+ },
+ {
+  "team": "Highland",
+  "conference": "South Seven",
+  "colors": [
+   "#c8102e",
+   "#111111"
+  ]
+ },
+ {
+  "team": "Marion",
+  "conference": "South Seven",
+  "colors": [
+   "#0b2265",
+   "#ffc72c"
+  ]
+ },
+ {
+  "team": "Mt. Vernon",
+  "conference": "South Seven",
+  "colors": [
+   "#f47a20",
+   "#111111"
+  ]
+ }
+]

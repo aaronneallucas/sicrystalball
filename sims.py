@@ -235,7 +235,7 @@ def main():
     # ---- league membership and current records (same rules as the Standings tab) ----
     units = []   # one per title: a division where divisions are named, else the whole league
     for c in data["conferences"]:
-        if c["name"] == "Independents": continue
+        if c["name"] == "Independents" or c.get("standings_only"): continue
         mem = {t: dv["name"] for dv in c["divisions"] for t in dv["teams"]}
         named = any(dv["name"] for dv in c["divisions"])
         for dv in c["divisions"]:
