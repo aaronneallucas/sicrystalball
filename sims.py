@@ -235,6 +235,7 @@ def main():
     # ---- the rest of the season: exact refit after every simulated day (tsim.Season) ----
     x0, Mfull, six = tsim.inverse_from(data["games"], elo.chain_priors(data, "games"), teams)
     season = tsim.Season(x0, Mfull, six, N, rng)
+    GW = {}   # each simulated game's result in every run: for how much a game swings the title races
     byday = {}
     for date, _, kind, obj in events:
         if obj["home"] in ix and obj["away"] in ix: byday.setdefault(date, []).append(obj)
@@ -243,13 +244,14 @@ def main():
       wons = season.day([(f["home"], f["away"], f.get("neutral", False)) for f in fs])
       for f, won in zip(fs, wons):
             h, a = f["home"], f["away"]
+            GW[pair(f["date"], h, a)] = (h, won)
             overall_w[h] += won; overall_l[h] += ~won; overall_w[a] += ~won; overall_l[a] += won
             for u in units:
                 if counts_for(u, h, a, f.get("neutral", False)):
                     u["left"].append(f)
                     for t, w in ((h, won), (a, ~won)):
                         if t in u["sw"]: u["sw"][t] += w; u["sl"][t] += ~w
-    out = {"run": data["updated"], "n": N, "tournaments": [], "titles": [], "pending": []}
+    out = {"run": data["updated"], "n": N, "tournaments": [], "titles": [], "pending": [], "swing": {}}
     for tr in all_tours:
         if tr.get("simulate", True): continue
         field = sorted({t for g in tr["games"] for t in (g["a"], g["b"])})
@@ -390,7 +392,21 @@ def main():
         for f in u["left"]:
             k = pair(f["date"], f["home"], f["away"])
             if k in seen: continue
-            seen.add(k); games_left.append({"date": f["date"], "home": f["home"], "away": f["away"]})
+            # swing: how far the title chances are expected to move on the result (summed over teams, 0 to 0.5)
+            sw = 0.0
+            if k in GW:
+                hh, won = GW[k]; won = won if hh == f["home"] else ~won
+                if 0 < won.sum() < N:
+                    ph = float(won.mean())   # expected movement: likely results count more than long shots
+                    dif = top[:, won].mean(axis=1) - top[:, ~won].mean(axis=1)
+                    sw = ph * (1 - ph) * float(np.abs(dif).sum())
+                    # the team whose title chances hang on it most, with its chances after a win and after a loss
+                    ki = int(np.argmax(np.abs(dif))); kt = ts[ki]; kw = won if kt == f["home"] else ~won
+                    sk = "|".join([f["date"]] + sorted((f["home"], f["away"])))
+                    if sw > out["swing"].get(sk, {}).get("s", -1):
+                        out["swing"][sk] = {"s": round(sw, 4), "race": u["conf"] + (f" {u['div']}" if u["div"] else ""), "team": kt,
+                                            "if_w": round(float(top[ki, kw].mean()), 3), "if_l": round(float(top[ki, ~kw].mean()), 3)}
+            games_left.append({"date": f["date"], "home": f["home"], "away": f["away"], "swing": round(sw, 4)})
         name = u["conf"] + (f" {u['div']}" if u["div"] else "")
         slug = "title-" + "".join(ch.lower() if ch.isalnum() else "-" for ch in name).strip("-")
         out["titles"].append({"slug": slug, "conf": u["conf"], "div": u["div"], "by_div": u["by_div"], "teams": rows,

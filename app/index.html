@@ -2530,7 +2530,10 @@ renderGames = function () {
   const strip = days.length ? `<div class="mday" id="mDay" role="group" aria-label="Day">${days.slice(0, 60).map(d => `<button type="button" data-d="${d}" aria-pressed="${d === MDAY}">${esc(dayLabel(d))}<small>${esc(short(d))}${m ? "" : ` · ${list.filter(f => f.date === d).length}`}</small></button>`).join("")}</div>` : "";
   const dayList = list.filter(f => f.date === MDAY).sort((a, b) => (isFav(b.home) || isFav(b.away)) - (isFav(a.home) || isFav(a.away)) || tsort(a, b) || a.home.localeCompare(b.home));
   g.insertAdjacentHTML("beforebegin", `${favHtml ? `<div class="mfav" id="mFav">${favHtml}</div>` : ""}${strip}`);
-  const head = MDAY ? `<div class="mdayh">${esc(fmt(MDAY))} · ${dayList.length} game${dayList.length === 1 ? "" : "s"}</div>` : "";
+  const gotn = team ? null : gameOfNight(dayList);
+  const head = (MDAY ? `<div class="mdayh">${esc(fmt(MDAY))} · ${dayList.length} game${dayList.length === 1 ? "" : "s"}</div>` : "")
+    + (gotn ? `<div class="gotn"><span class="gotnt">★ Game of the night</span><p>${gotn.why}</p>${m ? mRow(gotn.f, false) : cardOf(gotn.f)}</div>` : "");
+  if (gotn) dayList.splice(dayList.indexOf(gotn.f), 1);
   g.innerHTML = !MDAY ? `<p class="lede">No upcoming games on file for this choice.</p>`
     : m ? `${head}${dayList.map(f => mRow(f, false)).join("")}${days.length > 1 ? `<p class="mswipe">Swipe left or right for other days</p>` : ""}`
     : `${head}${dayList.map(f => { const c = cardOf(f); return isFav(f.home) || isFav(f.away) ? c.replace('class="g', 'class="g fv') : c; }).join("")}`;
@@ -2538,6 +2541,24 @@ renderGames = function () {
   if (on) strip2.scrollLeft = on.offsetLeft - strip2.offsetLeft - (strip2.clientWidth - on.offsetWidth) / 2;   // center the chosen day without moving the page
 };
 function pickDay(d) { if (!d) return; MDAY = d; renderGames(); }
+// game of the night: the game with the most riding on it for a league title; on days without one, the closest game between good teams
+function gameOfNight(dayList) {
+  if (dayList.length < 3) return null;
+  const sw = D.sims?.swing || {};
+  const k = f => [f.date, ...[f.home, f.away].sort()].join("|");
+  const top = dayList.map(f => ({f, w: sw[k(f)]})).filter(x => x.w && x.w.s >= 0.02).sort((a, b) => b.w.s - a.w.s)[0];
+  if (top) {
+    const {f, w} = top, pc = x => x >= 0.995 ? ">99%" : x < 0.005 ? "<1%" : Math.round(x * 100) + "%";
+    return {f, why: `Biggest title stakes of the day. ${esc(w.team)}'s chances in the ${esc(w.race === "SIRR Ohio" || w.race === "SIRR Mississippi" ? "River-to-River " + w.race.slice(5) : w.race)} race: <b>${pc(w.if_w)}</b> with a win, <b>${pc(w.if_l)}</b> with a loss.`};
+  }
+  const rs = dayList.filter(f => f.rated);
+  if (!rs.length) return null;
+  const all = Object.keys(R).filter(ranked).sort((x, y) => rating(y) - rating(x)), rk = t => { const i = all.indexOf(t); return i < 0 ? all.length : i; };
+  const score = f => (1 - Math.abs(2 * f.p - 1)) * 0.6 + (1 - (rk(f.home) + rk(f.away)) / (2 * Math.max(1, all.length))) * 0.4;
+  const f = rs.sort((a, b) => score(b) - score(a))[0];
+  const both = rk(f.home) < 40 && rk(f.away) < 40;
+  return {f, why: `${Math.abs(f.p - 0.5) < 0.12 ? "The closest call of the day" : "The best matchup of the day"}${both ? `: #${rk(f.home) + 1} ${esc(f.home)} and #${rk(f.away) + 1} ${esc(f.away)} in the ratings` : ""}.`};
+}
 document.addEventListener("click", e => { const b = e.target.closest("#mDay [data-d]"); if (b) pickDay(b.dataset.d); });
 { // swipe between days
   let sx = 0, sy = 0, ok = false;
@@ -3036,6 +3057,10 @@ text.halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:r
   #sheet .grab{display:none}
   #sheet h3{font-size:24px}
 }
+.gotn{grid-column:1/-1;border:2px solid var(--band);border-radius:16px;padding:12px 14px 14px;margin:0 0 14px;background:color-mix(in srgb,var(--band) 7%,transparent)}
+.gotn .gotnt{display:inline-block;font:800 14px/1 Barlow,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--band)}
+.gotn p{margin:6px 0 10px;font-size:15px}
+.gotn .g{margin:0}
 </style>
 </body>
 </html>
