@@ -50798,7 +50798,7 @@
   "neutral": true,
   "rated": true,
   "p": 0.982,
-  "margin": 34.8,
+  "margin": 34.7,
   "hs_pred": 73,
   "as_pred": 39
  },
@@ -50812,7 +50812,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4704,
+  "p": 0.4706,
   "margin": -1.0,
   "hs_pred": 53,
   "as_pred": 54
@@ -50842,8 +50842,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9515,
-  "margin": 25.8,
+  "p": 0.9517,
+  "margin": 25.9,
   "hs_pred": 68,
   "as_pred": 43
  },
@@ -50857,7 +50857,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.1533,
+  "p": 0.1535,
   "margin": -14.8,
   "hs_pred": 48,
   "as_pred": 63
@@ -50932,7 +50932,7 @@
   "conf": false,
   "neutral": true,
   "rated": false,
-  "p": 0.5667,
+  "p": 0.5665,
   "margin": 2.3,
   "hs_pred": 56,
   "as_pred": 54
@@ -50977,7 +50977,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7737,
+  "p": 0.7736,
   "margin": 10.7,
   "hs_pred": 60,
   "as_pred": 49
@@ -51022,7 +51022,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.609,
+  "p": 0.6092,
   "margin": 3.9,
   "hs_pred": 57,
   "as_pred": 53
@@ -51037,7 +51037,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7509,
+  "p": 0.7508,
   "margin": 9.6,
   "hs_pred": 58,
   "as_pred": 48
@@ -51067,7 +51067,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5772,
+  "p": 0.5774,
   "margin": 2.7,
   "hs_pred": 54,
   "as_pred": 51
@@ -51097,7 +51097,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.9591,
+  "p": 0.9592,
   "margin": 27.4,
   "hs_pred": 68,
   "as_pred": 40
@@ -51127,7 +51127,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7707,
+  "p": 0.7705,
   "margin": 10.5,
   "hs_pred": 62,
   "as_pred": 52
@@ -51142,8 +51142,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6674,
-  "margin": 6.1,
+  "p": 0.6673,
+  "margin": 6.0,
   "hs_pred": 59,
   "as_pred": 53
  },
@@ -51187,7 +51187,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7625,
+  "p": 0.7624,
   "margin": 10.1,
   "hs_pred": 58,
   "as_pred": 48
@@ -51202,7 +51202,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6567,
+  "p": 0.6564,
   "margin": 5.6,
   "hs_pred": 59,
   "as_pred": 53
@@ -51239,7 +51239,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2026-12-26",
   "home": "Eldorado",
@@ -51247,8 +51247,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1463,
-  "margin": -15.3,
+  "p": 0.1445,
+  "margin": -15.4,
   "hs_pred": 50,
   "as_pred": 65
  },
@@ -51307,7 +51307,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0749,
+  "p": 0.075,
   "margin": -21.8,
   "hs_pred": 45,
   "as_pred": 66
@@ -51322,7 +51322,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.632,
+  "p": 0.6321,
   "margin": 4.7,
   "hs_pred": 58,
   "as_pred": 54
@@ -51337,7 +51337,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.3897,
+  "p": 0.3898,
   "margin": -3.9,
   "hs_pred": 51,
   "as_pred": 54
@@ -51367,8 +51367,8 @@
   "conf": false,
   "neutral": true,
   "rated": false,
-  "p": 0.9805,
-  "margin": 34.0,
+  "p": 0.9806,
+  "margin": 34.1,
   "hs_pred": 71,
   "as_pred": 37
  },
@@ -51382,14 +51382,14 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.8963,
+  "p": 0.8962,
   "margin": 18.7,
   "hs_pred": 60,
   "as_pred": 41
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2026-12-28",
   "home": "Breese Mater Dei",
@@ -51397,7 +51397,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.264,
+  "p": 0.2649,
   "margin": -8.9,
   "hs_pred": 52,
   "as_pred": 61
@@ -51472,7 +51472,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7507,
+  "p": 0.7506,
   "margin": 9.6,
   "hs_pred": 60,
   "as_pred": 51
@@ -51487,8 +51487,8 @@
   "conf": false,
   "neutral": true,
   "rated": false,
-  "p": 0.7302,
-  "margin": 8.6,
+  "p": 0.7303,
+  "margin": 8.7,
   "hs_pred": 61,
   "as_pred": 52
  },
@@ -51502,7 +51502,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7805,
+  "p": 0.7806,
   "margin": 11.0,
   "hs_pred": 60,
   "as_pred": 49
@@ -51547,7 +51547,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4649,
+  "p": 0.4648,
   "margin": -1.2,
   "hs_pred": 50,
   "as_pred": 51
@@ -51607,7 +51607,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.0646,
+  "p": 0.0647,
   "margin": -23.2,
   "hs_pred": 40,
   "as_pred": 64
@@ -51637,8 +51637,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.0513,
-  "margin": -25.3,
+  "p": 0.0512,
+  "margin": -25.4,
   "hs_pred": 43,
   "as_pred": 68
  },
@@ -51697,7 +51697,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4212,
+  "p": 0.4213,
   "margin": -2.8,
   "hs_pred": 51,
   "as_pred": 54
@@ -51712,7 +51712,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.8523,
+  "p": 0.8524,
   "margin": 15.2,
   "hs_pred": 63,
   "as_pred": 48
@@ -51743,7 +51743,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9593,
-  "margin": 27.4,
+  "margin": 27.5,
   "hs_pred": 69,
   "as_pred": 42
  },
@@ -51757,8 +51757,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.2331,
-  "margin": -10.3,
+  "p": 0.2329,
+  "margin": -10.4,
   "hs_pred": 50,
   "as_pred": 60
  },
@@ -51772,7 +51772,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7699,
+  "p": 0.7698,
   "margin": 10.5,
   "hs_pred": 61,
   "as_pred": 50
@@ -51817,7 +51817,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4364,
+  "p": 0.4366,
   "margin": -2.2,
   "hs_pred": 58,
   "as_pred": 60
@@ -51907,7 +51907,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.9407,
+  "p": 0.9406,
   "margin": 24.0,
   "hs_pred": 60,
   "as_pred": 36
@@ -51952,7 +51952,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.8307,
+  "p": 0.8306,
   "margin": 13.8,
   "hs_pred": 56,
   "as_pred": 42
@@ -52027,7 +52027,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.82,
+  "p": 0.8201,
   "margin": 13.2,
   "hs_pred": 62,
   "as_pred": 49
@@ -52072,7 +52072,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4894,
+  "p": 0.4893,
   "margin": -0.4,
   "hs_pred": 58,
   "as_pred": 58
@@ -52102,7 +52102,7 @@
   "conf": false,
   "neutral": true,
   "rated": false,
-  "p": 0.2385,
+  "p": 0.2383,
   "margin": -10.1,
   "hs_pred": 50,
   "as_pred": 60
@@ -52117,7 +52117,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6241,
+  "p": 0.6242,
   "margin": 4.4,
   "hs_pred": 57,
   "as_pred": 53
@@ -52177,7 +52177,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9135,
+  "p": 0.9136,
   "margin": 20.5,
   "hs_pred": 67,
   "as_pred": 47
@@ -52192,7 +52192,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7893,
+  "p": 0.7898,
   "margin": 11.5,
   "hs_pred": 59,
   "as_pred": 48
@@ -52252,7 +52252,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5231,
+  "p": 0.523,
   "margin": 0.8,
   "hs_pred": 54,
   "as_pred": 54
@@ -52282,7 +52282,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4307,
+  "p": 0.4308,
   "margin": -2.4,
   "hs_pred": 52,
   "as_pred": 55
@@ -52297,7 +52297,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4423,
+  "p": 0.4427,
   "margin": -2.0,
   "hs_pred": 54,
   "as_pred": 56
@@ -52313,7 +52313,7 @@
   "neutral": false,
   "rated": false,
   "p": 0.9377,
-  "margin": 23.5,
+  "margin": 23.6,
   "hs_pred": 67,
   "as_pred": 43
  },
@@ -52327,7 +52327,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2818,
+  "p": 0.2819,
   "margin": -8.1,
   "hs_pred": 50,
   "as_pred": 58
@@ -52357,7 +52357,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.0566,
+  "p": 0.0567,
   "margin": -24.4,
   "hs_pred": 36,
   "as_pred": 61
@@ -52372,7 +52372,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6034,
+  "p": 0.6035,
   "margin": 3.6,
   "hs_pred": 54,
   "as_pred": 51
@@ -52387,7 +52387,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.2099,
+  "p": 0.21,
   "margin": -11.5,
   "hs_pred": 46,
   "as_pred": 58
@@ -52417,7 +52417,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6946,
+  "p": 0.6945,
   "margin": 7.1,
   "hs_pred": 57,
   "as_pred": 50
@@ -52432,7 +52432,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.1248,
+  "p": 0.1246,
   "margin": -16.9,
   "hs_pred": 45,
   "as_pred": 62
@@ -52447,7 +52447,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5914,
+  "p": 0.5916,
   "margin": 3.2,
   "hs_pred": 58,
   "as_pred": 54
@@ -52462,7 +52462,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6084,
+  "p": 0.6085,
   "margin": 3.8,
   "hs_pred": 58,
   "as_pred": 55
@@ -52544,7 +52544,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-02",
   "home": "Harrisburg",
@@ -52552,8 +52552,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.1428,
-  "margin": -15.6,
+  "p": 0.1448,
+  "margin": -15.4,
   "hs_pred": 49,
   "as_pred": 65
  },
@@ -52567,7 +52567,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0732,
+  "p": 0.0731,
   "margin": -22.1,
   "hs_pred": 45,
   "as_pred": 67
@@ -52582,7 +52582,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6929,
+  "p": 0.6928,
   "margin": 7.1,
   "hs_pred": 62,
   "as_pred": 55
@@ -52597,7 +52597,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6477,
+  "p": 0.6476,
   "margin": 5.3,
   "hs_pred": 53,
   "as_pred": 48
@@ -52642,7 +52642,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5599,
+  "p": 0.5602,
   "margin": 2.1,
   "hs_pred": 56,
   "as_pred": 54
@@ -52702,7 +52702,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1317,
+  "p": 0.1316,
   "margin": -16.4,
   "hs_pred": 48,
   "as_pred": 64
@@ -52747,8 +52747,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8144,
-  "margin": 12.8,
+  "p": 0.8145,
+  "margin": 12.9,
   "hs_pred": 58,
   "as_pred": 45
  },
@@ -52777,7 +52777,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6613,
+  "p": 0.6612,
   "margin": 5.8,
   "hs_pred": 59,
   "as_pred": 53
@@ -52792,7 +52792,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9444,
+  "p": 0.9443,
   "margin": 24.6,
   "hs_pred": 63,
   "as_pred": 38
@@ -52807,7 +52807,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.563,
+  "p": 0.5628,
   "margin": 2.2,
   "hs_pred": 57,
   "as_pred": 55
@@ -52822,7 +52822,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7218,
+  "p": 0.7215,
   "margin": 8.3,
   "hs_pred": 63,
   "as_pred": 54
@@ -52837,7 +52837,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7402,
+  "p": 0.7398,
   "margin": 9.1,
   "hs_pred": 63,
   "as_pred": 54
@@ -52859,7 +52859,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-23T08:42Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-05",
   "home": "Salem",
@@ -52867,7 +52867,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5433,
+  "p": 0.5439,
   "margin": 1.5,
   "hs_pred": 57,
   "as_pred": 55
@@ -52882,7 +52882,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3197,
+  "p": 0.3196,
   "margin": -6.6,
   "hs_pred": 51,
   "as_pred": 58
@@ -52927,8 +52927,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9149,
-  "margin": 20.6,
+  "p": 0.9151,
+  "margin": 20.7,
   "hs_pred": 66,
   "as_pred": 46
  },
@@ -52972,7 +52972,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.3324,
+  "p": 0.3323,
   "margin": -6.1,
   "hs_pred": 50,
   "as_pred": 56
@@ -52994,7 +52994,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-23T08:42Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-05",
   "home": "Civic Memorial",
@@ -53002,7 +53002,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2718,
+  "p": 0.2709,
   "margin": -8.6,
   "hs_pred": 49,
   "as_pred": 58
@@ -53062,7 +53062,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.98,
+  "p": 0.9801,
   "margin": 33.8,
   "hs_pred": 71,
   "as_pred": 37
@@ -53077,7 +53077,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2289,
+  "p": 0.229,
   "margin": -10.5,
   "hs_pred": 48,
   "as_pred": 58
@@ -53092,7 +53092,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4545,
+  "p": 0.4546,
   "margin": -1.6,
   "hs_pred": 50,
   "as_pred": 52
@@ -53122,7 +53122,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6098,
+  "p": 0.6099,
   "margin": 3.9,
   "hs_pred": 54,
   "as_pred": 51
@@ -53152,7 +53152,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.953,
+  "p": 0.9531,
   "margin": 26.1,
   "hs_pred": 68,
   "as_pred": 42
@@ -53182,7 +53182,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9523,
+  "p": 0.9522,
   "margin": 26.0,
   "hs_pred": 66,
   "as_pred": 40
@@ -53197,7 +53197,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4816,
+  "p": 0.4815,
   "margin": -0.6,
   "hs_pred": 51,
   "as_pred": 52
@@ -53317,7 +53317,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7863,
+  "p": 0.7864,
   "margin": 11.3,
   "hs_pred": 61,
   "as_pred": 50
@@ -53332,7 +53332,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2323,
+  "p": 0.2325,
   "margin": -10.4,
   "hs_pred": 49,
   "as_pred": 60
@@ -53347,7 +53347,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9077,
+  "p": 0.9078,
   "margin": 19.9,
   "hs_pred": 66,
   "as_pred": 46
@@ -53377,7 +53377,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4827,
+  "p": 0.4825,
   "margin": -0.6,
   "hs_pred": 55,
   "as_pred": 55
@@ -53392,7 +53392,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8855,
+  "p": 0.8854,
   "margin": 17.8,
   "hs_pred": 68,
   "as_pred": 50
@@ -53407,7 +53407,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6407,
+  "p": 0.6406,
   "margin": 5.0,
   "hs_pred": 60,
   "as_pred": 55
@@ -53437,7 +53437,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9658,
+  "p": 0.9659,
   "margin": 29.0,
   "hs_pred": 73,
   "as_pred": 44
@@ -53452,7 +53452,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6223,
+  "p": 0.6224,
   "margin": 4.3,
   "hs_pred": 54,
   "as_pred": 50
@@ -53572,7 +53572,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9355,
+  "p": 0.9354,
   "margin": 23.2,
   "hs_pred": 64,
   "as_pred": 40
@@ -53647,7 +53647,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1556,
+  "p": 0.1555,
   "margin": -14.7,
   "hs_pred": 47,
   "as_pred": 62
@@ -53677,7 +53677,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.821,
+  "p": 0.8209,
   "margin": 13.2,
   "hs_pred": 57,
   "as_pred": 44
@@ -53722,7 +53722,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1398,
+  "p": 0.1399,
   "margin": -15.8,
   "hs_pred": 46,
   "as_pred": 61
@@ -53767,7 +53767,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8062,
+  "p": 0.8063,
   "margin": 12.4,
   "hs_pred": 60,
   "as_pred": 47
@@ -53827,7 +53827,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.575,
+  "p": 0.5752,
   "margin": 2.6,
   "hs_pred": 57,
   "as_pred": 54
@@ -53842,7 +53842,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0952,
+  "p": 0.0951,
   "margin": -19.6,
   "hs_pred": 41,
   "as_pred": 61
@@ -53887,7 +53887,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1917,
+  "p": 0.1916,
   "margin": -12.5,
   "hs_pred": 45,
   "as_pred": 58
@@ -53932,7 +53932,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.6693,
+  "p": 0.6689,
   "margin": 6.1,
   "hs_pred": 61,
   "as_pred": 54
@@ -53954,7 +53954,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "Herrin",
@@ -53962,14 +53962,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.4799,
+  "p": 0.4792,
   "margin": -0.7,
   "hs_pred": 58,
   "as_pred": 58
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "Murphysboro",
@@ -53977,8 +53977,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.9242,
-  "margin": 21.7,
+  "p": 0.9231,
+  "margin": 21.6,
   "hs_pred": 67,
   "as_pred": 46
  },
@@ -53999,7 +53999,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-08",
   "home": "West Frankfort",
@@ -54007,7 +54007,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.343,
+  "p": 0.3435,
   "margin": -5.6,
   "hs_pred": 53,
   "as_pred": 58
@@ -54022,7 +54022,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5264,
+  "p": 0.526,
   "margin": 0.9,
   "hs_pred": 54,
   "as_pred": 53
@@ -54052,7 +54052,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0941,
+  "p": 0.094,
   "margin": -19.7,
   "hs_pred": 42,
   "as_pred": 62
@@ -54067,7 +54067,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5032,
+  "p": 0.5033,
   "margin": 0.1,
   "hs_pred": 51,
   "as_pred": 50
@@ -54157,7 +54157,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6765,
+  "p": 0.6766,
   "margin": 6.4,
   "hs_pred": 60,
   "as_pred": 53
@@ -54172,7 +54172,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8758,
+  "p": 0.8757,
   "margin": 17.0,
   "hs_pred": 65,
   "as_pred": 48
@@ -54247,7 +54247,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3057,
+  "p": 0.3056,
   "margin": -7.1,
   "hs_pred": 54,
   "as_pred": 61
@@ -54292,7 +54292,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6637,
+  "p": 0.6635,
   "margin": 5.9,
   "hs_pred": 55,
   "as_pred": 49
@@ -54352,7 +54352,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2605,
+  "p": 0.2602,
   "margin": -9.1,
   "hs_pred": 49,
   "as_pred": 58
@@ -54397,7 +54397,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7196,
+  "p": 0.7197,
   "margin": 8.2,
   "hs_pred": 58,
   "as_pred": 50
@@ -54412,7 +54412,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8858,
+  "p": 0.8859,
   "margin": 17.8,
   "hs_pred": 61,
   "as_pred": 43
@@ -54442,7 +54442,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6028,
+  "p": 0.6029,
   "margin": 3.6,
   "hs_pred": 55,
   "as_pred": 52
@@ -54457,7 +54457,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4953,
+  "p": 0.4954,
   "margin": -0.2,
   "hs_pred": 55,
   "as_pred": 56
@@ -54472,7 +54472,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5906,
+  "p": 0.5904,
   "margin": 3.2,
   "hs_pred": 55,
   "as_pred": 52
@@ -54502,7 +54502,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4578,
+  "p": 0.4577,
   "margin": -1.5,
   "hs_pred": 53,
   "as_pred": 55
@@ -54517,8 +54517,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5868,
-  "margin": 3.0,
+  "p": 0.587,
+  "margin": 3.1,
   "hs_pred": 60,
   "as_pred": 57
  },
@@ -54562,7 +54562,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6189,
+  "p": 0.6191,
   "margin": 4.2,
   "hs_pred": 58,
   "as_pred": 54
@@ -54592,7 +54592,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1064,
+  "p": 0.1063,
   "margin": -18.5,
   "hs_pred": 42,
   "as_pred": 61
@@ -54667,7 +54667,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4509,
+  "p": 0.451,
   "margin": -1.7,
   "hs_pred": 49,
   "as_pred": 51
@@ -54712,7 +54712,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.21,
+  "p": 0.2101,
   "margin": -11.5,
   "hs_pred": 46,
   "as_pred": 58
@@ -54787,7 +54787,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2293,
+  "p": 0.2292,
   "margin": -10.5,
   "hs_pred": 49,
   "as_pred": 59
@@ -54817,14 +54817,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7601,
+  "p": 0.76,
   "margin": 10.0,
   "hs_pred": 61,
   "as_pred": 51
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-09",
   "home": "Harrisburg",
@@ -54832,8 +54832,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2906,
-  "margin": -7.8,
+  "p": 0.2939,
+  "margin": -7.6,
   "hs_pred": 53,
   "as_pred": 60
  },
@@ -54877,7 +54877,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.661,
+  "p": 0.6609,
   "margin": 5.8,
   "hs_pred": 59,
   "as_pred": 53
@@ -54892,8 +54892,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.769,
-  "margin": 10.4,
+  "p": 0.7692,
+  "margin": 10.5,
   "hs_pred": 59,
   "as_pred": 49
  },
@@ -54922,7 +54922,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8243,
+  "p": 0.8242,
   "margin": 13.4,
   "hs_pred": 59,
   "as_pred": 45
@@ -54937,7 +54937,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.575,
+  "p": 0.5752,
   "margin": 2.6,
   "hs_pred": 57,
   "as_pred": 54
@@ -54952,7 +54952,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7439,
+  "p": 0.7438,
   "margin": 9.3,
   "hs_pred": 56,
   "as_pred": 46
@@ -54967,7 +54967,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3306,
+  "p": 0.3305,
   "margin": -6.1,
   "hs_pred": 48,
   "as_pred": 54
@@ -55012,7 +55012,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2868,
+  "p": 0.2867,
   "margin": -7.9,
   "hs_pred": 50,
   "as_pred": 58
@@ -55027,8 +55027,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6117,
-  "margin": 3.9,
+  "p": 0.6118,
+  "margin": 4.0,
   "hs_pred": 57,
   "as_pred": 53
  },
@@ -55087,7 +55087,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2772,
+  "p": 0.2769,
   "margin": -8.3,
   "hs_pred": 54,
   "as_pred": 63
@@ -55132,7 +55132,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.1063,
+  "p": 0.1064,
   "margin": -18.5,
   "hs_pred": 46,
   "as_pred": 65
@@ -55147,7 +55147,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9814,
+  "p": 0.9815,
   "margin": 34.5,
   "hs_pred": 69,
   "as_pred": 35
@@ -55162,7 +55162,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5793,
+  "p": 0.5794,
   "margin": 2.8,
   "hs_pred": 57,
   "as_pred": 54
@@ -55207,8 +55207,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9047,
-  "margin": 19.5,
+  "p": 0.9048,
+  "margin": 19.6,
   "hs_pred": 64,
   "as_pred": 45
  },
@@ -55237,7 +55237,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.0906,
+  "p": 0.0905,
   "margin": -20.0,
   "hs_pred": 44,
   "as_pred": 64
@@ -55267,7 +55267,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0891,
+  "p": 0.0892,
   "margin": -20.2,
   "hs_pred": 39,
   "as_pred": 59
@@ -55304,7 +55304,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-12",
   "home": "Harrisburg",
@@ -55312,14 +55312,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2963,
-  "margin": -7.5,
+  "p": 0.2997,
+  "margin": -7.4,
   "hs_pred": 56,
   "as_pred": 63
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-12",
   "home": "Massac County",
@@ -55327,7 +55327,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.6285,
+  "p": 0.629,
   "margin": 4.6,
   "hs_pred": 60,
   "as_pred": 55
@@ -55342,7 +55342,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2201,
+  "p": 0.2203,
   "margin": -11.0,
   "hs_pred": 52,
   "as_pred": 63
@@ -55387,7 +55387,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4334,
+  "p": 0.4332,
   "margin": -2.3,
   "hs_pred": 53,
   "as_pred": 56
@@ -55402,7 +55402,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9847,
+  "p": 0.9848,
   "margin": 36.2,
   "hs_pred": 71,
   "as_pred": 35
@@ -55417,7 +55417,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3243,
+  "p": 0.3244,
   "margin": -6.4,
   "hs_pred": 52,
   "as_pred": 58
@@ -55447,7 +55447,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.18,
+  "p": 0.1801,
   "margin": -13.2,
   "hs_pred": 49,
   "as_pred": 62
@@ -55507,7 +55507,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7002,
+  "p": 0.7001,
   "margin": 7.4,
   "hs_pred": 54,
   "as_pred": 47
@@ -55522,7 +55522,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3234,
+  "p": 0.3233,
   "margin": -6.4,
   "hs_pred": 54,
   "as_pred": 60
@@ -55582,7 +55582,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2289,
+  "p": 0.229,
   "margin": -10.5,
   "hs_pred": 48,
   "as_pred": 58
@@ -55784,7 +55784,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-12",
   "home": "Breese Mater Dei",
@@ -55792,7 +55792,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6151,
+  "p": 0.6162,
   "margin": 4.1,
   "hs_pred": 56,
   "as_pred": 51
@@ -55807,7 +55807,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6209,
+  "p": 0.621,
   "margin": 4.3,
   "hs_pred": 57,
   "as_pred": 52
@@ -55927,7 +55927,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2371,
+  "p": 0.237,
   "margin": -10.2,
   "hs_pred": 52,
   "as_pred": 62
@@ -55987,7 +55987,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8415,
+  "p": 0.8416,
   "margin": 14.5,
   "hs_pred": 59,
   "as_pred": 44
@@ -56009,7 +56009,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-12",
   "home": "Mounds Meridian",
@@ -56017,9 +56017,9 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0221,
-  "margin": -32.9,
-  "hs_pred": 41,
+  "p": 0.0201,
+  "margin": -33.8,
+  "hs_pred": 40,
   "as_pred": 74
  },
  {
@@ -56092,14 +56092,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6934,
+  "p": 0.6933,
   "margin": 7.1,
   "hs_pred": 56,
   "as_pred": 49
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-13",
   "home": "Belleville East",
@@ -56107,8 +56107,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2972,
-  "margin": -7.5,
+  "p": 0.3053,
+  "margin": -7.1,
   "hs_pred": 52,
   "as_pred": 60
  },
@@ -56122,7 +56122,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7339,
+  "p": 0.7341,
   "margin": 8.8,
   "hs_pred": 59,
   "as_pred": 50
@@ -56152,7 +56152,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.639,
+  "p": 0.6391,
   "margin": 5.0,
   "hs_pred": 54,
   "as_pred": 49
@@ -56182,7 +56182,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.0484,
+  "p": 0.0485,
   "margin": -25.9,
   "hs_pred": 42,
   "as_pred": 68
@@ -56212,7 +56212,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3178,
+  "p": 0.3179,
   "margin": -6.6,
   "hs_pred": 48,
   "as_pred": 54
@@ -56272,7 +56272,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7273,
+  "p": 0.727,
   "margin": 8.5,
   "hs_pred": 60,
   "as_pred": 51
@@ -56287,7 +56287,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5381,
+  "p": 0.5378,
   "margin": 1.3,
   "hs_pred": 57,
   "as_pred": 55
@@ -56324,7 +56324,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-15",
   "home": "Harrisburg",
@@ -56332,10 +56332,10 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.1058,
-  "margin": -18.5,
+  "p": 0.1074,
+  "margin": -18.4,
   "hs_pred": 49,
-  "as_pred": 68
+  "as_pred": 67
  },
  {
   "made": "2026-12-23",
@@ -56347,7 +56347,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.2665,
+  "p": 0.2664,
   "margin": -8.8,
   "hs_pred": 54,
   "as_pred": 62
@@ -56377,7 +56377,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3264,
+  "p": 0.3268,
   "margin": -6.3,
   "hs_pred": 55,
   "as_pred": 62
@@ -56392,7 +56392,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6365,
+  "p": 0.6364,
   "margin": 4.9,
   "hs_pred": 55,
   "as_pred": 50
@@ -56482,7 +56482,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3683,
+  "p": 0.3684,
   "margin": -4.7,
   "hs_pred": 52,
   "as_pred": 57
@@ -56527,7 +56527,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6541,
+  "p": 0.6542,
   "margin": 5.5,
   "hs_pred": 62,
   "as_pred": 57
@@ -56677,7 +56677,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0989,
+  "p": 0.0988,
   "margin": -19.2,
   "hs_pred": 42,
   "as_pred": 61
@@ -56692,7 +56692,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2538,
+  "p": 0.2537,
   "margin": -9.4,
   "hs_pred": 47,
   "as_pred": 57
@@ -56782,7 +56782,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1555,
+  "p": 0.1556,
   "margin": -14.7,
   "hs_pred": 48,
   "as_pred": 62
@@ -56872,7 +56872,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.5343,
+  "p": 0.5342,
   "margin": 1.2,
   "hs_pred": 53,
   "as_pred": 52
@@ -56894,7 +56894,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-15",
   "home": "Breese Mater Dei",
@@ -56902,8 +56902,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2327,
-  "margin": -10.4,
+  "p": 0.2334,
+  "margin": -10.3,
   "hs_pred": 50,
   "as_pred": 60
  },
@@ -56932,7 +56932,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4403,
+  "p": 0.4404,
   "margin": -2.1,
   "hs_pred": 48,
   "as_pred": 50
@@ -57007,7 +57007,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4279,
+  "p": 0.428,
   "margin": -2.5,
   "hs_pred": 52,
   "as_pred": 54
@@ -57022,7 +57022,7 @@
   "conf": false,
   "neutral": true,
   "rated": false,
-  "p": 0.2763,
+  "p": 0.2765,
   "margin": -8.4,
   "hs_pred": 50,
   "as_pred": 59
@@ -57067,7 +57067,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2611,
+  "p": 0.2612,
   "margin": -9.0,
   "hs_pred": 52,
   "as_pred": 61
@@ -57082,7 +57082,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2674,
+  "p": 0.2675,
   "margin": -8.8,
   "hs_pred": 49,
   "as_pred": 58
@@ -57104,7 +57104,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-16",
   "home": "Gallatin County",
@@ -57112,8 +57112,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5485,
-  "margin": 1.7,
+  "p": 0.5446,
+  "margin": 1.6,
   "hs_pred": 57,
   "as_pred": 55
  },
@@ -57157,7 +57157,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8041,
+  "p": 0.8042,
   "margin": 12.3,
   "hs_pred": 60,
   "as_pred": 47
@@ -57202,7 +57202,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1611,
+  "p": 0.1612,
   "margin": -14.3,
   "hs_pred": 46,
   "as_pred": 61
@@ -57217,7 +57217,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9054,
+  "p": 0.9053,
   "margin": 19.6,
   "hs_pred": 68,
   "as_pred": 48
@@ -57232,7 +57232,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7377,
+  "p": 0.7376,
   "margin": 9.0,
   "hs_pred": 61,
   "as_pred": 52
@@ -57247,7 +57247,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5922,
+  "p": 0.5923,
   "margin": 3.2,
   "hs_pred": 61,
   "as_pred": 57
@@ -57322,7 +57322,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8279,
+  "p": 0.8278,
   "margin": 13.6,
   "hs_pred": 59,
   "as_pred": 45
@@ -57367,7 +57367,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5168,
+  "p": 0.5166,
   "margin": 0.6,
   "hs_pred": 50,
   "as_pred": 50
@@ -57397,8 +57397,8 @@
   "conf": false,
   "neutral": true,
   "rated": false,
-  "p": 0.2698,
-  "margin": -8.6,
+  "p": 0.2697,
+  "margin": -8.7,
   "hs_pred": 52,
   "as_pred": 61
  },
@@ -57457,7 +57457,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6331,
+  "p": 0.633,
   "margin": 4.7,
   "hs_pred": 56,
   "as_pred": 51
@@ -57487,7 +57487,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.4603,
+  "p": 0.4604,
   "margin": -1.4,
   "hs_pred": 52,
   "as_pred": 53
@@ -57502,7 +57502,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5916,
+  "p": 0.5917,
   "margin": 3.2,
   "hs_pred": 55,
   "as_pred": 52
@@ -57517,7 +57517,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8744,
+  "p": 0.8745,
   "margin": 16.9,
   "hs_pred": 64,
   "as_pred": 47
@@ -57577,7 +57577,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9724,
+  "p": 0.9723,
   "margin": 30.9,
   "hs_pred": 63,
   "as_pred": 32
@@ -57607,7 +57607,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8133,
+  "p": 0.8132,
   "margin": 12.8,
   "hs_pred": 59,
   "as_pred": 47
@@ -57622,7 +57622,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7199,
+  "p": 0.72,
   "margin": 8.2,
   "hs_pred": 59,
   "as_pred": 51
@@ -57697,7 +57697,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1288,
+  "p": 0.1287,
   "margin": -16.6,
   "hs_pred": 48,
   "as_pred": 65
@@ -57727,7 +57727,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6276,
+  "p": 0.6277,
   "margin": 4.5,
   "hs_pred": 62,
   "as_pred": 57
@@ -57817,7 +57817,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1043,
+  "p": 0.1042,
   "margin": -18.7,
   "hs_pred": 46,
   "as_pred": 64
@@ -57832,7 +57832,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4188,
+  "p": 0.4187,
   "margin": -2.8,
   "hs_pred": 53,
   "as_pred": 55
@@ -57879,7 +57879,7 @@
   "rated": true,
   "p": 0.8701,
   "margin": 16.5,
-  "hs_pred": 60,
+  "hs_pred": 61,
   "as_pred": 44
  },
  {
@@ -57892,7 +57892,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7363,
+  "p": 0.7364,
   "margin": 8.9,
   "hs_pred": 54,
   "as_pred": 45
@@ -57922,7 +57922,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5295,
+  "p": 0.5294,
   "margin": 1.0,
   "hs_pred": 53,
   "as_pred": 52
@@ -57967,7 +57967,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7831,
+  "p": 0.783,
   "margin": 11.1,
   "hs_pred": 52,
   "as_pred": 41
@@ -58012,7 +58012,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2192,
+  "p": 0.2191,
   "margin": -11.0,
   "hs_pred": 48,
   "as_pred": 59
@@ -58057,7 +58057,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7066,
+  "p": 0.7067,
   "margin": 7.6,
   "hs_pred": 58,
   "as_pred": 50
@@ -58072,7 +58072,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.3228,
+  "p": 0.323,
   "margin": -6.4,
   "hs_pred": 49,
   "as_pred": 56
@@ -58087,7 +58087,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0277,
+  "p": 0.0276,
   "margin": -30.9,
   "hs_pred": 38,
   "as_pred": 69
@@ -58177,7 +58177,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5181,
+  "p": 0.5184,
   "margin": 0.6,
   "hs_pred": 55,
   "as_pred": 54
@@ -58267,7 +58267,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.27,
+  "p": 0.2701,
   "margin": -8.6,
   "hs_pred": 49,
   "as_pred": 58
@@ -58372,7 +58372,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7338,
+  "p": 0.7339,
   "margin": 8.8,
   "hs_pred": 58,
   "as_pred": 50
@@ -58402,7 +58402,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.0903,
+  "p": 0.0902,
   "margin": -20.1,
   "hs_pred": 42,
   "as_pred": 62
@@ -58432,7 +58432,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.12,
+  "p": 0.1202,
   "margin": -17.3,
   "hs_pred": 48,
   "as_pred": 66
@@ -58507,7 +58507,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2482,
+  "p": 0.2481,
   "margin": -9.6,
   "hs_pred": 48,
   "as_pred": 58
@@ -58522,7 +58522,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.737,
+  "p": 0.7366,
   "margin": 8.9,
   "hs_pred": 60,
   "as_pred": 52
@@ -58537,7 +58537,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9371,
+  "p": 0.937,
   "margin": 23.5,
   "hs_pred": 63,
   "as_pred": 39
@@ -58582,7 +58582,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7053,
+  "p": 0.7056,
   "margin": 7.6,
   "hs_pred": 64,
   "as_pred": 56
@@ -58619,7 +58619,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-26",
   "home": "Harrisburg",
@@ -58627,8 +58627,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5927,
-  "margin": 3.3,
+  "p": 0.5965,
+  "margin": 3.4,
   "hs_pred": 56,
   "as_pred": 52
  },
@@ -58642,14 +58642,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6788,
+  "p": 0.6787,
   "margin": 6.5,
   "hs_pred": 64,
   "as_pred": 57
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-23T08:01Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-26",
   "home": "Salem",
@@ -58657,7 +58657,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4171,
+  "p": 0.4179,
   "margin": -2.9,
   "hs_pred": 56,
   "as_pred": 58
@@ -58672,7 +58672,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8222,
+  "p": 0.8221,
   "margin": 13.3,
   "hs_pred": 62,
   "as_pred": 48
@@ -58687,7 +58687,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2725,
+  "p": 0.2727,
   "margin": -8.5,
   "hs_pred": 53,
   "as_pred": 61
@@ -58732,7 +58732,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.7112,
+  "p": 0.7114,
   "margin": 7.8,
   "hs_pred": 61,
   "as_pred": 53
@@ -58747,7 +58747,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1632,
+  "p": 0.1633,
   "margin": -14.2,
   "hs_pred": 41,
   "as_pred": 55
@@ -58762,7 +58762,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8613,
+  "p": 0.8612,
   "margin": 15.9,
   "hs_pred": 63,
   "as_pred": 47
@@ -58777,7 +58777,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4684,
+  "p": 0.4683,
   "margin": -1.1,
   "hs_pred": 56,
   "as_pred": 57
@@ -58807,7 +58807,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.736,
+  "p": 0.7361,
   "margin": 8.9,
   "hs_pred": 58,
   "as_pred": 49
@@ -58882,7 +58882,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5122,
+  "p": 0.5123,
   "margin": 0.4,
   "hs_pred": 57,
   "as_pred": 57
@@ -58912,7 +58912,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5103,
+  "p": 0.5104,
   "margin": 0.4,
   "hs_pred": 58,
   "as_pred": 58
@@ -59017,7 +59017,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.103,
+  "p": 0.1029,
   "margin": -18.8,
   "hs_pred": 42,
   "as_pred": 60
@@ -59032,7 +59032,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.807,
+  "p": 0.8071,
   "margin": 12.4,
   "hs_pred": 63,
   "as_pred": 50
@@ -59077,7 +59077,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5377,
+  "p": 0.5376,
   "margin": 1.3,
   "hs_pred": 52,
   "as_pred": 50
@@ -59122,7 +59122,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0626,
+  "p": 0.0624,
   "margin": -23.5,
   "hs_pred": 44,
   "as_pred": 67
@@ -59137,7 +59137,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4241,
+  "p": 0.424,
   "margin": -2.7,
   "hs_pred": 54,
   "as_pred": 56
@@ -59152,7 +59152,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.616,
+  "p": 0.6158,
   "margin": 4.1,
   "hs_pred": 56,
   "as_pred": 52
@@ -59182,7 +59182,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0316,
+  "p": 0.0315,
   "margin": -29.7,
   "hs_pred": 40,
   "as_pred": 70
@@ -59197,14 +59197,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3951,
+  "p": 0.3953,
   "margin": -3.7,
   "hs_pred": 52,
   "as_pred": 56
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-27",
   "home": "Belleville East",
@@ -59212,8 +59212,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2292,
-  "margin": -10.5,
+  "p": 0.2362,
+  "margin": -10.2,
   "hs_pred": 50,
   "as_pred": 60
  },
@@ -59259,7 +59259,7 @@
   "rated": true,
   "p": 0.8701,
   "margin": 16.5,
-  "hs_pred": 60,
+  "hs_pred": 61,
   "as_pred": 44
  },
  {
@@ -59369,7 +59369,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-29",
   "home": "Harrisburg",
@@ -59377,10 +59377,10 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.0887,
-  "margin": -20.2,
+  "p": 0.0898,
+  "margin": -20.1,
   "hs_pred": 47,
-  "as_pred": 68
+  "as_pred": 67
  },
  {
   "made": "2026-12-23",
@@ -59407,7 +59407,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7657,
+  "p": 0.7654,
   "margin": 10.3,
   "hs_pred": 62,
   "as_pred": 52
@@ -59422,7 +59422,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.9489,
+  "p": 0.949,
   "margin": 25.4,
   "hs_pred": 68,
   "as_pred": 42
@@ -59437,7 +59437,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.699,
+  "p": 0.6989,
   "margin": 7.3,
   "hs_pred": 59,
   "as_pred": 52
@@ -59452,7 +59452,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2327,
+  "p": 0.2326,
   "margin": -10.4,
   "hs_pred": 48,
   "as_pred": 58
@@ -59467,7 +59467,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3238,
+  "p": 0.3237,
   "margin": -6.4,
   "hs_pred": 54,
   "as_pred": 60
@@ -59482,7 +59482,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.85,
+  "p": 0.8498,
   "margin": 15.1,
   "hs_pred": 61,
   "as_pred": 46
@@ -59497,7 +59497,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0478,
+  "p": 0.0477,
   "margin": -26.0,
   "hs_pred": 35,
   "as_pred": 61
@@ -59512,7 +59512,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7459,
+  "p": 0.7461,
   "margin": 9.4,
   "hs_pred": 59,
   "as_pred": 50
@@ -59527,8 +59527,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3149,
-  "margin": -6.8,
+  "p": 0.315,
+  "margin": -6.7,
   "hs_pred": 51,
   "as_pred": 58
  },
@@ -59737,7 +59737,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.801,
+  "p": 0.8011,
   "margin": 12.1,
   "hs_pred": 61,
   "as_pred": 49
@@ -59812,7 +59812,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3194,
+  "p": 0.3193,
   "margin": -6.6,
   "hs_pred": 53,
   "as_pred": 60
@@ -59864,7 +59864,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-29",
   "home": "Breese Mater Dei",
@@ -59872,7 +59872,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3492,
+  "p": 0.3504,
   "margin": -5.4,
   "hs_pred": 53,
   "as_pred": 59
@@ -59902,7 +59902,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.0729,
+  "p": 0.073,
   "margin": -22.1,
   "hs_pred": 45,
   "as_pred": 67
@@ -59932,7 +59932,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3159,
+  "p": 0.3158,
   "margin": -6.7,
   "hs_pred": 47,
   "as_pred": 54
@@ -59977,7 +59977,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7532,
+  "p": 0.7533,
   "margin": 9.7,
   "hs_pred": 61,
   "as_pred": 51
@@ -60007,8 +60007,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3562,
-  "margin": -5.1,
+  "p": 0.3559,
+  "margin": -5.2,
   "hs_pred": 54,
   "as_pred": 59
  },
@@ -60022,7 +60022,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1888,
+  "p": 0.1889,
   "margin": -12.7,
   "hs_pred": 48,
   "as_pred": 61
@@ -60037,7 +60037,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4205,
+  "p": 0.4209,
   "margin": -2.8,
   "hs_pred": 61,
   "as_pred": 64
@@ -60052,7 +60052,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4183,
+  "p": 0.4184,
   "margin": -2.9,
   "hs_pred": 51,
   "as_pred": 54
@@ -60067,7 +60067,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8366,
+  "p": 0.8365,
   "margin": 14.2,
   "hs_pred": 55,
   "as_pred": 41
@@ -60097,7 +60097,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6926,
+  "p": 0.6927,
   "margin": 7.1,
   "hs_pred": 57,
   "as_pred": 50
@@ -60127,7 +60127,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4764,
+  "p": 0.4762,
   "margin": -0.8,
   "hs_pred": 51,
   "as_pred": 52
@@ -60157,7 +60157,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4346,
+  "p": 0.4345,
   "margin": -2.3,
   "hs_pred": 48,
   "as_pred": 50
@@ -60187,7 +60187,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6381,
+  "p": 0.6382,
   "margin": 4.9,
   "hs_pred": 53,
   "as_pred": 48
@@ -60202,7 +60202,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6652,
+  "p": 0.6649,
   "margin": 6.0,
   "hs_pred": 57,
   "as_pred": 51
@@ -60239,7 +60239,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-01-30",
   "home": "Carbondale",
@@ -60247,7 +60247,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4713,
+  "p": 0.4701,
   "margin": -1.0,
   "hs_pred": 54,
   "as_pred": 55
@@ -60262,7 +60262,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2413,
+  "p": 0.2412,
   "margin": -10.0,
   "hs_pred": 49,
   "as_pred": 59
@@ -60277,7 +60277,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8472,
+  "p": 0.8473,
   "margin": 14.9,
   "hs_pred": 67,
   "as_pred": 52
@@ -60322,7 +60322,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1981,
+  "p": 0.1982,
   "margin": -12.1,
   "hs_pred": 44,
   "as_pred": 56
@@ -60359,7 +60359,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-02",
   "home": "Harrisburg",
@@ -60367,8 +60367,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3118,
-  "margin": -6.9,
+  "p": 0.3154,
+  "margin": -6.7,
   "hs_pred": 53,
   "as_pred": 60
  },
@@ -60397,7 +60397,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.8292,
+  "p": 0.8296,
   "margin": 13.7,
   "hs_pred": 66,
   "as_pred": 52
@@ -60427,7 +60427,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7476,
+  "p": 0.7473,
   "margin": 9.4,
   "hs_pred": 59,
   "as_pred": 50
@@ -60457,7 +60457,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.724,
+  "p": 0.7239,
   "margin": 8.4,
   "hs_pred": 59,
   "as_pred": 51
@@ -60487,7 +60487,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2357,
+  "p": 0.2359,
   "margin": -10.2,
   "hs_pred": 49,
   "as_pred": 59
@@ -60502,7 +60502,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.1069,
+  "p": 0.107,
   "margin": -18.4,
   "hs_pred": 43,
   "as_pred": 61
@@ -60547,7 +60547,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9396,
+  "p": 0.9395,
   "margin": 23.8,
   "hs_pred": 67,
   "as_pred": 44
@@ -60607,7 +60607,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6534,
+  "p": 0.6535,
   "margin": 5.5,
   "hs_pred": 58,
   "as_pred": 53
@@ -60682,7 +60682,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5865,
+  "p": 0.5864,
   "margin": 3.0,
   "hs_pred": 52,
   "as_pred": 49
@@ -60697,7 +60697,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1813,
+  "p": 0.1811,
   "margin": -13.1,
   "hs_pred": 44,
   "as_pred": 57
@@ -60727,7 +60727,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.6528,
+  "p": 0.6527,
   "margin": 5.5,
   "hs_pred": 57,
   "as_pred": 52
@@ -60817,7 +60817,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4976,
+  "p": 0.4977,
   "margin": -0.1,
   "hs_pred": 54,
   "as_pred": 54
@@ -60832,7 +60832,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0588,
+  "p": 0.0587,
   "margin": -24.1,
   "hs_pred": 44,
   "as_pred": 68
@@ -60908,7 +60908,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.215,
-  "margin": -11.3,
+  "margin": -11.2,
   "hs_pred": 48,
   "as_pred": 59
  },
@@ -60922,7 +60922,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9031,
+  "p": 0.903,
   "margin": 19.4,
   "hs_pred": 64,
   "as_pred": 45
@@ -60937,7 +60937,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1304,
+  "p": 0.1305,
   "margin": -16.5,
   "hs_pred": 47,
   "as_pred": 64
@@ -60952,7 +60952,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9363,
+  "p": 0.9364,
   "margin": 23.4,
   "hs_pred": 65,
   "as_pred": 42
@@ -60982,7 +60982,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3198,
+  "p": 0.3197,
   "margin": -6.6,
   "hs_pred": 54,
   "as_pred": 61
@@ -60997,7 +60997,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6204,
+  "p": 0.6203,
   "margin": 4.3,
   "hs_pred": 59,
   "as_pred": 55
@@ -61027,7 +61027,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4044,
+  "p": 0.4046,
   "margin": -3.4,
   "hs_pred": 57,
   "as_pred": 60
@@ -61042,7 +61042,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.389,
+  "p": 0.3889,
   "margin": -3.9,
   "hs_pred": 52,
   "as_pred": 56
@@ -61132,7 +61132,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.789,
+  "p": 0.7889,
   "margin": 11.5,
   "hs_pred": 61,
   "as_pred": 50
@@ -61162,7 +61162,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4027,
+  "p": 0.4026,
   "margin": -3.4,
   "hs_pred": 54,
   "as_pred": 58
@@ -61192,7 +61192,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.484,
+  "p": 0.4839,
   "margin": -0.6,
   "hs_pred": 54,
   "as_pred": 55
@@ -61222,7 +61222,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2591,
+  "p": 0.259,
   "margin": -9.1,
   "hs_pred": 45,
   "as_pred": 55
@@ -61259,7 +61259,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-03",
   "home": "Breese Mater Dei",
@@ -61267,8 +61267,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5353,
-  "margin": 1.2,
+  "p": 0.5366,
+  "margin": 1.3,
   "hs_pred": 56,
   "as_pred": 54
  },
@@ -61298,7 +61298,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9912,
-  "margin": 41.0,
+  "margin": 41.1,
   "hs_pred": 70,
   "as_pred": 29
  },
@@ -61327,7 +61327,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9635,
+  "p": 0.9634,
   "margin": 28.4,
   "hs_pred": 70,
   "as_pred": 42
@@ -61357,14 +61357,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5036,
+  "p": 0.5035,
   "margin": 0.1,
   "hs_pred": 55,
   "as_pred": 55
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-05",
   "home": "Carterville",
@@ -61372,7 +61372,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.396,
+  "p": 0.3954,
   "margin": -3.7,
   "hs_pred": 55,
   "as_pred": 58
@@ -61387,7 +61387,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5563,
+  "p": 0.556,
   "margin": 2.0,
   "hs_pred": 60,
   "as_pred": 58
@@ -61409,7 +61409,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-05",
   "home": "Massac County",
@@ -61417,8 +61417,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.8073,
-  "margin": 12.4,
+  "p": 0.8051,
+  "margin": 12.3,
   "hs_pred": 65,
   "as_pred": 52
  },
@@ -61462,7 +61462,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.3144,
+  "p": 0.3143,
   "margin": -6.8,
   "hs_pred": 52,
   "as_pred": 59
@@ -61552,7 +61552,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2785,
+  "p": 0.2786,
   "margin": -8.3,
   "hs_pred": 45,
   "as_pred": 53
@@ -61702,7 +61702,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8895,
+  "p": 0.8896,
   "margin": 18.1,
   "hs_pred": 64,
   "as_pred": 46
@@ -61807,7 +61807,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7349,
+  "p": 0.735,
   "margin": 8.9,
   "hs_pred": 64,
   "as_pred": 55
@@ -61882,7 +61882,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5333,
+  "p": 0.5331,
   "margin": 1.2,
   "hs_pred": 53,
   "as_pred": 52
@@ -61912,7 +61912,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6067,
+  "p": 0.6068,
   "margin": 3.8,
   "hs_pred": 60,
   "as_pred": 56
@@ -61972,7 +61972,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.388,
+  "p": 0.3878,
   "margin": -4.0,
   "hs_pred": 53,
   "as_pred": 57
@@ -62018,7 +62018,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.4328,
-  "margin": -2.4,
+  "margin": -2.3,
   "hs_pred": 56,
   "as_pred": 59
  },
@@ -62032,7 +62032,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.283,
+  "p": 0.2831,
   "margin": -8.1,
   "hs_pred": 50,
   "as_pred": 58
@@ -62047,7 +62047,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.688,
+  "p": 0.6879,
   "margin": 6.9,
   "hs_pred": 58,
   "as_pred": 51
@@ -62137,7 +62137,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8168,
+  "p": 0.8169,
   "margin": 13.0,
   "hs_pred": 63,
   "as_pred": 50
@@ -62182,7 +62182,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8148,
+  "p": 0.8149,
   "margin": 12.9,
   "hs_pred": 61,
   "as_pred": 49
@@ -62212,7 +62212,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8018,
+  "p": 0.8019,
   "margin": 12.1,
   "hs_pred": 58,
   "as_pred": 46
@@ -62227,7 +62227,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3017,
+  "p": 0.3014,
   "margin": -7.3,
   "hs_pred": 51,
   "as_pred": 59
@@ -62257,7 +62257,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8938,
+  "p": 0.894,
   "margin": 18.5,
   "hs_pred": 64,
   "as_pred": 46
@@ -62272,7 +62272,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1795,
+  "p": 0.1799,
   "margin": -13.2,
   "hs_pred": 48,
   "as_pred": 62
@@ -62287,7 +62287,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0768,
+  "p": 0.0769,
   "margin": -21.6,
   "hs_pred": 41,
   "as_pred": 63
@@ -62332,8 +62332,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.3455,
-  "margin": -5.6,
+  "p": 0.3456,
+  "margin": -5.5,
   "hs_pred": 55,
   "as_pred": 60
  },
@@ -62347,7 +62347,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0991,
+  "p": 0.099,
   "margin": -19.2,
   "hs_pred": 41,
   "as_pred": 60
@@ -62407,7 +62407,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1846,
+  "p": 0.1847,
   "margin": -12.9,
   "hs_pred": 51,
   "as_pred": 64
@@ -62482,7 +62482,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6877,
+  "p": 0.6878,
   "margin": 6.9,
   "hs_pred": 60,
   "as_pred": 53
@@ -62497,7 +62497,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6622,
+  "p": 0.6623,
   "margin": 5.8,
   "hs_pred": 55,
   "as_pred": 50
@@ -62527,7 +62527,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.8121,
+  "p": 0.812,
   "margin": 12.7,
   "hs_pred": 63,
   "as_pred": 50
@@ -62542,7 +62542,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.5392,
+  "p": 0.5391,
   "margin": 1.4,
   "hs_pred": 53,
   "as_pred": 52
@@ -62647,7 +62647,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2935,
+  "p": 0.2936,
   "margin": -7.6,
   "hs_pred": 47,
   "as_pred": 55
@@ -62662,7 +62662,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7004,
+  "p": 0.7008,
   "margin": 7.4,
   "hs_pred": 56,
   "as_pred": 49
@@ -62707,7 +62707,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5865,
+  "p": 0.5864,
   "margin": 3.0,
   "hs_pred": 52,
   "as_pred": 49
@@ -62722,7 +62722,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6954,
+  "p": 0.6953,
   "margin": 7.2,
   "hs_pred": 56,
   "as_pred": 49
@@ -62744,7 +62744,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Carterville",
@@ -62752,8 +62752,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.8831,
-  "margin": 17.6,
+  "p": 0.8815,
+  "margin": 17.4,
   "hs_pred": 66,
   "as_pred": 48
  },
@@ -62767,14 +62767,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3065,
+  "p": 0.3069,
   "margin": -7.1,
   "hs_pred": 55,
   "as_pred": 62
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Murphysboro",
@@ -62782,7 +62782,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5142,
+  "p": 0.5135,
   "margin": 0.5,
   "hs_pred": 56,
   "as_pred": 56
@@ -62797,7 +62797,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.4942,
+  "p": 0.4944,
   "margin": -0.2,
   "hs_pred": 56,
   "as_pred": 56
@@ -62812,7 +62812,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3267,
+  "p": 0.327,
   "margin": -6.3,
   "hs_pred": 55,
   "as_pred": 62
@@ -62827,7 +62827,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5311,
+  "p": 0.5315,
   "margin": 1.1,
   "hs_pred": 54,
   "as_pred": 53
@@ -62842,7 +62842,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7924,
+  "p": 0.7925,
   "margin": 11.6,
   "hs_pred": 63,
   "as_pred": 52
@@ -62909,7 +62909,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-09",
   "home": "Breese Central",
@@ -62917,7 +62917,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7159,
+  "p": 0.715,
   "margin": 8.0,
   "hs_pred": 58,
   "as_pred": 50
@@ -62932,7 +62932,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.671,
+  "p": 0.6712,
   "margin": 6.2,
   "hs_pred": 60,
   "as_pred": 54
@@ -62962,7 +62962,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1576,
+  "p": 0.1577,
   "margin": -14.6,
   "hs_pred": 44,
   "as_pred": 58
@@ -62992,7 +62992,7 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.8131,
+  "p": 0.813,
   "margin": 12.8,
   "hs_pred": 58,
   "as_pred": 45
@@ -63007,7 +63007,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.153,
+  "p": 0.1529,
   "margin": -14.9,
   "hs_pred": 43,
   "as_pred": 58
@@ -63022,7 +63022,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2961,
+  "p": 0.296,
   "margin": -7.5,
   "hs_pred": 49,
   "as_pred": 56
@@ -63082,7 +63082,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.6447,
+  "p": 0.6449,
   "margin": 5.2,
   "hs_pred": 55,
   "as_pred": 49
@@ -63172,7 +63172,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0685,
+  "p": 0.0684,
   "margin": -22.7,
   "hs_pred": 43,
   "as_pred": 66
@@ -63187,7 +63187,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8856,
+  "p": 0.8857,
   "margin": 17.8,
   "hs_pred": 59,
   "as_pred": 42
@@ -63217,8 +63217,8 @@
   "conf": false,
   "neutral": true,
   "rated": true,
-  "p": 0.7479,
-  "margin": 9.4,
+  "p": 0.748,
+  "margin": 9.5,
   "hs_pred": 57,
   "as_pred": 48
  },
@@ -63262,7 +63262,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6342,
+  "p": 0.6341,
   "margin": 4.8,
   "hs_pred": 55,
   "as_pred": 51
@@ -63277,7 +63277,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.8891,
+  "p": 0.8892,
   "margin": 18.1,
   "hs_pred": 63,
   "as_pred": 45
@@ -63367,7 +63367,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1314,
+  "p": 0.1315,
   "margin": -16.4,
   "hs_pred": 47,
   "as_pred": 63
@@ -63382,7 +63382,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1431,
+  "p": 0.143,
   "margin": -15.5,
   "hs_pred": 47,
   "as_pred": 62
@@ -63397,7 +63397,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4886,
+  "p": 0.4887,
   "margin": -0.4,
   "hs_pred": 55,
   "as_pred": 55
@@ -63413,7 +63413,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9878,
-  "margin": 38.1,
+  "margin": 38.2,
   "hs_pred": 73,
   "as_pred": 34
  },
@@ -63592,7 +63592,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.2999,
+  "p": 0.3001,
   "margin": -7.4,
   "hs_pred": 51,
   "as_pred": 58
@@ -63637,7 +63637,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2497,
+  "p": 0.2496,
   "margin": -9.6,
   "hs_pred": 50,
   "as_pred": 60
@@ -63652,7 +63652,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5503,
+  "p": 0.5504,
   "margin": 1.8,
   "hs_pred": 56,
   "as_pred": 54
@@ -63667,7 +63667,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3036,
+  "p": 0.3037,
   "margin": -7.2,
   "hs_pred": 50,
   "as_pred": 58
@@ -63682,7 +63682,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3078,
+  "p": 0.3079,
   "margin": -7.0,
   "hs_pred": 58,
   "as_pred": 65
@@ -63727,7 +63727,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4858,
+  "p": 0.4856,
   "margin": -0.5,
   "hs_pred": 53,
   "as_pred": 54
@@ -63742,7 +63742,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2422,
+  "p": 0.2423,
   "margin": -9.9,
   "hs_pred": 46,
   "as_pred": 56
@@ -63757,7 +63757,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.149,
+  "p": 0.1488,
   "margin": -15.1,
   "hs_pred": 52,
   "as_pred": 67
@@ -63862,7 +63862,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6619,
+  "p": 0.6618,
   "margin": 5.8,
   "hs_pred": 52,
   "as_pred": 47
@@ -63878,7 +63878,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9904,
-  "margin": 40.2,
+  "margin": 40.3,
   "hs_pred": 77,
   "as_pred": 37
  },
@@ -63892,7 +63892,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1,
+  "p": 0.1001,
   "margin": -19.1,
   "hs_pred": 43,
   "as_pred": 62
@@ -63922,14 +63922,14 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.7069,
+  "p": 0.7064,
   "margin": 7.6,
   "hs_pred": 59,
   "as_pred": 52
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-12",
   "home": "Harrisburg",
@@ -63937,8 +63937,8 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.0935,
-  "margin": -19.7,
+  "p": 0.0949,
+  "margin": -19.6,
   "hs_pred": 47,
   "as_pred": 66
  },
@@ -63952,7 +63952,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3835,
+  "p": 0.3839,
   "margin": -4.1,
   "hs_pred": 55,
   "as_pred": 60
@@ -63974,7 +63974,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-12",
   "home": "Salem",
@@ -63982,7 +63982,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.577,
+  "p": 0.5777,
   "margin": 2.7,
   "hs_pred": 59,
   "as_pred": 57
@@ -64027,7 +64027,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1247,
+  "p": 0.1248,
   "margin": -16.9,
   "hs_pred": 47,
   "as_pred": 64
@@ -64087,7 +64087,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2529,
+  "p": 0.253,
   "margin": -9.4,
   "hs_pred": 48,
   "as_pred": 57
@@ -64162,7 +64162,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8092,
+  "p": 0.8091,
   "margin": 12.5,
   "hs_pred": 59,
   "as_pred": 47
@@ -64252,7 +64252,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.458,
+  "p": 0.4581,
   "margin": -1.5,
   "hs_pred": 51,
   "as_pred": 53
@@ -64312,7 +64312,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1959,
+  "p": 0.196,
   "margin": -12.3,
   "hs_pred": 50,
   "as_pred": 62
@@ -64447,7 +64447,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2361,
+  "p": 0.236,
   "margin": -10.2,
   "hs_pred": 50,
   "as_pred": 60
@@ -64462,7 +64462,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4462,
+  "p": 0.4464,
   "margin": -1.9,
   "hs_pred": 53,
   "as_pred": 55
@@ -64507,7 +64507,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0883,
+  "p": 0.0882,
   "margin": -20.3,
   "hs_pred": 46,
   "as_pred": 67
@@ -64552,7 +64552,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8219,
+  "p": 0.822,
   "margin": 13.3,
   "hs_pred": 62,
   "as_pred": 49
@@ -64643,13 +64643,13 @@
   "neutral": false,
   "rated": true,
   "p": 0.939,
-  "margin": 23.7,
+  "margin": 23.8,
   "hs_pred": 65,
   "as_pred": 41
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-12",
   "home": "Breese Mater Dei",
@@ -64657,10 +64657,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3401,
-  "margin": -5.8,
+  "p": 0.3194,
+  "margin": -6.6,
   "hs_pred": 53,
-  "as_pred": 59
+  "as_pred": 60
  },
  {
   "made": "2026-12-23",
@@ -64762,7 +64762,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8014,
+  "p": 0.8013,
   "margin": 12.1,
   "hs_pred": 60,
   "as_pred": 48
@@ -64792,14 +64792,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8117,
+  "p": 0.8119,
   "margin": 12.7,
   "hs_pred": 57,
   "as_pred": 44
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-13",
   "home": "Du Quoin",
@@ -64807,7 +64807,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.4447,
+  "p": 0.4442,
   "margin": -1.9,
   "hs_pred": 59,
   "as_pred": 61
@@ -64837,7 +64837,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6504,
+  "p": 0.6506,
   "margin": 5.4,
   "hs_pred": 59,
   "as_pred": 54
@@ -64867,7 +64867,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4922,
+  "p": 0.4923,
   "margin": -0.3,
   "hs_pred": 53,
   "as_pred": 53
@@ -64897,7 +64897,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2399,
+  "p": 0.2398,
   "margin": -10.0,
   "hs_pred": 50,
   "as_pred": 60
@@ -64912,7 +64912,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5662,
+  "p": 0.5666,
   "margin": 2.3,
   "hs_pred": 59,
   "as_pred": 57
@@ -64927,7 +64927,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8219,
+  "p": 0.8218,
   "margin": 13.3,
   "hs_pred": 59,
   "as_pred": 45
@@ -64942,7 +64942,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8299,
+  "p": 0.83,
   "margin": 13.8,
   "hs_pred": 61,
   "as_pred": 47
@@ -64957,7 +64957,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2513,
+  "p": 0.2512,
   "margin": -9.5,
   "hs_pred": 50,
   "as_pred": 60
@@ -65002,7 +65002,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.862,
+  "p": 0.8619,
   "margin": 15.9,
   "hs_pred": 63,
   "as_pred": 47
@@ -65017,7 +65017,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4524,
+  "p": 0.4526,
   "margin": -1.7,
   "hs_pred": 56,
   "as_pred": 57
@@ -65077,8 +65077,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3171,
-  "margin": -6.7,
+  "p": 0.3175,
+  "margin": -6.6,
   "hs_pred": 53,
   "as_pred": 60
  },
@@ -65122,7 +65122,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7806,
+  "p": 0.7805,
   "margin": 11.0,
   "hs_pred": 56,
   "as_pred": 45
@@ -65152,7 +65152,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.9502,
+  "p": 0.9503,
   "margin": 25.6,
   "hs_pred": 71,
   "as_pred": 45
@@ -65167,7 +65167,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7828,
+  "p": 0.7826,
   "margin": 11.1,
   "hs_pred": 59,
   "as_pred": 47
@@ -65182,14 +65182,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4646,
+  "p": 0.4643,
   "margin": -1.2,
   "hs_pred": 53,
   "as_pred": 54
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-16",
   "home": "Marion",
@@ -65197,10 +65197,10 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5983,
-  "margin": 3.5,
-  "hs_pred": 59,
-  "as_pred": 56
+  "p": 0.6215,
+  "margin": 4.3,
+  "hs_pred": 60,
+  "as_pred": 55
  },
  {
   "made": "2026-12-23",
@@ -65212,7 +65212,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0923,
+  "p": 0.0921,
   "margin": -19.9,
   "hs_pred": 46,
   "as_pred": 66
@@ -65227,8 +65227,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1375,
-  "margin": -16.0,
+  "p": 0.1376,
+  "margin": -15.9,
   "hs_pred": 42,
   "as_pred": 58
  },
@@ -65242,7 +65242,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7221,
+  "p": 0.7217,
   "margin": 8.3,
   "hs_pred": 63,
   "as_pred": 54
@@ -65302,7 +65302,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.3528,
+  "p": 0.3526,
   "margin": -5.3,
   "hs_pred": 49,
   "as_pred": 54
@@ -65332,14 +65332,14 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4674,
+  "p": 0.4675,
   "margin": -1.1,
   "hs_pred": 53,
   "as_pred": 54
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-23T08:42Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-16",
   "home": "Centralia",
@@ -65347,8 +65347,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9507,
-  "margin": 25.7,
+  "p": 0.9488,
+  "margin": 25.4,
   "hs_pred": 68,
   "as_pred": 42
  },
@@ -65362,7 +65362,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7704,
+  "p": 0.7703,
   "margin": 10.5,
   "hs_pred": 59,
   "as_pred": 48
@@ -65392,7 +65392,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.7253,
+  "p": 0.7252,
   "margin": 8.4,
   "hs_pred": 57,
   "as_pred": 48
@@ -65407,7 +65407,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5408,
+  "p": 0.5406,
   "margin": 1.4,
   "hs_pred": 58,
   "as_pred": 57
@@ -65437,7 +65437,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1515,
+  "p": 0.1516,
   "margin": -15.0,
   "hs_pred": 49,
   "as_pred": 64
@@ -65527,7 +65527,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9279,
+  "p": 0.9278,
   "margin": 22.2,
   "hs_pred": 63,
   "as_pred": 41
@@ -65542,7 +65542,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4071,
+  "p": 0.4072,
   "margin": -3.3,
   "hs_pred": 55,
   "as_pred": 58
@@ -65602,7 +65602,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5394,
+  "p": 0.5391,
   "margin": 1.4,
   "hs_pred": 55,
   "as_pred": 54
@@ -65632,7 +65632,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2127,
+  "p": 0.2126,
   "margin": -11.4,
   "hs_pred": 46,
   "as_pred": 57
@@ -65737,7 +65737,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5424,
+  "p": 0.5425,
   "margin": 1.5,
   "hs_pred": 56,
   "as_pred": 54
@@ -65782,7 +65782,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0045,
+  "p": 0.0044,
   "margin": -47.0,
   "hs_pred": 30,
   "as_pred": 77
@@ -65812,7 +65812,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3645,
+  "p": 0.3643,
   "margin": -4.8,
   "hs_pred": 55,
   "as_pred": 60
@@ -65903,7 +65903,7 @@
   "neutral": false,
   "rated": true,
   "p": 0.9904,
-  "margin": 40.2,
+  "margin": 40.3,
   "hs_pred": 77,
   "as_pred": 37
  },
@@ -65917,7 +65917,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.0627,
+  "p": 0.0626,
   "margin": -23.5,
   "hs_pred": 49,
   "as_pred": 72
@@ -65932,8 +65932,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9531,
-  "margin": 26.2,
+  "p": 0.953,
+  "margin": 26.1,
   "hs_pred": 65,
   "as_pred": 39
  },
@@ -66007,7 +66007,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4753,
+  "p": 0.4754,
   "margin": -0.9,
   "hs_pred": 55,
   "as_pred": 56
@@ -66037,7 +66037,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1175,
+  "p": 0.1174,
   "margin": -17.5,
   "hs_pred": 42,
   "as_pred": 60
@@ -66052,7 +66052,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3515,
+  "p": 0.3517,
   "margin": -5.3,
   "hs_pred": 53,
   "as_pred": 59
@@ -66067,8 +66067,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.8376,
-  "margin": 14.2,
+  "p": 0.8377,
+  "margin": 14.3,
   "hs_pred": 64,
   "as_pred": 49
  },
@@ -66089,7 +66089,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-18",
   "home": "Herrin",
@@ -66097,9 +66097,9 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.9141,
-  "margin": 20.5,
-  "hs_pred": 69,
+  "p": 0.9128,
+  "margin": 20.4,
+  "hs_pred": 68,
   "as_pred": 48
  },
  {
@@ -66127,7 +66127,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.5686,
+  "p": 0.5687,
   "margin": 2.4,
   "hs_pred": 54,
   "as_pred": 51
@@ -66142,7 +66142,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.606,
+  "p": 0.6061,
   "margin": 3.7,
   "hs_pred": 56,
   "as_pred": 52
@@ -66172,7 +66172,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6693,
+  "p": 0.6694,
   "margin": 6.1,
   "hs_pred": 58,
   "as_pred": 52
@@ -66187,7 +66187,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2766,
+  "p": 0.2765,
   "margin": -8.4,
   "hs_pred": 51,
   "as_pred": 59
@@ -66232,7 +66232,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7491,
+  "p": 0.7492,
   "margin": 9.5,
   "hs_pred": 53,
   "as_pred": 44
@@ -66269,7 +66269,7 @@
  },
  {
   "made": "2026-12-23",
-  "made_at": "2026-12-24T02:40Z",
+  "made_at": "2026-12-24T02:44Z",
   "data_through": "2026-12-22",
   "date": "2027-02-18",
   "home": "Cahokia",
@@ -66277,7 +66277,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3442,
+  "p": 0.3431,
   "margin": -5.6,
   "hs_pred": 52,
   "as_pred": 58
@@ -66352,7 +66352,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.5194,
+  "p": 0.5197,
   "margin": 0.7,
   "hs_pred": 56,
   "as_pred": 56
@@ -66367,7 +66367,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.776,
+  "p": 0.7761,
   "margin": 10.8,
   "hs_pred": 63,
   "as_pred": 53
@@ -66382,7 +66382,7 @@
   "conf": true,
   "neutral": false,
   "rated": true,
-  "p": 0.3206,
+  "p": 0.321,
   "margin": -6.5,
   "hs_pred": 52,
   "as_pred": 59
@@ -66397,7 +66397,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.795,
+  "p": 0.7949,
   "margin": 11.8,
   "hs_pred": 62,
   "as_pred": 50
@@ -66412,7 +66412,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.346,
+  "p": 0.3459,
   "margin": -5.5,
   "hs_pred": 51,
   "as_pred": 57
@@ -66442,7 +66442,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4519,
+  "p": 0.4518,
   "margin": -1.7,
   "hs_pred": 58,
   "as_pred": 60
@@ -66457,8 +66457,8 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.4812,
-  "margin": -0.7,
+  "p": 0.4814,
+  "margin": -0.6,
   "hs_pred": 54,
   "as_pred": 54
  },
@@ -66487,7 +66487,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.1146,
+  "p": 0.1145,
   "margin": -17.8,
   "hs_pred": 42,
   "as_pred": 60
@@ -66547,7 +66547,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6483,
+  "p": 0.6482,
   "margin": 5.3,
   "hs_pred": 55,
   "as_pred": 49
@@ -66562,7 +66562,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.6977,
+  "p": 0.6978,
   "margin": 7.3,
   "hs_pred": 58,
   "as_pred": 51
@@ -66637,7 +66637,7 @@
   "conf": false,
   "neutral": false,
   "rated": false,
-  "p": 0.5421,
+  "p": 0.5422,
   "margin": 1.5,
   "hs_pred": 57,
   "as_pred": 56
@@ -66652,7 +66652,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.7593,
+  "p": 0.7596,
   "margin": 10.0,
   "hs_pred": 60,
   "as_pred": 50
@@ -66712,7 +66712,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9544,
+  "p": 0.9543,
   "margin": 26.4,
   "hs_pred": 67,
   "as_pred": 41
@@ -66772,7 +66772,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2097,
+  "p": 0.2096,
   "margin": -11.5,
   "hs_pred": 51,
   "as_pred": 62
@@ -66847,7 +66847,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.358,
+  "p": 0.3581,
   "margin": -5.1,
   "hs_pred": 50,
   "as_pred": 55
@@ -66892,7 +66892,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.2553,
+  "p": 0.2555,
   "margin": -9.3,
   "hs_pred": 57,
   "as_pred": 66
@@ -66907,7 +66907,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.3457,
+  "p": 0.3458,
   "margin": -5.5,
   "hs_pred": 52,
   "as_pred": 57
@@ -66952,7 +66952,7 @@
   "conf": false,
   "neutral": false,
   "rated": true,
-  "p": 0.9141,
+  "p": 0.9142,
   "margin": 20.5,
   "hs_pred": 64,
   "as_pred": 44
