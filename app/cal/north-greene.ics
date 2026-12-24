@@ -111,12 +111,24 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-bar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-22-gillespie-at-north-greene@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: North Greene 50\, Gillespie 46
+DESCRIPTION:Gillespie at North Greene https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-22-gillespie-at-north-greene
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-gil
+ lespie-at-north-greene
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-01-north-greene-at-gillespie@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:North Greene at Gillespie
-DESCRIPTION:Forecast: North Greene 73% to win\, by about 8 (projected Gille
+DESCRIPTION:Forecast: North Greene 70% to win\, by about 7 (projected Gille
  spie 44\, North Greene 52). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-01-north-greene-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-01-nor
@@ -130,7 +142,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:North Greene at Glen Carbon Father McGivney
-DESCRIPTION:Forecast: Glen Carbon Father McGivney 81% to win\, by about 12 
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 81% to win\, by about 13 
  (projected Glen Carbon Father McGivney 58\, North Greene 45). Ratings thro
  ugh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027
  -01-04-north-greene-at-glen-carbon-father-mcgivney

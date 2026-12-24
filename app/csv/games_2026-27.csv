@@ -657,6 +657,7 @@ season,date,home,away,home_score,away_score,winner,site,ot,score_source,site_sou
 2026-27,2026-12-22,,,,,Benton,neutral,,A Baseline View,,,Benton,66,Madison,59
 2026-27,2026-12-22,,,,,Breese Central,unknown,,A Baseline View,,,Breese Central,81,Waterloo,56
 2026-27,2026-12-22,,,,,Bunker Hill,unknown,OT,A Baseline View,,,Bunker Hill,38,Lincolnwood/Morrisonville,34
+2026-27,2026-12-22,,,,,Cahokia,unknown,,A Baseline View,,,Cahokia,67,Highland,50
 2026-27,2026-12-22,,,,,Centralia,unknown,,A Baseline View,,,Centralia,67,Columbia,37
 2026-27,2026-12-22,,,,,Civic Memorial,unknown,,A Baseline View,,,Civic Memorial,56,Jerseyville,42
 2026-27,2026-12-22,Dongola,Ullin Century,33,61,Ullin Century,home,,A Baseline View,A Baseline View schedule,,Dongola,33,Ullin Century,61
@@ -666,11 +667,15 @@ season,date,home,away,home_score,away_score,winner,site,ot,score_source,site_sou
 2026-27,2026-12-22,,,,,Goreville,neutral,,A Baseline View,,,Goreville,71,Flora,44
 2026-27,2026-12-22,Jackson (MO.) Saxony Lutheran,Anna-Jonesboro,36,59,Anna-Jonesboro,home,,A Baseline View,A Baseline View schedule,,Jackson (MO.) Saxony Lutheran,36,Anna-Jonesboro,59
 2026-27,2026-12-22,,,,,Macomb,unknown,,A Baseline View,,,Macomb,68,North Mac,55
+2026-27,2026-12-22,Marion,Murray (KY.) Calloway County,63,35,Marion,home,,A Baseline View,A Baseline View schedule,,Marion,63,Murray (KY.) Calloway County,35
 2026-27,2026-12-22,,,,,Maryville Christian,unknown,,A Baseline View,,,Maryville Christian,64,Marissa/Coulterville,44
+2026-27,2026-12-22,,,,,Mattoon,unknown,,A Baseline View,,,Mattoon,51,Triad,50
+2026-27,2026-12-22,,,,,Mt. Vernon,unknown,,A Baseline View,,,Mt. Vernon,69,Carbondale,54
 2026-27,2026-12-22,,,,,New Athens,unknown,,A Baseline View,,,New Athens,58,Valmeyer,43
 2026-27,2026-12-22,,,,,Newton,unknown,,A Baseline View,,,Newton,53,Charleston,43
 2026-27,2026-12-22,,,,,Nokomis,unknown,,A Baseline View,,,Nokomis,66,Litchfield,61
 2026-27,2026-12-22,,,,,North Clay,unknown,,A Baseline View,,,North Clay,55,Cumberland,49
+2026-27,2026-12-22,,,,,North Greene,unknown,,A Baseline View,,,North Greene,50,Gillespie,46
 2026-27,2026-12-22,,,,,Oakville (MO.),unknown,,A Baseline View,,,Oakville (MO.),64,Belleville Althoff,60
 2026-27,2026-12-22,Pinckneyville,Breese Mater Dei,57,53,Pinckneyville,home,,A Baseline View,A Baseline View schedule,,Pinckneyville,57,Breese Mater Dei,53
 2026-27,2026-12-22,,,,,Robinson,unknown,,A Baseline View,,,Robinson,86,Grayville,43
@@ -678,6 +683,8 @@ season,date,home,away,home_score,away_score,winner,site,ot,score_source,site_sou
 2026-27,2026-12-22,,,,,Sesser-Valier,unknown,,A Baseline View,,,Sesser-Valier,61,Cobden,48
 2026-27,2026-12-22,,,,,South Central,unknown,,A Baseline View,,,South Central,70,Sandoval,58
 2026-27,2026-12-22,,,,,Sparta,unknown,,A Baseline View,,,Sparta,81,East Alton-Wood River,24
+2026-27,2026-12-22,,,,,St. Louis (MO.) Chaminade,unknown,,A Baseline View,,,St. Louis (MO.) Chaminade,72,Belleville West,63
+2026-27,2026-12-22,,,,,St. Louis (MO.) Normandy,unknown,,A Baseline View,,,St. Louis (MO.) Normandy,73,Lovejoy,47
 2026-27,2026-12-22,,,,,Tuscola,unknown,,A Baseline View,,,Tuscola,70,Webber Township,55
 2026-27,2026-12-22,,,,,Wesclin,unknown,,A Baseline View,,,Wesclin,77,Okawville,64
 2026-27,2026-12-22,,,,,Woodlawn,unknown,,A Baseline View,,,Woodlawn,71,Patoka/Odin,43

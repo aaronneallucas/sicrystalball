@@ -149,7 +149,7 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T190000
 DTEND;TZID=America/Chicago:20261228T200030
 SUMMARY:Maryville Christian vs. Salem
-DESCRIPTION:Forecast: Salem 79% to win\, by about 11 (projected Salem 59\, 
+DESCRIPTION:Forecast: Salem 79% to win\, by about 12 (projected Salem 59\, 
  Maryville Christian 48). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-28-maryville-christian-at-salem
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mar
@@ -178,7 +178,7 @@ DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Glen Carbon Father McGivney at Maryville Christian
 DESCRIPTION:Forecast: Maryville Christian 91% to win\, by about 20 (project
- ed Maryville Christian 63\, Glen Carbon Father McGivney 43). Ratings throu
+ ed Maryville Christian 63\, Glen Carbon Father McGivney 42). Ratings throu
  gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
  01-07-glen-carbon-father-mcgivney-at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-gle
@@ -206,10 +206,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Alton Marquette at Maryville Christian
-DESCRIPTION:Forecast: Alton Marquette 75% to win\, by about 10 (projected M
- aryville Christian 47\, Alton Marquette 57). Ratings through Dec. 22. http
- s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-alton-marq
- uette-at-maryville-christian
+DESCRIPTION:Forecast: Alton Marquette 75% to win\, by about 9 (projected Ma
+ ryville Christian 47\, Alton Marquette 57). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-alton-marqu
+ ette-at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-alt
  on-marquette-at-maryville-christian
 TRANSP:TRANSPARENT
@@ -333,10 +333,10 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Maryville Christian vs. Belleville Althoff
-DESCRIPTION:Forecast: Belleville Althoff 75% to win\, by about 10 (projecte
- d Belleville Althoff 57\, Maryville Christian 48). Ratings through Dec. 22
- . https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-mary
- ville-christian-at-belleville-althoff
+DESCRIPTION:Forecast: Belleville Althoff 75% to win\, by about 9 (projected
+  Belleville Althoff 57\, Maryville Christian 48). Ratings through Dec. 22.
+  https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-maryv
+ ille-christian-at-belleville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-mar
  yville-christian-at-belleville-althoff
 TRANSP:TRANSPARENT
@@ -349,7 +349,7 @@ DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Maryville Christian at Glen Carbon Father McGivney
 DESCRIPTION:Forecast: Maryville Christian 89% to win\, by about 18 (project
- ed Glen Carbon Father McGivney 44\, Maryville Christian 62). Ratings throu
+ ed Glen Carbon Father McGivney 43\, Maryville Christian 62). Ratings throu
  gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
  02-12-maryville-christian-at-glen-carbon-father-mcgivney
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
@@ -362,8 +362,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Maryville Christian at Roxana
-DESCRIPTION:Forecast: Roxana 60% to win\, by about 4 (projected Roxana 55\,
-  Maryville Christian 51). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Roxana 59% to win\, by about 3 (projected Roxana 55\,
+  Maryville Christian 52). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-16-maryville-christian-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-mar
  yville-christian-at-roxana

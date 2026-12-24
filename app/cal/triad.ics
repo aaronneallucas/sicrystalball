@@ -37,13 +37,25 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-tri
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-22-triad-at-mattoon@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Mattoon 51\, Triad 50
+DESCRIPTION:Triad at Mattoon https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-22-triad-at-mattoon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-tri
+ ad-at-mattoon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-12-litchfield-at-triad@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Litchfield at Triad
-DESCRIPTION:Forecast: Triad 92% to win\, by about 21 (projected Triad 64\, 
- Litchfield 43). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Triad 93% to win\, by about 22 (projected Triad 64\, 
+ Litchfield 42). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-12-litchfield-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-lit
  chfield-at-triad
@@ -55,8 +67,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Waterloo at Triad
-DESCRIPTION:Forecast: Triad 84% to win\, by about 14 (projected Triad 63\, 
- Waterloo 48). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: Triad 86% to win\, by about 16 (projected Triad 63\, 
+ Waterloo 47). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-26-waterloo-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-wat
  erloo-at-triad

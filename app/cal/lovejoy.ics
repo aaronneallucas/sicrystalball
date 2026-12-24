@@ -37,13 +37,25 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-lov
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-22-lovejoy-at-st-louis-mo-normandy@sicrystalball
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: St. Louis (MO.) Normandy 73\, Lovejoy 47
+DESCRIPTION:Lovejoy at St. Louis (MO.) Normandy https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-22-lovejoy-at-st-louis-mo-normandy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-lov
+ ejoy-at-st-louis-mo-normandy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-05-lovejoy-at-greenville@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Lovejoy at Greenville
-DESCRIPTION:Forecast: Greenville 96% to win\, by about 27 (projected Greenv
- ille 71\, Lovejoy 45). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Greenville 97% to win\, by about 29 (projected Greenv
+ ille 73\, Lovejoy 44). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-05-lovejoy-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-lov
  ejoy-at-greenville
@@ -55,8 +67,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Cairo at Lovejoy
-DESCRIPTION:Forecast: Cairo 98% to win\, by about 33 (projected Lovejoy 46\
- , Cairo 79). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Cairo 98% to win\, by about 36 (projected Lovejoy 45\
+ , Cairo 80). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-01-08-cairo-at-lovejoy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-cai
  ro-at-lovejoy
@@ -68,8 +80,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Mounds Meridian at Lovejoy
-DESCRIPTION:Forecast: Mounds Meridian 66% to win\, by about 6 (projected Lo
- vejoy 55\, Mounds Meridian 61). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Mounds Meridian 72% to win\, by about 8 (projected Lo
+ vejoy 54\, Mounds Meridian 63). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-09-mounds-meridian-at-love
  joy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mou
@@ -82,8 +94,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Lovejoy at Madison
-DESCRIPTION:Forecast: Madison 78% to win\, by about 11 (projected Madison 6
- 2\, Lovejoy 51). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Madison 82% to win\, by about 13 (projected Madison 6
+ 3\, Lovejoy 50). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-lovejoy-at-madison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-lov
  ejoy-at-madison
@@ -95,8 +107,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Lovejoy at Cairo
-DESCRIPTION:Forecast: Cairo 98% to win\, by about 35 (projected Cairo 80\, 
- Lovejoy 45). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Cairo 99% to win\, by about 38 (projected Cairo 81\, 
+ Lovejoy 44). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-02-13-lovejoy-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-lov
  ejoy-at-cairo
