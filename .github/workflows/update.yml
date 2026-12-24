@@ -19,6 +19,7 @@ on:
       - "sim_backtest.py"
       - "tsim.py"
       - "extras.py"
+      - "sims/finished_places.json"
       - "app/index.html"
   workflow_dispatch:
 
