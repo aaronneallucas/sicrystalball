@@ -37,18 +37,6 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-dec
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-11-25-heritage-at-leroy@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Final: LeRoy 74\, Heritage 43
-DESCRIPTION:Heritage vs. LeRoy https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-11-25-heritage-at-leroy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-25-her
- itage-at-leroy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-11-27-champaign-st-thomas-more-at-leroy@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127

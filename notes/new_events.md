@@ -46,4 +46,7 @@ Shootout (Dec. 19), Marion Shootout (Dec. 22), Dongola Christmas Tournament.
   Headers are tournament sites, so a game under a one-school header is a home game for that school when it plays and neutral otherwise;
   two-school headers become neutral blocks; "Nonconference" and "Other scores" games are site unknown. Blocks are named "at <site>" so they
   don't show up as tracked tournaments. Games already in our data from Section 618 were left out. Skipped: York 36, Lake Park 36 (a tie)
-  and Clemente vs. Latin (no score). Disputed: the page has Tri-City 52, Mt. Pulaski 51; we have Mt. Pulaski 45, Tri-City 35 (kept ours).
+  and Clemente vs. Latin (no score). Rule (Dec. 24): when the Sun-Times and Section 618 disagree, the Sun-Times score wins unless it looks like an obvious error (e.g. Curie 78, Speer 4).
+  Applied: Tri-City 52, Mt. Pulaski 51 replaced our Mt. Pulaski 45, Tri-City 35. Dropped as copy errors: Heritage 74, Decatur Unity Christian 43 (Nov. 24)
+  and LeRoy 74, Heritage 43 (Nov. 25), which repeated the real LeRoy 74, Decatur Unity Christian 43 (Nov. 23).
+  Coverage check for Nov. 23: 24 of our 42 Section 618 games were also on the Sun-Times page; 18 were not, mostly far-southern games.

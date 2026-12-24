@@ -37,19 +37,6 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-dec
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-11-24-decatur-unity-christian-at-heritage@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Heritage 74\, Decatur Unity Christian 43
-DESCRIPTION:Decatur Unity Christian vs. Heritage https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-11-24-decatur-unity-christian-at-herit
- age
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-dec
- atur-unity-christian-at-heritage
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-11-27-decatur-unity-christian-at-chbc@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
@@ -105,8 +92,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Okaw Valley at Decatur Unity Christian
-DESCRIPTION:Forecast: Decatur Unity Christian 63% to win\, by about 5 (proj
- ected Decatur Unity Christian 55\, Okaw Valley 50). Ratings through Dec. 2
+DESCRIPTION:Forecast: Decatur Unity Christian 73% to win\, by about 9 (proj
+ ected Decatur Unity Christian 57\, Okaw Valley 48). Ratings through Dec. 2
  2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-oka
  w-valley-at-decatur-unity-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-oka
@@ -119,8 +106,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Arcola at Decatur Unity Christian
-DESCRIPTION:Forecast: Arcola 92% to win\, by about 21 (projected Decatur Un
- ity Christian 43\, Arcola 64). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Arcola 88% to win\, by about 17 (projected Decatur Un
+ ity Christian 45\, Arcola 62). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-arcola-at-decatur-unity-
  christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-arc
