@@ -151,4 +151,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-dow
  ners-grove-south-at-roselle-lake-park
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-downers-grove-south-at-yorkville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Downers Grove South vs. Yorkville
+DESCRIPTION:Forecast: Downers Grove South 54% to win\, by about 2 (projecte
+ d Yorkville 54\, Downers Grove South 55). Ratings through Dec. 23. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-downers-grove
+ -south-at-yorkville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-dow
+ ners-grove-south-at-yorkville
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

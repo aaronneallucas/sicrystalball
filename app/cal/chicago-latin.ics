@@ -97,4 +97,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
  cago-latin-at-mcc-academy
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-latin-at-westmont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Latin at Westmont
+DESCRIPTION:Forecast: Chicago Latin 79% to win\, by about 12 (projected Wes
+ tmont 47\, Chicago Latin 59). Ratings through Dec. 23. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-26-chicago-latin-at-westmont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-latin-at-westmont
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

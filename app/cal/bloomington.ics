@@ -74,4 +74,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-tri
  -valley-at-bloomington
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-bloomington-at-bloom@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Bloomington vs. Bloom
+DESCRIPTION:Forecast: Bloomington 72% to win\, by about 8 (projected Bloom 
+ 55\, Bloomington 64). Ratings through Dec. 23. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-28-bloomington-at-bloom
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-blo
+ omington-at-bloom
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

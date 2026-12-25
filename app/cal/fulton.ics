@@ -60,4 +60,30 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ful
  ton-at-galena
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-fulton-at-beecher@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Fulton vs. Beecher
+DESCRIPTION:Forecast: Fulton 59% to win\, by about 3 (projected Beecher 48\
+ , Fulton 51). Ratings through Dec. 23. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-26-fulton-at-beecher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ful
+ ton-at-beecher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-orion-at-fulton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Orion vs. Fulton
+DESCRIPTION:Forecast: Orion 88% to win\, by about 17 (projected Fulton 45\,
+  Orion 62). Ratings through Dec. 23. https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-26-orion-at-fulton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ori
+ on-at-fulton
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

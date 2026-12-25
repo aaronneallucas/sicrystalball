@@ -85,4 +85,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-mar
  ion-at-metamora
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-metamora-at-batavia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Metamora vs. Batavia
+DESCRIPTION:Forecast: Metamora 52% to win\, by about 1 (projected Batavia 5
+ 3\, Metamora 54). Ratings through Dec. 23. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-26-metamora-at-batavia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-met
+ amora-at-batavia
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

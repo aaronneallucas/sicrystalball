@@ -149,4 +149,16 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-jol
  iet-west-at-chicago-simeon
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-simeon-at-springfield-lanphier@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chicago Simeon vs. Springfield Lanphier
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-chicago-simeon-at-springfield-lanphier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-simeon-at-springfield-lanphier
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -89,4 +89,45 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
  cago-drw-prep-at-chicago-mansueto
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-englewood-at-chicago-drw-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chicago Englewood vs. Chicago DRW Prep
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-chicago-englewood-at-chicago-drw-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-englewood-at-chicago-drw-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-chicago-drw-prep-at-chicago-tech@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Chicago DRW Prep vs. Chicago Tech
+DESCRIPTION:Forecast: Chicago Tech 76% to win\, by about 10 (projected Chic
+ ago Tech 59\, Chicago DRW Prep 49). Ratings through Dec. 23. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2026-12-29-chicago-drw-prep-at
+ -chicago-tech
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-chi
+ cago-drw-prep-at-chicago-tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-30-chicago-horizon-mckinley-at-chicago-drw-prep@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Chicago Horizon-McKinley vs. Chicago DRW Prep
+DESCRIPTION:Forecast: Chicago Horizon-McKinley 96% to win\, by about 28 (pr
+ ojected Chicago DRW Prep 43\, Chicago Horizon-McKinley 71). Ratings throug
+ h Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-1
+ 2-30-chicago-horizon-mckinley-at-chicago-drw-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-chi
+ cago-horizon-mckinley-at-chicago-drw-prep
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

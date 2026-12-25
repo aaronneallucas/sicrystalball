@@ -159,4 +159,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
  cago-christ-the-king-at-chicago-brother-rice
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-grant-park-at-chicago-christ-the-king@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Grant Park vs. Chicago Christ the King
+DESCRIPTION:Forecast: Chicago Christ the King >99% to win\, by about 55 (pr
+ ojected Chicago Christ the King 80\, Grant Park 24). Ratings through Dec. 
+ 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gr
+ ant-park-at-chicago-christ-the-king
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gra
+ nt-park-at-chicago-christ-the-king
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

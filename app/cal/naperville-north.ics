@@ -199,4 +199,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-roc
  kford-boylan-at-naperville-north
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-30-chicago-hancock-at-naperville-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Chicago Hancock at Naperville North
+DESCRIPTION:Forecast: Naperville North 89% to win\, by about 18 (projected 
+ Naperville North 63\, Chicago Hancock 45). Ratings through Dec. 23. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-chicago-hanc
+ ock-at-naperville-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-chi
+ cago-hancock-at-naperville-north
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

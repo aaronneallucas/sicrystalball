@@ -157,4 +157,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-lak
  e-forest-at-evanston
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-waterloo-at-evanston@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Waterloo vs. Evanston
+DESCRIPTION:Forecast: Evanston 98% to win\, by about 33 (projected Evanston
+  75\, Waterloo 42). Ratings through Dec. 23. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-28-waterloo-at-evanston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wat
+ erloo-at-evanston
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

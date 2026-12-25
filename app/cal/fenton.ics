@@ -144,4 +144,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-fen
  ton-at-hoffman-estates
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-fenton-at-cicero-morton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Fenton vs. Cicero Morton
+DESCRIPTION:Forecast: Cicero Morton 73% to win\, by about 9 (projected Cice
+ ro Morton 59\, Fenton 50). Ratings through Dec. 23. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-28-fenton-at-cicero-morton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-fen
+ ton-at-cicero-morton
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

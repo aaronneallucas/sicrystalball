@@ -74,6 +74,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-pay
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-26-payson-seymour-at-warrensburg-latham@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Payson-Seymour vs. Warrensburg-Latham
+DESCRIPTION:Forecast: Warrensburg-Latham 97% to win\, by about 32 (projecte
+ d Warrensburg-Latham 73\, Payson-Seymour 41). Ratings through Dec. 23. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-payson-se
+ ymour-at-warrensburg-latham
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-pay
+ son-seymour-at-warrensburg-latham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-07-hardin-calhoun-at-payson-seymour@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270107

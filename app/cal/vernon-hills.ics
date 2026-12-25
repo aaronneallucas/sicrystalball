@@ -145,4 +145,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-rou
  nd-lake-at-vernon-hills
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-niles-west-at-vernon-hills@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Niles West vs. Vernon Hills
+DESCRIPTION:Forecast: Vernon Hills 61% to win\, by about 4 (projected Verno
+ n Hills 58\, Niles West 54). Ratings through Dec. 23. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-26-niles-west-at-vernon-hills
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-nil
+ es-west-at-vernon-hills
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

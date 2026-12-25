@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kewanee basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-kewanee-at-dixon@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Dixon 57\, Kewanee 45
+DESCRIPTION:Kewanee at Dixon https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-01-kewanee-at-dixon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-kew
+ anee-at-dixon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-oregon-at-kewanee@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Kewanee 48\, Oregon 34
+DESCRIPTION:Oregon at Kewanee https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-07-oregon-at-kewanee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-ore
+ gon-at-kewanee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-morrison-at-kewanee@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Morrison vs. Kewanee
+DESCRIPTION:Forecast: Kewanee 98% to win\, by about 34 (projected Kewanee 7
+ 1\, Morrison 37). Ratings through Dec. 23. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-26-morrison-at-kewanee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mor
+ rison-at-kewanee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-kewanee-at-galena@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Kewanee vs. Galena
+DESCRIPTION:Forecast: Galena 74% to win\, by about 9 (projected Galena 56\,
+  Kewanee 47). Ratings through Dec. 23. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-26-kewanee-at-galena
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-kew
+ anee-at-galena
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

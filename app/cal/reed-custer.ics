@@ -132,4 +132,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-pra
  irie-central-at-reed-custer
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-somonauk-at-reed-custer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Somonauk vs. Reed-Custer
+DESCRIPTION:Forecast: Reed-Custer 84% to win\, by about 14 (projected Reed-
+ Custer 59\, Somonauk 45). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-26-somonauk-at-reed-custer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-som
+ onauk-at-reed-custer
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

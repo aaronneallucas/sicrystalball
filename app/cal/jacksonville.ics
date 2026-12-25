@@ -73,6 +73,44 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-jac
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-jacksonville-at-limestone@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Jacksonville vs. Limestone
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-jacksonville-at-limestone
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-jac
+ ksonville-at-limestone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-jacksonville-at-riverton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Jacksonville vs. Riverton
+DESCRIPTION:Forecast: Riverton 81% to win\, by about 12 (projected Riverton
+  63\, Jacksonville 50). Ratings through Dec. 23. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-29-jacksonville-at-riverton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-jac
+ ksonville-at-riverton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-mt-zion-at-jacksonville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Mt. Zion vs. Jacksonville
+DESCRIPTION:Forecast: Mt. Zion 52% to win\, by about 1 (projected Jacksonvi
+ lle 56\, Mt. Zion 57). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-29-mt-zion-at-jacksonville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-mt-
+ zion-at-jacksonville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-22-jacksonville-at-jerseyville@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122

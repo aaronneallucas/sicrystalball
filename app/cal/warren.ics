@@ -144,4 +144,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-war
  ren-at-evanston
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-de-la-salle-at-warren@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago De La Salle vs. Warren
+DESCRIPTION:Forecast: Warren 59% to win\, by about 3 (projected Warren 62\,
+  Chicago De La Salle 59). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-26-chicago-de-la-salle-at-warren
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-de-la-salle-at-warren
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

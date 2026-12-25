@@ -122,4 +122,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pla
  infield-north-at-oswego
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-plainfield-north-at-chicago-curie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Plainfield North vs. Chicago Curie
+DESCRIPTION:Forecast: Chicago Curie 86% to win\, by about 15 (projected Chi
+ cago Curie 65\, Plainfield North 49). Ratings through Dec. 23. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2026-12-28-plainfield-north-
+ at-chicago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pla
+ infield-north-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

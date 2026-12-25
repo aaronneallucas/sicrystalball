@@ -111,4 +111,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-wes
  tlake-christian-at-alden-hebron
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-hope-christian-at-westlake-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Hope Christian vs. Westlake Christian
+DESCRIPTION:Forecast: Hope Christian 82% to win\, by about 13 (projected We
+ stlake Christian 47\, Hope Christian 60). Ratings through Dec. 23. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-hope-christia
+ n-at-westlake-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-hop
+ e-christian-at-westlake-christian
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

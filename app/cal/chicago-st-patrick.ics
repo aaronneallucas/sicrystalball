@@ -136,4 +136,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
  cago-st-patrick-at-lyons
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-st-patrick-at-hinsdale-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago St. Patrick vs. Hinsdale South
+DESCRIPTION:Forecast: Chicago St. Patrick 94% to win\, by about 23 (project
+ ed Hinsdale South 41\, Chicago St. Patrick 64). Ratings through Dec. 23. h
+ ttps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chicago
+ -st-patrick-at-hinsdale-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-st-patrick-at-hinsdale-south
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -108,4 +108,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-tf-
  north-at-thornton
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-thornton-at-chicago-lincoln-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Thornton vs. Chicago Lincoln Park
+DESCRIPTION:Forecast: Chicago Lincoln Park 74% to win\, by about 9 (project
+ ed Chicago Lincoln Park 60\, Thornton 51). Ratings through Dec. 23. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-thornton-at-
+ chicago-lincoln-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-tho
+ rnton-at-chicago-lincoln-park
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

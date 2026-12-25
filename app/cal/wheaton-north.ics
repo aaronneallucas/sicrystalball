@@ -124,4 +124,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-whe
  aton-warrenville-south-at-wheaton-north
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-wheaton-north-at-fenwick@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Wheaton North vs. Fenwick
+DESCRIPTION:Forecast: Wheaton North 78% to win\, by about 11 (projected Fen
+ wick 45\, Wheaton North 56). Ratings through Dec. 23. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-26-wheaton-north-at-fenwick
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-whe
+ aton-north-at-fenwick
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

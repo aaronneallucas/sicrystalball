@@ -108,4 +108,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-wil
  mington-at-peotone
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-wilmington-at-indian-creek@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Wilmington vs. Indian Creek
+DESCRIPTION:Forecast: Indian Creek 80% to win\, by about 12 (projected Indi
+ an Creek 59\, Wilmington 47). Ratings through Dec. 23. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-26-wilmington-at-indian-creek
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-wil
+ mington-at-indian-creek
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -159,6 +159,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-alt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-alton-at-memphis-hea-tn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Alton vs. Memphis HEA (TN.)
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-alton-at-memphis-hea-tn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-alt
+ on-at-memphis-hea-tn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-08-alton-at-belleville-west@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108

@@ -144,4 +144,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-con
  ant-at-palatine
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-perspectives-leadership-at-conant@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Perspectives-Leadership vs. Conant
+DESCRIPTION:Forecast: Chicago Perspectives-Leadership 93% to win\, by about
+  22 (projected Conant 43\, Chicago Perspectives-Leadership 65). Ratings th
+ rough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+ 26-12-26-chicago-perspectives-leadership-at-conant
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-perspectives-leadership-at-conant
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

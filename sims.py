@@ -143,8 +143,11 @@ def shootouts(canon):
             if not any({g["a"], g["b"]} == {a, b} for g in so["games"]):
                 so["games"].append({"date": date, "a": a, "b": b, "as": as_, "bs": bs, "host": host})
             if not block: last = None
-    for raw in open(os.path.join(ROOT, "schedules_other", "shootouts.txt")):
-        if raw.startswith("# ----"): break          # the rest of the file is tournaments
+    _lines = list(open(os.path.join(ROOT, "schedules_other", "shootouts.txt")))
+    _lines = _lines[:next((k for k, l in enumerate(_lines) if l.startswith("# ----")), len(_lines))]   # the rest is tournaments
+    _hs = os.path.join(ROOT, "schedules_other", "hsbball_shootouts.txt")
+    if os.path.exists(_hs): _lines += list(open(_hs))
+    for raw in _lines:
         if raw.startswith("#") or "|" not in raw: continue
         d, h, mt = [x.strip() for x in raw.split("|")]
         a, b = [canon(x.strip()) for x in mt.split(" vs. ")]
@@ -208,6 +211,8 @@ def main():
     src = open(os.path.join(ROOT, "build_data.py")).read()
     ns = {"__file__": os.path.join(ROOT, "build_data.py")}; exec(src[:src.index("def sched_date")], ns); canon = ns["canon"]
     all_tours = json.load(open(os.path.join(ROOT, "sims", "tournaments.json")))
+    _hp = os.path.join(ROOT, "sims", "hsbball_tournaments.json")
+    if os.path.exists(_hp): all_tours += json.load(open(_hp))   # from the hsbball.com schedule (tools/hsbball.py)
     for tr in all_tours:
         for g in tr["games"]:
             for k in ("a", "b"):

@@ -132,4 +132,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
  cago-providence-st-mel-at-walther-christian
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-providence-st-mel-at-chicago-westinghouse@sicry
+ stalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Providence-St. Mel vs. Chicago Westinghouse
+DESCRIPTION:Forecast: Chicago Westinghouse 89% to win\, by about 18 (projec
+ ted Chicago Westinghouse 67\, Chicago Providence-St. Mel 50). Ratings thro
+ ugh Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026
+ -12-26-chicago-providence-st-mel-at-chicago-westinghouse
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-providence-st-mel-at-chicago-westinghouse
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

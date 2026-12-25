@@ -60,4 +60,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mid
  land-at-dwight
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-henry-senachwine-at-midland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Henry-Senachwine vs. Midland
+DESCRIPTION:Forecast: Midland 70% to win\, by about 8 (projected Midland 52
+ \, Henry-Senachwine 44). Ratings through Dec. 23. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-26-henry-senachwine-at-midland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-hen
+ ry-senachwine-at-midland
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

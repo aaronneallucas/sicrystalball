@@ -60,4 +60,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-roc
  k-falls-at-galva
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-rock-falls-at-quincy-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Rock Falls vs. Quincy Notre Dame
+DESCRIPTION:Forecast: Quincy Notre Dame 96% to win\, by about 28 (projected
+  Quincy Notre Dame 73\, Rock Falls 45). Ratings through Dec. 23. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2026-12-28-rock-falls-at-q
+ uincy-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-roc
+ k-falls-at-quincy-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

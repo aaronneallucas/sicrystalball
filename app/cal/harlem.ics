@@ -72,4 +72,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-har
  lem-at-joliet-central
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-harlem-at-peoria@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Harlem vs. Peoria
+DESCRIPTION:Forecast: Peoria 88% to win\, by about 17 (projected Peoria 68\
+ , Harlem 51). Ratings through Dec. 23. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-28-harlem-at-peoria
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-har
+ lem-at-peoria
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

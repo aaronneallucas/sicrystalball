@@ -90,4 +90,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-mac
  on-meridian-at-arthur-okaw-christian
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-christian-liberty-at-arthur-okaw-christian@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Christian Liberty at Arthur Okaw Christian
+DESCRIPTION:Forecast: Arthur Okaw Christian 98% to win\, by about 35 (proje
+ cted Arthur Okaw Christian 69\, Christian Liberty 34). Ratings through Dec
+ . 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-
+ christian-liberty-at-arthur-okaw-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-chr
+ istian-liberty-at-arthur-okaw-christian
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

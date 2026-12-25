@@ -98,4 +98,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
  cago-st-rita-at-st-viator
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-st-rita-at-crete-monee@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago St. Rita vs. Crete-Monee
+DESCRIPTION:Forecast: Crete-Monee 51% to win\, by about 0 (projected Crete-
+ Monee 58\, Chicago St. Rita 58). Ratings through Dec. 23. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-26-chicago-st-rita-at-cre
+ te-monee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-st-rita-at-crete-monee
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

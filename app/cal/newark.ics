@@ -132,4 +132,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-new
  ark-at-somonauk
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-newark-at-mendota@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Newark vs. Mendota
+DESCRIPTION:Forecast: Mendota 92% to win\, by about 21 (projected Mendota 6
+ 9\, Newark 48). Ratings through Dec. 23. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-26-newark-at-mendota
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-new
+ ark-at-mendota
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -133,4 +133,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-arg
  o-at-chicago-jones
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-morgan-park-at-chicago-jones@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Morgan Park vs. Chicago Jones
+DESCRIPTION:Forecast: Chicago Jones 88% to win\, by about 17 (projected Chi
+ cago Jones 66\, Chicago Morgan Park 48). Ratings through Dec. 23. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chicago-morgan
+ -park-at-chicago-jones
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-morgan-park-at-chicago-jones
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

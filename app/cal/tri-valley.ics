@@ -49,6 +49,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-tri
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-rockford-lutheran-at-tri-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Rockford Lutheran vs. Tri-Valley
+DESCRIPTION:Forecast: Tri-Valley 99% to win\, by about 38 (projected Tri-Va
+ lley 74\, Rockford Lutheran 36). Ratings through Dec. 23. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-28-rockford-lutheran-at-t
+ ri-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-roc
+ kford-lutheran-at-tri-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-05-tri-valley-at-tolono-unity@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105

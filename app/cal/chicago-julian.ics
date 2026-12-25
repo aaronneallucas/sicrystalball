@@ -101,4 +101,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
  cago-julian-at-chicago-dyett
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-julian-at-bradley-bourbonnais@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Julian vs. Bradley-Bourbonnais
+DESCRIPTION:Forecast: Bradley-Bourbonnais 81% to win\, by about 13 (project
+ ed Bradley-Bourbonnais 66\, Chicago Julian 53). Ratings through Dec. 23. h
+ ttps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chicago
+ -julian-at-bradley-bourbonnais
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-julian-at-bradley-bourbonnais
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -97,4 +97,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-str
  eator-woodland-at-ottawa-marquette
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-streator-woodland-at-gibson-city-melvin-sibley@sicrysta
+ lball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Streator Woodland vs. Gibson City-Melvin-Sibley
+DESCRIPTION:Forecast: Streator Woodland 90% to win\, by about 19 (projected
+  Gibson City-Melvin-Sibley 44\, Streator Woodland 63). Ratings through Dec
+ . 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-
+ streator-woodland-at-gibson-city-melvin-sibley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-str
+ eator-woodland-at-gibson-city-melvin-sibley
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

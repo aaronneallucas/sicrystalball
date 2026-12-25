@@ -61,6 +61,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-els
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-26-decatur-calvary-at-griggsville-perry@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Decatur Calvary vs. Griggsville-Perry
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-26-decatur-calvary-at-griggsville-perry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-dec
+ atur-calvary-at-griggsville-perry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-04-north-mac-at-griggsville-perry@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270104

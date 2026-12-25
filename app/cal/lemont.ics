@@ -120,4 +120,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-lem
  ont-at-chicago-brother-rice
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-lemont-at-glenbard-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Lemont vs. Glenbard West
+DESCRIPTION:Forecast: Lemont 56% to win\, by about 2 (projected Glenbard We
+ st 51\, Lemont 53). Ratings through Dec. 23. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-26-lemont-at-glenbard-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-lem
+ ont-at-glenbard-west
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

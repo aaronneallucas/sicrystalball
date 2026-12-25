@@ -156,4 +156,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-pro
  spect-at-stevenson
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-deerfield-at-stevenson@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Deerfield vs. Stevenson
+DESCRIPTION:Forecast: Stevenson 61% to win\, by about 4 (projected Stevenso
+ n 59\, Deerfield 55). Ratings through Dec. 23. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-26-deerfield-at-stevenson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-dee
+ rfield-at-stevenson
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

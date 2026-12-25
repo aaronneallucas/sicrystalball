@@ -176,4 +176,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
  cago-schurz-at-dolton-thornridge
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-dolton-thornridge-at-chicago-ellison@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Dolton Thornridge at Chicago Ellison
+DESCRIPTION:Forecast: Chicago Ellison 88% to win\, by about 17 (projected C
+ hicago Ellison 62\, Dolton Thornridge 45). Ratings through Dec. 23. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dolton-thorn
+ ridge-at-chicago-ellison
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dol
+ ton-thornridge-at-chicago-ellison
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

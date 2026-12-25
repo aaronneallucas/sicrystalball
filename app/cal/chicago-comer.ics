@@ -147,4 +147,45 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-chi
  cago-washington-at-chicago-comer
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-comer-at-taylorville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chicago Comer at Taylorville
+DESCRIPTION:Forecast: Taylorville 89% to win\, by about 18 (projected Taylo
+ rville 65\, Chicago Comer 47). Ratings through Dec. 23. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-28-chicago-comer-at-taylorv
+ ille
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-comer-at-taylorville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-chicago-comer-at-glenbard-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Chicago Comer vs. Glenbard South
+DESCRIPTION:Forecast: Glenbard South 69% to win\, by about 7 (projected Gle
+ nbard South 59\, Chicago Comer 52). Ratings through Dec. 23. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2026-12-29-chicago-comer-at-gl
+ enbard-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-chi
+ cago-comer-at-glenbard-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-sterling-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Sterling vs. Chicago Comer
+DESCRIPTION:Forecast: Chicago Comer 57% to win\, by about 3 (projected Chic
+ ago Comer 59\, Sterling 56). Ratings through Dec. 23. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-29-sterling-at-chicago-comer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-ste
+ rling-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -145,6 +145,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-cal
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-marion-at-collierville-tn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Marion vs. Collierville (TN.)
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-marion-at-collierville-tn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mar
+ ion-at-collierville-tn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-08-marion-at-highland@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108

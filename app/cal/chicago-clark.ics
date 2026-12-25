@@ -120,4 +120,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
  cago-bowen-at-chicago-clark
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-clark-at-proviso-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Clark vs. Proviso East
+DESCRIPTION:Forecast: Chicago Clark 94% to win\, by about 23 (projected Pro
+ viso East 48\, Chicago Clark 71). Ratings through Dec. 23. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-26-chicago-clark-at-prov
+ iso-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-clark-at-proviso-east
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

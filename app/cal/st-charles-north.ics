@@ -172,4 +172,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-wau
  kegan-at-st-charles-north
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-st-charles-north-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:St. Charles North vs. DePaul Prep
+DESCRIPTION:Forecast: DePaul Prep 95% to win\, by about 25 (projected DePau
+ l Prep 66\, St. Charles North 41). Ratings through Dec. 23. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2026-12-28-st-charles-north-at-
+ depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-st-
+ charles-north-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

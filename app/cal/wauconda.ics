@@ -144,4 +144,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-wau
  conda-at-wheeling
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-wauconda-at-maine-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Wauconda vs. Maine West
+DESCRIPTION:Forecast: Maine West 71% to win\, by about 8 (projected Maine W
+ est 62\, Wauconda 54). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-26-wauconda-at-maine-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-wau
+ conda-at-maine-west
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -145,6 +145,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-tri
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-triad-at-mccluer-north-mo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Triad vs. McCluer North (MO.)
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-triad-at-mccluer-north-mo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-tri
+ ad-at-mccluer-north-mo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-08-edwardsville-at-triad@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108

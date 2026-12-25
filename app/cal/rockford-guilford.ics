@@ -61,4 +61,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-roc
  kford-guilford-at-crystal-lake-south
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-rockford-guilford-at-mahomet-seymour@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Rockford Guilford vs. Mahomet-Seymour
+DESCRIPTION:Forecast: Rockford Guilford 55% to win\, by about 2 (projected 
+ Mahomet-Seymour 58\, Rockford Guilford 60). Ratings through Dec. 23. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-rockford-gu
+ ilford-at-mahomet-seymour
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-roc
+ kford-guilford-at-mahomet-seymour
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

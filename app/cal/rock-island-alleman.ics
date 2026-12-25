@@ -61,4 +61,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-roc
  k-island-alleman-at-galesburg
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-rock-island-alleman-at-sherrard@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Rock Island Alleman at Sherrard
+DESCRIPTION:Forecast: Sherrard 63% to win\, by about 5 (projected Sherrard 
+ 57\, Rock Island Alleman 53). Ratings through Dec. 23. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-28-rock-island-alleman-at-sh
+ errard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-roc
+ k-island-alleman-at-sherrard
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

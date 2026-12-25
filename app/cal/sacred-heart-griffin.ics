@@ -61,4 +61,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-cha
  tham-glenwood-at-sacred-heart-griffin
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-mundelein-at-sacred-heart-griffin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Mundelein vs. Sacred Heart-Griffin
+DESCRIPTION:Forecast: Sacred Heart-Griffin 96% to win\, by about 28 (projec
+ ted Sacred Heart-Griffin 64\, Mundelein 36). Ratings through Dec. 23. http
+ s://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mundelein-
+ at-sacred-heart-griffin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mun
+ delein-at-sacred-heart-griffin
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -149,6 +149,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-gra
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-pattonville-mo-at-granite-city@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Pattonville (MO.) vs. Granite City
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-pattonville-mo-at-granite-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pat
+ tonville-mo-at-granite-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-08-granite-city-at-east-st-louis@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108

@@ -72,4 +72,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-pol
  o-at-stockton
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-polo-at-leland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Polo vs. Leland
+DESCRIPTION:Forecast: Leland 81% to win\, by about 12 (projected Leland 59\
+ , Polo 47). Ratings through Dec. 23. https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-28-polo-at-leland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pol
+ o-at-leland
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

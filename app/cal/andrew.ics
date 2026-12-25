@@ -144,4 +144,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-and
  rew-at-neuqua-valley
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-andrew-at-lake-forest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Andrew vs. Lake Forest
+DESCRIPTION:Forecast: Andrew 85% to win\, by about 15 (projected Lake Fores
+ t 48\, Andrew 63). Ratings through Dec. 23. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-26-andrew-at-lake-forest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-and
+ rew-at-lake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

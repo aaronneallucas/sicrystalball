@@ -175,4 +175,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-buf
  falo-grove-at-downers-grove-north
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-glenbrook-north-at-downers-grove-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Glenbrook North vs. Downers Grove North
+DESCRIPTION:Forecast: Glenbrook North 71% to win\, by about 8 (projected Do
+ wners Grove North 51\, Glenbrook North 58). Ratings through Dec. 23. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-glenbrook-n
+ orth-at-downers-grove-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gle
+ nbrook-north-at-downers-grove-north
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

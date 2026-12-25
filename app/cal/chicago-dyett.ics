@@ -171,4 +171,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
  cago-dyett-at-chicago-farragut
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-payton-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Payton vs. Chicago Dyett
+DESCRIPTION:Forecast: Chicago Dyett 60% to win\, by about 4 (projected Chic
+ ago Dyett 64\, Chicago Payton 60). Ratings through Dec. 23. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2026-12-26-chicago-payton-at-ch
+ icago-dyett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-payton-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

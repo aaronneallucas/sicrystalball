@@ -168,4 +168,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-oak
  -forest-at-niles-notre-dame
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-oak-forest-at-fremd@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Oak Forest vs. Fremd
+DESCRIPTION:Forecast: Oak Forest 75% to win\, by about 10 (projected Fremd 
+ 49\, Oak Forest 59). Ratings through Dec. 23. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-26-oak-forest-at-fremd
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-oak
+ -forest-at-fremd
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -123,4 +123,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
  cago-crane-at-fenwick
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-crane-at-springfield@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chicago Crane vs. Springfield
+DESCRIPTION:Forecast: Springfield 80% to win\, by about 12 (projected Sprin
+ gfield 66\, Chicago Crane 54). Ratings through Dec. 23. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-28-chicago-crane-at-springf
+ ield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-crane-at-springfield
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

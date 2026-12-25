@@ -182,6 +182,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-col
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-university-city-mo-at-centralia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:University City (MO.) at Centralia
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-university-city-mo-at-centralia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-uni
+ versity-city-mo-at-centralia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-08-civic-memorial-at-centralia@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108

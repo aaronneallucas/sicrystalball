@@ -96,4 +96,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mcn
  amara-at-st-joseph-ogden
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-el-paso-gridley-at-mcnamara@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:El Paso-Gridley vs. McNamara
+DESCRIPTION:Forecast: McNamara 51% to win\, by about 0 (projected McNamara 
+ 55\, El Paso-Gridley 54). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-28-el-paso-gridley-at-mcnamara
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-el-
+ paso-gridley-at-mcnamara
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

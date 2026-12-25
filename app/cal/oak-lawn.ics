@@ -156,4 +156,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-oak
  -lawn-at-stagg
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-oak-lawn-at-pekin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Oak Lawn at Pekin
+DESCRIPTION:Forecast: Pekin 86% to win\, by about 16 (projected Pekin 62\, 
+ Oak Lawn 47). Ratings through Dec. 23. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-28-oak-lawn-at-pekin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-oak
+ -lawn-at-pekin
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -275,7 +275,8 @@ def _seen(d, pair):
     return any(p == pair and _days(d, d2) <= 4 for d2, p in have)
 other_games, conflicts = [], 0
 shootout_games = []
-for ln in open(os.path.join(ROOT, "schedules_other", "shootouts.txt")):
+_so_files = [os.path.join(ROOT, "schedules_other", f) for f in ("shootouts.txt", "hsbball_shootouts.txt", "hsbball_games.txt")]
+for ln in (l for f in _so_files if os.path.exists(f) for l in open(f)):
     if not ln.strip() or ln.startswith("#"): continue
     d, host, game = [x.strip() for x in ln.split("|")]
     a, b = [canon(x.strip()) for x in game.split(" vs. ")]

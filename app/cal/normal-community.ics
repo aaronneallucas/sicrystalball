@@ -99,4 +99,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-nor
  mal-community-at-rich
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-perspectives-ms-at-normal-community@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chicago Perspectives-MS vs. Normal Community
+DESCRIPTION:Forecast: Normal Community 97% to win\, by about 29 (projected 
+ Normal Community 74\, Chicago Perspectives-MS 45). Ratings through Dec. 23
+ . https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chic
+ ago-perspectives-ms-at-normal-community
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-perspectives-ms-at-normal-community
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

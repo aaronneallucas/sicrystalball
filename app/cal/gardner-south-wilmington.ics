@@ -142,4 +142,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-rid
  geview-at-gardner-south-wilmington
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-gardner-south-wilmington-at-seneca@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Gardner-South Wilmington at Seneca
+DESCRIPTION:Forecast: Gardner-South Wilmington 62% to win\, by about 4 (pro
+ jected Seneca 55\, Gardner-South Wilmington 60). Ratings through Dec. 23. 
+ https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gardne
+ r-south-wilmington-at-seneca
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gar
+ dner-south-wilmington-at-seneca
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

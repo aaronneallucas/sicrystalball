@@ -108,4 +108,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-mor
  ris-at-plainfield-south
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-streator-at-morris@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Streator vs. Morris
+DESCRIPTION:Forecast: Morris 54% to win\, by about 1 (projected Morris 53\,
+  Streator 52). Ratings through Dec. 23. https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-26-streator-at-morris
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-str
+ eator-at-morris
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

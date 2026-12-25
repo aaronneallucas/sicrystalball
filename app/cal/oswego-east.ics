@@ -168,4 +168,31 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-osw
  ego-east-at-hinsdale-central
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-st-charles-east-at-oswego-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:St. Charles East vs. Oswego East
+DESCRIPTION:Forecast: Oswego East 82% to win\, by about 13 (projected Osweg
+ o East 62\, St. Charles East 49). Ratings through Dec. 23. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-28-st-charles-east-at-os
+ wego-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-st-
+ charles-east-at-oswego-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-oswego-east-at-maine-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Oswego East vs. Maine South
+DESCRIPTION:Forecast: Oswego East 52% to win\, by about 1 (projected Maine 
+ South 54\, Oswego East 55). Ratings through Dec. 23. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-29-oswego-east-at-maine-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-osw
+ ego-east-at-maine-south
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

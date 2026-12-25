@@ -128,4 +128,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
  cago-marist-at-chicago-st-ignatius
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-st-ignatius-at-nazareth@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago St. Ignatius vs. Nazareth
+DESCRIPTION:Forecast: Chicago St. Ignatius 96% to win\, by about 27 (projec
+ ted Nazareth 43\, Chicago St. Ignatius 70). Ratings through Dec. 23. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chicago-st-
+ ignatius-at-nazareth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-st-ignatius-at-nazareth
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

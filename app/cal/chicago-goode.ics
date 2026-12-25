@@ -134,4 +134,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
  cago-johnson-at-chicago-goode
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-excel-south-shore-at-chicago-goode@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chicago Excel-South Shore at Chicago Goode
+DESCRIPTION:Forecast: Chicago Goode 99% to win\, by about 42 (projected Chi
+ cago Goode 74\, Chicago Excel-South Shore 32). Ratings through Dec. 23. ht
+ tps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chicago-
+ excel-south-shore-at-chicago-goode
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-excel-south-shore-at-chicago-goode
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

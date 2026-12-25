@@ -61,4 +61,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
  cago-garcia-at-chicago-vocational
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-vocational-at-proviso-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Vocational at Proviso West
+DESCRIPTION:Forecast: Proviso West 73% to win\, by about 9 (projected Provi
+ so West 65\, Chicago Vocational 56). Ratings through Dec. 23. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-12-26-chicago-vocational
+ -at-proviso-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-vocational-at-proviso-west
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

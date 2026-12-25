@@ -86,6 +86,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-pek
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-roselle-lake-park-at-east-peoria@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Roselle Lake Park vs. East Peoria
+DESCRIPTION:Forecast: East Peoria 72% to win\, by about 8 (projected East P
+ eoria 58\, Roselle Lake Park 49). Ratings through Dec. 23. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-28-roselle-lake-park-at-
+ east-peoria
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ros
+ elle-lake-park-at-east-peoria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-02-east-peoria-at-tolono-unity@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270102

@@ -132,4 +132,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pla
  infield-north-at-oswego
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-oswego-at-highland-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Oswego vs. Highland Park
+DESCRIPTION:Forecast: Oswego 96% to win\, by about 27 (projected Highland P
+ ark 45\, Oswego 73). Ratings through Dec. 23. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-26-oswego-at-highland-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-osw
+ ego-at-highland-park
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

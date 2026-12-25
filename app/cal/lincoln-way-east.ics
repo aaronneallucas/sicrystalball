@@ -123,4 +123,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-blo
  om-at-lincoln-way-east
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-normal-u-high-at-lincoln-way-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Normal U-High vs. Lincoln-Way East
+DESCRIPTION:Forecast: Lincoln-Way East 93% to win\, by about 23 (projected 
+ Lincoln-Way East 64\, Normal U-High 41). Ratings through Dec. 23. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-normal-u-high-
+ at-lincoln-way-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-nor
+ mal-u-high-at-lincoln-way-east
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

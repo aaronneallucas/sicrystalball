@@ -133,4 +133,32 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-buf
  falo-grove-at-downers-grove-north
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-libertyville-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Libertyville vs. Buffalo Grove
+DESCRIPTION:Forecast: Buffalo Grove 75% to win\, by about 10 (projected Buf
+ falo Grove 62\, Libertyville 53). Ratings through Dec. 23. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-26-libertyville-at-buffa
+ lo-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-lib
+ ertyville-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-30-hampshire-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Hampshire at Buffalo Grove
+DESCRIPTION:Forecast: Buffalo Grove 83% to win\, by about 14 (projected Buf
+ falo Grove 64\, Hampshire 50). Ratings through Dec. 23. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-30-hampshire-at-buffalo-gro
+ ve
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-ham
+ pshire-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -125,4 +125,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-cre
  te-monee-at-oak-lawn-richards
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-ag-science-at-oak-lawn-richards@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Ag. Science vs. Oak Lawn Richards
+DESCRIPTION:Forecast: Chicago Ag. Science 72% to win\, by about 8 (projecte
+ d Oak Lawn Richards 49\, Chicago Ag. Science 57). Ratings through Dec. 23.
+  https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chica
+ go-ag-science-at-oak-lawn-richards
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-ag-science-at-oak-lawn-richards
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -132,4 +132,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-rom
  eoville-at-plainfield-south
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-romeoville-at-marian-catholic@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Romeoville vs. Marian Catholic
+DESCRIPTION:Forecast: Romeoville 60% to win\, by about 3 (projected Marian 
+ Catholic 56\, Romeoville 60). Ratings through Dec. 23. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-26-romeoville-at-marian-cath
+ olic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-rom
+ eoville-at-marian-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

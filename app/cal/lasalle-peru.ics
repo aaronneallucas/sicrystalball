@@ -144,4 +144,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-coa
  l-city-at-lasalle-peru
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-lasalle-peru-at-plano@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:LaSalle-Peru at Plano
+DESCRIPTION:Forecast: LaSalle-Peru 53% to win\, by about 1 (projected Plano
+  58\, LaSalle-Peru 59). Ratings through Dec. 23. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-26-lasalle-peru-at-plano
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-las
+ alle-peru-at-plano
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

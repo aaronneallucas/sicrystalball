@@ -67,6 +67,21 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-teu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-fieldcrest-at-bloomington-central-catholic@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Fieldcrest vs. Bloomington Central Catholic
+DESCRIPTION:Forecast: Bloomington Central Catholic 87% to win\, by about 17
+  (projected Bloomington Central Catholic 68\, Fieldcrest 51). Ratings thro
+ ugh Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026
+ -12-28-fieldcrest-at-bloomington-central-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-fie
+ ldcrest-at-bloomington-central-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-08-bloomington-central-catholic-at-effingham-st-anthony@si
  crystalball
 DTSTAMP:20261223T120000Z

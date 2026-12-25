@@ -60,4 +60,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ste
  rling-at-moline
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-moline-at-plainfield-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Moline vs. Plainfield South
+DESCRIPTION:Forecast: Moline 55% to win\, by about 2 (projected Plainfield 
+ South 54\, Moline 56). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-28-moline-at-plainfield-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mol
+ ine-at-plainfield-south
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

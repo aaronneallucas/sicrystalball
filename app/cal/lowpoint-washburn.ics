@@ -87,4 +87,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-low
  point-washburn-at-ottawa-marquette
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-lowpoint-washburn-at-galva@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Lowpoint-Washburn vs. Galva
+DESCRIPTION:Forecast: Galva 96% to win\, by about 28 (projected Galva 65\, 
+ Lowpoint-Washburn 37). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-28-lowpoint-washburn-at-galva
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-low
+ point-washburn-at-galva
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

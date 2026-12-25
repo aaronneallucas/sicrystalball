@@ -74,4 +74,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-far
  mer-city-blue-ridge-at-flanagan-cornell
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-flanagan-cornell-at-dwight@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Flanagan-Cornell vs. Dwight
+DESCRIPTION:Forecast: Dwight 77% to win\, by about 10 (projected Dwight 62\
+ , Flanagan-Cornell 51). Ratings through Dec. 23. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-26-flanagan-cornell-at-dwight
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-fla
+ nagan-cornell-at-dwight
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -174,4 +174,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-gle
  nbard-south-at-crystal-lake-central
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-30-geneva-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Geneva at Crystal Lake Central
+DESCRIPTION:Forecast: Geneva 82% to win\, by about 13 (projected Crystal La
+ ke Central 51\, Geneva 64). Ratings through Dec. 23. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-30-geneva-at-crystal-lake-cent
+ ral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-gen
+ eva-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -85,6 +85,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-lin
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-joliet-catholic-at-rochester@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Joliet Catholic vs. Rochester
+DESCRIPTION:Forecast: Rochester 80% to win\, by about 12 (projected Rochest
+ er 62\, Joliet Catholic 50). Ratings through Dec. 23. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-28-joliet-catholic-at-rochest
+ er
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-jol
+ iet-catholic-at-rochester
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-15-north-mac-at-rochester@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115

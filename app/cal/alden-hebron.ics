@@ -97,4 +97,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chr
  istian-liberty-at-alden-hebron
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-ashton-franklin-center-at-alden-hebron@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Ashton-Franklin Center vs. Alden-Hebron
+DESCRIPTION:Forecast: Ashton-Franklin Center 85% to win\, by about 15 (proj
+ ected Alden-Hebron 46\, Ashton-Franklin Center 61). Ratings through Dec. 2
+ 3. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-ash
+ ton-franklin-center-at-alden-hebron
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-ash
+ ton-franklin-center-at-alden-hebron
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

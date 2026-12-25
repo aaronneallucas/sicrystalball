@@ -180,4 +180,16 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-ant
  ioch-at-elgin
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-30-wilmot-union-wi-at-antioch@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Wilmot Union (WI.) at Antioch
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-30-wilmot-union-wi-at-antioch
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-wil
+ mot-union-wi-at-antioch
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

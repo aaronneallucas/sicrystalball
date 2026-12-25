@@ -156,4 +156,31 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-sch
  aumburg-at-niles-north
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-lane-at-schaumburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chicago Lane vs. Schaumburg
+DESCRIPTION:Forecast: Chicago Lane 62% to win\, by about 4 (projected Schau
+ mburg 54\, Chicago Lane 58). Ratings through Dec. 23. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-28-chicago-lane-at-schaumburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-lane-at-schaumburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-schaumburg-at-hinsdale-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Schaumburg at Hinsdale Central
+DESCRIPTION:Forecast: Hinsdale Central 53% to win\, by about 1 (projected H
+ insdale Central 57\, Schaumburg 56). Ratings through Dec. 23. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-12-29-schaumburg-at-hins
+ dale-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-sch
+ aumburg-at-hinsdale-central
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

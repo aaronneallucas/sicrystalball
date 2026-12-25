@@ -120,4 +120,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-elm
  wood-park-at-ridgewood
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-lincoln-way-west-at-ridgewood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Lincoln-Way West vs. Ridgewood
+DESCRIPTION:Forecast: Ridgewood 68% to win\, by about 7 (projected Ridgewoo
+ d 57\, Lincoln-Way West 50). Ratings through Dec. 23. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-28-lincoln-way-west-at-ridgew
+ ood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-lin
+ coln-way-west-at-ridgewood
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

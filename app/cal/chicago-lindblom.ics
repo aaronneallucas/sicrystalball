@@ -171,4 +171,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
  cago-lindblom-at-dunbar
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-tf-north-at-chicago-lindblom@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:TF North vs. Chicago Lindblom
+DESCRIPTION:Forecast: TF North 56% to win\, by about 2 (projected Chicago L
+ indblom 55\, TF North 57). Ratings through Dec. 23. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-26-tf-north-at-chicago-lindblom
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-tf-
+ north-at-chicago-lindblom
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

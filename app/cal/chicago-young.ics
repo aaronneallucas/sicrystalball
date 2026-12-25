@@ -159,4 +159,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-mil
  ton-ga-at-chicago-young
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-gary-west-side-in-at-chicago-young@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Gary West Side (IN.) vs. Chicago Young
+DESCRIPTION:Forecast: Chicago Young 80% to win\, by about 12 (projected Chi
+ cago Young 66\, Gary West Side (IN.) 54). Ratings through Dec. 23. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gary-west-sid
+ e-in-at-chicago-young
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gar
+ y-west-side-in-at-chicago-young
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -144,4 +144,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pro
  viso-east-at-willowbrook
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-lisle-at-willowbrook@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Lisle vs. Willowbrook
+DESCRIPTION:Forecast: Willowbrook 55% to win\, by about 2 (projected Willow
+ brook 55\, Lisle 53). Ratings through Dec. 23. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-26-lisle-at-willowbrook
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-lis
+ le-at-willowbrook
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hammond Central (IN.) basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-st-francis-de-sales-at-hammond-central-in@sicry
+ stalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Hammond Central (IN.) 64\, Chicago St. Francis de Sales 50
+DESCRIPTION:Chicago St. Francis de Sales vs. Hammond Central (IN.) https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chicago-st-fra
+ ncis-de-sales-at-hammond-central-in
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-st-francis-de-sales-at-hammond-central-in
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-hammond-central-in-at-hillcrest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Hillcrest 56\, Hammond Central (IN.) 44
+DESCRIPTION:Hammond Central (IN.) vs. Hillcrest https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-27-hammond-central-in-at-hillcrest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ham
+ mond-central-in-at-hillcrest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-hammond-central-in-at-east-st-louis@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Hammond Central (IN.) vs. East St. Louis
+DESCRIPTION:Forecast: East St. Louis 79% to win\, by about 12 (projected Ea
+ st St. Louis 67\, Hammond Central (IN.) 55). Ratings through Dec. 23. http
+ s://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-hammond-ce
+ ntral-in-at-east-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ham
+ mond-central-in-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

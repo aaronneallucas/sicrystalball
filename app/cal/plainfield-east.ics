@@ -161,4 +161,32 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-pla
  infield-east-at-waubonsie-valley
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-maine-south-at-plainfield-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Maine South vs. Plainfield East
+DESCRIPTION:Forecast: Plainfield East 60% to win\, by about 4 (projected Pl
+ ainfield East 57\, Maine South 54). Ratings through Dec. 23. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2026-12-28-maine-south-at-plai
+ nfield-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mai
+ ne-south-at-plainfield-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-plainfield-east-at-lincoln-way-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Plainfield East vs. Lincoln-Way Central
+DESCRIPTION:Forecast: Lincoln-Way Central 55% to win\, by about 2 (projecte
+ d Lincoln-Way Central 60\, Plainfield East 58). Ratings through Dec. 23. h
+ ttps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-plainfi
+ eld-east-at-lincoln-way-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-pla
+ infield-east-at-lincoln-way-central
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -175,4 +175,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
  cago-bulls-prep-at-glenbrook-south
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-bulls-prep-at-timothy-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Bulls Prep vs. Timothy Christian
+DESCRIPTION:Forecast: Timothy Christian 96% to win\, by about 29 (projected
+  Timothy Christian 70\, Chicago Bulls Prep 41). Ratings through Dec. 23. h
+ ttps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chicago
+ -bulls-prep-at-timothy-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-bulls-prep-at-timothy-christian
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

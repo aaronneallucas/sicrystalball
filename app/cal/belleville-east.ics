@@ -149,6 +149,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-bel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-belleville-east-at-mt-vernon@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Belleville East vs. Mt. Vernon
+DESCRIPTION:Forecast: Mt. Vernon 80% to win\, by about 12 (projected Mt. Ve
+ rnon 64\, Belleville East 52). Ratings through Dec. 23. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-28-belleville-east-at-mt-ve
+ rnon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-bel
+ leville-east-at-mt-vernon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-08-belleville-east-at-mascoutah@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108

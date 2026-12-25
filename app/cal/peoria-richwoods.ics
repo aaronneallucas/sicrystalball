@@ -76,4 +76,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chi
  cago-kenwood-at-peoria-richwoods
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-washington-at-peoria-richwoods@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chicago Washington vs. Peoria Richwoods
+DESCRIPTION:Forecast: Peoria Richwoods 95% to win\, by about 26 (projected 
+ Peoria Richwoods 72\, Chicago Washington 47). Ratings through Dec. 23. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chicago-w
+ ashington-at-peoria-richwoods
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-washington-at-peoria-richwoods
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

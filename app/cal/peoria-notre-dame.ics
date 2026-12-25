@@ -62,4 +62,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-peo
  ria-notre-dame-at-normal-community
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-peoria-notre-dame-at-annawan@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Peoria Notre Dame vs. Annawan
+DESCRIPTION:Forecast: Annawan 89% to win\, by about 18 (projected Annawan 6
+ 2\, Peoria Notre Dame 45). Ratings through Dec. 23. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-28-peoria-notre-dame-at-annawan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-peo
+ ria-notre-dame-at-annawan
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

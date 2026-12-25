@@ -60,4 +60,16 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-win
  nebago-at-east-dubuque
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-cambridge-ridgewood-at-east-dubuque@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Cambridge Ridgewood vs. East Dubuque
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-cambridge-ridgewood-at-east-dubuque
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cam
+ bridge-ridgewood-at-east-dubuque
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

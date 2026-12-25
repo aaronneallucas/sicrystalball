@@ -133,4 +133,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-rol
  ling-meadows-at-hersey
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-riverside-brookfield-at-rolling-meadows@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Riverside-Brookfield vs. Rolling Meadows
+DESCRIPTION:Forecast: Riverside-Brookfield 73% to win\, by about 9 (project
+ ed Rolling Meadows 51\, Riverside-Brookfield 60). Ratings through Dec. 23.
+  https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-river
+ side-brookfield-at-rolling-meadows
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-riv
+ erside-brookfield-at-rolling-meadows
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

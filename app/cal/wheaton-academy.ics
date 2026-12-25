@@ -121,4 +121,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-whe
  aton-academy-at-carmel-in
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-springfield-southeast-at-wheaton-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Springfield Southeast vs. Wheaton Academy
+DESCRIPTION:Forecast: Wheaton Academy 81% to win\, by about 13 (projected W
+ heaton Academy 60\, Springfield Southeast 47). Ratings through Dec. 23. ht
+ tps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-springfi
+ eld-southeast-at-wheaton-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-spr
+ ingfield-southeast-at-wheaton-academy
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

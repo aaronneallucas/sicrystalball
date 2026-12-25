@@ -123,6 +123,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-fre
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-lincoln-at-o-fallon@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Lincoln vs. O'Fallon
+DESCRIPTION:Forecast: O'Fallon 60% to win\, by about 4 (projected O'Fallon 
+ 55\, Lincoln 51). Ratings through Dec. 23. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-28-lincoln-at-o-fallon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-lin
+ coln-at-o-fallon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-08-collinsville-at-o-fallon@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108

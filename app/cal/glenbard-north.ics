@@ -123,4 +123,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-gle
  nbard-north-at-bloom
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-glenbard-north-at-sandburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Glenbard North vs. Sandburg
+DESCRIPTION:Forecast: Sandburg 65% to win\, by about 5 (projected Sandburg 
+ 58\, Glenbard North 53). Ratings through Dec. 23. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-26-glenbard-north-at-sandburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gle
+ nbard-north-at-sandburg
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

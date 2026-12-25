@@ -140,4 +140,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-hin
  sdale-central-at-oak-park-river-forest
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-oak-park-river-forest-at-new-trier@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Oak Park-River Forest vs. New Trier
+DESCRIPTION:Forecast: New Trier 71% to win\, by about 8 (projected New Trie
+ r 61\, Oak Park-River Forest 53). Ratings through Dec. 23. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-28-oak-park-river-forest
+ -at-new-trier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-oak
+ -park-river-forest-at-new-trier
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

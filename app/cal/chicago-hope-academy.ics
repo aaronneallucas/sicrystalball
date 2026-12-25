@@ -169,4 +169,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
  cago-hope-academy-at-east-aurora
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-memphis-tn-lausanne-at-chicago-hope-academy@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Memphis (TN.) Lausanne vs. Chicago Hope Academy
+DESCRIPTION:Forecast: Chicago Hope Academy 75% to win\, by about 10 (projec
+ ted Chicago Hope Academy 60\, Memphis (TN.) Lausanne 50). Ratings through 
+ Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-
+ 28-memphis-tn-lausanne-at-chicago-hope-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mem
+ phis-tn-lausanne-at-chicago-hope-academy
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

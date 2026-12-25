@@ -60,4 +60,30 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mor
  rison-at-indian-creek
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-morrison-at-kewanee@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Morrison vs. Kewanee
+DESCRIPTION:Forecast: Kewanee 98% to win\, by about 34 (projected Kewanee 7
+ 1\, Morrison 37). Ratings through Dec. 23. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-26-morrison-at-kewanee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mor
+ rison-at-kewanee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-galena-at-morrison@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Galena vs. Morrison
+DESCRIPTION:Forecast: Galena 99% to win\, by about 43 (projected Morrison 3
+ 3\, Galena 77). Ratings through Dec. 23. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-26-galena-at-morrison
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gal
+ ena-at-morrison
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -66,4 +66,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-dec
  atur-eisenhower-at-springfield-southeast
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-decatur-eisenhower-at-principia-mo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Decatur Eisenhower vs. Principia (MO.)
+DESCRIPTION:Forecast: Principia (MO.) >99% to win\, by about 54 (projected 
+ Principia (MO.) 78\, Decatur Eisenhower 24). Ratings through Dec. 23. http
+ s://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-decatur-ei
+ senhower-at-principia-mo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dec
+ atur-eisenhower-at-principia-mo
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -72,4 +72,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pri
  nceville-at-peoria-heights
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-st-bede-at-princeville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:St. Bede at Princeville
+DESCRIPTION:Forecast: St. Bede 98% to win\, by about 35 (projected Princevi
+ lle 38\, St. Bede 73). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-26-st-bede-at-princeville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-st-
+ bede-at-princeville
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

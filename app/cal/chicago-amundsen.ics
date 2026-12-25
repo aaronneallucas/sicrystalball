@@ -127,4 +127,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
  cago-amundsen-at-chicago-young
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-30-niles-notre-dame-at-chicago-amundsen@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Niles Notre Dame at Chicago Amundsen
+DESCRIPTION:Forecast: Niles Notre Dame 89% to win\, by about 18 (projected 
+ Chicago Amundsen 44\, Niles Notre Dame 62). Ratings through Dec. 23. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-niles-notre
+ -dame-at-chicago-amundsen
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-nil
+ es-notre-dame-at-chicago-amundsen
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

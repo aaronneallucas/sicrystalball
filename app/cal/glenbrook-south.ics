@@ -161,4 +161,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
  cago-bulls-prep-at-glenbrook-south
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-glenbrook-south-at-palatine@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Glenbrook South vs. Palatine
+DESCRIPTION:Forecast: Palatine 65% to win\, by about 5 (projected Palatine 
+ 54\, Glenbrook South 48). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-26-glenbrook-south-at-palatine
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gle
+ nbrook-south-at-palatine
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -120,4 +120,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-har
  vard-at-plano
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-harvard-at-christian-life@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Harvard at Christian Life
+DESCRIPTION:Forecast: Christian Life 96% to win\, by about 29 (projected Ch
+ ristian Life 70\, Harvard 42). Ratings through Dec. 23. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-29-harvard-at-christian-life
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-har
+ vard-at-christian-life
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

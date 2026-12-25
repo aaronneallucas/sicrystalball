@@ -156,4 +156,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-elg
  in-larkin-at-west-aurora
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-west-aurora-at-pontiac@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:West Aurora at Pontiac
+DESCRIPTION:Forecast: Pontiac 58% to win\, by about 3 (projected Pontiac 60
+ \, West Aurora 57). Ratings through Dec. 23. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-28-west-aurora-at-pontiac
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wes
+ t-aurora-at-pontiac
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

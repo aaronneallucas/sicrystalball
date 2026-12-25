@@ -113,4 +113,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-aur
  ora-central-at-wheaton-st-francis
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-wheaton-st-francis-at-lake-zurich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Wheaton St. Francis vs. Lake Zurich
+DESCRIPTION:Forecast: Wheaton St. Francis 78% to win\, by about 11 (project
+ ed Lake Zurich 47\, Wheaton St. Francis 58). Ratings through Dec. 23. http
+ s://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-wheaton-st
+ -francis-at-lake-zurich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-whe
+ aton-st-francis-at-lake-zurich
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

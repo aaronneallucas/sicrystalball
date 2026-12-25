@@ -72,4 +72,30 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-woo
  dstock-north-at-north-boone
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-depue-at-north-boone@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:DePue at North Boone
+DESCRIPTION:Forecast: North Boone 87% to win\, by about 17 (projected North
+  Boone 61\, DePue 44). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-28-depue-at-north-boone
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dep
+ ue-at-north-boone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-zion-benton-at-north-boone@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Zion-Benton at North Boone
+DESCRIPTION:Forecast: Zion-Benton 72% to win\, by about 8 (projected North 
+ Boone 50\, Zion-Benton 58). Ratings through Dec. 23. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-28-zion-benton-at-north-boone
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-zio
+ n-benton-at-north-boone
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

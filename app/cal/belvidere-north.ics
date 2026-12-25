@@ -85,4 +85,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-pra
  irie-ridge-at-belvidere-north
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-belvidere-north-at-galesburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Belvidere North vs. Galesburg
+DESCRIPTION:Forecast: Galesburg 87% to win\, by about 16 (projected Galesbu
+ rg 65\, Belvidere North 48). Ratings through Dec. 23. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-28-belvidere-north-at-galesbu
+ rg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-bel
+ videre-north-at-galesburg
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

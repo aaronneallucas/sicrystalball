@@ -90,4 +90,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
  cago-south-shore-at-chicago-bowen
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-south-shore-at-winnebago@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago South Shore vs. Winnebago
+DESCRIPTION:Forecast: Winnebago 85% to win\, by about 15 (projected Winneba
+ go 58\, Chicago South Shore 43). Ratings through Dec. 23. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-26-chicago-south-shore-at
+ -winnebago
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-south-shore-at-winnebago
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

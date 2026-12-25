@@ -108,4 +108,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
  cago-curie-at-hillcrest
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-hillcrest-at-rich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Hillcrest at Rich
+DESCRIPTION:Forecast: Rich 71% to win\, by about 8 (projected Rich 59\, Hil
+ lcrest 51). Ratings through Dec. 23. https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-26-hillcrest-at-rich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-hil
+ lcrest-at-rich
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

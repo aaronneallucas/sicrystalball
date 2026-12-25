@@ -144,4 +144,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-elk
  -grove-at-huntley
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-argo-at-huntley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Argo vs. Huntley
+DESCRIPTION:Forecast: Huntley 98% to win\, by about 36 (projected Huntley 7
+ 0\, Argo 34). Ratings through Dec. 23. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-26-argo-at-huntley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-arg
+ o-at-huntley
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

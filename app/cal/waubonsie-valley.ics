@@ -160,4 +160,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-pla
  infield-east-at-waubonsie-valley
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-waubonsie-valley-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Waubonsie Valley vs. Niles North
+DESCRIPTION:Forecast: Niles North 66% to win\, by about 6 (projected Niles 
+ North 62\, Waubonsie Valley 57). Ratings through Dec. 23. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-28-waubonsie-valley-at-ni
+ les-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wau
+ bonsie-valley-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

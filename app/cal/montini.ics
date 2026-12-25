@@ -145,4 +145,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-mon
  tini-at-timothy-christian
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-walther-christian-at-montini@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Walther Christian vs. Montini
+DESCRIPTION:Forecast: Montini 90% to win\, by about 19 (projected Montini 6
+ 2\, Walther Christian 43). Ratings through Dec. 23. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-26-walther-christian-at-montini
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-wal
+ ther-christian-at-montini
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

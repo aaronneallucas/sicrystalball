@@ -108,4 +108,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-gal
  esburg-at-rock-island
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-dundee-crown-at-rock-island@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Dundee-Crown vs. Rock Island
+DESCRIPTION:Forecast: Rock Island 95% to win\, by about 26 (projected Rock 
+ Island 70\, Dundee-Crown 44). Ratings through Dec. 23. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-28-dundee-crown-at-rock-isla
+ nd
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dun
+ dee-crown-at-rock-island
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

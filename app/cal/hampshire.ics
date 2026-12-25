@@ -156,4 +156,31 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-ham
  pshire-at-deerfield
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-hampshire-at-prospect@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Hampshire vs. Prospect
+DESCRIPTION:Forecast: Hampshire 56% to win\, by about 2 (projected Prospect
+  52\, Hampshire 54). Ratings through Dec. 23. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-26-hampshire-at-prospect
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ham
+ pshire-at-prospect
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-30-hampshire-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Hampshire at Buffalo Grove
+DESCRIPTION:Forecast: Buffalo Grove 83% to win\, by about 14 (projected Buf
+ falo Grove 64\, Hampshire 50). Ratings through Dec. 23. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-30-hampshire-at-buffalo-gro
+ ve
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-ham
+ pshire-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

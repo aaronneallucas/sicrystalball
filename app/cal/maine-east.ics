@@ -144,4 +144,30 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-mai
  ne-east-at-depaul-prep
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-maine-east-at-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Maine East vs. Carmel
+DESCRIPTION:Forecast: Carmel 71% to win\, by about 8 (projected Carmel 56\,
+  Maine East 49). Ratings through Dec. 23. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-26-maine-east-at-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mai
+ ne-east-at-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-leyden-at-maine-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Leyden vs. Maine East
+DESCRIPTION:Forecast: Leyden 81% to win\, by about 13 (projected Maine East
+  56\, Leyden 68). Ratings through Dec. 23. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-28-leyden-at-maine-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ley
+ den-at-maine-east
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

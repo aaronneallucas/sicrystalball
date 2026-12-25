@@ -185,4 +185,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
  cago-fenger-at-chicago-king
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-cahokia-at-chicago-king@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Cahokia vs. Chicago King
+DESCRIPTION:Forecast: Chicago King 69% to win\, by about 7 (projected Chica
+ go King 64\, Cahokia 57). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-28-cahokia-at-chicago-king
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cah
+ okia-at-chicago-king
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -84,4 +84,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-hin
  ckley-big-rock-at-amboy
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-amboy-at-lamoille@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Amboy at LaMoille
+DESCRIPTION:Forecast: Amboy 88% to win\, by about 17 (projected LaMoille 41
+ \, Amboy 58). Ratings through Dec. 23. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-28-amboy-at-lamoille
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-amb
+ oy-at-lamoille
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

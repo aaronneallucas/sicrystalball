@@ -72,4 +72,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-hon
  onegah-at-huntley
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-new-lenox-providence-at-hononegah@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:New Lenox Providence vs. Hononegah
+DESCRIPTION:Forecast: Hononegah 68% to win\, by about 6 (projected Hononega
+ h 58\, New Lenox Providence 52). Ratings through Dec. 23. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-28-new-lenox-providence-a
+ t-hononegah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-new
+ -lenox-providence-at-hononegah
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -156,4 +156,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-lib
  ertyville-at-glenbrook-north
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-libertyville-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Libertyville vs. Buffalo Grove
+DESCRIPTION:Forecast: Buffalo Grove 75% to win\, by about 10 (projected Buf
+ falo Grove 62\, Libertyville 53). Ratings through Dec. 23. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-26-libertyville-at-buffa
+ lo-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-lib
+ ertyville-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

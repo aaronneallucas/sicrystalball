@@ -144,4 +144,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-coa
  l-city-at-lasalle-peru
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-coal-city-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Coal City vs. Ottawa Marquette
+DESCRIPTION:Forecast: Ottawa Marquette 84% to win\, by about 14 (projected 
+ Ottawa Marquette 61\, Coal City 47). Ratings through Dec. 23. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-12-26-coal-city-at-ottaw
+ a-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-coa
+ l-city-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

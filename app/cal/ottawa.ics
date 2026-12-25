@@ -120,4 +120,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-dix
  on-at-ottawa
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-sandwich-at-ottawa@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Sandwich vs. Ottawa
+DESCRIPTION:Forecast: Ottawa 78% to win\, by about 11 (projected Ottawa 60\
+ , Sandwich 49). Ratings through Dec. 23. https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-26-sandwich-at-ottawa
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-san
+ dwich-at-ottawa
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -91,4 +91,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
  cago-north-lawndale-at-chicago-curie
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-pecatonica-at-chicago-north-lawndale@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Pecatonica vs. Chicago North Lawndale
+DESCRIPTION:Forecast: Pecatonica 52% to win\, by about 1 (projected Chicago
+  North Lawndale 57\, Pecatonica 58). Ratings through Dec. 23. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-12-28-pecatonica-at-chic
+ ago-north-lawndale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pec
+ atonica-at-chicago-north-lawndale
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

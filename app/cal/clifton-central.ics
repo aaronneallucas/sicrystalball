@@ -100,6 +100,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-bis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-26-clifton-central-at-manteno@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Clifton Central vs. Manteno
+DESCRIPTION:Forecast: Clifton Central 71% to win\, by about 8 (projected Ma
+ nteno 48\, Clifton Central 56). Ratings through Dec. 23. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-26-clifton-central-at-mant
+ eno
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cli
+ fton-central-at-manteno
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-13-clifton-central-at-st-joseph-ogden@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270113

@@ -120,4 +120,30 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-lam
  oille-at-serena
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-serena-at-hall@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Serena vs. Hall
+DESCRIPTION:Forecast: Hall 90% to win\, by about 19 (projected Hall 63\, Se
+ rena 44). Ratings through Dec. 23. https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-26-serena-at-hall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ser
+ ena-at-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-30-dwight-at-serena@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Dwight vs. Serena
+DESCRIPTION:Forecast: Dwight 85% to win\, by about 15 (projected Serena 49\
+ , Dwight 64). Ratings through Dec. 23. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-30-dwight-at-serena
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-dwi
+ ght-at-serena
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,1945 @@
+[
+ {
+  "slug": "hsb-erie-prophetstown-holiday-tournament",
+  "name": "Erie-Prophetstown holiday tournament",
+  "short": "Erie-Prophetstown holiday tournament",
+  "host": "Erie-Prophetstown",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Pool play: every pool game is listed.",
+  "simulate": true,
+  "kind": "rr",
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Sterling Newman",
+    "b": "Knoxville",
+    "host": "Erie-Prophetstown",
+    "id": "G1",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Kewanee",
+    "b": "Morrison",
+    "host": "Erie-Prophetstown",
+    "id": "G2",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Orion",
+    "b": "Beecher",
+    "host": "Erie-Prophetstown",
+    "id": "G3",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Riverdale",
+    "b": "United",
+    "host": "Erie-Prophetstown",
+    "id": "G4",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Morrison",
+    "b": "Galena",
+    "host": "Erie-Prophetstown",
+    "id": "G5",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Knoxville",
+    "b": "Forreston",
+    "host": "Erie-Prophetstown",
+    "id": "G6",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "United",
+    "b": "Erie-Prophetstown",
+    "host": "Erie-Prophetstown",
+    "id": "G7",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Beecher",
+    "b": "Fulton",
+    "host": "Erie-Prophetstown",
+    "id": "G8",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Forreston",
+    "b": "Sterling Newman",
+    "host": "Erie-Prophetstown",
+    "id": "G9",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Galena",
+    "b": "Kewanee",
+    "host": "Erie-Prophetstown",
+    "id": "G10",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Erie-Prophetstown",
+    "b": "Riverdale",
+    "host": "Erie-Prophetstown",
+    "id": "G11",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Fulton",
+    "b": "Orion",
+    "host": "Erie-Prophetstown",
+    "id": "G12",
+    "round": "Pool play"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-hoffman-estates-holiday-tournament",
+  "name": "Hoffman Estates holiday tournament",
+  "short": "Hoffman Estates holiday tournament",
+  "host": "Hoffman Estates",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Huntley",
+    "b": "Argo",
+    "host": "Hoffman Estates",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Vernon Hills",
+    "b": "Niles West",
+    "host": "Hoffman Estates",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Carmel",
+    "b": "Maine East",
+    "host": "Hoffman Estates",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Hoffman Estates",
+    "b": "Cicero Morton",
+    "host": "Hoffman Estates",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Argo",
+    "b": "Elk Grove",
+    "host": "Hoffman Estates",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Maine East",
+    "b": "Leyden",
+    "host": "Hoffman Estates",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Cicero Morton",
+    "b": "Fenton",
+    "host": "Hoffman Estates",
+    "id": "G7",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-ic-catholic-and-westmont-holiday-tournament",
+  "name": "IC Catholic and Westmont holiday tournament",
+  "short": "IC Catholic and Westmont holiday tournament",
+  "host": "IC Catholic and Westmont",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Montini",
+    "b": "Walther Christian",
+    "host": "Westmont",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Winnebago",
+    "b": "Chicago South Shore",
+    "host": "Westmont",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Aurora Central",
+    "b": "Chicago Taft",
+    "host": "Westmont",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Latin",
+    "b": "Westmont",
+    "host": "Westmont",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Willowbrook",
+    "b": "Lisle",
+    "host": "IC Catholic",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Westinghouse",
+    "b": "Chicago Providence-St. Mel",
+    "host": "IC Catholic",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Elmwood Park",
+    "b": "Chicago Christian",
+    "host": "IC Catholic",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Reavis",
+    "b": "IC Catholic",
+    "host": "IC Catholic",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-kankakee-holiday-tournament-small-schools",
+  "name": "Kankakee holiday tournament (small schools)",
+  "short": "Kankakee holiday tournament (small schools)",
+  "host": "Kankakee",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Christ the King",
+    "b": "Grant Park",
+    "host": "Kankakee",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Manteno",
+    "b": "Clifton Central",
+    "host": "Kankakee",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Corliss",
+    "b": "St. Anne",
+    "host": "Kankakee",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Peotone",
+    "b": "Momence",
+    "host": "Kankakee",
+    "id": "G4",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-kankakee-holiday-tournament-large-schools",
+  "name": "Kankakee holiday tournament (large schools)",
+  "short": "Kankakee holiday tournament (large schools)",
+  "host": "Kankakee",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Kankakee",
+    "b": "Chicago Harlan",
+    "host": "Kankakee",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Oak Lawn Richards",
+    "b": "Chicago Ag. Science",
+    "host": "Kankakee",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Bradley-Bourbonnais",
+    "b": "Chicago Julian",
+    "host": "Kankakee",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Lindblom",
+    "b": "TF North",
+    "host": "Kankakee",
+    "id": "G4",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-plano-holiday-tournament",
+  "name": "Plano holiday tournament",
+  "short": "Plano holiday tournament",
+  "host": "Plano",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Mendota",
+    "b": "Newark",
+    "host": "Plano",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Northridge",
+    "b": "Kaneland",
+    "host": "Plano",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Ottawa",
+    "b": "Sandwich",
+    "host": "Plano",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Yorkville Christian",
+    "b": "Hinckley-Big Rock",
+    "host": "Plano",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Timothy Christian",
+    "b": "Chicago Bulls Prep",
+    "host": "Plano",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Morris",
+    "b": "Streator",
+    "host": "Plano",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "LaSalle-Peru",
+    "b": "Plano",
+    "host": "Plano",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Aurora Marmion",
+    "b": "Midlothian Bremen",
+    "host": "Plano",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-princeville-holiday-tournament",
+  "name": "Princeville holiday tournament",
+  "short": "Princeville holiday tournament",
+  "host": "Princeville",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Peoria Heights",
+    "b": "Bushnell-Prairie City",
+    "host": "Princeville",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Midland",
+    "b": "Henry-Senachwine",
+    "host": "Princeville",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Brimfield",
+    "b": "Elmwood",
+    "host": "Princeville",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "St. Bede",
+    "b": "Princeville",
+    "host": "Princeville",
+    "id": "G4",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-proviso-west-holiday-tournament",
+  "name": "Proviso West holiday tournament",
+  "short": "Proviso West holiday tournament",
+  "host": "Proviso West",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Blue Island Eisenhower",
+    "b": "Chicago Bogan",
+    "host": "Proviso West",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Jones",
+    "b": "Chicago Morgan Park",
+    "host": "Proviso West",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Proviso West",
+    "b": "Chicago Vocational",
+    "host": "Proviso West",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Dunbar",
+    "b": "Southland",
+    "host": "Proviso West",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Proviso East",
+    "b": "Chicago Clark",
+    "host": "Proviso West",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "TF South",
+    "b": "Chicago Farragut",
+    "host": "Proviso West",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "East St. Louis",
+    "b": "Hammond Central (IN.)",
+    "host": "Proviso West",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Dyett",
+    "b": "Chicago Payton",
+    "host": "Proviso West",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-rich-holiday-tournament",
+  "name": "Rich holiday tournament",
+  "short": "Rich holiday tournament",
+  "host": "Rich",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Rich",
+    "b": "Hillcrest",
+    "host": "Rich",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Lincoln Park",
+    "b": "Thornton",
+    "host": "Rich",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Young",
+    "b": "Gary West Side (IN.)",
+    "host": "Rich",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Thornwood",
+    "b": "Chicago Marshall",
+    "host": "Rich",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Warren",
+    "b": "Chicago De La Salle",
+    "host": "Rich",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Crete-Monee",
+    "b": "Chicago St. Rita",
+    "host": "Rich",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Chicago Kenwood",
+    "b": "Unity Christian (Christ the King tournament)",
+    "host": "Rich",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Marian Catholic",
+    "b": "Romeoville",
+    "host": "Rich",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-seneca-holiday-tournament",
+  "name": "Seneca holiday tournament",
+  "short": "Seneca holiday tournament",
+  "host": "Seneca",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Reed-Custer",
+    "b": "Somonauk",
+    "host": "Seneca",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Gardner-South Wilmington",
+    "b": "Seneca",
+    "host": "Seneca",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Hall",
+    "b": "Serena",
+    "host": "Seneca",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Dwight",
+    "b": "Flanagan-Cornell",
+    "host": "Seneca",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Indian Creek",
+    "b": "Wilmington",
+    "host": "Seneca",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Lexington",
+    "b": "Princeton",
+    "host": "Seneca",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Ottawa Marquette",
+    "b": "Coal City",
+    "host": "Seneca",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Gibson City-Melvin-Sibley",
+    "b": "Streator Woodland",
+    "host": "Seneca",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-wheeling-holiday-tournament",
+  "name": "Wheeling holiday tournament",
+  "short": "Wheeling holiday tournament",
+  "host": "Wheeling",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Grayslake North",
+    "b": "Wheeling",
+    "host": "Wheeling",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Maine West",
+    "b": "Wauconda",
+    "host": "Wheeling",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Fremd",
+    "b": "Oak Forest",
+    "host": "Wheeling",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "St. Viator",
+    "b": "Niles Notre Dame",
+    "host": "Wheeling",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Prospect",
+    "b": "Hampshire",
+    "host": "Wheeling",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Stevenson",
+    "b": "Deerfield",
+    "host": "Wheeling",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Buffalo Grove",
+    "b": "Libertyville",
+    "host": "Wheeling",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Downers Grove North",
+    "b": "Glenbrook North",
+    "host": "Wheeling",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-williamsville-holiday-tournament",
+  "name": "Williamsville holiday tournament",
+  "short": "Williamsville holiday tournament",
+  "host": "Williamsville",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Warrensburg-Latham",
+    "b": "Payson-Seymour",
+    "host": "Williamsville",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Prairie Central",
+    "b": "Delavan",
+    "host": "Williamsville",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Tremont",
+    "b": "Beardstown",
+    "host": "Williamsville",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Illini Bluffs",
+    "b": "Decatur Unity Christian",
+    "host": "Williamsville",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Griggsville-Perry",
+    "b": "Decatur Calvary",
+    "host": "Williamsville",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Petersburg PORTA",
+    "b": "Mt. Pulaski",
+    "host": "Williamsville",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Williamsville",
+    "b": "Roanoke-Benson",
+    "host": "Williamsville",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Deer Creek-Mackinaw",
+    "b": "Rantoul",
+    "host": "Williamsville",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-york-holiday-tournament",
+  "name": "York holiday tournament",
+  "short": "York holiday tournament",
+  "host": "York",
+  "dates": "Starts Dec. 26, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-26",
+    "a": "Yorkville",
+    "b": "Downers Grove South",
+    "host": "York",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Glenbard East",
+    "b": "Lyons",
+    "host": "York",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Lake Zurich",
+    "b": "Wheaton St. Francis",
+    "host": "York",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Batavia",
+    "b": "Metamora",
+    "host": "York",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Hinsdale South",
+    "b": "Chicago St. Patrick",
+    "host": "York",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Lake Forest",
+    "b": "Andrew",
+    "host": "York",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Highland Park",
+    "b": "Oswego",
+    "host": "York",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Palatine",
+    "b": "Glenbrook South",
+    "host": "York",
+    "id": "G8",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Glenbard West",
+    "b": "Lemont",
+    "host": "York",
+    "id": "G9",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Conant",
+    "b": "Chicago Perspectives-Leadership",
+    "host": "York",
+    "id": "G10",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Rolling Meadows",
+    "b": "Riverside-Brookfield",
+    "host": "York",
+    "id": "G11",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Metea Valley",
+    "b": "Bolingbrook",
+    "host": "York",
+    "id": "G12",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Nazareth",
+    "b": "Chicago St. Ignatius",
+    "host": "York",
+    "id": "G13",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Sandburg",
+    "b": "Glenbard North",
+    "host": "York",
+    "id": "G14",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Fenwick",
+    "b": "Wheaton North",
+    "host": "York",
+    "id": "G15",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-26",
+    "a": "Stagg",
+    "b": "York",
+    "host": "York",
+    "id": "G16",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-bloomington-normal-holiday-tournament-small-schools",
+  "name": "Bloomington-Normal holiday tournament (small schools)",
+  "short": "Bloomington-Normal holiday tournament (small schools)",
+  "host": "Bloomington-Normal",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Bloomington Central Catholic",
+    "b": "Fieldcrest",
+    "host": "Bloomington-Normal",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago North Lawndale",
+    "b": "Pecatonica",
+    "host": "Bloomington-Normal",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Rochester",
+    "b": "Joliet Catholic",
+    "host": "Bloomington-Normal",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago Hope Academy",
+    "b": "Memphis (TN.) Lausanne",
+    "host": "Bloomington-Normal",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Quincy Notre Dame",
+    "b": "Rock Falls",
+    "host": "Bloomington-Normal",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "McNamara",
+    "b": "El Paso-Gridley",
+    "host": "Bloomington-Normal",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Tri-Valley",
+    "b": "Rockford Lutheran",
+    "host": "Bloomington-Normal",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "St. Joseph-Ogden",
+    "b": "Franklin Road (TN.)",
+    "host": "Bloomington-Normal",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-bloomington-normal-holiday-tournament-large-schools",
+  "name": "Bloomington-Normal holiday tournament (large schools)",
+  "short": "Bloomington-Normal holiday tournament (large schools)",
+  "host": "Bloomington-Normal",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "St. Laurence",
+    "b": "Normal West",
+    "host": "Bloomington-Normal",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago Prosser",
+    "b": "Dunlap",
+    "host": "Bloomington-Normal",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Lincoln-Way East",
+    "b": "Normal U-High",
+    "host": "Bloomington-Normal",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Normal Community",
+    "b": "Chicago Perspectives-MS",
+    "host": "Bloomington-Normal",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Sacred Heart-Griffin",
+    "b": "Mundelein",
+    "host": "Bloomington-Normal",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Mahomet-Seymour",
+    "b": "Rockford Guilford",
+    "host": "Bloomington-Normal",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Peoria",
+    "b": "Harlem",
+    "host": "Bloomington-Normal",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Wheaton-Warrenville South",
+    "b": "Chatham Glenwood",
+    "host": "Bloomington-Normal",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-centralia-holiday-tournament",
+  "name": "Centralia holiday tournament",
+  "short": "Centralia holiday tournament",
+  "host": "Centralia",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Chicago King",
+    "b": "Cahokia",
+    "host": "Centralia",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Belleville West",
+    "b": "Champaign Central",
+    "host": "Centralia",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Evanston",
+    "b": "Waterloo",
+    "host": "Centralia",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Collierville (TN.)",
+    "b": "Marion",
+    "host": "Centralia",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Hardin Academy (TN.)",
+    "b": "St. Louis (MO.) Miller Career Academy",
+    "host": "Centralia",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago Marist",
+    "b": "Lewisburg (MS.)",
+    "host": "Centralia",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Centralia",
+    "b": "University City (MO.)",
+    "host": "Centralia",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Memphis HEA (TN.)",
+    "b": "Alton",
+    "host": "Centralia",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-collinsville-holiday-tournament",
+  "name": "Collinsville holiday tournament",
+  "short": "Collinsville holiday tournament",
+  "host": "Collinsville",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Granite City",
+    "b": "Pattonville (MO.)",
+    "host": "Collinsville",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "McCluer North (MO.)",
+    "b": "Triad",
+    "host": "Collinsville",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Mt. Vernon",
+    "b": "Belleville East",
+    "host": "Collinsville",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Decatur MacArthur",
+    "b": "Belleville Althoff",
+    "host": "Collinsville",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "O'Fallon",
+    "b": "Lincoln",
+    "host": "Collinsville",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Collinsville",
+    "b": "Carbondale",
+    "host": "Collinsville",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Quincy",
+    "b": "Rockford East",
+    "host": "Collinsville",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Principia (MO.)",
+    "b": "Decatur Eisenhower",
+    "host": "Collinsville",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-dekalb-holiday-tournament",
+  "name": "DeKalb holiday tournament",
+  "short": "DeKalb holiday tournament",
+  "host": "DeKalb",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "DeKalb",
+    "b": "Streamwood",
+    "host": "DeKalb",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Ridgewood",
+    "b": "Lincoln-Way West",
+    "host": "DeKalb",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Rock Island",
+    "b": "Dundee-Crown",
+    "host": "DeKalb",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Wheaton Academy",
+    "b": "Springfield Southeast",
+    "host": "DeKalb",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "East Moline",
+    "b": "Chicago Intrinsic-Downtown",
+    "host": "DeKalb",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Hononegah",
+    "b": "New Lenox Providence",
+    "host": "DeKalb",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Galesburg",
+    "b": "Belvidere North",
+    "host": "DeKalb",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago Brother Rice",
+    "b": "Naperville Central",
+    "host": "DeKalb",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-hinsdale-central-holiday-tournament",
+  "name": "Hinsdale Central holiday tournament",
+  "short": "Hinsdale Central holiday tournament",
+  "host": "Hinsdale Central",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Oswego East",
+    "b": "St. Charles East",
+    "host": "Hinsdale Central",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Schaumburg",
+    "b": "Chicago Lane",
+    "host": "Hinsdale Central",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Plainfield East",
+    "b": "Maine South",
+    "host": "Hinsdale Central",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Hinsdale Central",
+    "b": "Lincoln-Way Central",
+    "host": "Hinsdale Central",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Neuqua Valley",
+    "b": "Auburn",
+    "host": "Hinsdale Central",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Niles North",
+    "b": "Waubonsie Valley",
+    "host": "Hinsdale Central",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Maine South",
+    "b": "Oswego East",
+    "host": "Hinsdale Central",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Chicago Lane",
+    "b": "St. Charles East",
+    "host": "Hinsdale Central",
+    "id": "G8",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Hinsdale Central",
+    "b": "Schaumburg",
+    "host": "Hinsdale Central",
+    "id": "G9",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Lincoln-Way Central",
+    "b": "Plainfield East",
+    "host": "Hinsdale Central",
+    "id": "G10",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-lamoille-holiday-tournament",
+  "name": "LaMoille holiday tournament",
+  "short": "LaMoille holiday tournament",
+  "host": "LaMoille",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Leland",
+    "b": "Polo",
+    "host": "LaMoille",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Amboy",
+    "b": "LaMoille",
+    "host": "LaMoille",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Galva",
+    "b": "Lowpoint-Washburn",
+    "host": "LaMoille",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Wethersfield",
+    "b": "Putnam County",
+    "host": "LaMoille",
+    "id": "G4",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-chicago-manley-holiday-tournament",
+  "name": "Chicago Manley holiday tournament",
+  "short": "Chicago Manley holiday tournament",
+  "host": "Chicago Manley",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Pool play: every pool game is listed.",
+  "simulate": true,
+  "kind": "rr",
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Chicago Tech",
+    "b": "Chicago Phoenix",
+    "host": "Chicago Manley",
+    "id": "G1",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago DRW Prep",
+    "b": "Chicago Englewood",
+    "host": "Chicago Manley",
+    "id": "G2",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago Manley",
+    "b": "Chicago Horizon-McKinley",
+    "host": "Chicago Manley",
+    "id": "G3",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Chicago Horizon-McKinley",
+    "b": "Chicago Englewood",
+    "host": "Chicago Manley",
+    "id": "G4",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Chicago Tech",
+    "b": "Chicago DRW Prep",
+    "host": "Chicago Manley",
+    "id": "G5",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Chicago Manley",
+    "b": "Chicago Phoenix",
+    "host": "Chicago Manley",
+    "id": "G6",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-30",
+    "a": "Chicago Englewood",
+    "b": "Chicago Phoenix",
+    "host": "Chicago Manley",
+    "id": "G7",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-30",
+    "a": "Chicago DRW Prep",
+    "b": "Chicago Horizon-McKinley",
+    "host": "Chicago Manley",
+    "id": "G8",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-30",
+    "a": "Chicago Manley",
+    "b": "Chicago Tech",
+    "host": "Chicago Manley",
+    "id": "G9",
+    "round": "Pool play"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-north-boone-holiday-tournament",
+  "name": "North Boone holiday tournament",
+  "short": "North Boone holiday tournament",
+  "host": "North Boone",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "DePue",
+    "b": "North Boone",
+    "host": "North Boone",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "North Boone",
+    "b": "Zion-Benton",
+    "host": "North Boone",
+    "id": "G2",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-pekin-holiday-tournament",
+  "name": "Pekin holiday tournament",
+  "short": "Pekin holiday tournament",
+  "host": "Pekin",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Peoria Richwoods",
+    "b": "Chicago Washington",
+    "host": "Pekin",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Springfield",
+    "b": "Chicago Crane",
+    "host": "Pekin",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago Mt. Carmel",
+    "b": "Minooka",
+    "host": "Pekin",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "East Peoria",
+    "b": "Roselle Lake Park",
+    "host": "Pekin",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago Leo",
+    "b": "Morton",
+    "host": "Pekin",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Plainfield South",
+    "b": "Moline",
+    "host": "Pekin",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Pekin",
+    "b": "Oak Lawn",
+    "host": "Pekin",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Springfield Lanphier",
+    "b": "Chicago Simeon",
+    "host": "Pekin",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-pontiac-holiday-tournament",
+  "name": "Pontiac holiday tournament",
+  "short": "Pontiac holiday tournament",
+  "host": "Pontiac",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Bloom",
+    "b": "Bloomington",
+    "host": "Pontiac",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Benet",
+    "b": "Danville",
+    "host": "Pontiac",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "DePaul Prep",
+    "b": "St. Charles North",
+    "host": "Pontiac",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "New Trier",
+    "b": "Oak Park-River Forest",
+    "host": "Pontiac",
+    "id": "G4",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Lockport",
+    "b": "Joliet West",
+    "host": "Pontiac",
+    "id": "G5",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Chicago Curie",
+    "b": "Plainfield North",
+    "host": "Pontiac",
+    "id": "G6",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Pontiac",
+    "b": "West Aurora",
+    "host": "Pontiac",
+    "id": "G7",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Homewood-Flossmoor",
+    "b": "Peoria Manual",
+    "host": "Pontiac",
+    "id": "G8",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-sherrard-holiday-tournament",
+  "name": "Sherrard holiday tournament",
+  "short": "Sherrard holiday tournament",
+  "host": "Sherrard",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "East Dubuque",
+    "b": "Cambridge Ridgewood",
+    "host": "Sherrard",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Annawan",
+    "b": "Peoria Notre Dame",
+    "host": "Sherrard",
+    "id": "G2",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Byron",
+    "b": "Eastland",
+    "host": "Sherrard",
+    "id": "G3",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Sherrard",
+    "b": "Rock Island Alleman",
+    "host": "Sherrard",
+    "id": "G4",
+    "round": "First round"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-taylorville-holiday-tournament",
+  "name": "Taylorville holiday tournament",
+  "short": "Taylorville holiday tournament",
+  "host": "Taylorville",
+  "dates": "Starts Dec. 28, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Pool play: every pool game is listed.",
+  "simulate": true,
+  "kind": "rr",
+  "games": [
+   {
+    "date": "2026-12-28",
+    "a": "Limestone",
+    "b": "Jacksonville",
+    "host": "Taylorville",
+    "id": "G1",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Glenbard South",
+    "b": "Sterling",
+    "host": "Taylorville",
+    "id": "G2",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Mt. Zion",
+    "b": "Riverton",
+    "host": "Taylorville",
+    "id": "G3",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-28",
+    "a": "Taylorville",
+    "b": "Chicago Comer",
+    "host": "Taylorville",
+    "id": "G4",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Riverton",
+    "b": "Jacksonville",
+    "host": "Taylorville",
+    "id": "G5",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Mt. Zion",
+    "b": "Limestone",
+    "host": "Taylorville",
+    "id": "G6",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Glenbard South",
+    "b": "Chicago Comer",
+    "host": "Taylorville",
+    "id": "G7",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Sterling",
+    "b": "Taylorville",
+    "host": "Taylorville",
+    "id": "G8",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Jacksonville",
+    "b": "Mt. Zion",
+    "host": "Taylorville",
+    "id": "G9",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Chicago Comer",
+    "b": "Sterling",
+    "host": "Taylorville",
+    "id": "G10",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Limestone",
+    "b": "Riverton",
+    "host": "Taylorville",
+    "id": "G11",
+    "round": "Pool play"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Taylorville",
+    "b": "Glenbard South",
+    "host": "Taylorville",
+    "id": "G12",
+    "round": "Pool play"
+   }
+  ]
+ },
+ {
+  "slug": "hsb-arthur-okaw-christian-holiday-tournament",
+  "name": "Arthur Okaw Christian holiday tournament",
+  "short": "Arthur Okaw Christian holiday tournament",
+  "host": "Arthur Okaw Christian",
+  "dates": "Starts Dec. 29, 2026",
+  "source": "https://www.hsbball.com/schedules.html",
+  "format": "Only the first-round and pool games with both teams named are listed so far.",
+  "simulate": false,
+  "games": [
+   {
+    "date": "2026-12-29",
+    "a": "Christian Liberty",
+    "b": "Arthur Okaw Christian",
+    "host": "Arthur Okaw Christian",
+    "id": "G1",
+    "round": "First round"
+   },
+   {
+    "date": "2026-12-29",
+    "a": "Westlake Christian",
+    "b": "Hope Christian",
+    "host": "Arthur Okaw Christian",
+    "id": "G2",
+    "round": "First round"
+   }
+  ]
+ }
+]

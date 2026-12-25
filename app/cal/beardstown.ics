@@ -60,4 +60,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-bea
  rdstown-at-petersburg-porta
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-beardstown-at-tremont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Beardstown vs. Tremont
+DESCRIPTION:Forecast: Tremont 95% to win\, by about 26 (projected Tremont 6
+ 8\, Beardstown 42). Ratings through Dec. 23. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-26-beardstown-at-tremont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-bea
+ rdstown-at-tremont
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

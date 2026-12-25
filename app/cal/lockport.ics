@@ -144,4 +144,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-yor
  kville-christian-at-lockport
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-joliet-west-at-lockport@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Joliet West vs. Lockport
+DESCRIPTION:Forecast: Lockport 87% to win\, by about 17 (projected Lockport
+  63\, Joliet West 47). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-28-joliet-west-at-lockport
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-jol
+ iet-west-at-lockport
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

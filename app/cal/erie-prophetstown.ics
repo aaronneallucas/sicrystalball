@@ -84,4 +84,32 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-wes
  t-carroll-at-erie-prophetstown
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-united-at-erie-prophetstown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:United at Erie-Prophetstown
+DESCRIPTION:Forecast: Erie-Prophetstown 77% to win\, by about 10 (projected
+  Erie-Prophetstown 62\, United 52). Ratings through Dec. 23. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2026-12-26-united-at-erie-prop
+ hetstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-uni
+ ted-at-erie-prophetstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-riverdale-at-erie-prophetstown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Riverdale at Erie-Prophetstown
+DESCRIPTION:Forecast: Riverdale 65% to win\, by about 5 (projected Erie-Pro
+ phetstown 57\, Riverdale 62). Ratings through Dec. 23. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-26-riverdale-at-erie-prophet
+ stown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-riv
+ erdale-at-erie-prophetstown
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

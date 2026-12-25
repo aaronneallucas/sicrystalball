@@ -154,4 +154,19 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
  cago-christ-the-king-at-chicago-brother-rice
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-naperville-central-at-chicago-brother-rice@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Naperville Central vs. Chicago Brother Rice
+DESCRIPTION:Forecast: Chicago Brother Rice 94% to win\, by about 24 (projec
+ ted Chicago Brother Rice 64\, Naperville Central 40). Ratings through Dec.
+  23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-n
+ aperville-central-at-chicago-brother-rice
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-nap
+ erville-central-at-chicago-brother-rice
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -72,4 +72,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-dun
  lap-at-rock-island
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-dunlap-at-chicago-prosser@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Dunlap vs. Chicago Prosser
+DESCRIPTION:Forecast: Dunlap 83% to win\, by about 14 (projected Chicago Pr
+ osser 47\, Dunlap 60). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-28-dunlap-at-chicago-prosser
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dun
+ lap-at-chicago-prosser
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

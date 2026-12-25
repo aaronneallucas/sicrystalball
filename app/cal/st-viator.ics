@@ -193,4 +193,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-fre
  md-at-st-viator
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-niles-notre-dame-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Niles Notre Dame vs. St. Viator
+DESCRIPTION:Forecast: St. Viator 57% to win\, by about 2 (projected St. Via
+ tor 55\, Niles Notre Dame 52). Ratings through Dec. 23. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-26-niles-notre-dame-at-st-v
+ iator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-nil
+ es-notre-dame-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

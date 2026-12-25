@@ -146,4 +146,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
  cago-taft-at-metea-valley
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-bolingbrook-at-metea-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Bolingbrook vs. Metea Valley
+DESCRIPTION:Forecast: Bolingbrook 91% to win\, by about 21 (projected Metea
+  Valley 50\, Bolingbrook 70). Ratings through Dec. 23. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-26-bolingbrook-at-metea-vall
+ ey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-bol
+ ingbrook-at-metea-valley
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

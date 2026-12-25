@@ -99,6 +99,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-nor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-28-franklin-road-tn-at-st-joseph-ogden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Franklin Road (TN.) vs. St. Joseph-Ogden
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-franklin-road-tn-at-st-joseph-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-fra
+ nklin-road-tn-at-st-joseph-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-05-st-joseph-ogden-at-williamsville@sicrystalball
 DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105

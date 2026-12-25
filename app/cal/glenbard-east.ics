@@ -133,4 +133,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-wes
  t-chicago-at-glenbard-east
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-lyons-at-glenbard-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Lyons vs. Glenbard East
+DESCRIPTION:Forecast: Lyons 99% to win\, by about 44 (projected Glenbard Ea
+ st 34\, Lyons 78). Ratings through Dec. 23. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-26-lyons-at-glenbard-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-lyo
+ ns-at-glenbard-east
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

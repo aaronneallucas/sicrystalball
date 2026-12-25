@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wethersfield basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-wethersfield-at-putnam-county@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Putnam County 43\, Wethersfield 40
+DESCRIPTION:Wethersfield at Putnam County https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-23-wethersfield-at-putnam-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-wet
+ hersfield-at-putnam-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-wethersfield-at-taylor-ridge-rockridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Taylor Ridge-Rockridge 60\, Wethersfield 39
+DESCRIPTION:Wethersfield at Taylor Ridge-Rockridge https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-11-27-wethersfield-at-taylor-ridge-r
+ ockridge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-wet
+ hersfield-at-taylor-ridge-rockridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-putnam-county-at-wethersfield@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Putnam County vs. Wethersfield
+DESCRIPTION:Forecast: Wethersfield 53% to win\, by about 1 (projected Wethe
+ rsfield 49\, Putnam County 48). Ratings through Dec. 23. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-28-putnam-county-at-wether
+ sfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-put
+ nam-county-at-wethersfield
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

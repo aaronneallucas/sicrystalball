@@ -99,4 +99,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
  cago-christian-at-illiana-christian-in
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-chicago-christian-at-elmwood-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chicago Christian vs. Elmwood Park
+DESCRIPTION:Forecast: Chicago Christian 76% to win\, by about 10 (projected
+  Elmwood Park 48\, Chicago Christian 57). Ratings through Dec. 23. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chicago-chris
+ tian-at-elmwood-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chi
+ cago-christian-at-elmwood-park
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

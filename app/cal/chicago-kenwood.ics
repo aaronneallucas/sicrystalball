@@ -147,4 +147,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
  cago-crane-at-chicago-kenwood
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-unity-christian-christ-the-king-tournament-at-chicago-k
+ enwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Unity Christian (Christ the King tournament) vs. Chicago Kenwood
+DESCRIPTION:Forecast: Chicago Kenwood 89% to win\, by about 18 (projected C
+ hicago Kenwood 66\, Unity Christian (Christ the King tournament) 49). Rati
+ ngs through Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#g
+ ame-2026-12-26-unity-christian-christ-the-king-tournament-at-chicago-kenwo
+ od
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-uni
+ ty-christian-christ-the-king-tournament-at-chicago-kenwood
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

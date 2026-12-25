@@ -144,4 +144,16 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-nil
  es-west-at-loyola
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-27-gateway-charter-fl-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Gateway Charter (FL.) vs. Loyola
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-27-gateway-charter-fl-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-27-gat
+ eway-charter-fl-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -156,4 +156,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-mai
  ne-south-at-neuqua-valley
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-auburn-at-neuqua-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Auburn vs. Neuqua Valley
+DESCRIPTION:Forecast: Neuqua Valley 98% to win\, by about 33 (projected Neu
+ qua Valley 75\, Auburn 42). Ratings through Dec. 23. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-28-auburn-at-neuqua-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-aub
+ urn-at-neuqua-valley
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

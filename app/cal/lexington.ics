@@ -84,4 +84,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-str
  eator-woodland-at-lexington
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-princeton-at-lexington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Princeton vs. Lexington
+DESCRIPTION:Forecast: Lexington 80% to win\, by about 12 (projected Lexingt
+ on 63\, Princeton 51). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-26-princeton-at-lexington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-pri
+ nceton-at-lexington
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

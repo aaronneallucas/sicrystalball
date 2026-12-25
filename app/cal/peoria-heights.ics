@@ -85,4 +85,18 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-peo
  ria-heights-at-east-dubuque
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-bushnell-prairie-city-at-peoria-heights@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Bushnell-Prairie City vs. Peoria Heights
+DESCRIPTION:Forecast: Peoria Heights 98% to win\, by about 33 (projected Pe
+ oria Heights 74\, Bushnell-Prairie City 42). Ratings through Dec. 23. http
+ s://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-bushnell-p
+ rairie-city-at-peoria-heights
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-bus
+ hnell-prairie-city-at-peoria-heights
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

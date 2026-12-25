@@ -133,4 +133,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-kan
  eland-at-wheaton-warrenville-south
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-kaneland-at-northridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Kaneland vs. Northridge
+DESCRIPTION:Forecast: Kaneland 50% to win\, by about 0 (projected Northridg
+ e 56\, Kaneland 56). Ratings through Dec. 23. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-26-kaneland-at-northridge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-kan
+ eland-at-northridge
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -73,4 +73,17 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-roc
  kford-east-at-burlington-central
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-rockford-east-at-quincy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Rockford East vs. Quincy
+DESCRIPTION:Forecast: Rockford East 59% to win\, by about 3 (projected Quin
+ cy 60\, Rockford East 63). Ratings through Dec. 23. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-28-rockford-east-at-quincy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-roc
+ kford-east-at-quincy
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

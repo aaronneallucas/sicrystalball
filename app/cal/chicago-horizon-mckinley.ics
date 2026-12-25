@@ -121,4 +121,47 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
  cago-wolcott-at-chicago-horizon-mckinley
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-28-chicago-horizon-mckinley-at-chicago-manley@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Chicago Horizon-McKinley at Chicago Manley
+DESCRIPTION:Forecast: Chicago Horizon-McKinley 75% to win\, by about 9 (pro
+ jected Chicago Manley 55\, Chicago Horizon-McKinley 64). Ratings through D
+ ec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-2
+ 8-chicago-horizon-mckinley-at-chicago-manley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
+ cago-horizon-mckinley-at-chicago-manley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-29-chicago-englewood-at-chicago-horizon-mckinley@sicrystal
+ ball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Chicago Englewood vs. Chicago Horizon-McKinley
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-29-chicago-englewood-at-chicago-horizon-mckinley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-chi
+ cago-englewood-at-chicago-horizon-mckinley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-30-chicago-horizon-mckinley-at-chicago-drw-prep@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Chicago Horizon-McKinley vs. Chicago DRW Prep
+DESCRIPTION:Forecast: Chicago Horizon-McKinley 96% to win\, by about 28 (pr
+ ojected Chicago DRW Prep 43\, Chicago Horizon-McKinley 71). Ratings throug
+ h Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-1
+ 2-30-chicago-horizon-mckinley-at-chicago-drw-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-30-chi
+ cago-horizon-mckinley-at-chicago-drw-prep
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

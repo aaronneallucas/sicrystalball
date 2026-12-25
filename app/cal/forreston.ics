@@ -72,4 +72,31 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-for
  reston-at-dakota
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-forreston-at-knoxville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Forreston vs. Knoxville
+DESCRIPTION:Forecast: Forreston 92% to win\, by about 22 (projected Knoxvil
+ le 45\, Forreston 66). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-26-forreston-at-knoxville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-for
+ reston-at-knoxville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-26-sterling-newman-at-forreston@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Sterling Newman vs. Forreston
+DESCRIPTION:Forecast: Sterling Newman 75% to win\, by about 9 (projected Fo
+ rreston 52\, Sterling Newman 62). Ratings through Dec. 23. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-26-sterling-newman-at-fo
+ rreston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ste
+ rling-newman-at-forreston
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
