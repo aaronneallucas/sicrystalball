@@ -435,6 +435,7 @@ footer a{color:inherit}
     <button type="button" role="tab" data-ab="data" aria-selected="false">The data</button>
     <button type="button" role="tab" data-ab="test" aria-selected="false">Testing</button>
     <button type="button" role="tab" data-ab="limits" aria-selected="false">Limits</button>
+    <button type="button" role="tab" data-ab="settings" aria-selected="false">Settings</button>
   </div>
 
   <!-- ===================== HOW IT WORKS ===================== -->
@@ -622,6 +623,8 @@ footer a{color:inherit}
       <details><summary>Could it add injuries or rosters later?</summary><p>Only with reliable lineup data for every game, which isn't available for high school teams here. Without it, a rule for injuries would be guesswork.</p></details>
     </div>
   </div>
+  <!-- ===================== SETTINGS ===================== -->
+  <div class="abp" data-ap="settings" hidden><div id="setBody"></div></div>
 </div></section>
 <div id="tip" role="tooltip" hidden></div>
 <footer>Aaron's Crystal Ball: forecasts for Southern Illinois high school boys basketball. Scores and schedules from A Baseline View (abaselineview.com) and Section 618. Forecasts are estimates, not guarantees. Not affiliated with the IHSA, A Baseline View, the Chicago Sun-Times, hsbball.com, Section 618, any conference or any school.<br><span class="lic">All content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>: you may share and adapt it, with credit to Aaron's Crystal Ball.</span></footer>
@@ -2541,6 +2544,7 @@ function cardTables() {
   CARD_Q = 0;
   if (!isM()) return;
   for (const t of document.querySelectorAll("main table, section table")) {
+    if (t.closest(".viewx")) continue; // résumé and scouting tables stay compact tables
     if (!t.classList.contains("mcard")) t.classList.add("mcard");
     const head = t.tHead?.rows[0]; if (!head) continue;
     if (head.cells[0]?.textContent.trim() === "#") t.classList.add("rk");
@@ -3044,6 +3048,187 @@ function addShareBar() {
   const bar = shareBar(h, !!modelFor(h));
   anchor ? anchor.insertAdjacentHTML("afterend", bar) : host.insertAdjacentHTML("afterbegin", bar);
 }
+
+// ---------- Views (fan, coach, student) and Settings ----------
+// The view changes what's added to team, game and tournament pages; the data is the same. Saved on this device;
+// a link can set it with ?view=coach or ?view=student.
+const VIEWS = [["fan", "Fan", "Forecasts, scores and standings, as they are."], ["coach", "Coach", "Adds a printable seeding résumé to team pages and a scouting report to game pages."], ["student", "Student", "Explains each number in plain language, with tap-to-define words. Good for class."]];
+(() => { const v = new URLSearchParams(location.search).get("view"); if (VIEWS.some(x => x[0] === v)) store.set("cb:view", v); })();
+const viewNow = () => store.get("cb:view", "fan"), chanceStyle = () => store.get("cb:chance", "pct");
+const viewName = () => (VIEWS.find(x => x[0] === viewNow()) || VIEWS[0])[1];
+function setView(v) { store.set("cb:view", v); document.documentElement.dataset.view = v; for (const x of document.querySelectorAll(".viewx")) x.remove(); addViewExtras(); }
+document.documentElement.dataset.view = viewNow();
+// chances, written as "8 in 10" when the reader prefers that
+const inTen = p => { const k = Math.round(p * 10); return k <= 0 ? "less than 1 in 10" : k >= 10 ? "nearly 10 in 10" : `about ${k} in 10`; };
+const chanceTxt = p => chanceStyle() === "ten" ? inTen(p) : pctS(p);
+function renderSettings() {
+  const favs = [...FAVS].sort();
+  $("setBody").innerHTML = `
+    <h3>View</h3><p class="note" style="margin:0 0 8px">Pick who you are. It changes what's added to team, game and tournament pages; the forecasts don't change.</p>
+    <div class="setviews" role="radiogroup" aria-label="View">${VIEWS.map(([k, n, d]) => `<button type="button" role="radio" data-view-set="${k}" aria-checked="${viewNow() === k}"><b>${n}</b><span>${d}</span></button>`).join("")}</div>
+    <p class="note" style="margin:8px 0 0">To send someone straight into a view, add <code>?view=coach</code> or <code>?view=student</code> to a link, like <span style="user-select:all;word-break:break-all">${SITE}?view=student#team-benton</span></p>
+    <h3>Appearance</h3>
+    <div class="seg setseg" role="group" aria-label="Appearance">${[["auto", "Match device"], ["light", "Light"], ["dark", "Dark"]].map(([k, n]) => `<button type="button" data-theme-set2="${k}" aria-pressed="${themeNow() === k}">${n}</button>`).join("")}</div>
+    <h3>Show chances as</h3>
+    <div class="seg setseg" role="group" aria-label="Show chances as">${[["pct", "Percent (80%)"], ["ten", "Out of 10 (8 in 10)"]].map(([k, n]) => `<button type="button" data-chance-set="${k}" aria-pressed="${chanceStyle() === k}">${n}</button>`).join("")}</div>
+    <p class="note" style="margin:6px 0 0">Used in the explanations that Student view adds.</p>
+    <h3>Starred teams</h3>
+    ${favs.length ? `<ul class="setfavs">${favs.map(t => `<li><a href="#${tslug(t)}">${esc(t)}</a><button type="button" data-unfav="${esc(t)}" aria-label="Unstar ${esc(t)}">Remove</button></li>`).join("")}</ul>` : `<p class="note" style="margin:0">None yet. Tap ☆ on a team to put its games first on Next games.</p>`}
+    <h3>Saved on this device</h3><p class="note" style="margin:0 0 8px">Your view, appearance, chance style and stars are kept in this browser only. Nothing is sent anywhere.</p>
+    <button type="button" id="setReset">Reset all settings</button>`;
+}
+document.addEventListener("click", e => {
+  const v = e.target.closest("[data-view-set]"), th = e.target.closest("[data-theme-set2]"), ch = e.target.closest("[data-chance-set]"), uf = e.target.closest("[data-unfav]"), go = e.target.closest("[data-go-settings]");
+  if (v) { setView(v.dataset.viewSet); renderSettings(); }
+  else if (th) { setTheme(th.dataset.themeSet2); paintThemeBtn(); renderSettings(); }
+  else if (ch) { store.set("cb:chance", ch.dataset.chanceSet); renderSettings(); }
+  else if (uf) { toggleFav(uf.dataset.unfav); renderSettings(); renderGames(); }
+  else if (e.target.id === "setReset") { if (!confirm("Reset your view, appearance, chance style and starred teams?")) return; for (const k of ["cb:view", "cb:theme", "cb:chance", "cb:favs"]) { try { localStorage.removeItem(k); } catch (x) {} } FAVS = new Set(); setTheme("auto"); paintThemeBtn(); setView("fan"); renderSettings(); renderGames(); }
+  else if (go) { e.preventDefault(); location.hash = "about"; setTimeout(() => document.querySelector('[data-ab="settings"]')?.click(), 50); }
+  else if (e.target.closest('[data-ab="settings"]')) renderSettings();
+});
+// ---- tap-to-define words (Student view) ----
+const TERMS = {
+  rating: ["Rating", "One number for how strong a team is, based on every score this season. An average team is 1500. Every 20 points is worth about 1 point on the scoreboard, so a 1600 team should beat a 1500 team by about 5 on a neutral floor."],
+  probability: ["Chance to win (probability)", "How often something would happen if you could repeat it many times. An 80% chance means that out of 10 games like this one, the team would win about 8 and lose about 2."],
+  favorite: ["Favorite and underdog", "The favorite is the team with the better chance to win; the underdog is the other one. When the underdog wins, it's called an upset."],
+  margin: ["Predicted margin", "How many points the model expects the winner to win by. Real games land about 12 to 13 points away from the prediction on average, so it's a best guess, not a promise."],
+  home: ["Home-court edge", "Playing at home helps a little. In Southern Illinois results it's worth about 1 point, smaller than most people expect."],
+  sim: ["Simulation", "The computer plays out every remaining game 10,000 times, using each team's chance to win. Counting how often a team finishes first in those runs gives its chance to win."],
+  sos: ["Strength of schedule", "How good a team's opponents have been, on average. Beating good teams says more than beating weak ones, and the rating takes that into account."],
+  rank: ["Rank", "Where a team's rating falls among the teams with at least 3 games in the data. #1 has the highest rating."],
+  upset: ["Upset", "When the underdog wins. An upset doesn't mean the forecast was broken: a team with a 20% chance should still win about 1 game in 5."],
+};
+const term = (k, txt) => `<button type="button" class="term" data-term="${k}">${esc(txt || TERMS[k][0].toLowerCase())}</button>`;
+document.addEventListener("click", e => { const b = e.target.closest("[data-term]"); if (!b) return; e.preventDefault(); const [h, d] = TERMS[b.dataset.term]; openSheet(`<h3 style="margin:0 0 8px">${esc(h)} <button type="button" data-close>Done</button></h3><p style="margin:0">${esc(d)}</p>`); });
+const viewPill = () => `<p class="viewpill viewx">${esc(viewName())} view · <a href="#about" data-go-settings>change</a></p>`;
+// ---- Student view boxes ----
+function gameForecast(e) {
+  const pre = e.vs.filter(v => v.data_through < e.date && v.rated);
+  const f = pre[pre.length - 1] || (e.pre ? {home: e.home, p: e.pre.p, margin: e.pre.sp.m} : e.vs[e.vs.length - 1]);
+  if (!f) return null;
+  return {ph: f.home === e.home ? f.p : 1 - f.p, mg: f.home === e.home ? f.margin : -f.margin};
+}
+function studentGame(id) {
+  const e = GAMES.get(id); if (!e) return ""; const f = gameForecast(e); if (!f) return "";
+  const fav = f.ph >= 0.5 ? e.home : e.away, dog = fav === e.home ? e.away : e.home, pf = Math.max(f.ph, 1 - f.ph), m = Math.abs(f.mg);
+  const odds = Math.max(2, Math.round(1 / (1 - pf)));
+  let out = `<p><b>${esc(fav)}</b> is the ${term("favorite")}, with a ${term("probability", chanceTxt(pf) + " chance")} to win. If these two teams played this game 10 times, ${esc(fav)} would win ${inTen(pf)}${pf < 0.6 ? ", so it's close to a coin flip" : ""}.</p>
+    <p>The ${term("margin", "predicted margin")} is ${esc(fav)} by about ${Math.max(1, Math.round(m))}. It comes from the gap between the two teams' ${term("rating", "ratings")}: every 20 rating points is about 1 point on the scoreboard${e.site === "home" ? `, plus about 1 point of ${term("home", "home-court edge")} for ${esc(e.home)}` : ""}.</p>`;
+  if (e.result) {
+    const g = e.result, hs = g.home === e.home ? g.hs : g.as, as = g.home === e.home ? g.as : g.hs, won = hs > as ? e.home : e.away;
+    out += won === fav ? `<p>${esc(fav)} won, as expected. A favorite like this still loses about 1 game in ${odds}, so the result fits the forecast.</p>`
+      : `<p><b>${esc(dog)} pulled an ${term("upset")}.</b> The forecast gave ${esc(dog)} ${chanceTxt(1 - pf)}, about 1 chance in ${odds}. Upsets like this should happen about that often; if they never did, the forecasts would be too cautious.</p>`;
+  } else out += `<p>${esc(dog)} winning wouldn't mean the forecast was wrong: an underdog like this should win about 1 game in ${odds}.</p>`;
+  return `<div class="explain viewx"><h3>What this means</h3>${out}</div>`;
+}
+function studentTeam(t) {
+  if (!t) return "";
+  const all = Object.keys(R).filter(ranked).sort((a, b) => rating(b) - rating(a)), rank = all.indexOf(t) + 1, r = rating(t), diff = Math.round(r - 1500), pts = Math.round(diff / P.S), [w, l] = seasonRecord(t);
+  const top = all[0], gap = Math.round((rating(top) - r) / P.S);
+  return `<div class="explain viewx"><h3>What this means</h3>
+    <p>${esc(t)}'s ${term("rating")} is <b>${Math.round(r)}</b>. Average is 1500, so the difference is ${diff >= 0 ? diff : "−" + -diff} points. Divide by 20 and ${esc(t)} is about <b>${Math.abs(pts)} point${Math.abs(pts) === 1 ? "" : "s"} ${pts >= 0 ? "better" : "worse"}</b> than an average team on a neutral floor.</p>
+    ${rank ? `<p>That makes ${esc(t)} ${term("rank", "#" + rank)} of ${all.length} teams.${rank > 1 ? ` The #1 team, ${esc(top)}, would be favored by about ${gap} over ${esc(t)} on a neutral floor.` : ""}</p>` : ""}
+    <p>The record is ${w}-${l}, but the rating also looks at <i>who</i> ${esc(t)} played and by how much. That's why two teams with the same record can have different ratings. See ${term("sos", "strength of schedule")}.</p></div>`;
+}
+function studentSim(slug) {
+  const m = simModel(slug); if (!m || !m.rows.length) return "";
+  const r0 = m.rows[0], v = r0.val, nm = r0.name.replace(/ \(\d+-\d+\)$/, ""), lg = m.kicker.startsWith("League");
+  return `<div class="explain viewx"><h3>What this means</h3>
+    <p>The computer played out the rest of ${lg ? "the season" : "the tournament"} 10,000 times, flipping a weighted coin for every game based on each team's chance to win. That's a ${term("sim", "simulation")}.</p>
+    ${v === "✓" ? `<p>${esc(nm)} has already clinched it, so it comes out on top in every run. The ✓ means it's settled.</p>` : `<p>${esc(nm)} ${lg ? "finished first" : "came out on top"} in about ${esc(v.replace(/[<>]/g, ""))} of the runs, so its chance is ${esc(v)}. Every run comes out a little differently, which is why even the favorite doesn't win them all.</p>`}</div>`;
+}
+// ---- Coach view: seeding résumé (team pages) and scouting report (game pages) ----
+const ordN = n => n + ((n % 100 >= 11 && n % 100 <= 13) ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+function resumeData(t) {
+  const all = Object.keys(R).filter(ranked).sort((a, b) => rating(b) - rating(a)), rk = new Map(all.map((x, i) => [x, i + 1]));
+  const gs = D.games.filter(g => g.home === t || g.away === t).sort((a, b) => a.date < b.date ? -1 : 1);
+  const split = {Home: [0, 0], Away: [0, 0], Neutral: [0, 0]};
+  const rows = gs.map(g => {
+    const o = g.home === t ? g.away : g.home, us = g.home === t ? g.hs : g.as, th = g.home === t ? g.as : g.hs;
+    const site = g.site === "home" ? (g.home === t ? "Home" : "Away") : "Neutral", win = us > th, [ow, ol] = seasonRecord(o);
+    split[site][win ? 0 : 1]++;
+    return {date: g.date, o, us, th, site, win, rank: rk.get(o) || null, orec: `${ow}-${ol}`, owin: ow > ol};
+  });
+  const sos = new Map();
+  for (const x of all) { const os = D.games.filter(g => g.home === x || g.away === x).map(g => g.home === x ? g.away : g.home); if (os.length >= 5) sos.set(x, os.reduce((a, o) => a + rating(o), 0) / os.length); }
+  const sosOrder = [...sos.keys()].sort((a, b) => sos.get(b) - sos.get(a));
+  const up = [...versions().values()].filter(vs => vs[0].date > D.updated && (vs[0].home === t || vs[0].away === t)).map(vs => vs[vs.length - 1]).sort(byDate);
+  const sched = D.schedule.filter(s => (s.home === t || s.away === t) && s.date <= D.updated);
+  const have = sched.filter(s => D.games.some(g => g.date === s.date && [g.home, g.away].includes(s.home) && [g.home, g.away].includes(s.away))).length;
+  return {all, rk, rows, split, sosRank: sosOrder.indexOf(t) + 1, sosN: sosOrder.length, up, sched: sched.length, have};
+}
+function resumeHTML(t, forPrint) {
+  const d = resumeData(t), [w, l] = seasonRecord(t), rank = d.rk.get(t);
+  const vw = d.rows.filter(r => r.win && r.owin).length, vl = d.rows.filter(r => !r.win && r.owin).length;
+  const best = d.rows.filter(r => r.win && r.rank).sort((a, b) => a.rank - b.rank)[0];
+  const tiers = [["Top 50", 1, 50], ["51–100", 51, 100], ["101–200", 101, 200], ["201 and below", 201, 1e9]].map(([n, lo, hi]) => [n, d.rows.filter(r => r.rank && r.rank >= lo && r.rank <= hi)]);
+  tiers.push(["Unranked or out of state", d.rows.filter(r => !r.rank)]);
+  const at = r => r.site === "Away" ? "at " : "", nt = r => r.site === "Neutral" ? " (N)" : "";
+  const sp = d.split, conf = SIRR[t] ? `River-to-River, ${SIRR[t]} Division` : leagueTxt(t);
+  const last = d.rows.length ? d.rows[d.rows.length - 1].date : D.updated;
+  return `<div class="resume">
+    <div class="rhead"><div><small>Seeding résumé · ${CUR} boys basketball</small><h3>${esc(t)}</h3><small>${esc(conf || "")}</small></div><small style="text-align:right">Through ${fmt(last)}${forPrint ? `<br>Printed ${fmt(new Date().toISOString().slice(0, 10))}` : ""}</small></div>
+    <div class="rstats">
+      <div><small>Record</small><b>${w}–${l}</b><small>Home ${sp.Home.join("–")} · Away ${sp.Away.join("–")} · Neutral ${sp.Neutral.join("–")}</small></div>
+      <div><small>Rating</small><b>${Math.round(rating(t))}</b><small>${rank ? `${ordN(rank)} of ${d.all.length} rated teams` : "Unranked until 3 games"}</small></div>
+      <div><small>Schedule strength</small><b>${d.sosRank ? ordN(d.sosRank) : "–"}</b><small>${d.sosRank ? `of ${d.sosN} teams with 5+ games` : "Needs 5 games"}</small></div>
+      <div><small>Vs. winning teams</small><b>${vw}–${vl}</b><small>${best ? `Best win: ${esc(best.o)} (#${best.rank})` : "No ranked wins yet"}</small></div>
+    </div>
+    <h4>Results by opponent rank</h4>
+    <table><thead><tr><th>Opponent rank</th><th class="n">Record</th><th>Games</th></tr></thead><tbody>${tiers.filter(x => x[1].length).map(([n, xs]) => { const ww = xs.filter(r => r.win).length; return `<tr><td>${n}</td><td class="n">${ww}–${xs.length - ww}</td><td>${xs.map(r => `${r.win ? "W" : "L"} ${at(r)}${esc(r.o)}`).join(" · ")}</td></tr>`; }).join("")}</tbody></table>
+    <h4>Game log</h4>
+    <table><thead><tr><th>Date</th><th>Opponent</th><th class="n">Opp. record</th><th class="n">Opp. rank</th><th class="n">Result</th></tr></thead><tbody>${d.rows.map(r => `<tr><td style="white-space:nowrap">${short(r.date)}</td><td>${at(r)}${esc(r.o)}${nt(r)}</td><td class="n">${r.orec}</td><td class="n">${r.rank || "–"}</td><td class="n"${r.win ? ' style="font-weight:700"' : ""}>${r.win ? "W" : "L"} ${r.us}–${r.th}</td></tr>`).join("")}</tbody></table>
+    ${d.up.length ? `<h4>Next games</h4><table><thead><tr><th>Date</th><th>Opponent</th><th class="n">Chance to win</th></tr></thead><tbody>${d.up.slice(0, 8).map(f => { const h = f.home === t, o = h ? f.away : f.home, p = h ? f.p : 1 - f.p; return `<tr><td style="white-space:nowrap">${short(f.date)}</td><td>${f.neutral || h ? "vs. " : "at "}${esc(o)}${f.neutral ? " (N)" : ""}</td><td class="n">${pctS(p)}</td></tr>`; }).join("")}</tbody></table>` : ""}
+    <p class="rfoot">Aaron's Crystal Ball · aaronneallucas.github.io/sicrystalball · Ratings are computer estimates from game results, not IHSA rankings. Opponent rank is among ${d.all.length} rated teams; records count games in our data.</p>
+  </div>`;
+}
+const RESUME_CSS = `@page{size:letter;margin:.5in}body{font:10pt/1.35 Arial,Helvetica,sans-serif;color:#111;margin:0;padding:12px}@media print{body{padding:0}}h3{font-size:20pt;margin:0}h4{font-size:11pt;margin:12px 0 4px;border-bottom:1.5px solid #111;padding-bottom:2px}small{display:block;color:#555;font-size:8.5pt}
+.rhead{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #111;padding-bottom:6px}.rstats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}.rstats>div{border:1px solid #bbb;padding:6px 8px}.rstats b{display:block;font-size:15pt}
+table{width:100%;border-collapse:collapse;font-size:9pt}td,th{padding:2px 4px;border-bottom:.5px solid #ccc;text-align:left;vertical-align:top}th{font-weight:normal;color:#555;font-size:8pt}.n{text-align:right;white-space:nowrap}.rfoot{margin-top:12px;font-size:7.5pt;color:#555;border-top:.5px solid #999;padding-top:4px}`;
+function printResume(t) {
+  const w = window.open("", "_blank"); if (!w) { alert("Allow pop-ups for this site to print the résumé."); return; }
+  w.document.write(`<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t)} seeding résumé</title><style>${RESUME_CSS}</style></head><body>${resumeHTML(t, true)}<script>onload=()=>setTimeout(()=>print(),300)<\/script></body></html>`);
+  w.document.close();
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-print-resume]"); if (b) { e.preventDefault(); printResume(b.dataset.printResume); } });
+function coachTeam(t) {
+  if (!t) return "";
+  return `<details class="coachbox viewx" open><summary>Seeding résumé</summary>
+    <div class="calopts" style="margin:8px 0 10px"><button type="button" class="calbtn" data-print-resume="${esc(t)}" style="border:0;cursor:pointer">Print or save as PDF</button></div>${resumeHTML(t, false)}</details>`;
+}
+function coachGame(id) {
+  const e = GAMES.get(id); if (!e) return "";
+  const res = t => D.games.filter(g => (g.home === t || g.away === t) && g.date < e.date).sort((a, b) => a.date < b.date ? 1 : -1);
+  const opps = t => { const m = new Map(); for (const g of res(t)) { const o = g.home === t ? g.away : g.home; if (!m.has(o)) m.set(o, g); } return m; };
+  const line = (t, g) => { const us = g.home === t ? g.hs : g.as, th = g.home === t ? g.as : g.hs; return `${us > th ? "W" : "L"} ${us}–${th}`; };
+  const side = t => {
+    const xs = res(t), sp = {Home: [0, 0], Away: [0, 0], Neutral: [0, 0]}; let pf = 0, pa = 0;
+    for (const g of xs) { const us = g.home === t ? g.hs : g.as, th = g.home === t ? g.as : g.hs; pf += us; pa += th; sp[g.site === "home" ? (g.home === t ? "Home" : "Away") : "Neutral"][us > th ? 0 : 1]++; }
+    return `<div><h4><i class="sw" style="background:${col(t)}"></i> ${esc(t)}</h4><p class="note" style="margin:0 0 6px">${xs.length ? `Scoring ${(pf / xs.length).toFixed(1)}, allowing ${(pa / xs.length).toFixed(1)} · Home ${sp.Home.join("-")}, away ${sp.Away.join("-")}, neutral ${sp.Neutral.join("-")}` : "No games before this one"}</p>
+      ${xs.length ? `<table class="mini"><tbody>${xs.slice(0, 5).map(g => { const o = g.home === t ? g.away : g.home; return `<tr><td style="white-space:nowrap">${short(g.date)}</td><td>${g.site === "home" && g.away === t ? "at " : ""}${esc(o)}</td><td class="n">${line(t, g)}</td></tr>`; }).join("")}</tbody></table>` : ""}</div>`;
+  };
+  const A = opps(e.away), H = opps(e.home), common = [...A.keys()].filter(o => H.has(o) && o !== e.home && o !== e.away);
+  return `<details class="coachbox viewx" open><summary>Scouting report</summary><p class="note" style="margin:6px 0 0">Games before ${short(e.date)}, newest first.</p><div class="scout">${side(e.away)}${side(e.home)}</div>
+    <h4 style="margin-top:12px">Common opponents${common.length ? ` (${common.length})` : ""}</h4>
+    ${common.length ? `<table class="mini"><thead><tr><th>Opponent</th><th class="n">${esc(e.away)}</th><th class="n">${esc(e.home)}</th></tr></thead><tbody>${common.map(o => `<tr><td>${esc(o)}</td><td class="n">${line(e.away, A.get(o))}</td><td class="n">${line(e.home, H.get(o))}</td></tr>`).join("")}</tbody></table>` : `<p class="note">None before this game.</p>`}</details>`;
+}
+function addViewExtras() {
+  const h = location.hash.slice(1), v = viewNow();
+  const host = h.startsWith("game-") ? $("gamebody") : h.startsWith("team-") ? $("teambody") : h.startsWith("sim-") ? $("simbody") : null;
+  if (!host) return;
+  if (v === "fan") { for (const x of host.querySelectorAll(".viewx")) x.remove(); return; }
+  if (host.querySelector(".viewx") && host.dataset.vx === h + v) return;
+  for (const x of host.querySelectorAll(".viewx")) x.remove();
+  let html = "";
+  if (v === "student") html = h.startsWith("game-") ? studentGame(h) : h.startsWith("team-") ? studentTeam(Object.keys(R).find(t => tslug(t) === h)) : studentSim(h.slice(4));
+  else if (h.startsWith("team-")) html = coachTeam(Object.keys(R).find(t => tslug(t) === h));
+  else if (h.startsWith("game-")) html = coachGame(h);
+  if (!html) return;
+  host.dataset.vx = h + v;
+  const after = host.querySelector(":scope > .sharebar") || host.querySelector(":scope > .figs") || host.querySelector(":scope > h2");
+  after ? after.insertAdjacentHTML("afterend", viewPill() + html) : host.insertAdjacentHTML("afterbegin", viewPill() + html);
+}
 // ---- embed mode: ?embed=<key> shows just the live box ----
 function renderEmbed(key) {
   const m = modelFor(key);
@@ -3236,8 +3421,8 @@ function renderAbout() {
 
 const start0 = start;
 const EMBED = new URLSearchParams(location.search).get("embed");
-start = async function () { await start0(); if (EMBED) { renderEmbed(EMBED); return; } setupFilterButtons(); cardTables(); mChrome(); paintThemeBtn(); addShareBar(); };
-addEventListener("hashchange", () => setTimeout(addShareBar, 0));
+start = async function () { await start0(); if (EMBED) { renderEmbed(EMBED); return; } setupFilterButtons(); cardTables(); mChrome(); paintThemeBtn(); addShareBar(); addViewExtras(); };
+addEventListener("hashchange", () => setTimeout(() => { addShareBar(); addViewExtras(); }, 0));
 
 start();
 }
@@ -3423,7 +3608,8 @@ body.inner header.band{display:none}
 </style>
 <style>
 /* ---------- About page ---------- */
-#about .subtabs{margin:14px 0 18px}
+#about .subtabs{margin:14px 0 18px;display:flex;flex-wrap:wrap;width:fit-content;max-width:100%}
+@media (max-width:560px){#about .subtabs button{padding:9px 12px}}
 .abtoc{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 18px;font-size:15px}
 .abtoc a{color:var(--mute)}
 #about h3{font-size:26px;margin:28px 0 8px;scroll-margin-top:70px}
@@ -3479,6 +3665,26 @@ text.halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:r
 .cpy{font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:16px;padding:4px 12px;min-height:30px;background:transparent;color:var(--ink);cursor:pointer}
 @media (min-width:701px) and (max-width:1640px){#dbar .dl a{font-size:13.5px;padding:7px 6px}}
 @media (min-width:701px) and (max-width:980px){#dbar .dl a{font-size:12.5px;padding:6px 4px}#dbar{gap:2px}#dbar .brand{margin-right:4px}}
+.viewpill{font-size:13px;color:var(--mute);margin:0 0 8px}.viewpill a{color:inherit}
+.explain{border:1px solid var(--line);border-left:4px solid var(--focus);background:var(--soft);padding:10px 14px;margin:0 0 16px}.explain h3{margin:0 0 6px;font-size:17px}.explain p{margin:0 0 8px}.explain p:last-child{margin:0}
+.term{display:inline;min-height:0;padding:0;border:0;border-bottom:1.5px dotted currentColor;border-radius:0;background:none;color:inherit;font:inherit;cursor:help}
+.coachbox{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0 0 16px}.coachbox>summary{font-weight:700;cursor:pointer;font-size:17px}
+.resume h3{margin:0;font-size:22px}.resume h4,.coachbox h4{margin:14px 0 4px;font-size:15px}.resume small{display:block;color:var(--mute);font-size:12px}
+.resume .rhead{display:flex;justify-content:space-between;gap:8px;align-items:flex-end;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.resume .rstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-top:10px}.resume .rstats>div{border:1px solid var(--line);border-radius:8px;padding:6px 10px}.resume .rstats b{display:block;font-size:20px}
+.resume table,.coachbox table.mini{width:100%;border-collapse:collapse;font-size:14px}
+.resume td,.resume th,.coachbox .mini td,.coachbox .mini th{padding:4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.resume th,.coachbox .mini th{font-weight:500;color:var(--mute);font-size:12px}.resume .n,.coachbox .n{text-align:right;white-space:nowrap}.rfoot{font-size:12px;color:var(--mute);margin-top:10px}
+.viewx table{font-size:13px!important}@media (max-width:560px){.resume .rstats{grid-template-columns:1fr 1fr}.resume .rstats b{font-size:18px}.resume td,.resume th{padding:3px 2px}}
+.scout{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+#setBody h3{margin:22px 0 6px}#setBody h3:first-child{margin-top:4px}
+.setviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}
+.setviews button{text-align:left;padding:10px 12px;min-height:0;display:block;border:1px solid var(--line);border-radius:10px;background:transparent;cursor:pointer;height:auto}
+.setviews button b{display:block}.setviews button span{font-size:14px;color:var(--mute);line-height:1.4;display:block}
+.setviews button[aria-checked=true]{border:2px solid var(--focus);padding:9px 11px}
+.setseg{display:flex;flex-wrap:wrap;gap:4px;background:var(--soft);padding:4px;border-radius:12px;max-width:520px}.setseg button{flex:1;border:0;background:none;font-weight:600;min-height:40px}
+.setseg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.setfavs{list-style:none;padding:0;margin:0;max-width:520px}.setfavs li{display:flex;justify-content:space-between;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}.setfavs button{min-height:34px;font-size:14px}
 .sharebar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
 .sharebar button{font-size:14px;font-weight:700;border:1px solid var(--line);border-radius:18px;padding:6px 14px;min-height:34px;background:transparent;color:var(--ink);cursor:pointer}
 .sharebar button:hover{background:var(--soft)}
