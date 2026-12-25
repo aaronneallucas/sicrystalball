@@ -3009,18 +3009,40 @@ function embedCode(key) {
     <p class="note" style="margin:12px 0 6px">Preview:</p><iframe src="?embed=${encodeURIComponent(key)}" title="Preview" style="width:100%;height:${h}px;border:1px solid var(--line);border-radius:10px"></iframe>`);
   $("emCopy").addEventListener("click", () => navigator.clipboard?.writeText(code).then(() => $("emCopy").textContent = "Copied"));
 }
-function shareBar(key) { return `<div class="sharebar"><button type="button" data-share="${esc(key)}">Share image</button><button type="button" data-embed="${esc(key)}">Embed</button></div>`; }
+function shareBar(key, withCard) { return `<div class="sharebar" data-key="${esc(key)}"><button type="button" class="sharelink" data-link="${esc(key)}"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:5px"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Share</button>${withCard ? `<button type="button" data-share="${esc(key)}">Share image</button><button type="button" data-embed="${esc(key)}">Embed</button>` : ""}</div>`; }
+// ---- share a link: the phone's share menu where there is one, otherwise a sheet with copy and app links ----
+function linkInfo(key) {
+  const m = modelFor(key), url = SITE + "#" + key;
+  const head = document.querySelector(`#${key.startsWith("game-") ? "gamebody" : key.startsWith("team-") ? "teambody" : "simbody"} h2`)?.textContent.trim();
+  const title = m ? m.title : head || "Aaron's Crystal Ball";
+  const text = m ? `${m.title}: ${m.line}`.replace(/\s+/g, " ").trim() : `${title} on Aaron's Crystal Ball`;
+  return {url, title, text};
+}
+async function shareLink(key) {
+  const {url, title, text} = linkInfo(key);
+  if (navigator.share) { try { await navigator.share({title, text, url}); return; } catch (e) { if (e.name === "AbortError") return; } }
+  const u = encodeURIComponent(url), t = encodeURIComponent(text), both = encodeURIComponent(text + " " + url);
+  openSheet(`<h3 style="margin:0 0 6px">Share this page</h3><p class="note" style="margin:0 0 10px">${esc(text)}</p>
+    <div style="display:flex;gap:8px"><input readonly id="shUrl" value="${esc(url)}" style="flex:1;min-width:0;font-size:14px;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:var(--ink)"><button type="button" class="calbtn" id="shCopy" style="border:0;cursor:pointer">Copy link</button></div>
+    <div class="calopts" style="margin-top:12px">
+      <a class="calbtn" href="sms:?&body=${both}">Text message</a>
+      <a class="calbtn" href="mailto:?subject=${encodeURIComponent(title)}&body=${both}">Email</a>
+      <a class="calbtn" href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener">Facebook</a>
+      <a class="calbtn" href="https://x.com/intent/post?text=${t}&url=${u}" target="_blank" rel="noopener">X</a>
+    </div>`);
+  $("shCopy").addEventListener("click", () => { const done = () => $("shCopy").textContent = "Copied"; navigator.clipboard ? navigator.clipboard.writeText(url).then(done, () => { $("shUrl").select(); }) : $("shUrl").select(); });
+}
 document.addEventListener("click", e => {
-  const s = e.target.closest("[data-share]"), m = e.target.closest("[data-embed]");
-  if (s) { e.preventDefault(); shareCard(s.dataset.share); } else if (m) { e.preventDefault(); embedCode(m.dataset.embed); }
+  const s = e.target.closest("[data-share]"), m = e.target.closest("[data-embed]"), k = e.target.closest("[data-link]");
+  if (k) { e.preventDefault(); shareLink(k.dataset.link); } else if (s) { e.preventDefault(); shareCard(s.dataset.share); } else if (m) { e.preventDefault(); embedCode(m.dataset.embed); }
 });
 function addShareBar() {
-  const h = location.hash.slice(1), host = h.startsWith("game-") ? $("gamebody") : h.startsWith("team-") ? $("teambody") : h.startsWith("sim-") && !h.startsWith("sim-so-") ? $("simbody") : h === "rankings" ? $("rkBody")?.parentElement : null;
+  const h = location.hash.slice(1), host = h.startsWith("game-") ? $("gamebody") : h.startsWith("team-") ? $("teambody") : h.startsWith("sim-") ? $("simbody") : h === "rankings" ? $("rkBody")?.parentElement : null;
   if (!host) return;
-  const old = host.querySelector(".sharebar"); if (old && old.querySelector("[data-share]").dataset.share === h) return; old?.remove();
-  if (!modelFor(h)) return;
+  const old = host.querySelector(".sharebar"); if (old && old.dataset.key === h) return; old?.remove();
   const anchor = host.querySelector(":scope > .tbanner") || host.querySelector(":scope > h2") || host.querySelector(":scope > .lede");
-  anchor ? anchor.insertAdjacentHTML("afterend", shareBar(h)) : host.insertAdjacentHTML("afterbegin", shareBar(h));
+  const bar = shareBar(h, !!modelFor(h));
+  anchor ? anchor.insertAdjacentHTML("afterend", bar) : host.insertAdjacentHTML("afterbegin", bar);
 }
 // ---- embed mode: ?embed=<key> shows just the live box ----
 function renderEmbed(key) {
@@ -3460,6 +3482,8 @@ text.halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:r
 .sharebar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
 .sharebar button{font-size:14px;font-weight:700;border:1px solid var(--line);border-radius:18px;padding:6px 14px;min-height:34px;background:transparent;color:var(--ink);cursor:pointer}
 .sharebar button:hover{background:var(--soft)}
+.sharebar .sharelink{background:var(--ink);color:var(--bg,#fff);border-color:var(--ink)}
+.sharebar .sharelink:hover{background:var(--ink);opacity:.85}
 body.embedded{margin:0;background:transparent}
 .emb{display:block;max-width:560px;border:1px solid #ddd8e0;border-radius:14px;overflow:hidden;text-decoration:none;color:#141215;background:#fff;font-family:Barlow,"Helvetica Neue",Arial,sans-serif}
 .embh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;font-size:13px}.embh b{font:800 18px/1 "Barlow Condensed","Arial Narrow",sans-serif}.embh span{text-align:right;opacity:.9}
