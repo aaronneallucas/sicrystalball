@@ -225,7 +225,7 @@ tr[hidden]{display:none!important}
       <p class="note" style="margin:2px 0 6px">The same games, picked by rules anyone could follow. "Skill" is how much of the coin flip's Brier score each method removes. Rules that only pick a winner have no Brier score.</p>
       <div id="base"></div>
       <h3 style="font-size:20px;margin-top:6px">Did 70% mean 70%?</h3>
-      <p class="note" style="margin:2px 0 4px">Each dot is a group of games, usually 10 percentage points wide; a group with more than 100 games is split into two 5-point groups. Dots on the dashed line mean the stated chances came true as often as promised; dot size shows how many games. The shaded bar is the normal wobble: where 95% of groups would land by chance alone if the model's chances were exactly right. A dot outside its bar is a miss worth noticing.</p>
+      <p class="note" style="margin:2px 0 4px">Each dot is a group of games, usually 10 percentage points wide; a group with more than 100 games is split into two 5-point groups. Dots on the dashed line mean the stated chances came true as often as promised; the number beside each dot shows how many games. The shaded bar is the normal wobble: where 95% of groups would land by chance alone if the model's chances were exactly right. A dot outside its bar is a miss worth noticing.</p>
       <svg id="calib" role="img" aria-label="Predicted chance against how often the favorite won"></svg>
       <h3 style="font-size:20px;margin-top:10px">Every pick, in order</h3>
       <div class="dots" id="dots" role="img" aria-label="Each backtest game as a square"></div>
@@ -1564,7 +1564,7 @@ function drawCalib() {
   g += `<text x="${(pad.l + W - pad.r) / 2}" y="${H - 6}" font-size="13" text-anchor="middle" fill="var(--mute)">Model's chance for the favorite</text>`;
   g += `<text transform="translate(13 ${(pad.t + H - pad.b) / 2}) rotate(-90)" font-size="13" text-anchor="middle" fill="var(--mute)">How often it won</text>`;
   for (const c of CAL) {
-    const r = 5 + Math.sqrt(c.n) * 1.1;
+    const r = 8.5; // one size for every dot; the number beside it gives the games
     const lo = Math.max(0.4, c.said - 1.96 * c.sd), hi = Math.min(1, c.said + 1.96 * c.sd), inside = c.won >= c.said - 1.96 * c.sd && c.won <= c.said + 1.96 * c.sd;
     const gap = Math.round((c.won - c.said) * 100), wob = `Normal wobble for ${c.n} games: ${pct(c.said - 1.96 * c.sd)} to ${pct(Math.min(1, c.said + 1.96 * c.sd))}.`;
     const verdict = inside ? (Math.abs(gap) <= 3 ? "about right" : `${Math.abs(gap)} points ${gap > 0 ? "better" : "worse"} than promised, but within normal wobble`) : gap > 0 ? `favorites did ${gap} points better than promised, more than chance usually explains (model too cautious)` : `favorites did ${-gap} points worse than promised, more than chance usually explains (model too confident)`;
