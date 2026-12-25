@@ -225,7 +225,7 @@ tr[hidden]{display:none!important}
       <p class="note" style="margin:2px 0 6px">The same games, picked by rules anyone could follow. "Skill" is how much of the coin flip's Brier score each method removes. Rules that only pick a winner have no Brier score.</p>
       <div id="base"></div>
       <h3 style="font-size:20px;margin-top:6px">Did 70% mean 70%?</h3>
-      <p class="note" style="margin:2px 0 4px">Each dot is a group of games. Dots on the dashed line mean the stated chances came true as often as promised; dot size shows how many games. The shaded bar is the normal wobble: where 95% of groups would land by chance alone if the model's chances were exactly right. A dot outside its bar is a miss worth noticing.</p>
+      <p class="note" style="margin:2px 0 4px">Each dot is a group of games, usually 10 percentage points wide; a group with more than 100 games is split into two 5-point groups. Dots on the dashed line mean the stated chances came true as often as promised; dot size shows how many games. The shaded bar is the normal wobble: where 95% of groups would land by chance alone if the model's chances were exactly right. A dot outside its bar is a miss worth noticing.</p>
       <svg id="calib" role="img" aria-label="Predicted chance against how often the favorite won"></svg>
       <h3 style="font-size:20px;margin-top:10px">Every pick, in order</h3>
       <div class="dots" id="dots" role="img" aria-label="Each backtest game as a square"></div>
@@ -1319,8 +1319,10 @@ function renderBacktest() {
   ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
   $("brier").innerHTML = brierBars(brier);
   $("base").innerHTML = baselineTable(ev, brier, right);
-  CAL = [[0.5, 0.6], [0.6, 0.7], [0.7, 0.8], [0.8, 0.9], [0.9, 1.01]].map(([lo, hi]) => {
-    const xs = fav.filter(x => x.p >= lo && x.p < hi);
+  // 10-point bins; a bin with more than 100 games is split into two 5-point bins
+  const inBin = (lo, hi) => fav.filter(x => x.p >= lo && x.p < hi);
+  CAL = [[0.5, 0.6], [0.6, 0.7], [0.7, 0.8], [0.8, 0.9], [0.9, 1.01]].flatMap(([lo, hi]) => inBin(lo, hi).length > 100 ? [[lo, lo + 0.05], [lo + 0.05, hi]] : [[lo, hi]]).map(([lo, hi]) => {
+    const xs = inBin(lo, hi);
     return xs.length ? {lo, hi, said: xs.reduce((s, x) => s + x.p, 0) / xs.length, won: xs.reduce((s, x) => s + x.w, 0) / xs.length, n: xs.length, up: xs.filter(x => !x.w).length, sd: Math.sqrt(xs.reduce((s, x) => s + x.p * (1 - x.p), 0)) / xs.length} : null;
   }).filter(Boolean);
   drawCalib();
@@ -1567,8 +1569,9 @@ function drawCalib() {
     const gap = Math.round((c.won - c.said) * 100), wob = `Normal wobble for ${c.n} games: ${pct(c.said - 1.96 * c.sd)} to ${pct(Math.min(1, c.said + 1.96 * c.sd))}.`;
     const verdict = inside ? (Math.abs(gap) <= 3 ? "about right" : `${Math.abs(gap)} points ${gap > 0 ? "better" : "worse"} than promised, but within normal wobble`) : gap > 0 ? `favorites did ${gap} points better than promised, more than chance usually explains (model too cautious)` : `favorites did ${-gap} points worse than promised, more than chance usually explains (model too confident)`;
     g += `<rect x="${X(c.said) - 7}" y="${Y(hi)}" width="14" height="${Y(lo) - Y(hi)}" rx="3" fill="var(--mute)" fill-opacity=".18"/><line x1="${X(c.said) - 7}" x2="${X(c.said) + 7}" y1="${Y(c.said)}" y2="${Y(c.said)}" stroke="var(--mute)" stroke-opacity=".6"/>`;
-    g += `<circle cx="${X(c.said)}" cy="${Y(c.won)}" r="${r}" fill="var(--band)" fill-opacity=".85" tabindex="0" data-tip="${esc(tipText(`Games where the favorite had ${Math.round(c.lo * 100)}–${Math.min(100, Math.round(c.hi * 100))}%`, `${c.n} games. The model said ${pct(c.said)} on average; favorites won ${pct(c.won)} (${c.n - c.up} won, ${c.up} ${c.up === 1 ? "upset" : "upsets"}).`, `${wob} Verdict: ${verdict}.`))}"${inside ? "" : ` stroke="var(--bad)" stroke-width="2"`}/>`;
-    g += `<text x="${X(c.said) + r + 4}" y="${Y(c.won) + 4}" font-size="12" fill="var(--ink)">${c.n}</text>`;
+    g += `<circle cx="${X(c.said)}" cy="${Y(c.won)}" r="${r}" fill="var(--band)" fill-opacity=".85" tabindex="0" data-tip="${esc(tipText(`Games where the favorite had ${Math.round(c.lo * 100)}–${Math.min(100, Math.round(c.hi * 100))}%${c.hi - c.lo < 0.09 ? " (a busy range, split in half)" : ""}`, `${c.n} games. The model said ${pct(c.said)} on average; favorites won ${pct(c.won)} (${c.n - c.up} won, ${c.up} ${c.up === 1 ? "upset" : "upsets"}).`, `${wob} Verdict: ${verdict}.`))}"${inside ? "" : ` stroke="var(--bad)" stroke-width="2"`}/>`;
+    const right = X(c.said) + r + 4 + 8 * String(c.n).length < W;
+    g += `<text x="${right ? X(c.said) + r + 4 : X(c.said) - r - 4}" y="${Y(c.won) + 4}" font-size="12" text-anchor="${right ? "start" : "end"}" fill="var(--ink)">${c.n}</text>`;
   }
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   svg.innerHTML = g;
