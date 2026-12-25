@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Military basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-military-at-chicago-woodlawn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Woodlawn 53\, Chicago Military 39
+DESCRIPTION:Chicago Military at Chicago Woodlawn https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-01-chicago-military-at-chicago-wood
+ lawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-military-at-chicago-woodlawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-harlan-at-chicago-military@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Military 49\, Chicago Harlan 21
+DESCRIPTION:Chicago Harlan at Chicago Military https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-03-chicago-harlan-at-chicago-military
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-harlan-at-chicago-military
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-dusable-at-chicago-military@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Military 62\, Chicago DuSable 55
+DESCRIPTION:Chicago DuSable at Chicago Military https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-08-chicago-dusable-at-chicago-milita
+ ry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-dusable-at-chicago-military
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-military-at-chicago-ogden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Ogden 69\, Chicago Military 58
+DESCRIPTION:Chicago Military at Chicago Ogden https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-10-chicago-military-at-chicago-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-military-at-chicago-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-military-at-chicago-carver@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Chicago Carver 59\, Chicago Military 55
+DESCRIPTION:Chicago Military at Chicago Carver https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-14-chicago-military-at-chicago-carver
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-military-at-chicago-carver
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-urban-prep-at-chicago-military@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Military 61\, Chicago Urban Prep 46
+DESCRIPTION:Chicago Urban Prep at Chicago Military https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-17-chicago-urban-prep-at-chicago-
+ military
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-urban-prep-at-chicago-military
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

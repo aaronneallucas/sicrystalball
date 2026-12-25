@@ -25,8 +25,32 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-30-charleston-at-st-joseph-ogden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: St. Joseph-Ogden 78\, Charleston 39
+DESCRIPTION:Charleston at St. Joseph-Ogden https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-30-charleston-at-st-joseph-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-cha
+ rleston-at-st-joseph-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-mcnamara-at-st-joseph-ogden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: St. Joseph-Ogden 89\, McNamara 70
+DESCRIPTION:McNamara at St. Joseph-Ogden https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-05-mcnamara-at-st-joseph-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mcn
+ amara-at-st-joseph-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-robinson-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: St. Joseph-Ogden 60\, Robinson 55
@@ -38,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-st-joseph-ogden-at-riverton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Riverton 65\, St. Joseph-Ogden 50
@@ -51,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-14-bismarck-henning-rossville-alvin-at-st-joseph-ogden@sic
  rystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Final: St. Joseph-Ogden 77\, Bismarck-Henning-Rossville-Alvin 37
@@ -64,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-normal-u-high-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: St. Joseph-Ogden 60\, Normal U-High 53
@@ -76,12 +100,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-st-joseph-ogden-at-williamsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:St. Joseph-Ogden at Williamsville
-DESCRIPTION:Forecast: St. Joseph-Ogden 59% to win\, by about 3 (projected W
- illiamsville 52\, St. Joseph-Ogden 55). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: St. Joseph-Ogden 60% to win\, by about 4 (projected W
+ illiamsville 52\, St. Joseph-Ogden 55). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-05-st-joseph-ogden
  -at-williamsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-st-
@@ -90,12 +114,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-13-clifton-central-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Clifton Central at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 96% to win\, by about 28 (projected 
- St. Joseph-Ogden 69\, Clifton Central 41). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: St. Joseph-Ogden 84% to win\, by about 14 (projected 
+ St. Joseph-Ogden 64\, Clifton Central 50). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-clifton-cent
  ral-at-st-joseph-ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-cli
@@ -104,12 +128,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-14-paxton-buckley-loda-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Paxton-Buckley-Loda at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 98% to win\, by about 34 (projected 
- St. Joseph-Ogden 70\, Paxton-Buckley-Loda 37). Ratings through Dec. 22. ht
+DESCRIPTION:Forecast: St. Joseph-Ogden 98% to win\, by about 33 (projected 
+ St. Joseph-Ogden 71\, Paxton-Buckley-Loda 38). Ratings through Dec. 23. ht
  tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-paxton-b
  uckley-loda-at-st-joseph-ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-pax
@@ -118,41 +142,42 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-st-joseph-ogden-at-mattoon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:St. Joseph-Ogden at Mattoon
-DESCRIPTION:Forecast: Mattoon 55% to win\, by about 2 (projected Mattoon 56
- \, St. Joseph-Ogden 54). Ratings through Dec. 22. https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2027-01-16-st-joseph-ogden-at-mattoon
+DESCRIPTION:Forecast: St. Joseph-Ogden 51% to win\, by about 0 (projected M
+ attoon 57\, St. Joseph-Ogden 57). Ratings through Dec. 23. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-16-st-joseph-ogden-at-ma
+ ttoon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-st-
  joseph-ogden-at-mattoon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-st-joseph-ogden-at-prairie-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:St. Joseph-Ogden at Prairie Central
-DESCRIPTION:Forecast: St. Joseph-Ogden 62% to win\, by about 4 (projected P
- rairie Central 52\, St. Joseph-Ogden 56). Ratings through Dec. 22. https:/
- /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-st-joseph-ogd
- en-at-prairie-central
+DESCRIPTION:Forecast: St. Joseph-Ogden 80% to win\, by about 12 (projected 
+ Prairie Central 50\, St. Joseph-Ogden 62). Ratings through Dec. 23. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-st-joseph-og
+ den-at-prairie-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-st-
  joseph-ogden-at-prairie-central
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-monticello-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Monticello at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 78% to win\, by about 11 (projected 
- St. Joseph-Ogden 61\, Monticello 50). Ratings through Dec. 22. https://aar
- onneallucas.github.io/sicrystalball/app/#game-2027-01-22-monticello-at-st-
- joseph-ogden
+DESCRIPTION:Forecast: St. Joseph-Ogden 71% to win\, by about 8 (projected S
+ t. Joseph-Ogden 60\, Monticello 52). Ratings through Dec. 23. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-22-monticello-at-st-j
+ oseph-ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-mon
  ticello-at-st-joseph-ogden
 TRANSP:TRANSPARENT
@@ -160,26 +185,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-st-joseph-ogden-at-illinois-valley-central@sicrystalbal
  l
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:St. Joseph-Ogden at Illinois Valley Central
-DESCRIPTION:Forecast: Illinois Valley Central 53% to win\, by about 1 (proj
- ected Illinois Valley Central 56\, St. Joseph-Ogden 55). Ratings through D
- ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-2
- 6-st-joseph-ogden-at-illinois-valley-central
+DESCRIPTION:Forecast: St. Joseph-Ogden 91% to win\, by about 20 (projected 
+ Illinois Valley Central 47\, St. Joseph-Ogden 66). Ratings through Dec. 23
+ . https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-st-j
+ oseph-ogden-at-illinois-valley-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-st-
  joseph-ogden-at-illinois-valley-central
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-28-rantoul-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rantoul at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 91% to win\, by about 20 (projected 
- St. Joseph-Ogden 66\, Rantoul 47). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: St. Joseph-Ogden 90% to win\, by about 19 (projected 
+ St. Joseph-Ogden 70\, Rantoul 50). Ratings through Dec. 23. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-28-rantoul-at-st-joseph
  -ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-ran
@@ -188,12 +213,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-tuscola-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Tuscola at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 66% to win\, by about 6 (projected S
- t. Joseph-Ogden 59\, Tuscola 53). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: St. Joseph-Ogden 68% to win\, by about 6 (projected S
+ t. Joseph-Ogden 61\, Tuscola 55). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-29-tuscola-at-st-joseph-
  ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-tus
@@ -203,26 +228,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-st-joseph-ogden-at-champaign-st-thomas-more@sicrystalba
  ll
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:St. Joseph-Ogden at Champaign St. Thomas More
-DESCRIPTION:Forecast: Champaign St. Thomas More 50% to win\, by about 0 (pr
- ojected Champaign St. Thomas More 56\, St. Joseph-Ogden 56). Ratings throu
- gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
- 02-02-st-joseph-ogden-at-champaign-st-thomas-more
+DESCRIPTION:Forecast: St. Joseph-Ogden 71% to win\, by about 8 (projected C
+ hampaign St. Thomas More 57\, St. Joseph-Ogden 65). Ratings through Dec. 2
+ 3. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-st-
+ joseph-ogden-at-champaign-st-thomas-more
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-st-
  joseph-ogden-at-champaign-st-thomas-more
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-tolono-unity-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Tolono Unity at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 80% to win\, by about 12 (projected 
- St. Joseph-Ogden 61\, Tolono Unity 49). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: St. Joseph-Ogden 85% to win\, by about 15 (projected 
+ St. Joseph-Ogden 65\, Tolono Unity 50). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-02-05-tolono-unity-at
  -st-joseph-ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-tol
@@ -231,12 +256,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-pontiac-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Pontiac at St. Joseph-Ogden
-DESCRIPTION:Forecast: Pontiac 56% to win\, by about 2 (projected St. Joseph
- -Ogden 54\, Pontiac 56). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Pontiac 58% to win\, by about 3 (projected St. Joseph
+ -Ogden 58\, Pontiac 61). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-09-pontiac-at-st-joseph-ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-pon
  tiac-at-st-joseph-ogden
@@ -245,13 +270,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-st-joseph-ogden-at-bloomington-central-catholic@sicryst
  alball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:St. Joseph-Ogden at Bloomington Central Catholic
 DESCRIPTION:Forecast: St. Joseph-Ogden 54% to win\, by about 1 (projected B
- loomington Central Catholic 59\, St. Joseph-Ogden 60). Ratings through Dec
- . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-
+ loomington Central Catholic 61\, St. Joseph-Ogden 62). Ratings through Dec
+ . 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-
  st-joseph-ogden-at-bloomington-central-catholic
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-st-
  joseph-ogden-at-bloomington-central-catholic
@@ -259,12 +284,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-teutopolis-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Teutopolis at St. Joseph-Ogden
-DESCRIPTION:Forecast: Teutopolis 66% to win\, by about 6 (projected St. Jos
- eph-Ogden 53\, Teutopolis 58). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Teutopolis 64% to win\, by about 5 (projected St. Jos
+ eph-Ogden 55\, Teutopolis 60). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-16-teutopolis-at-st-joseph-
  ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-teu
@@ -273,12 +298,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-st-joseph-ogden-at-armstrong@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:St. Joseph-Ogden at Armstrong
 DESCRIPTION:Forecast: St. Joseph-Ogden 97% to win\, by about 30 (projected 
- Armstrong 39\, St. Joseph-Ogden 69). Ratings through Dec. 22. https://aaro
+ Armstrong 43\, St. Joseph-Ogden 73). Ratings through Dec. 23. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-02-18-st-joseph-ogden-at
  -armstrong
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-st-

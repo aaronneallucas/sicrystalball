@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gardner-South Wilmington basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-momence-at-gardner-south-wilmington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Gardner-South Wilmington 60\, Momence 43
+DESCRIPTION:Momence vs. Gardner-South Wilmington https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-23-momence-at-gardner-south-wilming
+ ton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mom
+ ence-at-gardner-south-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-gardner-south-wilmington-at-dwight@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Dwight 74\, Gardner-South Wilmington 67
+DESCRIPTION:Gardner-South Wilmington vs. Dwight https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-24-gardner-south-wilmington-at-dwight
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-gar
+ dner-south-wilmington-at-dwight
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-gardner-south-wilmington-at-st-bede@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: St. Bede 71\, Gardner-South Wilmington 55
+DESCRIPTION:Gardner-South Wilmington vs. St. Bede https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-28-gardner-south-wilmington-at-st-
+ bede
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-gar
+ dner-south-wilmington-at-st-bede
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-clifton-central-at-gardner-south-wilmington@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Gardner-South Wilmington 50\, Clifton Central 46
+DESCRIPTION:Clifton Central at Gardner-South Wilmington https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-01-clifton-central-at-gardne
+ r-south-wilmington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cli
+ fton-central-at-gardner-south-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-beecher-at-gardner-south-wilmington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Gardner-South Wilmington 61\, Beecher 48
+DESCRIPTION:Beecher at Gardner-South Wilmington https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-04-beecher-at-gardner-south-wilmingt
+ on
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-bee
+ cher-at-gardner-south-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-herscher-at-gardner-south-wilmington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Gardner-South Wilmington 50\, Herscher 36
+DESCRIPTION:Herscher at Gardner-South Wilmington https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-09-herscher-at-gardner-south-wilmin
+ gton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-her
+ scher-at-gardner-south-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-illinois-lutheran-at-gardner-south-wilmington@sicrystal
+ ball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Gardner-South Wilmington 77\, Illinois Lutheran 27
+DESCRIPTION:Illinois Lutheran at Gardner-South Wilmington https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-11-illinois-lutheran-at-ga
+ rdner-south-wilmington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-ill
+ inois-lutheran-at-gardner-south-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-grant-park-at-gardner-south-wilmington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Gardner-South Wilmington 72\, Grant Park 25
+DESCRIPTION:Grant Park at Gardner-South Wilmington https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-15-grant-park-at-gardner-south-wi
+ lmington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-gra
+ nt-park-at-gardner-south-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-ridgeview-at-gardner-south-wilmington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Gardner-South Wilmington 66\, Ridgeview 59
+DESCRIPTION:Ridgeview at Gardner-South Wilmington https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-22-ridgeview-at-gardner-south-wilm
+ ington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-rid
+ geview-at-gardner-south-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

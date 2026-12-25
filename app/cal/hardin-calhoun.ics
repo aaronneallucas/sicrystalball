@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-12-07-hardin-calhoun-at-north-greene@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Hardin Calhoun 62\, North Greene 27
+SUMMARY:Final: Hardin Calhoun 60\, North Greene 26
 DESCRIPTION:Hardin Calhoun at North Greene https://aaronneallucas.github.io
  /sicrystalball/app/#game-2026-12-07-hardin-calhoun-at-north-greene
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-har
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-greenfield-northwestern-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Hardin Calhoun 60\, Greenfield/Northwestern 29
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-barry-western-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Hardin Calhoun 62\, Barry Western 38
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-carrollton-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Hardin Calhoun 68\, Carrollton 62
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-winchester-west-central-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Hardin Calhoun 69\, Winchester West Central 38
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-hardin-calhoun-at-greenfield-northwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Hardin Calhoun 59\, Greenfield/Northwestern 56
@@ -101,12 +101,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-hardin-calhoun-at-carlinville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Hardin Calhoun at Carlinville
-DESCRIPTION:Forecast: Hardin Calhoun 98% to win\, by about 34 (projected Ca
- rlinville 35\, Hardin Calhoun 69). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Hardin Calhoun 98% to win\, by about 33 (projected Ca
+ rlinville 36\, Hardin Calhoun 69). Ratings through Dec. 23. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2026-12-28-hardin-calhoun-at-ca
  rlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-har
@@ -115,12 +115,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-04-gillespie-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Gillespie at Hardin Calhoun
 DESCRIPTION:Forecast: Hardin Calhoun >99% to win\, by about 49 (projected H
- ardin Calhoun 75\, Gillespie 26). Ratings through Dec. 22. https://aaronne
+ ardin Calhoun 75\, Gillespie 26). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-04-gillespie-at-hardin-c
  alhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-gil
@@ -129,12 +129,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-06-brown-county-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Brown County at Hardin Calhoun
 DESCRIPTION:Forecast: Hardin Calhoun 81% to win\, by about 12 (projected Ha
- rdin Calhoun 60\, Brown County 47). Ratings through Dec. 22. https://aaron
+ rdin Calhoun 61\, Brown County 48). Ratings through Dec. 23. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-06-brown-county-at-har
  din-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-bro
@@ -143,12 +143,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-07-hardin-calhoun-at-payson-seymour@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Hardin Calhoun at Payson-Seymour
-DESCRIPTION:Forecast: Hardin Calhoun 95% to win\, by about 26 (projected Pa
- yson-Seymour 40\, Hardin Calhoun 67). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Hardin Calhoun 96% to win\, by about 27 (projected Pa
+ yson-Seymour 41\, Hardin Calhoun 68). Ratings through Dec. 23. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-07-hardin-calhoun-at
  -payson-seymour
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-har
@@ -157,12 +157,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-liberty-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Liberty at Hardin Calhoun
-DESCRIPTION:Forecast: Hardin Calhoun 92% to win\, by about 22 (projected Ha
- rdin Calhoun 64\, Liberty 43). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Hardin Calhoun 88% to win\, by about 18 (projected Ha
+ rdin Calhoun 62\, Liberty 44). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-19-liberty-at-hardin-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-lib
  erty-at-hardin-calhoun
@@ -170,12 +170,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-jacksonville-routt-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Jacksonville Routt at Hardin Calhoun
-DESCRIPTION:Forecast: Hardin Calhoun 71% to win\, by about 8 (projected Har
- din Calhoun 54\, Jacksonville Routt 46). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Hardin Calhoun 68% to win\, by about 7 (projected Har
+ din Calhoun 53\, Jacksonville Routt 47). Ratings through Dec. 23. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-jacksonville-r
  outt-at-hardin-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-jac
@@ -184,25 +184,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-triopia-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Triopia at Hardin Calhoun
-DESCRIPTION:Forecast: Hardin Calhoun 79% to win\, by about 12 (projected Ha
- rdin Calhoun 57\, Triopia 45). Ratings through Dec. 22. https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2027-02-02-triopia-at-hardin-calhoun
+DESCRIPTION:Forecast: Hardin Calhoun 70% to win\, by about 7 (projected Har
+ din Calhoun 56\, Triopia 48). Ratings through Dec. 23. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-02-triopia-at-hardin-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-tri
  opia-at-hardin-calhoun
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-04-madison-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Madison at Hardin Calhoun
-DESCRIPTION:Forecast: Hardin Calhoun 94% to win\, by about 23 (projected Ha
- rdin Calhoun 65\, Madison 42). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Hardin Calhoun 92% to win\, by about 22 (projected Ha
+ rdin Calhoun 64\, Madison 43). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-04-madison-at-hardin-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-mad
  ison-at-hardin-calhoun
@@ -210,12 +210,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-hardin-calhoun-at-north-greene@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Hardin Calhoun at North Greene
-DESCRIPTION:Forecast: Hardin Calhoun 99% to win\, by about 39 (projected No
- rth Greene 31\, Hardin Calhoun 70). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Hardin Calhoun 99% to win\, by about 40 (projected No
+ rth Greene 30\, Hardin Calhoun 70). Ratings through Dec. 23. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-05-hardin-calhoun-at-n
  orth-greene
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-har
@@ -224,12 +224,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-columbia-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20270206T103000
 DTEND;TZID=America/Chicago:20270206T113030
 SUMMARY:Columbia vs. Hardin Calhoun
 DESCRIPTION:Forecast: Hardin Calhoun 83% to win\, by about 14 (projected Ha
- rdin Calhoun 63\, Columbia 49). Ratings through Dec. 22. https://aaronneal
+ rdin Calhoun 63\, Columbia 49). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-06-columbia-at-hardin-calh
  oun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-col
@@ -238,12 +238,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-10-alton-marquette-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Alton Marquette at Hardin Calhoun
-DESCRIPTION:Forecast: Alton Marquette 50% to win\, by about 0 (projected Ha
- rdin Calhoun 53\, Alton Marquette 53). Ratings through Dec. 22. https://aa
+DESCRIPTION:Forecast: Alton Marquette 54% to win\, by about 1 (projected Ha
+ rdin Calhoun 53\, Alton Marquette 54). Ratings through Dec. 23. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-10-alton-marquette-
  at-hardin-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-alt
@@ -252,12 +252,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-hardin-calhoun-at-carrollton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Hardin Calhoun at Carrollton
-DESCRIPTION:Forecast: Hardin Calhoun 77% to win\, by about 11 (projected Ca
- rrollton 47\, Hardin Calhoun 57). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Hardin Calhoun 81% to win\, by about 12 (projected Ca
+ rrollton 46\, Hardin Calhoun 59). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-12-hardin-calhoun-at-car
  rollton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-har
@@ -266,12 +266,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-pittsfield-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Pittsfield at Hardin Calhoun
-DESCRIPTION:Forecast: Hardin Calhoun 93% to win\, by about 22 (projected Ha
- rdin Calhoun 65\, Pittsfield 42). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Hardin Calhoun 92% to win\, by about 21 (projected Ha
+ rdin Calhoun 64\, Pittsfield 43). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-16-pittsfield-at-hardin-
  calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-pit
@@ -280,26 +280,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-hardin-calhoun-at-griggsville-perry@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Hardin Calhoun at Griggsville-Perry
-DESCRIPTION:Forecast: Hardin Calhoun 80% to win\, by about 12 (projected Gr
- iggsville-Perry 48\, Hardin Calhoun 60). Ratings through Dec. 22. https://
- aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-hardin-calhoun
- -at-griggsville-perry
+DESCRIPTION:Forecast: Griggsville-Perry 50% to win\, by about 0 (projected 
+ Griggsville-Perry 53\, Hardin Calhoun 53). Ratings through Dec. 23. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-hardin-calho
+ un-at-griggsville-perry
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-har
  din-calhoun-at-griggsville-perry
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-hardin-calhoun-at-roxana@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Hardin Calhoun at Roxana
-DESCRIPTION:Forecast: Hardin Calhoun 65% to win\, by about 5 (projected Rox
- ana 52\, Hardin Calhoun 57). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Hardin Calhoun 61% to win\, by about 4 (projected Rox
+ ana 53\, Hardin Calhoun 57). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-19-hardin-calhoun-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-har
  din-calhoun-at-roxana

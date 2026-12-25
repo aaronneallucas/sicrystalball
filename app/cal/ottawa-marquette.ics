@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ottawa Marquette basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-sandwich-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Ottawa Marquette 60\, Sandwich 45
+DESCRIPTION:Sandwich vs. Ottawa Marquette https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-23-sandwich-at-ottawa-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-san
+ dwich-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-ottawa-marquette-at-serena@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Ottawa Marquette 57\, Serena 32
+DESCRIPTION:Ottawa Marquette at Serena https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-27-ottawa-marquette-at-serena
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ott
+ awa-marquette-at-serena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-hall-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Ottawa Marquette 59\, Hall 57
+DESCRIPTION:Hall vs. Ottawa Marquette https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-28-hall-at-ottawa-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-hal
+ l-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-depue-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Ottawa Marquette 78\, DePue 56
+DESCRIPTION:DePue at Ottawa Marquette https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-02-depue-at-ottawa-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-dep
+ ue-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-seneca-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Ottawa Marquette 71\, Seneca 46
+DESCRIPTION:Seneca at Ottawa Marquette https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-04-seneca-at-ottawa-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-sen
+ eca-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-ottawa-marquette-at-indian-creek@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Indian Creek 52\, Ottawa Marquette 51
+DESCRIPTION:Ottawa Marquette at Indian Creek https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-09-ottawa-marquette-at-indian-creek
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-ott
+ awa-marquette-at-indian-creek
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-lowpoint-washburn-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Ottawa Marquette 58\, Lowpoint-Washburn 24
+DESCRIPTION:Lowpoint-Washburn at Ottawa Marquette https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-11-lowpoint-washburn-at-ottawa-mar
+ quette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-low
+ point-washburn-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-yorkville-christian-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Ottawa Marquette 71\, Yorkville Christian 63
+DESCRIPTION:Yorkville Christian at Ottawa Marquette https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-15-yorkville-christian-at-ottawa
+ -marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-yor
+ kville-christian-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-streator-woodland-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Ottawa Marquette 66\, Streator Woodland 59
+DESCRIPTION:Streator Woodland at Ottawa Marquette https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-18-streator-woodland-at-ottawa-mar
+ quette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-str
+ eator-woodland-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-deer-creek-mackinaw-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Ottawa Marquette 64\, Deer Creek-Mackinaw 51
+DESCRIPTION:Deer Creek-Mackinaw vs. Ottawa Marquette https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-19-deer-creek-mackinaw-at-ottaw
+ a-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-dee
+ r-creek-mackinaw-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-argenta-oreana-at-fisher@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Fisher 56\, Argenta-Oreana 41
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-fisher-at-heyworth@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Heyworth 62\, Fisher 44
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-fisher-at-windsor-stewardson-strasburg@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Windsor/Stewardson-Strasburg 69\, Fisher 32
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-fisher-at-decatur-unity-christian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Decatur Unity Christian 69\, Fisher 62
@@ -75,12 +75,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-okaw-valley-at-fisher@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Okaw Valley at Fisher
-DESCRIPTION:Forecast: Fisher 64% to win\, by about 5 (projected Fisher 55\,
-  Okaw Valley 50). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Fisher 69% to win\, by about 7 (projected Fisher 56\,
+  Okaw Valley 49). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-05-okaw-valley-at-fisher
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-oka
  w-valley-at-fisher
@@ -88,12 +88,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-fisher-at-arcola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Fisher at Arcola
-DESCRIPTION:Forecast: Arcola 93% to win\, by about 23 (projected Arcola 64\
- , Fisher 41). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: Arcola 93% to win\, by about 22 (projected Arcola 63\
+ , Fisher 41). Ratings through Dec. 23. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-12-fisher-at-arcola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-fis
  her-at-arcola

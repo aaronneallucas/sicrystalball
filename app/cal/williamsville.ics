@@ -25,8 +25,44 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-30-williamsville-at-taylorville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Taylorville 58\, Williamsville 47
+DESCRIPTION:Williamsville at Taylorville https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-30-williamsville-at-taylorville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-wil
+ liamsville-at-taylorville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-monticello-at-williamsville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Williamsville 36\, Monticello 25
+DESCRIPTION:Monticello at Williamsville https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-04-monticello-at-williamsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mon
+ ticello-at-williamsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-clinton-at-williamsville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Williamsville 60\, Clinton 30
+DESCRIPTION:Clinton at Williamsville https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-07-clinton-at-williamsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-cli
+ nton-at-williamsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-12-williamsville-at-sullivan@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261212T190000
 DTEND;TZID=America/Chicago:20261212T200030
 SUMMARY:Final: Williamsville 45\, Sullivan 41
@@ -37,13 +73,25 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wil
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-19-manteno-at-williamsville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Williamsville 50\, Manteno 48
+DESCRIPTION:Manteno vs. Williamsville https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-19-manteno-at-williamsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-man
+ teno-at-williamsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-05-st-joseph-ogden-at-williamsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:St. Joseph-Ogden at Williamsville
-DESCRIPTION:Forecast: St. Joseph-Ogden 59% to win\, by about 3 (projected W
- illiamsville 52\, St. Joseph-Ogden 55). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: St. Joseph-Ogden 60% to win\, by about 4 (projected W
+ illiamsville 52\, St. Joseph-Ogden 55). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-05-st-joseph-ogden
  -at-williamsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-st-

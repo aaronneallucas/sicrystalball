@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blue Island Eisenhower basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-hirsch-at-blue-island-eisenhower@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Blue Island Eisenhower 70\, Chicago Hirsch 29
+DESCRIPTION:Chicago Hirsch at Blue Island Eisenhower https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-11-23-chicago-hirsch-at-blue-islan
+ d-eisenhower
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-hirsch-at-blue-island-eisenhower
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-washington-at-blue-island-eisenhower@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Washington 47\, Blue Island Eisenhower 32
+DESCRIPTION:Chicago Washington at Blue Island Eisenhower https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-24-chicago-washington-at-bl
+ ue-island-eisenhower
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-washington-at-blue-island-eisenhower
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-blue-island-eisenhower-at-chicago-ag-science@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Ag. Science 65\, Blue Island Eisenhower 17
+DESCRIPTION:Blue Island Eisenhower at Chicago Ag. Science https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-01-blue-island-eisenhower-
+ at-chicago-ag-science
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-blu
+ e-island-eisenhower-at-chicago-ag-science
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-blue-island-eisenhower-at-tf-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: TF South 51\, Blue Island Eisenhower 39
+DESCRIPTION:Blue Island Eisenhower at TF South https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-03-blue-island-eisenhower-at-tf-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-blu
+ e-island-eisenhower-at-tf-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-blue-island-eisenhower-at-chicago-fenger@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Chicago Fenger 61\, Blue Island Eisenhower 41
+DESCRIPTION:Blue Island Eisenhower at Chicago Fenger https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-04-blue-island-eisenhower-at-ch
+ icago-fenger
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-blu
+ e-island-eisenhower-at-chicago-fenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-blue-island-eisenhower-at-lemont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Lemont 61\, Blue Island Eisenhower 30
+DESCRIPTION:Blue Island Eisenhower at Lemont https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-08-blue-island-eisenhower-at-lemont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-blu
+ e-island-eisenhower-at-lemont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-blue-island-eisenhower-at-tinley-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Tinley Park 60\, Blue Island Eisenhower 53
+DESCRIPTION:Blue Island Eisenhower at Tinley Park https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-11-blue-island-eisenhower-at-tinle
+ y-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-blu
+ e-island-eisenhower-at-tinley-park
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

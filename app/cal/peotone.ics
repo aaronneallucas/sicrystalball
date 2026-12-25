@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Peotone basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-ic-catholic-at-peotone@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Peotone 66\, IC Catholic 50
+DESCRIPTION:IC Catholic vs. Peotone https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-23-ic-catholic-at-peotone
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-ic-
+ catholic-at-peotone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-beecher-at-peotone@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Peotone 67\, Beecher 56
+DESCRIPTION:Beecher vs. Peotone https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-24-beecher-at-peotone
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-bee
+ cher-at-peotone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-manteno-at-peotone@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Peotone 62\, Manteno 49
+DESCRIPTION:Manteno vs. Peotone https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-27-manteno-at-peotone
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-man
+ teno-at-peotone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-peotone-at-southland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Southland 81\, Peotone 45
+DESCRIPTION:Peotone vs. Southland https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-peotone-at-southland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-peo
+ tone-at-southland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-peotone-at-milford@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Milford 47\, Peotone 37
+DESCRIPTION:Peotone at Milford https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-01-peotone-at-milford
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-peo
+ tone-at-milford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-streator-at-peotone@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Peotone 52\, Streator 51
+DESCRIPTION:Streator at Peotone https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-04-streator-at-peotone
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-str
+ eator-at-peotone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-peotone-at-manteno@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Manteno 51\, Peotone 46
+DESCRIPTION:Peotone at Manteno https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-08-peotone-at-manteno
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-peo
+ tone-at-manteno
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-peotone-at-reed-custer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Reed-Custer 55\, Peotone 54
+DESCRIPTION:Peotone at Reed-Custer https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-11-peotone-at-reed-custer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-peo
+ tone-at-reed-custer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-peotone-at-coal-city@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Coal City 54\, Peotone 43
+DESCRIPTION:Peotone at Coal City https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-15-peotone-at-coal-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-peo
+ tone-at-coal-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-wilmington-at-peotone@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Peotone 57\, Wilmington 26
+DESCRIPTION:Wilmington at Peotone https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-18-wilmington-at-peotone
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-wil
+ mington-at-peotone
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

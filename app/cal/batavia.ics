@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Batavia basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-bartlett-at-batavia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Batavia 43\, Bartlett 40
+DESCRIPTION:Bartlett vs. Batavia https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-23-bartlett-at-batavia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-bar
+ tlett-at-batavia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-imsa-at-batavia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Batavia 70\, IMSA 25
+DESCRIPTION:IMSA at Batavia https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-11-27-imsa-at-batavia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ims
+ a-at-batavia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-south-elgin-at-batavia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Batavia 66\, South Elgin 51
+DESCRIPTION:South Elgin vs. Batavia https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-28-south-elgin-at-batavia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-sou
+ th-elgin-at-batavia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-batavia-at-glenbard-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Glenbard North 67\, Batavia 42
+DESCRIPTION:Batavia at Glenbard North https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-04-batavia-at-glenbard-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-bat
+ avia-at-glenbard-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-addison-trail-at-batavia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Batavia 73\, Addison Trail 62
+DESCRIPTION:Addison Trail at Batavia https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-05-addison-trail-at-batavia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-add
+ ison-trail-at-batavia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-batavia-at-roselle-lake-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Roselle Lake Park 50\, Batavia 38
+DESCRIPTION:Batavia at Roselle Lake Park https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-09-batavia-at-roselle-lake-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-bat
+ avia-at-roselle-lake-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-st-charles-north-at-batavia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Batavia 73\, St. Charles North 71
+DESCRIPTION:St. Charles North at Batavia https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-12-st-charles-north-at-batavia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-st-
+ charles-north-at-batavia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-geneva-at-batavia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Geneva 58\, Batavia 53
+DESCRIPTION:Geneva at Batavia https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-18-geneva-at-batavia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-gen
+ eva-at-batavia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

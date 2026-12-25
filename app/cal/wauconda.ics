@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wauconda basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-woodstock-north-at-wauconda@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Wauconda 79\, Woodstock North 48
+DESCRIPTION:Woodstock North vs. Wauconda https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-23-woodstock-north-at-wauconda
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-woo
+ dstock-north-at-wauconda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-wauconda-at-hononegah@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Hononegah 82\, Wauconda 65
+DESCRIPTION:Wauconda vs. Hononegah https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-24-wauconda-at-hononegah
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wau
+ conda-at-hononegah
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-wauconda-at-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Carmel 54\, Wauconda 39
+DESCRIPTION:Wauconda at Carmel https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-01-wauconda-at-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-wau
+ conda-at-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-wauconda-at-north-chicago@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: North Chicago 85\, Wauconda 64
+DESCRIPTION:Wauconda at North Chicago https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-05-wauconda-at-north-chicago
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-wau
+ conda-at-north-chicago
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-wauconda-at-grayslake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Grayslake Central 70\, Wauconda 44
+DESCRIPTION:Wauconda at Grayslake Central https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-09-wauconda-at-grayslake-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-wau
+ conda-at-grayslake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-wauconda-at-lakes@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Lakes 62\, Wauconda 47
+DESCRIPTION:Wauconda at Lakes https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-12-wauconda-at-lakes
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wau
+ conda-at-lakes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-wauconda-at-dundee-crown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Dundee-Crown 54\, Wauconda 48
+DESCRIPTION:Wauconda at Dundee-Crown https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-18-wauconda-at-dundee-crown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-wau
+ conda-at-dundee-crown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-wauconda-at-glenbrook-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Glenbrook North 79\, Wauconda 43
+DESCRIPTION:Wauconda vs. Glenbrook North https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-21-wauconda-at-glenbrook-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-wau
+ conda-at-glenbrook-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-wauconda-at-oak-forest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Oak Forest 68\, Wauconda 38
+DESCRIPTION:Wauconda vs. Oak Forest https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-22-wauconda-at-oak-forest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-wau
+ conda-at-oak-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-wauconda-at-wheeling@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Wauconda 57\, Wheeling 43
+DESCRIPTION:Wauconda at Wheeling https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-23-wauconda-at-wheeling
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-wau
+ conda-at-wheeling
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

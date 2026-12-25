@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elmwood Park basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-walther-christian-at-elmwood-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Elmwood Park 57\, Walther Christian 46
+DESCRIPTION:Walther Christian at Elmwood Park https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-walther-christian-at-elmwood-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-wal
+ ther-christian-at-elmwood-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-aurora-central-at-elmwood-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Aurora Central 58\, Elmwood Park 27
+DESCRIPTION:Aurora Central at Elmwood Park https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-24-aurora-central-at-elmwood-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-aur
+ ora-central-at-elmwood-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-rochelle-zell-at-elmwood-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Elmwood Park 52\, Rochelle Zell 45
+DESCRIPTION:Rochelle Zell at Elmwood Park https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-30-rochelle-zell-at-elmwood-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-roc
+ helle-zell-at-elmwood-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-elmwood-park-at-glenbard-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Glenbard East 52\, Elmwood Park 49
+DESCRIPTION:Elmwood Park at Glenbard East https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-04-elmwood-park-at-glenbard-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-elm
+ wood-park-at-glenbard-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-elmwood-park-at-fenton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Fenton 56\, Elmwood Park 53 (OT)
+DESCRIPTION:Elmwood Park at Fenton https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-08-elmwood-park-at-fenton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-elm
+ wood-park-at-fenton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-elgin-at-elmwood-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Elmwood Park 51\, Elgin 39
+DESCRIPTION:Elgin at Elmwood Park https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-10-elgin-at-elmwood-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-elg
+ in-at-elmwood-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-northridge-at-elmwood-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Elmwood Park 52\, Northridge 48
+DESCRIPTION:Northridge at Elmwood Park https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-11-northridge-at-elmwood-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-nor
+ thridge-at-elmwood-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-west-chicago-at-elmwood-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Elmwood Park 54\, West Chicago 36
+DESCRIPTION:West Chicago at Elmwood Park https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-15-west-chicago-at-elmwood-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-wes
+ t-chicago-at-elmwood-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-elmwood-park-at-ridgewood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Ridgewood 44\, Elmwood Park 41
+DESCRIPTION:Elmwood Park vs. Ridgewood https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-18-elmwood-park-at-ridgewood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-elm
+ wood-park-at-ridgewood
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

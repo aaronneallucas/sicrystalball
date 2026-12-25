@@ -1,0 +1,172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Hope Academy basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-hope-academy-at-chicago-st-ignatius@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago St. Ignatius 73\, Chicago Hope Academy 43
+DESCRIPTION:Chicago Hope Academy vs. Chicago St. Ignatius https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-11-23-chicago-hope-academy-at
+ -chicago-st-ignatius
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-hope-academy-at-chicago-st-ignatius
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-yorkville-christian-at-chicago-hope-academy@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Hope Academy 77\, Yorkville Christian 53
+DESCRIPTION:Yorkville Christian vs. Chicago Hope Academy https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-24-yorkville-christian-at-c
+ hicago-hope-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-yor
+ kville-christian-at-chicago-hope-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-hope-academy-at-chicago-de-la-salle@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago De La Salle 67\, Chicago Hope Academy 53
+DESCRIPTION:Chicago Hope Academy vs. Chicago De La Salle https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-28-chicago-hope-academy-at-
+ chicago-de-la-salle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-hope-academy-at-chicago-de-la-salle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-bishop-mcnamara-at-chicago-hope-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Hope Academy 78\, Bishop McNamara 61
+DESCRIPTION:Bishop McNamara at Chicago Hope Academy https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-08-bishop-mcnamara-at-chicago-ho
+ pe-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-bis
+ hop-mcnamara-at-chicago-hope-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-rockford-lutheran-at-chicago-hope-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Hope Academy 64\, Rockford Lutheran 38
+DESCRIPTION:Rockford Lutheran at Chicago Hope Academy https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-11-rockford-lutheran-at-chicag
+ o-hope-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-roc
+ kford-lutheran-at-chicago-hope-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-hope-academy-at-new-trier@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: New Trier 65\, Chicago Hope Academy 43
+DESCRIPTION:Chicago Hope Academy at New Trier https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-12-chicago-hope-academy-at-new-trier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-hope-academy-at-new-trier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-chicago-hope-academy-at-proviso-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Proviso East 74\, Chicago Hope Academy 69
+DESCRIPTION:Chicago Hope Academy at Proviso East https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-16-chicago-hope-academy-at-proviso-
+ east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-chi
+ cago-hope-academy-at-proviso-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chicago-hope-academy-at-wheaton-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Wheaton Academy 63\, Chicago Hope Academy 37
+DESCRIPTION:Chicago Hope Academy at Wheaton Academy https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-18-chicago-hope-academy-at-wheat
+ on-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
+ cago-hope-academy-at-wheaton-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-chicago-hope-academy-at-chicago-wells@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Chicago Wells 58\, Chicago Hope Academy 45
+DESCRIPTION:Chicago Hope Academy vs. Chicago Wells https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-21-chicago-hope-academy-at-chicag
+ o-wells
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-chi
+ cago-hope-academy-at-chicago-wells
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-dolton-thornridge-at-chicago-hope-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Chicago Hope Academy 62\, Dolton Thornridge 56
+DESCRIPTION:Dolton Thornridge vs. Chicago Hope Academy https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-22-dolton-thornridge-at-chica
+ go-hope-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-dol
+ ton-thornridge-at-chicago-hope-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-chicago-hope-academy-at-east-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: East Aurora 54\, Chicago Hope Academy 50
+DESCRIPTION:Chicago Hope Academy at East Aurora https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-23-chicago-hope-academy-at-east-auro
+ ra
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
+ cago-hope-academy-at-east-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

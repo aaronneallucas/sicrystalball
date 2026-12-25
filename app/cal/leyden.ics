@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leyden basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-waukegan-at-leyden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Leyden 70\, Waukegan 59
+DESCRIPTION:Waukegan vs. Leyden https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-23-waukegan-at-leyden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-wau
+ kegan-at-leyden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-leyden-at-chicago-st-patrick@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago St. Patrick 65\, Leyden 56
+DESCRIPTION:Leyden vs. Chicago St. Patrick https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-24-leyden-at-chicago-st-patrick
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-ley
+ den-at-chicago-st-patrick
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-leyden-at-highland-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Highland Park 64\, Leyden 63
+DESCRIPTION:Leyden vs. Highland Park https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-28-leyden-at-highland-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ley
+ den-at-highland-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-cicero-morton-at-leyden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Leyden 84\, Cicero Morton 64
+DESCRIPTION:Cicero Morton at Leyden https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-04-cicero-morton-at-leyden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-cic
+ ero-morton-at-leyden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-leyden-at-lockport@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Lockport 83\, Leyden 70
+DESCRIPTION:Leyden at Lockport https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-05-leyden-at-lockport
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ley
+ den-at-lockport
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-maine-west-at-leyden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Leyden 78\, Maine West 69
+DESCRIPTION:Maine West at Leyden https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-08-maine-west-at-leyden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-mai
+ ne-west-at-leyden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-willowbrook-at-leyden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Leyden 90\, Willowbrook 85
+DESCRIPTION:Willowbrook at Leyden https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-12-willowbrook-at-leyden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wil
+ lowbrook-at-leyden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-minooka-at-leyden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Leyden 91\, Minooka 58
+DESCRIPTION:Minooka at Leyden https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-15-minooka-at-leyden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-min
+ ooka-at-leyden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-leyden-at-downers-grove-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Downers Grove South 55\, Leyden 51
+DESCRIPTION:Leyden at Downers Grove South https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-18-leyden-at-downers-grove-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-ley
+ den-at-downers-grove-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-leyden-at-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Carmel 42\, Leyden 41
+DESCRIPTION:Leyden vs. Carmel https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-23-leyden-at-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-ley
+ den-at-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

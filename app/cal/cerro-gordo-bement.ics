@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-champaign-st-thomas-more-at-cerro-gordo-bement@sicrysta
  lball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Champaign St. Thomas More 68\, Cerro Gordo/Bement 31
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-chbc-at-cerro-gordo-bement@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: CHBC 61\, Cerro Gordo/Bement 55
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-heritage-at-cerro-gordo-bement@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Cerro Gordo/Bement 47\, Heritage 17
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-argenta-oreana-at-cerro-gordo-bement@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Cerro Gordo/Bement 56\, Argenta-Oreana 17
@@ -76,8 +76,35 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-arg
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-tri-city-sangamon-valley-at-cerro-gordo-bement@sicrysta
+ lball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Cerro Gordo/Bement 50\, Tri-City/Sangamon Valley 34
+DESCRIPTION:Tri-City/Sangamon Valley at Cerro Gordo/Bement https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-01-tri-city-sangamon-vall
+ ey-at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-tri
+ -city-sangamon-valley-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-decatur-christian-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Cerro Gordo/Bement 58\, Decatur Christian 31
+DESCRIPTION:Decatur Christian at Cerro Gordo/Bement https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-04-decatur-christian-at-cerro-go
+ rdo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-dec
+ atur-christian-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-illini-central-at-cerro-gordo-bement@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261205T143000
 DTEND;TZID=America/Chicago:20261205T153030
 SUMMARY:Final: Cerro Gordo/Bement 63\, Illini Central 29
@@ -89,13 +116,25 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ill
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-07-st-teresa-at-cerro-gordo-bement@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Cerro Gordo/Bement 59\, St. Teresa 49
+DESCRIPTION:St. Teresa at Cerro Gordo/Bement https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-07-st-teresa-at-cerro-gordo-bement
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-st-
+ teresa-at-cerro-gordo-bement
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-28-arcola-at-cerro-gordo-bement@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Arcola vs. Cerro Gordo/Bement
-DESCRIPTION:Forecast: Arcola 58% to win\, by about 3 (projected Cerro Gordo
- /Bement 48\, Arcola 51). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Arcola 60% to win\, by about 3 (projected Cerro Gordo
+ /Bement 47\, Arcola 50). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-28-arcola-at-cerro-gordo-bement
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-arc
  ola-at-cerro-gordo-bement
@@ -103,26 +142,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-cerro-gordo-bement-at-westville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Cerro Gordo/Bement vs. Westville
-DESCRIPTION:Forecast: Cerro Gordo/Bement 51% to win\, by about 0 (projected
-  Westville 51\, Cerro Gordo/Bement 51). Ratings through Dec. 22. https://a
- aronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cerro-gordo-bem
- ent-at-westville
+DESCRIPTION:Forecast: Westville 91% to win\, by about 20 (projected Westvil
+ le 61\, Cerro Gordo/Bement 40). Ratings through Dec. 23. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-28-cerro-gordo-bement-at-w
+ estville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cer
  ro-gordo-bement-at-westville
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-cerro-gordo-bement-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Cerro Gordo/Bement vs. Chrisman
 DESCRIPTION:Forecast: Cerro Gordo/Bement 95% to win\, by about 25 (projecte
- d Chrisman 36\, Cerro Gordo/Bement 61). Ratings through Dec. 22. https://a
+ d Chrisman 34\, Cerro Gordo/Bement 59). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2026-12-29-cerro-gordo-bem
  ent-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-cer
@@ -131,12 +170,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-arcola-at-cerro-gordo-bement@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Arcola at Cerro Gordo/Bement
-DESCRIPTION:Forecast: Arcola 55% to win\, by about 2 (projected Cerro Gordo
- /Bement 48\, Arcola 50). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Arcola 57% to win\, by about 2 (projected Cerro Gordo
+ /Bement 48\, Arcola 50). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-05-arcola-at-cerro-gordo-bement
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-arc
  ola-at-cerro-gordo-bement
@@ -144,12 +183,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-okaw-valley-at-cerro-gordo-bement@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Okaw Valley at Cerro Gordo/Bement
-DESCRIPTION:Forecast: Cerro Gordo/Bement 94% to win\, by about 24 (projecte
- d Cerro Gordo/Bement 61\, Okaw Valley 37). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: Cerro Gordo/Bement 94% to win\, by about 25 (projecte
+ d Cerro Gordo/Bement 61\, Okaw Valley 36). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-okaw-valley-
  at-cerro-gordo-bement
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-oka

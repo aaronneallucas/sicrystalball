@@ -1,0 +1,208 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Elgin basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-south-elgin-at-geneva@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Geneva 83\, South Elgin 33
+DESCRIPTION:South Elgin vs. Geneva https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-south-elgin-at-geneva
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-sou
+ th-elgin-at-geneva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-south-elgin-at-naperville-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Naperville Central 53\, South Elgin 50
+DESCRIPTION:South Elgin vs. Naperville Central https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-27-south-elgin-at-naperville-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-sou
+ th-elgin-at-naperville-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-south-elgin-at-batavia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Batavia 66\, South Elgin 51
+DESCRIPTION:South Elgin vs. Batavia https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-28-south-elgin-at-batavia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-sou
+ th-elgin-at-batavia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-south-elgin-at-libertyville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Libertyville 53\, South Elgin 51
+DESCRIPTION:South Elgin at Libertyville https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-01-south-elgin-at-libertyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-sou
+ th-elgin-at-libertyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-south-elgin-at-downers-grove-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Downers Grove North 45\, South Elgin 42
+DESCRIPTION:South Elgin at Downers Grove North https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-02-south-elgin-at-downers-grove-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-sou
+ th-elgin-at-downers-grove-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-south-elgin-at-riverside-brookfield@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Riverside-Brookfield 81\, South Elgin 59
+DESCRIPTION:South Elgin at Riverside-Brookfield https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-04-south-elgin-at-riverside-brookfie
+ ld
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-sou
+ th-elgin-at-riverside-brookfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-east-aurora-at-south-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: South Elgin 55\, East Aurora 48
+DESCRIPTION:East Aurora at South Elgin https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-08-east-aurora-at-south-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-eas
+ t-aurora-at-south-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-elgin-larkin-at-south-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: South Elgin 54\, Elgin Larkin 33
+DESCRIPTION:Elgin Larkin at South Elgin https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-10-elgin-larkin-at-south-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-elg
+ in-larkin-at-south-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-south-elgin-at-palatine@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Palatine 60\, South Elgin 28
+DESCRIPTION:South Elgin at Palatine https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-12-south-elgin-at-palatine
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-sou
+ th-elgin-at-palatine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-south-elgin-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: West Aurora 56\, South Elgin 33
+DESCRIPTION:South Elgin at West Aurora https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-15-south-elgin-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-sou
+ th-elgin-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-bartlett-at-south-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: South Elgin 38\, Bartlett 37
+DESCRIPTION:Bartlett at South Elgin https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-18-bartlett-at-south-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-bar
+ tlett-at-south-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-south-elgin-at-chicago-de-la-salle@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Chicago De La Salle 65\, South Elgin 41
+DESCRIPTION:South Elgin vs. Chicago De La Salle https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-19-south-elgin-at-chicago-de-la-salle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-sou
+ th-elgin-at-chicago-de-la-salle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-south-elgin-at-naperville-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Naperville North 61\, South Elgin 34
+DESCRIPTION:South Elgin vs. Naperville North https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-21-south-elgin-at-naperville-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-sou
+ th-elgin-at-naperville-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-prairie-ridge-at-south-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: South Elgin 58\, Prairie Ridge 36
+DESCRIPTION:Prairie Ridge vs. South Elgin https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-22-prairie-ridge-at-south-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-pra
+ irie-ridge-at-south-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-south-elgin-at-jacobs@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: South Elgin 46\, Jacobs 39
+DESCRIPTION:South Elgin at Jacobs https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-23-south-elgin-at-jacobs
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-sou
+ th-elgin-at-jacobs
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

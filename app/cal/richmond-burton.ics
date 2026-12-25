@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Richmond-Burton basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-alden-hebron-at-richmond-burton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Richmond-Burton 62\, Alden-Hebron 22
+DESCRIPTION:Alden-Hebron at Richmond-Burton https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-24-alden-hebron-at-richmond-burton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-ald
+ en-hebron-at-richmond-burton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-stillman-valley-at-richmond-burton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Richmond-Burton 75\, Stillman Valley 65
+DESCRIPTION:Stillman Valley at Richmond-Burton https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-28-stillman-valley-at-richmond-burton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-sti
+ llman-valley-at-richmond-burton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-richmond-burton-at-round-lake@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Round Lake 64\, Richmond-Burton 39
+DESCRIPTION:Richmond-Burton at Round Lake https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-02-richmond-burton-at-round-lake
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-ric
+ hmond-burton-at-round-lake
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-sandwich-at-richmond-burton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Richmond-Burton 55\, Sandwich 47
+DESCRIPTION:Sandwich at Richmond-Burton https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-08-sandwich-at-richmond-burton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-san
+ dwich-at-richmond-burton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-genoa-kingston-at-richmond-burton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Richmond-Burton 51\, Genoa-Kingston 42
+DESCRIPTION:Genoa-Kingston at Richmond-Burton https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-10-genoa-kingston-at-richmond-burton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-gen
+ oa-kingston-at-richmond-burton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-richmond-burton-at-plano@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Plano 66\, Richmond-Burton 48
+DESCRIPTION:Richmond-Burton at Plano https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-11-richmond-burton-at-plano
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-ric
+ hmond-burton-at-plano
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-richmond-burton-at-fox-lake-grant@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Fox Lake Grant 72\, Richmond-Burton 37
+DESCRIPTION:Richmond-Burton at Fox Lake Grant https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-16-richmond-burton-at-fox-lake-grant
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-ric
+ hmond-burton-at-fox-lake-grant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-grayslake-north-at-richmond-burton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Richmond-Burton 67\, Grayslake North 64
+DESCRIPTION:Grayslake North at Richmond-Burton https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-18-grayslake-north-at-richmond-burton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-gra
+ yslake-north-at-richmond-burton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-richmond-burton-at-glenbard-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Glenbard South 61\, Richmond-Burton 53
+DESCRIPTION:Richmond-Burton vs. Glenbard South https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-19-richmond-burton-at-glenbard-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-ric
+ hmond-burton-at-glenbard-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-richmond-burton-at-rochelle@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Rochelle 73\, Richmond-Burton 39
+DESCRIPTION:Richmond-Burton vs. Rochelle https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-21-richmond-burton-at-rochelle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-ric
+ hmond-burton-at-rochelle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-richmond-burton-at-woodstock-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Woodstock North 72\, Richmond-Burton 69
+DESCRIPTION:Richmond-Burton vs. Woodstock North https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-22-richmond-burton-at-woodstock-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-ric
+ hmond-burton-at-woodstock-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-richmond-burton-at-stillman-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Stillman Valley 79\, Richmond-Burton 61
+DESCRIPTION:Richmond-Burton vs. Stillman Valley https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-23-richmond-burton-at-stillman-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-ric
+ hmond-burton-at-stillman-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

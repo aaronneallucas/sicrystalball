@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Thornton basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-lindblom-at-thornton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Thornton 52\, Chicago Lindblom 47
+DESCRIPTION:Chicago Lindblom vs. Thornton https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-23-chicago-lindblom-at-thornton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-lindblom-at-thornton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-freeport-at-thornton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Thornton 62\, Freeport 50
+DESCRIPTION:Freeport vs. Thornton https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-24-freeport-at-thornton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-fre
+ eport-at-thornton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-thornton-at-rockford-boylan@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Rockford Boylan 69\, Thornton 66
+DESCRIPTION:Thornton vs. Rockford Boylan https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-thornton-at-rockford-boylan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-tho
+ rnton-at-rockford-boylan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-thornton-at-crete-monee@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Crete-Monee 71\, Thornton 63
+DESCRIPTION:Thornton at Crete-Monee https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-04-thornton-at-crete-monee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-tho
+ rnton-at-crete-monee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-kankakee-at-thornton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Thornton 64\, Kankakee 61
+DESCRIPTION:Kankakee at Thornton https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-08-kankakee-at-thornton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-kan
+ kakee-at-thornton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-dolton-thornridge-at-thornton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Thornton 58\, Dolton Thornridge 27
+DESCRIPTION:Dolton Thornridge at Thornton https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-18-dolton-thornridge-at-thornton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-dol
+ ton-thornridge-at-thornton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-tf-north-at-thornton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Thornton 50\, TF North 36
+DESCRIPTION:TF North vs. Thornton https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-19-tf-north-at-thornton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-tf-
+ north-at-thornton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

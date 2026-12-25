@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mendota basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-rochelle-at-mendota@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Mendota 97\, Rochelle 86
+DESCRIPTION:Rochelle vs. Mendota https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-23-rochelle-at-mendota
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-roc
+ helle-at-mendota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-mendota-at-plainfield-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Plainfield South 54\, Mendota 39
+DESCRIPTION:Mendota vs. Plainfield South https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-mendota-at-plainfield-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-men
+ dota-at-plainfield-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-kaneland-at-mendota@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Mendota 69\, Kaneland 57
+DESCRIPTION:Kaneland at Mendota https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-01-kaneland-at-mendota
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-kan
+ eland-at-mendota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-sterling-newman-at-mendota@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Mendota 64\, Sterling Newman 60
+DESCRIPTION:Sterling Newman at Mendota https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-04-sterling-newman-at-mendota
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ste
+ rling-newman-at-mendota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-sycamore-at-mendota@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Sycamore 62\, Mendota 61
+DESCRIPTION:Sycamore at Mendota https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-16-sycamore-at-mendota
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-syc
+ amore-at-mendota
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

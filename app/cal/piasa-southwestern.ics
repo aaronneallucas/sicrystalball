@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-west-hancock-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Piasa Southwestern 51\, West Hancock 37
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-piasa-southwestern-at-new-berlin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Piasa Southwestern 57\, New Berlin 38
@@ -51,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-lincolnwood-morrisonville-at-piasa-southwestern@sicryst
  alball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Piasa Southwestern 60\, Lincolnwood/Morrisonville 26
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-jacksonville-routt-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Piasa Southwestern 35\, Jacksonville Routt 34
@@ -77,7 +77,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-carrollton-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Piasa Southwestern 45\, Carrollton 38
@@ -89,7 +89,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-roxana-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Piasa Southwestern 61\, Roxana 34
@@ -101,7 +101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-piasa-southwestern-at-civic-memorial@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Civic Memorial 52\, Piasa Southwestern 50
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-piasa-southwestern-at-hillsboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Hillsboro 65\, Piasa Southwestern 60
@@ -127,7 +127,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-14-greenfield-northwestern-at-piasa-southwestern@sicrystal
  ball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Final: Piasa Southwestern 57\, Greenfield/Northwestern 41
@@ -140,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-piasa-southwestern-at-gillespie@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Piasa Southwestern 56\, Gillespie 25
@@ -152,7 +152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-maryville-christian-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Piasa Southwestern 47\, Maryville Christian 44
@@ -165,12 +165,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-dupo-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Dupo at Piasa Southwestern
-DESCRIPTION:Forecast: Piasa Southwestern >99% to win\, by about 49 (project
- ed Piasa Southwestern 74\, Dupo 25). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: Piasa Southwestern >99% to win\, by about 48 (project
+ ed Piasa Southwestern 74\, Dupo 25). Ratings through Dec. 23. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2026-12-28-dupo-at-piasa-sout
  hwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dup
@@ -179,12 +179,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-valmeyer-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Valmeyer at Piasa Southwestern
 DESCRIPTION:Forecast: Piasa Southwestern 97% to win\, by about 32 (projecte
- d Piasa Southwestern 67\, Valmeyer 36). Ratings through Dec. 22. https://a
+ d Piasa Southwestern 67\, Valmeyer 36). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2026-12-28-valmeyer-at-pia
  sa-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-val
@@ -194,13 +194,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-o-fallon-first-baptist-academy-at-piasa-southwestern@si
  crystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:O'Fallon First Baptist Academy at Piasa Southwestern
 DESCRIPTION:Forecast: Piasa Southwestern 99% to win\, by about 42 (projecte
  d Piasa Southwestern 67\, O'Fallon First Baptist Academy 25). Ratings thro
- ugh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026
+ ugh Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026
  -12-29-o-fallon-first-baptist-academy-at-piasa-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-o-f
  allon-first-baptist-academy-at-piasa-southwestern
@@ -208,12 +208,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-piasa-southwestern-at-bunker-hill@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Piasa Southwestern at Bunker Hill
 DESCRIPTION:Forecast: Piasa Southwestern 76% to win\, by about 10 (projecte
- d Bunker Hill 42\, Piasa Southwestern 52). Ratings through Dec. 22. https:
+ d Bunker Hill 42\, Piasa Southwestern 52). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-piasa-southw
  estern-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-pia
@@ -222,12 +222,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-staunton-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Staunton at Piasa Southwestern
 DESCRIPTION:Forecast: Staunton 90% to win\, by about 19 (projected Piasa So
- uthwestern 42\, Staunton 61). Ratings through Dec. 22. https://aaronneallu
+ uthwestern 42\, Staunton 61). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-01-08-staunton-at-piasa-southwe
  stern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-sta
@@ -236,12 +236,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-11-piasa-southwestern-at-jerseyville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Piasa Southwestern at Jerseyville
 DESCRIPTION:Forecast: Piasa Southwestern 90% to win\, by about 19 (projecte
- d Jerseyville 40\, Piasa Southwestern 60). Ratings through Dec. 22. https:
+ d Jerseyville 40\, Piasa Southwestern 60). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-piasa-southw
  estern-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-pia
@@ -250,12 +250,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-piasa-southwestern-at-maryville-christian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Piasa Southwestern at Maryville Christian
 DESCRIPTION:Forecast: Piasa Southwestern 56% to win\, by about 2 (projected
-  Maryville Christian 48\, Piasa Southwestern 50). Ratings through Dec. 22.
+  Maryville Christian 48\, Piasa Southwestern 50). Ratings through Dec. 23.
   https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-piasa
  -southwestern-at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-pia
@@ -265,13 +265,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-25-glen-carbon-father-mcgivney-at-piasa-southwestern@sicry
  stalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Glen Carbon Father McGivney at Piasa Southwestern
-DESCRIPTION:Forecast: Piasa Southwestern 94% to win\, by about 23 (projecte
+DESCRIPTION:Forecast: Piasa Southwestern 94% to win\, by about 24 (projecte
  d Piasa Southwestern 63\, Glen Carbon Father McGivney 40). Ratings through
-  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+  Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
  -25-glen-carbon-father-mcgivney-at-piasa-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-25-gle
  n-carbon-father-mcgivney-at-piasa-southwestern
@@ -279,12 +279,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-27-north-greene-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:North Greene at Piasa Southwestern
-DESCRIPTION:Forecast: Piasa Southwestern 98% to win\, by about 35 (projecte
- d Piasa Southwestern 65\, North Greene 30). Ratings through Dec. 22. https
+DESCRIPTION:Forecast: Piasa Southwestern 98% to win\, by about 36 (projecte
+ d Piasa Southwestern 66\, North Greene 30). Ratings through Dec. 23. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-north-green
  e-at-piasa-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-nor
@@ -293,12 +293,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-piasa-southwestern-at-north-mac@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Piasa Southwestern at North Mac
-DESCRIPTION:Forecast: Piasa Southwestern 79% to win\, by about 12 (projecte
- d North Mac 47\, Piasa Southwestern 58). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Piasa Southwestern 80% to win\, by about 12 (projecte
+ d North Mac 46\, Piasa Southwestern 59). Ratings through Dec. 23. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-piasa-southwes
  tern-at-north-mac
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-pia
@@ -308,13 +308,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-03-piasa-southwestern-at-edwardsville-metro-east-lutheran@
  sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Piasa Southwestern at Edwardsville Metro-East Lutheran
-DESCRIPTION:Forecast: Piasa Southwestern 98% to win\, by about 36 (projecte
+DESCRIPTION:Forecast: Piasa Southwestern 98% to win\, by about 35 (projecte
  d Edwardsville Metro-East Lutheran 35\, Piasa Southwestern 70). Ratings th
- rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+ rough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-20
  27-02-03-piasa-southwestern-at-edwardsville-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-pia
  sa-southwestern-at-edwardsville-metro-east-lutheran
@@ -322,12 +322,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-carlinville-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Carlinville at Piasa Southwestern
 DESCRIPTION:Forecast: Piasa Southwestern 97% to win\, by about 30 (projecte
- d Piasa Southwestern 64\, Carlinville 35). Ratings through Dec. 22. https:
+ d Piasa Southwestern 64\, Carlinville 35). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-carlinville-
  at-piasa-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-car
@@ -337,13 +337,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-piasa-southwestern-at-east-alton-wood-river@sicrystalba
  ll
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20270206T193000
 DTEND;TZID=America/Chicago:20270206T203030
 SUMMARY:Piasa Southwestern at East Alton-Wood River
-DESCRIPTION:Forecast: Piasa Southwestern 98% to win\, by about 33 (projecte
- d East Alton-Wood River 32\, Piasa Southwestern 65). Ratings through Dec. 
- 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-pi
+DESCRIPTION:Forecast: Piasa Southwestern 98% to win\, by about 34 (projecte
+ d East Alton-Wood River 32\, Piasa Southwestern 66). Ratings through Dec. 
+ 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-pi
  asa-southwestern-at-east-alton-wood-river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-pia
  sa-southwestern-at-east-alton-wood-river
@@ -351,12 +351,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-piasa-southwestern-at-pana@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Piasa Southwestern at Pana
 DESCRIPTION:Forecast: Piasa Southwestern 73% to win\, by about 9 (projected
-  Pana 47\, Piasa Southwestern 55). Ratings through Dec. 22. https://aaronn
+  Pana 47\, Piasa Southwestern 55). Ratings through Dec. 23. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-09-piasa-southwestern-a
  t-pana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-pia
@@ -365,12 +365,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-vandalia-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Vandalia at Piasa Southwestern
 DESCRIPTION:Forecast: Piasa Southwestern 53% to win\, by about 1 (projected
-  Piasa Southwestern 53\, Vandalia 52). Ratings through Dec. 22. https://aa
+  Piasa Southwestern 53\, Vandalia 52). Ratings through Dec. 23. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-12-vandalia-at-pias
  a-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-van
@@ -379,12 +379,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-piasa-southwestern-at-litchfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Piasa Southwestern at Litchfield
 DESCRIPTION:Forecast: Piasa Southwestern 88% to win\, by about 17 (projecte
- d Litchfield 42\, Piasa Southwestern 59). Ratings through Dec. 22. https:/
+ d Litchfield 42\, Piasa Southwestern 59). Ratings through Dec. 23. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-piasa-southwe
  stern-at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-pia
@@ -393,12 +393,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-piasa-southwestern-at-greenville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Piasa Southwestern at Greenville
-DESCRIPTION:Forecast: Piasa Southwestern 68% to win\, by about 7 (projected
-  Greenville 49\, Piasa Southwestern 55). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Piasa Southwestern 68% to win\, by about 6 (projected
+  Greenville 49\, Piasa Southwestern 55). Ratings through Dec. 23. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-piasa-southwes
  tern-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-pia

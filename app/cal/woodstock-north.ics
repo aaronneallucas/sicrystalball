@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Woodstock North basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-woodstock-north-at-wauconda@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Wauconda 79\, Woodstock North 48
+DESCRIPTION:Woodstock North vs. Wauconda https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-23-woodstock-north-at-wauconda
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-woo
+ dstock-north-at-wauconda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-woodstock-north-at-grayslake-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Grayslake North 57\, Woodstock North 48
+DESCRIPTION:Woodstock North vs. Grayslake North https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-24-woodstock-north-at-grayslake-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-woo
+ dstock-north-at-grayslake-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-belvidere-at-woodstock-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Woodstock North 70\, Belvidere 32
+DESCRIPTION:Belvidere at Woodstock North https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-30-belvidere-at-woodstock-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-bel
+ videre-at-woodstock-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-woodstock-north-at-woodstock@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Woodstock 65\, Woodstock North 56
+DESCRIPTION:Woodstock North at Woodstock https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-08-woodstock-north-at-woodstock
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-woo
+ dstock-north-at-woodstock
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-woodstock-north-at-genoa-kingston@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Genoa-Kingston 61\, Woodstock North 37
+DESCRIPTION:Woodstock North at Genoa-Kingston https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-09-woodstock-north-at-genoa-kingston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-woo
+ dstock-north-at-genoa-kingston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-woodstock-north-at-north-boone@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: North Boone 49\, Woodstock North 48
+DESCRIPTION:Woodstock North at North Boone https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-10-woodstock-north-at-north-boone
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-woo
+ dstock-north-at-north-boone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-woodstock-north-at-marengo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Marengo 77\, Woodstock North 53
+DESCRIPTION:Woodstock North at Marengo https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-11-woodstock-north-at-marengo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-woo
+ dstock-north-at-marengo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-woodstock-north-at-sandwich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Woodstock North 48\, Sandwich 41
+DESCRIPTION:Woodstock North at Sandwich https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-16-woodstock-north-at-sandwich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-woo
+ dstock-north-at-sandwich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-woodstock-north-at-rochelle@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Rochelle 58\, Woodstock North 39
+DESCRIPTION:Woodstock North vs. Rochelle https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-19-woodstock-north-at-rochelle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-woo
+ dstock-north-at-rochelle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-woodstock-north-at-glenbard-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Glenbard South 82\, Woodstock North 46
+DESCRIPTION:Woodstock North vs. Glenbard South https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-21-woodstock-north-at-glenbard-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-woo
+ dstock-north-at-glenbard-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-richmond-burton-at-woodstock-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Woodstock North 72\, Richmond-Burton 69
+DESCRIPTION:Richmond-Burton vs. Woodstock North https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-22-richmond-burton-at-woodstock-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-ric
+ hmond-burton-at-woodstock-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-woodstock-north-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Marian Central 59\, Woodstock North 46
+DESCRIPTION:Woodstock North vs. Marian Central https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-23-woodstock-north-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-woo
+ dstock-north-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

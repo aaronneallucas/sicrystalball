@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-sandoval-at-south-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: South Central 71\, Sandoval 44
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-ramsey-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Sandoval 67\, Ramsey 60
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-cisne-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Sandoval 68\, Cisne 63
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-lebanon-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Sandoval 63\, Lebanon 47
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-ramsey-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Sandoval 72\, Ramsey 66
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-mulberry-grove-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Sandoval 59\, Mulberry Grove 46
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-sandoval-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Centralia CORL 54\, Sandoval 47
@@ -109,8 +109,21 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-san
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-04-sandoval-at-christ-our-rock-lutheran@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Christ Our Rock Lutheran 54\, Sandoval 47
+DESCRIPTION:Sandoval at Christ Our Rock Lutheran https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-04-sandoval-at-christ-our-rock-luth
+ eran
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-san
+ doval-at-christ-our-rock-lutheran
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-sandoval-at-red-hill@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Red Hill 60\, Sandoval 41
@@ -122,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-sandoval-at-waltonville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Waltonville 76\, Sandoval 35
@@ -134,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-sandoval-at-edwards-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Edwards County 82\, Sandoval 72
@@ -146,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-sandoval-at-south-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: South Central 70\, Sandoval 58
@@ -158,12 +171,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-sandoval-at-thompsonville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Sandoval vs. Thompsonville
-DESCRIPTION:Forecast: Thompsonville 82% to win\, by about 13 (projected Tho
- mpsonville 61\, Sandoval 49). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Thompsonville 80% to win\, by about 12 (projected Tho
+ mpsonville 61\, Sandoval 49). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2026-12-28-sandoval-at-thompsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-san
  doval-at-thompsonville
@@ -171,12 +184,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-sandoval-at-cisne@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Sandoval at Cisne
-DESCRIPTION:Forecast: Cisne 81% to win\, by about 12 (projected Cisne 65\, 
- Sandoval 52). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: Cisne 80% to win\, by about 12 (projected Cisne 64\, 
+ Sandoval 52). Ratings through Dec. 23. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-05-sandoval-at-cisne
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-san
  doval-at-cisne
@@ -184,12 +197,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-11-sandoval-at-zeigler-royalton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Sandoval at Zeigler-Royalton
-DESCRIPTION:Forecast: Sandoval 55% to win\, by about 2 (projected Zeigler-R
- oyalton 54\, Sandoval 56). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Sandoval 58% to win\, by about 3 (projected Zeigler-R
+ oyalton 54\, Sandoval 56). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-11-sandoval-at-zeigler-royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-san
  doval-at-zeigler-royalton
@@ -198,12 +211,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-14-sandoval-at-o-fallon-first-baptist-academy@sicrystalbal
  l
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Sandoval at O'Fallon First Baptist Academy
-DESCRIPTION:Forecast: Sandoval 60% to win\, by about 4 (projected O'Fallon 
- First Baptist Academy 50\, Sandoval 54). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Sandoval 63% to win\, by about 5 (projected O'Fallon 
+ First Baptist Academy 50\, Sandoval 54). Ratings through Dec. 23. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-sandoval-at-o-
  fallon-first-baptist-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-san
@@ -212,12 +225,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-sandoval-at-webber-township@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Sandoval at Webber Township
-DESCRIPTION:Forecast: Webber Township 94% to win\, by about 24 (projected W
- ebber Township 72\, Sandoval 48). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Webber Township 94% to win\, by about 23 (projected W
+ ebber Township 71\, Sandoval 48). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-15-sandoval-at-webber-to
  wnship
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-san
@@ -226,12 +239,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-sandoval-at-chbc@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Sandoval at CHBC
-DESCRIPTION:Forecast: CHBC 92% to win\, by about 21 (projected CHBC 69\, Sa
- ndoval 48). Ratings through Dec. 22. https://aaronneallucas.github.io/sicr
+DESCRIPTION:Forecast: CHBC 90% to win\, by about 19 (projected CHBC 67\, Sa
+ ndoval 48). Ratings through Dec. 23. https://aaronneallucas.github.io/sicr
  ystalball/app/#game-2027-01-16-sandoval-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-san
  doval-at-chbc
@@ -239,7 +252,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-cowden-herrick-beecher-city-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Cowden-Herrick/Beecher City at Sandoval
@@ -251,12 +264,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-patoka-odin-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Patoka/Odin at Sandoval
-DESCRIPTION:Forecast: Patoka/Odin 94% to win\, by about 24 (projected Sando
- val 44\, Patoka/Odin 67). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Patoka/Odin 93% to win\, by about 23 (projected Sando
+ val 44\, Patoka/Odin 67). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-19-patoka-odin-at-sandoval
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-pat
  oka-odin-at-sandoval
@@ -264,12 +277,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-25-maryville-christian-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Maryville Christian at Sandoval
-DESCRIPTION:Forecast: Maryville Christian 98% to win\, by about 32 (project
- ed Sandoval 39\, Maryville Christian 71). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: Maryville Christian 97% to win\, by about 31 (project
+ ed Sandoval 39\, Maryville Christian 70). Ratings through Dec. 23. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-25-maryville-chr
  istian-at-sandoval
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-25-mar
@@ -278,12 +291,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-sandoval-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Sandoval at Martinsville
-DESCRIPTION:Forecast: Martinsville 54% to win\, by about 2 (projected Marti
- nsville 57\, Sandoval 55). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Martinsville 53% to win\, by about 1 (projected Marti
+ nsville 56\, Sandoval 55). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-26-sandoval-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-san
  doval-at-martinsville
@@ -291,12 +304,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-01-sandoval-at-edwards-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Sandoval at Edwards County
-DESCRIPTION:Forecast: Edwards County 85% to win\, by about 15 (projected Ed
- wards County 67\, Sandoval 52). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Edwards County 84% to win\, by about 15 (projected Ed
+ wards County 67\, Sandoval 52). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-01-sandoval-at-edwards-cou
  nty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-san
@@ -305,12 +318,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-st-elmo-brownstown-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:St. Elmo/Brownstown at Sandoval
-DESCRIPTION:Forecast: St. Elmo/Brownstown 89% to win\, by about 18 (project
- ed Sandoval 50\, St. Elmo/Brownstown 69). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: St. Elmo/Brownstown 88% to win\, by about 18 (project
+ ed Sandoval 50\, St. Elmo/Brownstown 68). Ratings through Dec. 23. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-st-elmo-brown
  stown-at-sandoval
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-st-
@@ -319,12 +332,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-wayne-city-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Wayne City at Sandoval
 DESCRIPTION:Forecast: Wayne City 91% to win\, by about 20 (projected Sandov
- al 46\, Wayne City 67). Ratings through Dec. 22. https://aaronneallucas.gi
+ al 47\, Wayne City 67). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-12-wayne-city-at-sandoval
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-way
  ne-city-at-sandoval
@@ -332,12 +345,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-sandoval-at-woodlawn@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Sandoval at Woodlawn
 DESCRIPTION:Forecast: Woodlawn 99% to win\, by about 42 (projected Woodlawn
-  78\, Sandoval 36). Ratings through Dec. 22. https://aaronneallucas.github
+  78\, Sandoval 36). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-19-sandoval-at-woodlawn
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-san
  doval-at-woodlawn

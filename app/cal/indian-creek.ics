@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Indian Creek basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-indian-creek-at-genoa-kingston@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Genoa-Kingston 76\, Indian Creek 38
+DESCRIPTION:Indian Creek vs. Genoa-Kingston https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-23-indian-creek-at-genoa-kingston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-ind
+ ian-creek-at-genoa-kingston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-indian-creek-at-marengo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Marengo 82\, Indian Creek 49
+DESCRIPTION:Indian Creek vs. Marengo https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-27-indian-creek-at-marengo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ind
+ ian-creek-at-marengo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-morrison-at-indian-creek@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Indian Creek 74\, Morrison 38
+DESCRIPTION:Morrison vs. Indian Creek https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-28-morrison-at-indian-creek
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mor
+ rison-at-indian-creek
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-lamoille-at-indian-creek@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Indian Creek 48\, LaMoille 34
+DESCRIPTION:LaMoille at Indian Creek https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-04-lamoille-at-indian-creek
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-lam
+ oille-at-indian-creek
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-indian-creek-at-byron@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Byron 72\, Indian Creek 47
+DESCRIPTION:Indian Creek at Byron https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-05-indian-creek-at-byron
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ind
+ ian-creek-at-byron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-ottawa-marquette-at-indian-creek@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Indian Creek 52\, Ottawa Marquette 51
+DESCRIPTION:Ottawa Marquette at Indian Creek https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-09-ottawa-marquette-at-indian-creek
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-ott
+ awa-marquette-at-indian-creek
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-earlville-at-indian-creek@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Indian Creek 66\, Earlville 36
+DESCRIPTION:Earlville at Indian Creek https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-11-earlville-at-indian-creek
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-ear
+ lville-at-indian-creek
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-indian-creek-at-marengo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Marengo 80\, Indian Creek 41
+DESCRIPTION:Indian Creek at Marengo https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-14-indian-creek-at-marengo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-ind
+ ian-creek-at-marengo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-hinckley-big-rock-at-indian-creek@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Indian Creek 73\, Hinckley-Big Rock 67
+DESCRIPTION:Hinckley-Big Rock at Indian Creek https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-18-hinckley-big-rock-at-indian-creek
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-hin
+ ckley-big-rock-at-indian-creek
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-indian-creek-at-aurora-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Aurora Christian 75\, Indian Creek 65
+DESCRIPTION:Indian Creek at Aurora Christian https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-22-indian-creek-at-aurora-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-ind
+ ian-creek-at-aurora-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

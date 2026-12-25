@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-neoga-at-sullivan@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Sullivan 67\, Neoga 47
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-georgetown-ridge-farm-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Neoga 58\, Georgetown-Ridge Farm 36
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-arcola-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Neoga 68\, Arcola 63 (OT)
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-nokomis-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Neoga 51\, Nokomis 45
@@ -74,10 +74,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-neoga-at-chbc@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:Final: CHBC 71\, Neoga 69 (OT)
+SUMMARY:Final: CHBC 50\, Neoga 48
 DESCRIPTION:Neoga at CHBC https://aaronneallucas.github.io/sicrystalball/ap
  p/#game-2026-12-01-neoga-at-chbc
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-neo
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-st-elmo-brownstown-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Neoga 55\, St. Elmo/Brownstown 52
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-neoga-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Dieterich 71\, Neoga 52
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-neoga-at-cumberland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Cumberland 58\, Neoga 46
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-neoga-at-casey-westfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Casey-Westfield 48\, Neoga 41
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-centralia-corl-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261219T093000
 DTEND;TZID=America/Chicago:20261219T103030
 SUMMARY:Final: Neoga 67\, Centralia CORL 47
@@ -146,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-neoga-at-shelbyville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Shelbyville 67\, Neoga 50
@@ -158,12 +158,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-neoga-at-monticello@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Neoga at Monticello
-DESCRIPTION:Forecast: Monticello 78% to win\, by about 11 (projected Montic
- ello 60\, Neoga 50). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Monticello 85% to win\, by about 15 (projected Montic
+ ello 61\, Neoga 46). Ratings through Dec. 23. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2026-12-26-neoga-at-monticello
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-neo
  ga-at-monticello
@@ -171,12 +171,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-ridgeview-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Ridgeview vs. Neoga
-DESCRIPTION:Forecast: Ridgeview 55% to win\, by about 2 (projected Neoga 55
- \, Ridgeview 57). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Ridgeview 68% to win\, by about 6 (projected Neoga 51
+ \, Ridgeview 58). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2026-12-26-ridgeview-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-rid
  geview-at-neoga
@@ -184,25 +184,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-neoga-at-clinton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Neoga vs. Clinton
-DESCRIPTION:Forecast: Clinton 53% to win\, by about 1 (projected Clinton 54
- \, Neoga 53). Ratings through Dec. 22. https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-28-neoga-at-clinton
+DESCRIPTION:Forecast: Neoga 50% to win\, by about 0 (projected Clinton 54\,
+  Neoga 54). Ratings through Dec. 23. https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-28-neoga-at-clinton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-neo
  ga-at-clinton
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-02-neoga-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Neoga vs. Wayne City
-DESCRIPTION:Forecast: Wayne City 53% to win\, by about 1 (projected Wayne C
- ity 55\, Neoga 54). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Wayne City 54% to win\, by about 1 (projected Wayne C
+ ity 55\, Neoga 54). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-02-neoga-at-wayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-neo
  ga-at-wayne-city
@@ -210,13 +210,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-neoga-at-windsor-stewardson-strasburg@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Neoga at Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 71% to win\, by about 8 
- (projected Windsor/Stewardson-Strasburg 62\, Neoga 54). Ratings through De
- c. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 70% to win\, by about 8 
+ (projected Windsor/Stewardson-Strasburg 61\, Neoga 53). Ratings through De
+ c. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05
  -neoga-at-windsor-stewardson-strasburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-neo
  ga-at-windsor-stewardson-strasburg
@@ -224,12 +224,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-martinsville-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Martinsville at Neoga
-DESCRIPTION:Forecast: Neoga 92% to win\, by about 21 (projected Neoga 65\, 
- Martinsville 44). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Neoga 91% to win\, by about 20 (projected Neoga 64\, 
+ Martinsville 43). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-08-martinsville-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mar
  tinsville-at-neoga
@@ -237,12 +237,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-neoga-at-central-a-m@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Neoga at Central A&M
 DESCRIPTION:Forecast: Central A&M 76% to win\, by about 10 (projected Centr
- al A&M 60\, Neoga 50). Ratings through Dec. 22. https://aaronneallucas.git
+ al A&M 59\, Neoga 49). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-09-neoga-at-central-a-m
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-neo
  ga-at-central-a-m
@@ -250,12 +250,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-neoga-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Neoga at Effingham St. Anthony
-DESCRIPTION:Forecast: Effingham St. Anthony 96% to win\, by about 28 (proje
- cted Effingham St. Anthony 69\, Neoga 41). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: Effingham St. Anthony 96% to win\, by about 27 (proje
+ cted Effingham St. Anthony 68\, Neoga 41). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-neoga-at-eff
  ingham-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-neo
@@ -264,12 +264,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-cisne-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Cisne at Neoga
 DESCRIPTION:Forecast: Neoga 75% to win\, by about 10 (projected Neoga 61\, 
- Cisne 52). Ratings through Dec. 22. https://aaronneallucas.github.io/sicry
+ Cisne 51). Ratings through Dec. 23. https://aaronneallucas.github.io/sicry
  stalball/app/#game-2027-01-16-cisne-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-cis
  ne-at-neoga
@@ -277,12 +277,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-neoga-at-south-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Neoga at South Central
-DESCRIPTION:Forecast: Neoga 70% to win\, by about 7 (projected South Centra
- l 51\, Neoga 58). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Neoga 69% to win\, by about 7 (projected South Centra
+ l 50\, Neoga 57). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-19-neoga-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-neo
  ga-at-south-central
@@ -290,12 +290,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-central-a-m-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Central A&M at Neoga
 DESCRIPTION:Forecast: Central A&M 72% to win\, by about 8 (projected Neoga 
- 51\, Central A&M 59). Ratings through Dec. 22. https://aaronneallucas.gith
+ 50\, Central A&M 58). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-22-central-a-m-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cen
  tral-a-m-at-neoga
@@ -303,12 +303,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-north-clay-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:North Clay at Neoga
 DESCRIPTION:Forecast: North Clay 66% to win\, by about 6 (projected Neoga 5
- 4\, North Clay 60). Ratings through Dec. 22. https://aaronneallucas.github
+ 4\, North Clay 59). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-02-north-clay-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-nor
  th-clay-at-neoga
@@ -316,12 +316,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-patoka-odin-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Patoka/Odin at Neoga
 DESCRIPTION:Forecast: Patoka/Odin 59% to win\, by about 3 (projected Neoga 
- 52\, Patoka/Odin 56). Ratings through Dec. 22. https://aaronneallucas.gith
+ 52\, Patoka/Odin 55). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-05-patoka-odin-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-pat
  oka-odin-at-neoga
@@ -329,12 +329,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-altamont-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Altamont at Neoga
-DESCRIPTION:Forecast: Altamont 86% to win\, by about 16 (projected Neoga 47
- \, Altamont 62). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Altamont 86% to win\, by about 16 (projected Neoga 46
+ \, Altamont 62). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-09-altamont-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-alt
  amont-at-neoga
@@ -342,12 +342,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-oblong-palestine-hutsonville-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Oblong/Palestine/Hutsonville at Neoga
-DESCRIPTION:Forecast: Neoga 89% to win\, by about 18 (projected Neoga 65\, 
- Oblong/Palestine/Hutsonville 47). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Neoga 89% to win\, by about 18 (projected Neoga 64\, 
+ Oblong/Palestine/Hutsonville 46). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-12-oblong-palestine-huts
  onville-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-obl
@@ -356,12 +356,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-neoga-at-tri-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Neoga at Tri-County
-DESCRIPTION:Forecast: Tri-County 62% to win\, by about 4 (projected Tri-Cou
- nty 61\, Neoga 57). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Tri-County 66% to win\, by about 6 (projected Tri-Cou
+ nty 60\, Neoga 55). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-18-neoga-at-tri-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-neo
  ga-at-tri-county
@@ -369,12 +369,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-okaw-valley-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Okaw Valley at Neoga
 DESCRIPTION:Forecast: Neoga 93% to win\, by about 23 (projected Neoga 64\, 
- Okaw Valley 42). Ratings through Dec. 22. https://aaronneallucas.github.io
+ Okaw Valley 41). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-19-okaw-valley-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-oka
  w-valley-at-neoga

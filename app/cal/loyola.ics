@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Loyola basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-lake-forest-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Loyola 61\, Lake Forest 37
+DESCRIPTION:Lake Forest vs. Loyola https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-lake-forest-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-lak
+ e-forest-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-bulls-prep-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Loyola 74\, Chicago Bulls Prep 44
+DESCRIPTION:Chicago Bulls Prep vs. Loyola https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-chicago-bulls-prep-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-bulls-prep-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-loyola-at-lake-forest-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Lake Forest Academy 60\, Loyola 47
+DESCRIPTION:Loyola vs. Lake Forest Academy https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-28-loyola-at-lake-forest-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-loy
+ ola-at-lake-forest-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-niles-notre-dame-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Loyola 63\, Niles Notre Dame 47
+DESCRIPTION:Niles Notre Dame at Loyola https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-03-niles-notre-dame-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-nil
+ es-notre-dame-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-chicago-taft-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Loyola 69\, Chicago Taft 34
+DESCRIPTION:Chicago Taft at Loyola https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-05-chicago-taft-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chi
+ cago-taft-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-loyola-at-chicago-leo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Leo 39\, Loyola 37
+DESCRIPTION:Loyola at Chicago Leo https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-08-loyola-at-chicago-leo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-loy
+ ola-at-chicago-leo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-st-rita-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Loyola 58\, Chicago St. Rita 47
+DESCRIPTION:Chicago St. Rita at Loyola https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-11-chicago-st-rita-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-st-rita-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-13-loyola-at-oswego@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Final: Oswego 75\, Loyola 63
+DESCRIPTION:Loyola vs. Oswego https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-13-loyola-at-oswego
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-13-loy
+ ola-at-oswego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chicago-christ-the-king-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Loyola 74\, Chicago Christ the King 43
+DESCRIPTION:Chicago Christ the King at Loyola https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-18-chicago-christ-the-king-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
+ cago-christ-the-king-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-niles-west-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Loyola 59\, Niles West 48
+DESCRIPTION:Niles West at Loyola https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-23-niles-west-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-nil
+ es-west-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

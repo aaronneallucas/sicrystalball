@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:West Prairie basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-macomb-at-west-prairie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: West Prairie 57\, Macomb 42
+DESCRIPTION:Macomb at West Prairie https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-macomb-at-west-prairie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mac
+ omb-at-west-prairie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-west-prairie-at-illini-bluffs@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Illini Bluffs 55\, West Prairie 54
+DESCRIPTION:West Prairie at Illini Bluffs https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-west-prairie-at-illini-bluffs
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wes
+ t-prairie-at-illini-bluffs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-abingdon-avon-at-west-prairie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: West Prairie 84\, Abingdon-Avon 68
+DESCRIPTION:Abingdon-Avon at West Prairie https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-27-abingdon-avon-at-west-prairie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-abi
+ ngdon-avon-at-west-prairie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-eastland-at-west-prairie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: West Prairie 64\, Eastland 56
+DESCRIPTION:Eastland at West Prairie https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-05-eastland-at-west-prairie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-eas
+ tland-at-west-prairie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-lewistown-at-west-prairie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: West Prairie 67\, Lewistown 37
+DESCRIPTION:Lewistown at West Prairie https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-08-lewistown-at-west-prairie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-lew
+ istown-at-west-prairie
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

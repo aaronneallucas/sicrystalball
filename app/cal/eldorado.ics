@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-eldorado-at-massac-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Massac County 75\, Eldorado 64
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-eldorado-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Cairo 94\, Eldorado 30
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-eldorado-at-vienna@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Vienna 59\, Eldorado 32
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-eldorado-at-mounds-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Mounds Meridian 57\, Eldorado 44
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-eldorado-at-webber-township@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Webber Township 66\, Eldorado 59
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-eldorado-at-fairfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Fairfield 69\, Eldorado 23
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-johnston-city-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Eldorado 62\, Johnston City 41
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-harrisburg-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Harrisburg 76\, Eldorado 56
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-17-gallatin-county-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Final: Gallatin County 65\, Eldorado 53
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-eldorado-at-flora@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Flora 63\, Eldorado 49
@@ -146,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-hamilton-county-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Hamilton County 67\, Eldorado 55
@@ -158,12 +158,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-harrisburg-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Harrisburg at Eldorado
-DESCRIPTION:Forecast: Harrisburg 84% to win\, by about 15 (projected Eldora
- do 49\, Harrisburg 64). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Harrisburg 84% to win\, by about 14 (projected Eldora
+ do 49\, Harrisburg 63). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2026-12-26-harrisburg-at-eldorado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-har
  risburg-at-eldorado
@@ -171,12 +171,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-eldorado-at-carmi-white-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Eldorado at Carmi-White County
-DESCRIPTION:Forecast: Carmi-White County 53% to win\, by about 1 (projected
-  Carmi-White County 54\, Eldorado 53). Ratings through Dec. 22. https://aa
+DESCRIPTION:Forecast: Carmi-White County 54% to win\, by about 1 (projected
+  Carmi-White County 54\, Eldorado 53). Ratings through Dec. 23. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-01-08-eldorado-at-carm
  i-white-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-eld
@@ -185,12 +185,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-11-carrier-mills-stonefort-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Carrier Mills-Stonefort at Eldorado
 DESCRIPTION:Forecast: Eldorado 98% to win\, by about 34 (projected Eldorado
-  69\, Carrier Mills-Stonefort 35). Ratings through Dec. 22. https://aaronn
+  69\, Carrier Mills-Stonefort 35). Ratings through Dec. 23. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-11-carrier-mills-stonef
  ort-at-eldorado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-car
@@ -199,12 +199,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-west-frankfort-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:West Frankfort at Eldorado
 DESCRIPTION:Forecast: West Frankfort 88% to win\, by about 17 (projected El
- dorado 48\, West Frankfort 65). Ratings through Dec. 22. https://aaronneal
+ dorado 48\, West Frankfort 65). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-12-west-frankfort-at-eldor
  ado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-wes
@@ -213,12 +213,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-edwards-county-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Edwards County at Eldorado
-DESCRIPTION:Forecast: Edwards County 67% to win\, by about 6 (projected Eld
- orado 55\, Edwards County 62). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Edwards County 68% to win\, by about 7 (projected Eld
+ orado 55\, Edwards County 62). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-15-edwards-county-at-eldora
  do
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-edw
@@ -227,12 +227,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-eldorado-at-hamilton-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Eldorado at Hamilton County
 DESCRIPTION:Forecast: Hamilton County 85% to win\, by about 15 (projected H
- amilton County 61\, Eldorado 46). Ratings through Dec. 22. https://aaronne
+ amilton County 61\, Eldorado 46). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-29-eldorado-at-hamilton-
  county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-eld
@@ -241,12 +241,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-eldorado-at-fairfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Eldorado at Fairfield
 DESCRIPTION:Forecast: Fairfield 99% to win\, by about 40 (projected Fairfie
- ld 74\, Eldorado 35). Ratings through Dec. 22. https://aaronneallucas.gith
+ ld 74\, Eldorado 35). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-05-eldorado-at-fairfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-eld
  orado-at-fairfield
@@ -254,12 +254,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-carmi-white-county-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Carmi-White County at Eldorado
-DESCRIPTION:Forecast: Eldorado 53% to win\, by about 1 (projected Eldorado 
- 54\, Carmi-White County 53). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Eldorado 52% to win\, by about 1 (projected Eldorado 
+ 54\, Carmi-White County 53). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-09-carmi-white-county-at-eldo
  rado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-car
@@ -268,12 +268,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-flora-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Flora at Eldorado
 DESCRIPTION:Forecast: Flora 88% to win\, by about 18 (projected Eldorado 47
- \, Flora 65). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ \, Flora 65). Ratings through Dec. 23. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-02-12-flora-at-eldorado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-flo
  ra-at-eldorado
@@ -281,12 +281,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-15-crab-orchard-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Crab Orchard at Eldorado
-DESCRIPTION:Forecast: Crab Orchard 63% to win\, by about 5 (projected Eldor
- ado 54\, Crab Orchard 59). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Crab Orchard 67% to win\, by about 6 (projected Eldor
+ ado 54\, Crab Orchard 60). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-15-crab-orchard-at-eldorado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-cra
  b-orchard-at-eldorado
@@ -294,12 +294,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-eldorado-at-edwards-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Eldorado at Edwards County
-DESCRIPTION:Forecast: Edwards County 72% to win\, by about 8 (projected Edw
- ards County 63\, Eldorado 54). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Edwards County 73% to win\, by about 9 (projected Edw
+ ards County 63\, Eldorado 54). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-16-eldorado-at-edwards-coun
  ty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-eld

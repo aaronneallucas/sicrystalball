@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-27-heritage-at-cerro-gordo-bement@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Cerro Gordo/Bement 47\, Heritage 17
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-urbana-u-high-at-heritage@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Heritage 48\, Urbana U-High 34
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-heritage-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Tuscola 69\, Heritage 54
@@ -62,12 +62,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-heritage-at-tri-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Heritage at Tri-County
-DESCRIPTION:Forecast: Tri-County 86% to win\, by about 16 (projected Tri-Co
- unty 64\, Heritage 48). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Tri-County 87% to win\, by about 17 (projected Tri-Co
+ unty 63\, Heritage 47). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2026-12-28-heritage-at-tri-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-her
  itage-at-tri-county
@@ -75,13 +75,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-heritage-at-windsor-stewardson-strasburg@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Heritage vs. Windsor/Stewardson-Strasburg
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 90% to win\, by about 19
-  (projected Windsor/Stewardson-Strasburg 64\, Heritage 45). Ratings throug
- h Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-1
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 88% to win\, by about 18
+  (projected Windsor/Stewardson-Strasburg 63\, Heritage 46). Ratings throug
+ h Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-1
  2-28-heritage-at-windsor-stewardson-strasburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-her
  itage-at-windsor-stewardson-strasburg
@@ -89,12 +89,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-heritage-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Heritage vs. Martinsville
-DESCRIPTION:Forecast: Heritage 71% to win\, by about 8 (projected Martinsvi
- lle 47\, Heritage 55). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Heritage 73% to win\, by about 8 (projected Martinsvi
+ lle 47\, Heritage 55). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2026-12-29-heritage-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-her
  itage-at-martinsville
@@ -102,13 +102,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-heritage-at-okaw-valley@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Heritage at Okaw Valley
-DESCRIPTION:Forecast: Heritage 73% to win\, by about 9 (projected Okaw Vall
- ey 45\, Heritage 54). Ratings through Dec. 22. https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2027-01-08-heritage-at-okaw-valley
+DESCRIPTION:Forecast: Heritage 76% to win\, by about 10 (projected Okaw Val
+ ley 45\, Heritage 55). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-01-08-heritage-at-okaw-valley
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-her
  itage-at-okaw-valley
 TRANSP:TRANSPARENT

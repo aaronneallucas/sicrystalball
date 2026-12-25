@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hinsdale South basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-hinsdale-south-at-fenwick@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Fenwick 44\, Hinsdale South 28
+DESCRIPTION:Hinsdale South vs. Fenwick https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-hinsdale-south-at-fenwick
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-hin
+ sdale-south-at-fenwick
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-uplift-at-hinsdale-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Hinsdale South 68\, Chicago Uplift 38
+DESCRIPTION:Chicago Uplift vs. Hinsdale South https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-27-chicago-uplift-at-hinsdale-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-uplift-at-hinsdale-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-hinsdale-south-at-thornwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Thornwood 67\, Hinsdale South 57
+DESCRIPTION:Hinsdale South vs. Thornwood https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-28-hinsdale-south-at-thornwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-hin
+ sdale-south-at-thornwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-nazareth-at-hinsdale-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Hinsdale South 53\, Nazareth 51
+DESCRIPTION:Nazareth at Hinsdale South https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-03-nazareth-at-hinsdale-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-naz
+ areth-at-hinsdale-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-proviso-east-at-hinsdale-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Hinsdale South 51\, Proviso East 42
+DESCRIPTION:Proviso East at Hinsdale South https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-04-proviso-east-at-hinsdale-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pro
+ viso-east-at-hinsdale-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-hinsdale-south-at-lyons@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Lyons 56\, Hinsdale South 25
+DESCRIPTION:Hinsdale South at Lyons https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-09-hinsdale-south-at-lyons
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-hin
+ sdale-south-at-lyons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-addison-trail-at-hinsdale-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Hinsdale South 56\, Addison Trail 41
+DESCRIPTION:Addison Trail at Hinsdale South https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-10-addison-trail-at-hinsdale-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-add
+ ison-trail-at-hinsdale-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-hinsdale-south-at-kaneland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Kaneland 65\, Hinsdale South 59
+DESCRIPTION:Hinsdale South at Kaneland https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-19-hinsdale-south-at-kaneland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-hin
+ sdale-south-at-kaneland
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

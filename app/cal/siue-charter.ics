@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2027-01-14-siue-charter-at-gillespie@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:SIUE Charter at Gillespie
 DESCRIPTION:Forecast: SIUE Charter 68% to win\, by about 7 (projected Gille
- spie 48\, SIUE Charter 54). Ratings through Dec. 22. https://aaronnealluca
+ spie 48\, SIUE Charter 55). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-14-siue-charter-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-siu
  e-charter-at-gillespie

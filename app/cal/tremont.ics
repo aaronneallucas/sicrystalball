@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tremont basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-princeville-at-tremont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Tremont 71\, Princeville 23
+DESCRIPTION:Princeville at Tremont https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-princeville-at-tremont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pri
+ nceville-at-tremont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-knoxville-at-tremont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Tremont 82\, Knoxville 39
+DESCRIPTION:Knoxville at Tremont https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-24-knoxville-at-tremont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-kno
+ xville-at-tremont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-midwest-central-at-tremont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Tremont 76\, Midwest Central 54
+DESCRIPTION:Midwest Central at Tremont https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-27-midwest-central-at-tremont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mid
+ west-central-at-tremont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-farmington-at-tremont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Tremont 68\, Farmington 31
+DESCRIPTION:Farmington at Tremont https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-01-farmington-at-tremont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-far
+ mington-at-tremont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-delavan-at-tremont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Tremont 77\, Delavan 45
+DESCRIPTION:Delavan at Tremont https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-08-delavan-at-tremont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-del
+ avan-at-tremont
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

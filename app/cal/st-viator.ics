@@ -1,0 +1,196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Viator basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-mchenry-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: St. Viator 80\, McHenry 53
+DESCRIPTION:McHenry vs. St. Viator https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-mchenry-at-st-viator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mch
+ enry-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-st-viator-at-mundelein@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: St. Viator 56\, Mundelein 51
+DESCRIPTION:St. Viator at Mundelein https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-24-st-viator-at-mundelein
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-st-
+ viator-at-mundelein
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-st-viator-at-warren@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Warren 70\, St. Viator 62
+DESCRIPTION:St. Viator vs. Warren https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-27-st-viator-at-warren
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-st-
+ viator-at-warren
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-carmel-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: St. Viator 43\, Carmel 41
+DESCRIPTION:Carmel vs. St. Viator https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-carmel-at-st-viator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-car
+ mel-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-chicago-northside-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: St. Viator 66\, Chicago Northside 32
+DESCRIPTION:Chicago Northside at St. Viator https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-04-chicago-northside-at-st-viator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
+ cago-northside-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-oak-lawn-richards-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: St. Viator 68\, Oak Lawn Richards 41
+DESCRIPTION:Oak Lawn Richards at St. Viator https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-05-oak-lawn-richards-at-st-viator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-oak
+ -lawn-richards-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-st-viator-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Benet 68\, St. Viator 67 (OT)
+DESCRIPTION:St. Viator at Benet https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-08-st-viator-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-st-
+ viator-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-st-viator-at-fenwick@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Fenwick 42\, St. Viator 38
+DESCRIPTION:St. Viator at Fenwick https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-11-st-viator-at-fenwick
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-st-
+ viator-at-fenwick
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-st-viator-at-chicago-christ-the-king@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Chicago Christ the King 73\, St. Viator 53
+DESCRIPTION:St. Viator at Chicago Christ the King https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-12-st-viator-at-chicago-christ-the
+ -king
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-st-
+ viator-at-chicago-christ-the-king
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-niles-west-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: St. Viator 73\, Niles West 44
+DESCRIPTION:Niles West at St. Viator https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-14-niles-west-at-st-viator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-nil
+ es-west-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-st-rita-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: St. Viator 69\, Chicago St. Rita 51
+DESCRIPTION:Chicago St. Rita at St. Viator https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-17-chicago-st-rita-at-st-viator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-st-rita-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-st-viator-at-stevenson@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Stevenson 65\, St. Viator 58
+DESCRIPTION:St. Viator vs. Stevenson https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-21-st-viator-at-stevenson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-st-
+ viator-at-stevenson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-grayslake-north-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: St. Viator 72\, Grayslake North 29
+DESCRIPTION:Grayslake North vs. St. Viator https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-22-grayslake-north-at-st-viator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-gra
+ yslake-north-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-fremd-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: St. Viator 61\, Fremd 32
+DESCRIPTION:Fremd vs. St. Viator https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-23-fremd-at-st-viator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-fre
+ md-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -25,13 +25,74 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-belvidere-at-cicero-morton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Cicero Morton 73\, Belvidere 21
+DESCRIPTION:Belvidere vs. Cicero Morton https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-24-belvidere-at-cicero-morton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-bel
+ videre-at-cicero-morton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-belvidere-at-fox-lake-grant@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Fox Lake Grant 74\, Belvidere 31
+DESCRIPTION:Belvidere vs. Fox Lake Grant https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-belvidere-at-fox-lake-grant
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bel
+ videre-at-fox-lake-grant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-belvidere-at-woodstock-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Woodstock North 70\, Belvidere 32
+DESCRIPTION:Belvidere at Woodstock North https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-30-belvidere-at-woodstock-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-bel
+ videre-at-woodstock-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-belvidere-at-rockford-guilford@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Rockford Guilford 72\, Belvidere 22
+DESCRIPTION:Belvidere at Rockford Guilford https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-02-belvidere-at-rockford-guilford
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-bel
+ videre-at-rockford-guilford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-belvidere-at-freeport@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Freeport 72\, Belvidere 52
+DESCRIPTION:Belvidere at Freeport https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-belvidere-at-freeport
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-bel
+ videre-at-freeport
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-28-belvidere-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T193000
 DTEND;TZID=America/Chicago:20261228T203030
 SUMMARY:Belvidere at Teutopolis
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-28-belvidere-at-teutopolis
+DESCRIPTION:Forecast: Teutopolis >99% to win\, by about 57 (projected Teuto
+ polis 82\, Belvidere 25). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-28-belvidere-at-teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-bel
  videre-at-teutopolis
 TRANSP:TRANSPARENT

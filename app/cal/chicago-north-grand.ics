@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago North Grand basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-north-grand-at-chicago-north-lawndale@sicrystal
+ ball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago North Lawndale 57\, Chicago North Grand 48
+DESCRIPTION:Chicago North Grand vs. Chicago North Lawndale https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-11-23-chicago-north-grand-at
+ -chicago-north-lawndale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-north-grand-at-chicago-north-lawndale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-noble-street-at-chicago-north-grand@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago North Grand 58\, Chicago Noble Street 42
+DESCRIPTION:Chicago Noble Street vs. Chicago North Grand https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-24-chicago-noble-street-at-
+ chicago-north-grand
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-noble-street-at-chicago-north-grand
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-chicago-north-grand-at-chicago-pritzker@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Chicago Pritzker 53\, Chicago North Grand 49
+DESCRIPTION:Chicago North Grand at Chicago Pritzker https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-30-chicago-north-grand-at-chicag
+ o-pritzker
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-chi
+ cago-north-grand-at-chicago-pritzker
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-north-grand-at-chicago-collins@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Collins 60\, Chicago North Grand 57
+DESCRIPTION:Chicago North Grand at Chicago Collins https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-01-chicago-north-grand-at-chicago
+ -collins
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-north-grand-at-chicago-collins
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-north-grand-at-chicago-orr@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Orr 48\, Chicago North Grand 46
+DESCRIPTION:Chicago North Grand at Chicago Orr https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-03-chicago-north-grand-at-chicago-orr
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-north-grand-at-chicago-orr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-austin-at-chicago-north-grand@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago North Grand 48\, Chicago Austin 41
+DESCRIPTION:Chicago Austin at Chicago North Grand https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-08-chicago-austin-at-chicago-north
+ -grand
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-austin-at-chicago-north-grand
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-north-grand-at-chicago-legal-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Legal Prep 51\, Chicago North Grand 42
+DESCRIPTION:Chicago North Grand at Chicago Legal Prep https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-10-chicago-north-grand-at-chic
+ ago-legal-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-north-grand-at-chicago-legal-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-triopia-at-jacksonville-routt@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Jacksonville Routt 43\, Triopia 39
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-triopia-at-petersburg-porta@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Petersburg PORTA 46\, Triopia 41
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-springfield-lutheran-at-triopia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Triopia 63\, Springfield Lutheran 43
@@ -61,14 +61,38 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-spr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-rushville-industry-at-triopia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Triopia 70\, Rushville-Industry 54
+DESCRIPTION:Rushville-Industry at Triopia https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-01-rushville-industry-at-triopia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-rus
+ hville-industry-at-triopia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-jacksonville-routt-at-triopia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Triopia 51\, Jacksonville Routt 45
+DESCRIPTION:Jacksonville Routt at Triopia https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-08-jacksonville-routt-at-triopia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-jac
+ ksonville-routt-at-triopia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-02-02-triopia-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Triopia at Hardin Calhoun
-DESCRIPTION:Forecast: Hardin Calhoun 79% to win\, by about 12 (projected Ha
- rdin Calhoun 57\, Triopia 45). Ratings through Dec. 22. https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2027-02-02-triopia-at-hardin-calhoun
+DESCRIPTION:Forecast: Hardin Calhoun 70% to win\, by about 7 (projected Har
+ din Calhoun 56\, Triopia 48). Ratings through Dec. 23. https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2027-02-02-triopia-at-hardin-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-tri
  opia-at-hardin-calhoun
 TRANSP:TRANSPARENT

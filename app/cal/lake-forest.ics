@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lake Forest basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-lake-forest-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Loyola 61\, Lake Forest 37
+DESCRIPTION:Lake Forest vs. Loyola https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-lake-forest-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-lak
+ e-forest-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-lake-forest-at-new-trier@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: New Trier 66\, Lake Forest 48
+DESCRIPTION:Lake Forest vs. New Trier https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-24-lake-forest-at-new-trier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-lak
+ e-forest-at-new-trier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-niles-west-at-lake-forest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Lake Forest 65\, Niles West 60
+DESCRIPTION:Niles West vs. Lake Forest https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-28-niles-west-at-lake-forest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-nil
+ es-west-at-lake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-deerfield-at-lake-forest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Lake Forest 58\, Deerfield 54
+DESCRIPTION:Deerfield at Lake Forest https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-01-deerfield-at-lake-forest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-dee
+ rfield-at-lake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-lake-forest-at-stevenson@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Stevenson 55\, Lake Forest 50
+DESCRIPTION:Lake Forest at Stevenson https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-04-lake-forest-at-stevenson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-lak
+ e-forest-at-stevenson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-zion-benton-at-lake-forest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Lake Forest 50\, Zion-Benton 49
+DESCRIPTION:Zion-Benton at Lake Forest https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-09-zion-benton-at-lake-forest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-zio
+ n-benton-at-lake-forest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-lake-forest-at-libertyville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Libertyville 58\, Lake Forest 50
+DESCRIPTION:Lake Forest at Libertyville https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-12-lake-forest-at-libertyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-lak
+ e-forest-at-libertyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-lake-forest-at-antioch@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Lake Forest 61\, Antioch 39
+DESCRIPTION:Lake Forest at Antioch https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-16-lake-forest-at-antioch
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-lak
+ e-forest-at-antioch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-lake-forest-at-glenbrook-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Glenbrook South 56\, Lake Forest 53
+DESCRIPTION:Lake Forest at Glenbrook South https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-19-lake-forest-at-glenbrook-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-lak
+ e-forest-at-glenbrook-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-lake-forest-at-evanston@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Evanston 81\, Lake Forest 37
+DESCRIPTION:Lake Forest at Evanston https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-22-lake-forest-at-evanston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-lak
+ e-forest-at-evanston
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

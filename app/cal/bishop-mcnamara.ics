@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bishop McNamara basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-08-bishop-mcnamara-at-chicago-hope-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Hope Academy 78\, Bishop McNamara 61
+DESCRIPTION:Bishop McNamara at Chicago Hope Academy https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-08-bishop-mcnamara-at-chicago-ho
+ pe-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-bis
+ hop-mcnamara-at-chicago-hope-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-danville-schlarman-at-bishop-mcnamara@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Bishop McNamara 71\, Danville Schlarman 48
+DESCRIPTION:Danville Schlarman at Bishop McNamara https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-11-danville-schlarman-at-bishop-mc
+ namara
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-dan
+ ville-schlarman-at-bishop-mcnamara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-cissna-park-at-bishop-mcnamara@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Bishop McNamara 62\, Cissna Park 37
+DESCRIPTION:Cissna Park vs. Bishop McNamara https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-17-cissna-park-at-bishop-mcnamara
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-cis
+ sna-park-at-bishop-mcnamara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-st-anne-at-bishop-mcnamara@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Bishop McNamara 65\, St. Anne 41
+DESCRIPTION:St. Anne vs. Bishop McNamara https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-17-st-anne-at-bishop-mcnamara
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-st-
+ anne-at-bishop-mcnamara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-champaign-st-thomas-more-at-bishop-mcnamara@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Bishop McNamara 81\, Champaign St. Thomas More 71
+DESCRIPTION:Champaign St. Thomas More vs. Bishop McNamara https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-19-champaign-st-thomas-mor
+ e-at-bishop-mcnamara
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-cha
+ mpaign-st-thomas-more-at-bishop-mcnamara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-bishop-mcnamara-at-clifton-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Clifton Central 73\, Bishop McNamara 70
+DESCRIPTION:Bishop McNamara vs. Clifton Central https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-22-bishop-mcnamara-at-clifton-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-bis
+ hop-mcnamara-at-clifton-central
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

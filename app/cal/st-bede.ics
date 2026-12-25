@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Bede basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-streator-woodland-at-st-bede@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: St. Bede 58\, Streator Woodland 43
+DESCRIPTION:Streator Woodland vs. St. Bede https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-23-streator-woodland-at-st-bede
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-str
+ eator-woodland-at-st-bede
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-flanagan-cornell-at-st-bede@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: St. Bede 81\, Flanagan-Cornell 34
+DESCRIPTION:Flanagan-Cornell vs. St. Bede https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-flanagan-cornell-at-st-bede
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-fla
+ nagan-cornell-at-st-bede
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-gardner-south-wilmington-at-st-bede@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: St. Bede 71\, Gardner-South Wilmington 55
+DESCRIPTION:Gardner-South Wilmington vs. St. Bede https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-28-gardner-south-wilmington-at-st-
+ bede
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-gar
+ dner-south-wilmington-at-st-bede
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-serena-at-st-bede@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: St. Bede 65\, Serena 33
+DESCRIPTION:Serena at St. Bede https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-02-serena-at-st-bede
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-ser
+ ena-at-st-bede
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-seneca-at-st-bede@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: St. Bede 89\, Seneca 69
+DESCRIPTION:Seneca at St. Bede https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-22-seneca-at-st-bede
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-sen
+ eca-at-st-bede
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

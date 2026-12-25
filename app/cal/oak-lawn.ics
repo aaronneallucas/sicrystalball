@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oak Lawn basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-midlothian-bremen-at-oak-lawn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Oak Lawn 72\, Midlothian Bremen 43
+DESCRIPTION:Midlothian Bremen at Oak Lawn https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-23-midlothian-bremen-at-oak-lawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mid
+ lothian-bremen-at-oak-lawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-crete-monee-at-oak-lawn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Crete-Monee 63\, Oak Lawn 54
+DESCRIPTION:Crete-Monee at Oak Lawn https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-27-crete-monee-at-oak-lawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-cre
+ te-monee-at-oak-lawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-naperville-north-at-oak-lawn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Oak Lawn 47\, Naperville North 43
+DESCRIPTION:Naperville North at Oak Lawn https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-28-naperville-north-at-oak-lawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-nap
+ erville-north-at-oak-lawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-lincoln-way-west-at-oak-lawn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Oak Lawn 62\, Lincoln-Way West 45
+DESCRIPTION:Lincoln-Way West at Oak Lawn https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-01-lincoln-way-west-at-oak-lawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-lin
+ coln-way-west-at-oak-lawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-tinley-park-at-oak-lawn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Oak Lawn 61\, Tinley Park 26
+DESCRIPTION:Tinley Park at Oak Lawn https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-03-tinley-park-at-oak-lawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-tin
+ ley-park-at-oak-lawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-oak-forest-at-oak-lawn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Oak Lawn 56\, Oak Forest 44
+DESCRIPTION:Oak Forest at Oak Lawn https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-08-oak-forest-at-oak-lawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-oak
+ -forest-at-oak-lawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-oak-lawn-at-columbia-hickman-mo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Columbia Hickman (MO.) 77\, Oak Lawn 54
+DESCRIPTION:Oak Lawn vs. Columbia Hickman (MO.) https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-10-oak-lawn-at-columbia-hickman-mo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-oak
+ -lawn-at-columbia-hickman-mo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-oak-lawn-at-lemont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Lemont 49\, Oak Lawn 41
+DESCRIPTION:Oak Lawn at Lemont https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-15-oak-lawn-at-lemont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-oak
+ -lawn-at-lemont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-oak-lawn-at-chicago-lindblom@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Lindblom 63\, Oak Lawn 52
+DESCRIPTION:Oak Lawn at Chicago Lindblom https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-17-oak-lawn-at-chicago-lindblom
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-oak
+ -lawn-at-chicago-lindblom
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-oak-lawn-at-sandburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Sandburg 53\, Oak Lawn 27
+DESCRIPTION:Oak Lawn at Sandburg https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-19-oak-lawn-at-sandburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-oak
+ -lawn-at-sandburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-oak-lawn-at-stagg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Stagg 47\, Oak Lawn 33
+DESCRIPTION:Oak Lawn at Stagg https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-22-oak-lawn-at-stagg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-oak
+ -lawn-at-stagg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

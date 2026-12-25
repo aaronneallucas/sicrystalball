@@ -1,0 +1,184 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Addison Trail basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-taft-at-addison-trail@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Taft 80\, Addison Trail 70
+DESCRIPTION:Chicago Taft at Addison Trail https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-23-chicago-taft-at-addison-trail
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-taft-at-addison-trail
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-maine-west-at-addison-trail@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Maine West 62\, Addison Trail 45
+DESCRIPTION:Maine West at Addison Trail https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-28-maine-west-at-addison-trail
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mai
+ ne-west-at-addison-trail
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-maine-east-at-addison-trail@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Addison Trail 68\, Maine East 66
+DESCRIPTION:Maine East at Addison Trail https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-01-maine-east-at-addison-trail
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mai
+ ne-east-at-addison-trail
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-addison-trail-at-batavia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Batavia 73\, Addison Trail 62
+DESCRIPTION:Addison Trail at Batavia https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-05-addison-trail-at-batavia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-add
+ ison-trail-at-batavia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-proviso-west-at-addison-trail@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Addison Trail 67\, Proviso West 55
+DESCRIPTION:Proviso West at Addison Trail https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-07-proviso-west-at-addison-trail
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-pro
+ viso-west-at-addison-trail
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-addison-trail-at-hinsdale-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Hinsdale South 56\, Addison Trail 41
+DESCRIPTION:Addison Trail at Hinsdale South https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-10-addison-trail-at-hinsdale-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-add
+ ison-trail-at-hinsdale-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-addison-trail-at-hinsdale-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Hinsdale Central 84\, Addison Trail 49
+DESCRIPTION:Addison Trail at Hinsdale Central https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-addison-trail-at-hinsdale-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-add
+ ison-trail-at-hinsdale-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-addison-trail-at-palos-heights-shepard@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Palos Heights Shepard 74\, Addison Trail 55
+DESCRIPTION:Addison Trail at Palos Heights Shepard https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-15-addison-trail-at-palos-heights
+ -shepard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-add
+ ison-trail-at-palos-heights-shepard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-addison-trail-at-cicero-morton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Cicero Morton 57\, Addison Trail 51
+DESCRIPTION:Addison Trail at Cicero Morton https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-18-addison-trail-at-cicero-morton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-add
+ ison-trail-at-cicero-morton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-addison-trail-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Sycamore 74\, Addison Trail 53
+DESCRIPTION:Addison Trail vs. Sycamore https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-19-addison-trail-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-add
+ ison-trail-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-addison-trail-at-mchenry@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: McHenry 68\, Addison Trail 60
+DESCRIPTION:Addison Trail vs. McHenry https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-21-addison-trail-at-mchenry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-add
+ ison-trail-at-mchenry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-addison-trail-at-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Addison Trail 57\, Elgin 34
+DESCRIPTION:Addison Trail at Elgin https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-22-addison-trail-at-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-add
+ ison-trail-at-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-west-chicago-at-addison-trail@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Addison Trail 57\, West Chicago 32
+DESCRIPTION:West Chicago vs. Addison Trail https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-23-west-chicago-at-addison-trail
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-wes
+ t-chicago-at-addison-trail
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,521 @@
+{
+ "Central Suburban": {
+  "North": [
+   "Deerfield",
+   "Highland Park",
+   "Maine East",
+   "Maine West",
+   "Niles North",
+   "Vernon Hills"
+  ],
+  "South": [
+   "Evanston",
+   "Glenbrook North",
+   "Glenbrook South",
+   "Maine South",
+   "New Trier",
+   "Niles West"
+  ]
+ },
+ "Chicago Catholic League": {
+  "Blue": [
+   "Benet",
+   "Chicago Brother Rice",
+   "Chicago Marist",
+   "Chicago St. Ignatius",
+   "Chicago St. Patrick",
+   "DePaul Prep"
+  ],
+  "Red": [
+   "Aurora Central",
+   "Carmel",
+   "Chicago Providence-St. Mel",
+   "Chicago St. Rita",
+   "IC Catholic",
+   "Montini",
+   "Nazareth",
+   "New Lenox Providence"
+  ],
+  "White": [
+   "Aurora Marmion",
+   "Chicago De La Salle",
+   "Chicago Leo",
+   "Fenwick",
+   "Joliet Catholic",
+   "Marian Catholic",
+   "Niles Notre Dame",
+   "St. Viator"
+  ],
+  "Division not known yet": [
+   "Chicago Mt. Carmel",
+   "Chicago St. Francis de Sales",
+   "Loyola",
+   "St. Laurence",
+   "Wheaton St. Francis"
+  ]
+ },
+ "Chicago Prep": {
+  "": [
+   "Chicago Cristo Rey",
+   "Chicago Ellison",
+   "Chicago Holy Trinity",
+   "Chicago Northtown",
+   "Rochelle Zell",
+   "Skokie Fasman Yeshiva",
+   "Skokie Ida Crown",
+   "Walther Christian",
+   "Westmont"
+  ]
+ },
+ "Chicago Public League Blue": {
+  "North-West": [
+   "Chicago Academy",
+   "Chicago Douglass",
+   "Chicago Intrinsic-Belmont",
+   "Chicago Juarez",
+   "Chicago Marine",
+   "Chicago Phoenix",
+   "Chicago Raby",
+   "Chicago Rickover",
+   "Chicago Tech"
+  ],
+  "South-Central": [
+   "Chicago Air Force",
+   "Chicago Art In Motion",
+   "Chicago Excel-Englewood",
+   "Chicago Garcia",
+   "Chicago Hirsch",
+   "Chicago Instituto Health",
+   "Chicago Tilden",
+   "Chicago Vocational"
+  ]
+ },
+ "Chicago Public League Red": {
+  "Central": [
+   "Chicago Dyett",
+   "Chicago Hyde Park",
+   "Chicago Kenwood",
+   "Chicago King",
+   "Chicago Phillips",
+   "Perspectives MSA"
+  ],
+  "North": [
+   "Chicago Amundsen",
+   "Chicago Lake View",
+   "Chicago Lane",
+   "Chicago Lincoln Park",
+   "Chicago Payton",
+   "Chicago Young"
+  ],
+  "South": [
+   "Chicago Bogan",
+   "Chicago Fenger",
+   "Chicago Lindblom",
+   "Chicago Morgan Park",
+   "Chicago Perspectives-Leadership",
+   "Chicago Simeon"
+  ],
+  "West": [
+   "Chicago Clark",
+   "Chicago Crane",
+   "Chicago Curie",
+   "Chicago Farragut",
+   "Chicago Marshall",
+   "Chicago North Lawndale"
+  ],
+  "Division not known yet": [
+   "Chicago Ag. Science",
+   "Chicago Brooks",
+   "Chicago Corliss",
+   "Chicago Jones",
+   "Chicago Julian",
+   "Chicago Longwood",
+   "Chicago Manley",
+   "Chicago Northside",
+   "Chicago Prosser",
+   "Chicago Richards",
+   "Chicago Schurz",
+   "Chicago Taft",
+   "Chicago Wells",
+   "Chicago Westinghouse",
+   "Dunbar",
+   "Englewood"
+  ]
+ },
+ "Chicago Public League White": {
+  "Central": [
+   "Chicago Back of the Yards",
+   "Chicago Catalyst-Maria",
+   "Chicago Gage Park",
+   "Chicago Goode",
+   "Chicago Hancock",
+   "Chicago Hubbard",
+   "Chicago Kelly",
+   "Chicago Kennedy",
+   "Chicago Solorio",
+   "Chicago Soto"
+  ],
+  "North": [
+   "Chicago Alcott",
+   "Chicago CMSA",
+   "Chicago Disney",
+   "Chicago Mather",
+   "Chicago Roosevelt",
+   "Chicago Senn",
+   "Chicago Steinmetz",
+   "Chicago Sullivan",
+   "Chicago Uplift",
+   "Chicago Von Steuben"
+  ],
+  "South": [
+   "Chicago Bowen",
+   "Chicago Carver",
+   "Chicago DuSable",
+   "Chicago Harlan",
+   "Chicago Military",
+   "Chicago South Shore",
+   "Chicago Urban Prep",
+   "Chicago Washington",
+   "Chicago Woodlawn"
+  ],
+  "West": [
+   "Chicago Austin",
+   "Chicago Clemente",
+   "Chicago Collins",
+   "Chicago Foreman",
+   "Chicago Kelvyn Park",
+   "Chicago Legal Prep",
+   "Chicago Little Village",
+   "Chicago North Grand",
+   "Chicago Ogden",
+   "Chicago Orr"
+  ]
+ },
+ "Chicagoland Christian": {
+  "": [
+   "Aurora Christian",
+   "Bishop McNamara",
+   "Chicago Christ the King",
+   "Chicago Christian",
+   "Chicago Hope Academy",
+   "Marian Central",
+   "Northridge",
+   "St. Edward",
+   "Timothy Christian",
+   "Wheaton Academy"
+  ]
+ },
+ "DuPage Valley": {
+  "": [
+   "DeKalb",
+   "Metea Valley",
+   "Naperville Central",
+   "Naperville North",
+   "Neuqua Valley",
+   "Waubonsie Valley"
+  ]
+ },
+ "Dukane": {
+  "": [
+   "Batavia",
+   "Geneva",
+   "Glenbard North",
+   "Roselle Lake Park",
+   "St. Charles East",
+   "St. Charles North",
+   "Wheaton North",
+   "Wheaton-Warrenville South"
+  ]
+ },
+ "Fox Valley": {
+  "": [
+   "Burlington Central",
+   "Cary-Grove",
+   "Crystal Lake Central",
+   "Crystal Lake South",
+   "Dundee-Crown",
+   "Hampshire",
+   "Huntley",
+   "Jacobs",
+   "McHenry",
+   "Prairie Ridge"
+  ]
+ },
+ "Illinois Central Eight": {
+  "": [
+   "Coal City",
+   "Herscher",
+   "Lisle",
+   "Manteno",
+   "Peotone",
+   "Reed-Custer",
+   "Streator",
+   "Wilmington"
+  ]
+ },
+ "Interstate Eight": {
+  "": [
+   "Kaneland",
+   "LaSalle-Peru",
+   "Morris",
+   "Ottawa",
+   "Rochelle",
+   "Sycamore"
+  ]
+ },
+ "Kishwaukee River": {
+  "": [
+   "Harvard",
+   "Johnsburg",
+   "Marengo",
+   "Plano",
+   "Richmond-Burton",
+   "Sandwich",
+   "Woodstock",
+   "Woodstock North"
+  ]
+ },
+ "Lake Shore": {
+  "": [
+   "Beacon",
+   "British School",
+   "Chicago Horizon-Belmont",
+   "Chicago Horizon-McKinley",
+   "Chicago Intrinsic-Downtown",
+   "Chicago Lycee",
+   "Chicago Morgan Park Academy",
+   "Chicago Wolcott",
+   "Christian Heritage Academy",
+   "MCC Academy"
+  ]
+ },
+ "Little Ten": {
+  "": [
+   "DePue",
+   "Earlville",
+   "Hinckley-Big Rock",
+   "IMSA",
+   "Indian Creek",
+   "LaMoille",
+   "Leland",
+   "Newark",
+   "Serena",
+   "Somonauk"
+  ]
+ },
+ "Metro Prep": {
+  "": [
+   "Calvary Christian",
+   "Hinsdale Adventist",
+   "Islamic Foundation",
+   "Kindi Academy",
+   "Lombard CPSA",
+   "Universal"
+  ]
+ },
+ "Mid-Suburban": {
+  "East": [
+   "Barrington",
+   "Buffalo Grove",
+   "Conant",
+   "Elk Grove",
+   "Prospect",
+   "Wheeling"
+  ],
+  "West": [
+   "Fremd",
+   "Hersey",
+   "Hoffman Estates",
+   "Palatine",
+   "Rolling Meadows",
+   "Schaumburg"
+  ]
+ },
+ "Noble League": {
+  "Blue": [
+   "Chicago Baker",
+   "Chicago DRW Prep",
+   "Chicago Golder",
+   "Chicago Johnson",
+   "Chicago Mansueto",
+   "Chicago Muchin",
+   "Chicago Noble Street",
+   "Chicago Pritzker",
+   "Chicago Rowe-Clark",
+   "Chicago Speer"
+  ],
+  "Gold": [
+   "Butler",
+   "Chicago Bulls Prep",
+   "Chicago Comer",
+   "Chicago Hansberry",
+   "Chicago Noble Academy",
+   "Chicago Rauner",
+   "Chicago UIC Prep"
+  ]
+ },
+ "North Suburban": {
+  "": [
+   "Lake Forest",
+   "Lake Zurich",
+   "Libertyville",
+   "Mundelein",
+   "Stevenson",
+   "Warren",
+   "Waukegan",
+   "Zion-Benton"
+  ]
+ },
+ "Northeastern": {
+  "": [
+   "Alden-Hebron",
+   "Christian Liberty",
+   "Christian Life",
+   "Hiawatha",
+   "Mooseheart",
+   "Our Lady Sacred Heart",
+   "River Valley Christian",
+   "Schaumburg Christian",
+   "South Beloit",
+   "Trinity Oaks",
+   "Westlake Christian"
+  ]
+ },
+ "Northern Lake County": {
+  "": [
+   "Antioch",
+   "Fox Lake Grant",
+   "Grayslake Central",
+   "Grayslake North",
+   "Lakes",
+   "North Chicago",
+   "Round Lake",
+   "Wauconda"
+  ]
+ },
+ "River Valley": {
+  "": [
+   "Beecher",
+   "Clifton Central",
+   "Donovan",
+   "Gardner-South Wilmington",
+   "Grant Park",
+   "Illinois Lutheran",
+   "Momence",
+   "St. Anne",
+   "Tri-Point"
+  ]
+ },
+ "South Suburban": {
+  "Division not known yet": [
+   "Argo",
+   "Blue Island Eisenhower",
+   "Evergreen Park",
+   "Hillcrest",
+   "Lemont",
+   "Midlothian Bremen",
+   "Oak Forest",
+   "Oak Lawn",
+   "Oak Lawn Richards",
+   "Palos Heights Shepard",
+   "Reavis",
+   "TF North",
+   "TF South",
+   "Tinley Park"
+  ]
+ },
+ "Southland": {
+  "": [
+   "Bloom",
+   "Crete-Monee",
+   "Dolton Thornridge",
+   "Kankakee",
+   "Rich",
+   "Thornton",
+   "Thornwood"
+  ]
+ },
+ "Southwest Prairie": {
+  "East": [
+   "Joliet Central",
+   "Joliet West",
+   "Plainfield Central",
+   "Plainfield East",
+   "Plainfield South",
+   "Romeoville"
+  ],
+  "West": [
+   "Bolingbrook",
+   "Minooka",
+   "Oswego",
+   "Oswego East",
+   "Plainfield North",
+   "Yorkville"
+  ]
+ },
+ "Southwest Suburban": {
+  "": [
+   "Andrew",
+   "Bradley-Bourbonnais",
+   "Homewood-Flossmoor",
+   "Lincoln-Way Central",
+   "Lincoln-Way East",
+   "Lincoln-Way West",
+   "Lockport",
+   "Sandburg",
+   "Stagg"
+  ]
+ },
+ "Tri-County": {
+  "": [
+   "Dwight",
+   "Lowpoint-Washburn",
+   "Midland",
+   "Ottawa Marquette",
+   "Putnam County",
+   "Seneca",
+   "St. Bede",
+   "Streator Woodland"
+  ]
+ },
+ "Upstate Eight": {
+  "East": [
+   "Elmwood Park",
+   "Fenton",
+   "Glenbard East",
+   "Glenbard South",
+   "Ridgewood",
+   "Riverside-Brookfield",
+   "West Chicago"
+  ],
+  "West": [
+   "Bartlett",
+   "East Aurora",
+   "Elgin",
+   "Elgin Larkin",
+   "South Elgin",
+   "Streamwood",
+   "West Aurora"
+  ]
+ },
+ "West Suburban": {
+  "Gold": [
+   "Addison Trail",
+   "Cicero Morton",
+   "Downers Grove South",
+   "Hinsdale South",
+   "Leyden",
+   "Proviso East",
+   "Willowbrook"
+  ],
+  "Silver": [
+   "Downers Grove North",
+   "Glenbard West",
+   "Hinsdale Central",
+   "Lyons",
+   "Oak Park-River Forest",
+   "Proviso West",
+   "York"
+  ]
+ }
+}

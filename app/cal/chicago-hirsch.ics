@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Hirsch basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-hirsch-at-blue-island-eisenhower@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Blue Island Eisenhower 70\, Chicago Hirsch 29
+DESCRIPTION:Chicago Hirsch at Blue Island Eisenhower https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-11-23-chicago-hirsch-at-blue-islan
+ d-eisenhower
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-hirsch-at-blue-island-eisenhower
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-hirsch-at-chicago-roosevelt@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Roosevelt 54\, Chicago Hirsch 42
+DESCRIPTION:Chicago Hirsch vs. Chicago Roosevelt https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-24-chicago-hirsch-at-chicago-roosev
+ elt
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-hirsch-at-chicago-roosevelt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-hirsch-at-chicago-garcia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Garcia 48\, Chicago Hirsch 36
+DESCRIPTION:Chicago Hirsch at Chicago Garcia https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-08-chicago-hirsch-at-chicago-garcia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-hirsch-at-chicago-garcia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-chicago-tilden-at-chicago-hirsch@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Chicago Hirsch 56\, Chicago Tilden 51
+DESCRIPTION:Chicago Tilden at Chicago Hirsch https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-09-chicago-tilden-at-chicago-hirsch
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-chi
+ cago-tilden-at-chicago-hirsch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-hirsch-at-chicago-goode@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Goode 73\, Chicago Hirsch 22
+DESCRIPTION:Chicago Hirsch at Chicago Goode https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-10-chicago-hirsch-at-chicago-goode
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-hirsch-at-chicago-goode
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Erie-Prophetstown basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-erie-prophetstown-at-bureau-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Bureau Valley 42\, Erie-Prophetstown 41
+DESCRIPTION:Erie-Prophetstown at Bureau Valley https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-23-erie-prophetstown-at-bureau-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-eri
+ e-prophetstown-at-bureau-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-erie-prophetstown-at-riverdale@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Riverdale 80\, Erie-Prophetstown 66
+DESCRIPTION:Erie-Prophetstown at Riverdale https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-erie-prophetstown-at-riverdale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-eri
+ e-prophetstown-at-riverdale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-erie-prophetstown-at-byron@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Byron 69\, Erie-Prophetstown 67
+DESCRIPTION:Erie-Prophetstown at Byron https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-01-erie-prophetstown-at-byron
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-eri
+ e-prophetstown-at-byron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-hall-at-erie-prophetstown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Erie-Prophetstown 55\, Hall 45
+DESCRIPTION:Hall at Erie-Prophetstown https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-04-hall-at-erie-prophetstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-hal
+ l-at-erie-prophetstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-west-carroll-at-erie-prophetstown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Erie-Prophetstown 62\, West Carroll 22
+DESCRIPTION:West Carroll at Erie-Prophetstown https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-west-carroll-at-erie-prophetstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-wes
+ t-carroll-at-erie-prophetstown
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-jennings-mo-at-alton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Alton 94\, Jennings (MO.) 70
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-st-louis-mo-rittenour-at-alton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Alton 81\, St. Louis (MO.) Rittenour 48
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-st-louis-mo-sumner-at-alton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Alton 84\, St. Louis (MO.) Sumner 22
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-st-louis-mo-miller-career-academy-at-alton@sicrystalbal
  l
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Alton 84\, St. Louis (MO.) Miller Career Academy 79
@@ -76,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-alton-at-springfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Springfield 78\, Alton 45
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-alton-at-belleville-east@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Belleville East 57\, Alton 50
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-alton-at-st-louis-mo-desmet@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: St. Louis (MO.) DeSmet 90\, Alton 56
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-alton-at-edwardsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Edwardsville 76\, Alton 52
@@ -124,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-alton-at-champaign-centennial@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Champaign Centennial 74\, Alton 69
@@ -136,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-alton-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Belleville Althoff 74\, Alton 66
@@ -148,7 +148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-alton-at-triad@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Triad 61\, Alton 57
@@ -160,12 +160,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-alton-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Alton at Belleville West
-DESCRIPTION:Forecast: Belleville West 89% to win\, by about 19 (projected B
- elleville West 72\, Alton 54). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Belleville West 89% to win\, by about 18 (projected B
+ elleville West 72\, Alton 54). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-08-alton-at-belleville-west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-alt
  on-at-belleville-west
@@ -173,12 +173,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-alton-at-collinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Alton at Collinsville
-DESCRIPTION:Forecast: Alton 59% to win\, by about 3 (projected Collinsville
-  59\, Alton 62). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Alton 56% to win\, by about 2 (projected Collinsville
+  60\, Alton 62). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-12-alton-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-alt
  on-at-collinsville
@@ -186,12 +186,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-east-st-louis-at-alton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:East St. Louis at Alton
-DESCRIPTION:Forecast: East St. Louis 62% to win\, by about 4 (projected Alt
- on 64\, East St. Louis 69). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: East St. Louis 71% to win\, by about 8 (projected Alt
+ on 62\, East St. Louis 70). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-15-east-st-louis-at-alton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-eas
  t-st-louis-at-alton
@@ -199,12 +199,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-alton-at-edwardsville-metro-east-lutheran@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Alton at Edwardsville Metro-East Lutheran
 DESCRIPTION:Forecast: Alton 97% to win\, by about 31 (projected Edwardsvill
- e Metro-East Lutheran 45\, Alton 77). Ratings through Dec. 22. https://aar
+ e Metro-East Lutheran 46\, Alton 77). Ratings through Dec. 23. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-29-alton-at-edwardsv
  ille-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-alt
@@ -213,12 +213,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-alton-at-mascoutah@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Alton at Mascoutah
 DESCRIPTION:Forecast: Mascoutah 79% to win\, by about 11 (projected Mascout
- ah 69\, Alton 57). Ratings through Dec. 22. https://aaronneallucas.github.
+ ah 69\, Alton 57). Ratings through Dec. 23. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-29-alton-at-mascoutah
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-alt
  on-at-mascoutah
@@ -226,12 +226,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-granite-city-at-alton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Granite City at Alton
-DESCRIPTION:Forecast: Granite City 76% to win\, by about 10 (projected Alto
- n 58\, Granite City 67). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Granite City 77% to win\, by about 10 (projected Alto
+ n 57\, Granite City 68). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-02-granite-city-at-alton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-gra
  nite-city-at-alton
@@ -239,12 +239,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-04-alton-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Alton at O'Fallon
-DESCRIPTION:Forecast: O'Fallon 79% to win\, by about 12 (projected O'Fallon
-  68\, Alton 57). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: O'Fallon 78% to win\, by about 11 (projected O'Fallon
+  68\, Alton 57). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-04-alton-at-o-fallon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-alt
  on-at-o-fallon
@@ -252,12 +252,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-alton-at-staunton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20270206T163000
 DTEND;TZID=America/Chicago:20270206T173030
 SUMMARY:Alton vs. Staunton
 DESCRIPTION:Forecast: Staunton 94% to win\, by about 24 (projected Staunton
-  72\, Alton 48). Ratings through Dec. 22. https://aaronneallucas.github.io
+  73\, Alton 48). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-06-alton-at-staunton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-alt
  on-at-staunton
@@ -265,12 +265,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-alton-at-triad@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Alton at Triad
-DESCRIPTION:Forecast: Triad 59% to win\, by about 3 (projected Triad 60\, A
- lton 56). Ratings through Dec. 22. https://aaronneallucas.github.io/sicrys
+DESCRIPTION:Forecast: Triad 60% to win\, by about 4 (projected Triad 60\, A
+ lton 56). Ratings through Dec. 23. https://aaronneallucas.github.io/sicrys
  talball/app/#game-2027-02-09-alton-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-alt
  on-at-triad
@@ -278,12 +278,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-collinsville-at-alton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Collinsville at Alton
-DESCRIPTION:Forecast: Alton 64% to win\, by about 5 (projected Alton 63\, C
- ollinsville 58). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Alton 62% to win\, by about 4 (projected Alton 63\, C
+ ollinsville 59). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-12-collinsville-at-alton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-col
  linsville-at-alton
@@ -291,12 +291,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-mascoutah-at-alton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Mascoutah at Alton
-DESCRIPTION:Forecast: Mascoutah 74% to win\, by about 9 (projected Alton 58
- \, Mascoutah 68). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Mascoutah 75% to win\, by about 9 (projected Alton 58
+ \, Mascoutah 68). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-16-mascoutah-at-alton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-mas
  coutah-at-alton
@@ -304,12 +304,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-alton-at-granite-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Alton at Granite City
-DESCRIPTION:Forecast: Granite City 80% to win\, by about 12 (projected Gran
- ite City 68\, Alton 57). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Granite City 81% to win\, by about 12 (projected Gran
+ ite City 69\, Alton 56). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-19-alton-at-granite-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-alt
  on-at-granite-city

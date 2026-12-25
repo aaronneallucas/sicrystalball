@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marian Central basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-st-edward-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Marian Central 91\, St. Edward 44
+DESCRIPTION:St. Edward vs. Marian Central https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-st-edward-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-st-
+ edward-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-north-chicago-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Marian Central 80\, North Chicago 38
+DESCRIPTION:North Chicago vs. Marian Central https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-27-north-chicago-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-nor
+ th-chicago-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-aurora-christian-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Marian Central 53\, Aurora Christian 51
+DESCRIPTION:Aurora Christian vs. Marian Central https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-28-aurora-christian-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-aur
+ ora-christian-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-marian-central-at-aurora-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Aurora Central 60\, Marian Central 53
+DESCRIPTION:Marian Central at Aurora Central https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-04-marian-central-at-aurora-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mar
+ ian-central-at-aurora-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-marian-central-at-riverdale@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Riverdale 67\, Marian Central 58
+DESCRIPTION:Marian Central vs. Riverdale https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-05-marian-central-at-riverdale
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mar
+ ian-central-at-riverdale
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-imsa-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Marian Central 64\, IMSA 42
+DESCRIPTION:IMSA at Marian Central https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-07-imsa-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-ims
+ a-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-marian-central-at-wheaton-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Wheaton Academy 63\, Marian Central 55
+DESCRIPTION:Marian Central at Wheaton Academy https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-marian-central-at-wheaton-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-mar
+ ian-central-at-wheaton-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-christ-the-king-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Marian Central 60\, Chicago Christ the King 57
+DESCRIPTION:Chicago Christ the King at Marian Central https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-11-chicago-christ-the-king-at-
+ marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-christ-the-king-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-round-lake-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Marian Central 68\, Round Lake 63
+DESCRIPTION:Round Lake at Marian Central https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-14-round-lake-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-rou
+ nd-lake-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-carmel-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Marian Central 53\, Carmel 41
+DESCRIPTION:Carmel at Marian Central https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-carmel-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-car
+ mel-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-marian-central-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Crystal Lake Central 59\, Marian Central 49
+DESCRIPTION:Marian Central vs. Crystal Lake Central https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-19-marian-central-at-crystal-lak
+ e-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-mar
+ ian-central-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-marian-central-at-marengo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Marian Central 71\, Marengo 55
+DESCRIPTION:Marian Central at Marengo https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-21-marian-central-at-marengo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-mar
+ ian-central-at-marengo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-stillman-valley-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Marian Central 69\, Stillman Valley 41
+DESCRIPTION:Stillman Valley vs. Marian Central https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-22-stillman-valley-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-sti
+ llman-valley-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-woodstock-north-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Marian Central 59\, Woodstock North 46
+DESCRIPTION:Woodstock North vs. Marian Central https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-23-woodstock-north-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-woo
+ dstock-north-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

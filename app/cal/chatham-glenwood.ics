@@ -25,8 +25,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-chatham-glenwood-at-mahomet-seymour@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Mahomet-Seymour 66\, Chatham Glenwood 57
+DESCRIPTION:Chatham Glenwood at Mahomet-Seymour https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-24-chatham-glenwood-at-mahomet-seymo
+ ur
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-cha
+ tham-glenwood-at-mahomet-seymour
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-11-27-chatham-glenwood-at-dunlap@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Dunlap 65\, Chatham Glenwood 38
@@ -38,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-chatham-glenwood-at-jacksonville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Jacksonville 57\, Chatham Glenwood 35
@@ -50,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-chatham-glenwood-at-marion@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Marion 54\, Chatham Glenwood 37
@@ -58,6 +71,31 @@ DESCRIPTION:Chatham Glenwood vs. Marion https://aaronneallucas.github.io/si
  crystalball/app/#game-2026-11-28-chatham-glenwood-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-cha
  tham-glenwood-at-marion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-washington-at-chatham-glenwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Chatham Glenwood 51\, Washington 33
+DESCRIPTION:Washington at Chatham Glenwood https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-05-washington-at-chatham-glenwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-was
+ hington-at-chatham-glenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chatham-glenwood-at-sacred-heart-griffin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Sacred Heart-Griffin 61\, Chatham Glenwood 40
+DESCRIPTION:Chatham Glenwood at Sacred Heart-Griffin https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-08-chatham-glenwood-at-sacred-h
+ eart-griffin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-cha
+ tham-glenwood-at-sacred-heart-griffin
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

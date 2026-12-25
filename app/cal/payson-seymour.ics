@@ -25,8 +25,33 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-27-payson-seymour-at-beardstown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Beardstown 62\, Payson-Seymour 54
+DESCRIPTION:Payson-Seymour at Beardstown https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-payson-seymour-at-beardstown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-pay
+ son-seymour-at-beardstown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-payson-seymour-at-quincy-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Quincy Notre Dame 78\, Payson-Seymour 46
+DESCRIPTION:Payson-Seymour at Quincy Notre Dame https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-04-payson-seymour-at-quincy-notre-da
+ me
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pay
+ son-seymour-at-quincy-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-18-payson-seymour-at-highland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Highland 64\, Payson-Seymour 57
@@ -38,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-payson-seymour-at-lovejoy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Lovejoy 48\, Payson-Seymour 44
@@ -50,12 +75,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-07-hardin-calhoun-at-payson-seymour@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Hardin Calhoun at Payson-Seymour
-DESCRIPTION:Forecast: Hardin Calhoun 95% to win\, by about 26 (projected Pa
- yson-Seymour 40\, Hardin Calhoun 67). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Hardin Calhoun 96% to win\, by about 27 (projected Pa
+ yson-Seymour 41\, Hardin Calhoun 68). Ratings through Dec. 23. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-07-hardin-calhoun-at
  -payson-seymour
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-har

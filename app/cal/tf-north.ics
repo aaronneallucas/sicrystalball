@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TF North basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-tf-north-at-lincoln-way-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Lincoln-Way East 55\, TF North 40
+DESCRIPTION:TF North vs. Lincoln-Way East https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-23-tf-north-at-lincoln-way-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-tf-
+ north-at-lincoln-way-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-tf-north-at-joliet-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Joliet Central 52\, TF North 47
+DESCRIPTION:TF North vs. Joliet Central https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-tf-north-at-joliet-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-tf-
+ north-at-joliet-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-tf-north-at-new-lenox-providence@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: New Lenox Providence 61\, TF North 55
+DESCRIPTION:TF North vs. New Lenox Providence https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-28-tf-north-at-new-lenox-providence
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-tf-
+ north-at-new-lenox-providence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-tf-north-at-palos-heights-shepard@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Palos Heights Shepard 56\, TF North 49
+DESCRIPTION:TF North at Palos Heights Shepard https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-04-tf-north-at-palos-heights-shepard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-tf-
+ north-at-palos-heights-shepard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-tf-north-at-oak-lawn-richards@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Oak Lawn Richards 43\, TF North 42
+DESCRIPTION:TF North at Oak Lawn Richards https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-08-tf-north-at-oak-lawn-richards
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-tf-
+ north-at-oak-lawn-richards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-tf-north-at-gary-lighthouse-in@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Gary Lighthouse (IN.) 55\, TF North 49
+DESCRIPTION:TF North at Gary Lighthouse (IN.) https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-12-tf-north-at-gary-lighthouse-in
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-tf-
+ north-at-gary-lighthouse-in
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-argo-at-tf-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: TF North 62\, Argo 51
+DESCRIPTION:Argo at TF North https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-15-argo-at-tf-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-arg
+ o-at-tf-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-tf-north-at-thornton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Thornton 50\, TF North 36
+DESCRIPTION:TF North vs. Thornton https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-19-tf-north-at-thornton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-tf-
+ north-at-thornton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Burlington Central basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-maine-east-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Burlington Central 63\, Maine East 34
+DESCRIPTION:Maine East vs. Burlington Central https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-maine-east-at-burlington-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mai
+ ne-east-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-dixon-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Burlington Central 66\, Dixon 29
+DESCRIPTION:Dixon vs. Burlington Central https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-24-dixon-at-burlington-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-dix
+ on-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-burlington-central-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Burlington Central 60\, Sycamore 45
+DESCRIPTION:Burlington Central at Sycamore https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-burlington-central-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bur
+ lington-central-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-prairie-ridge-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Burlington Central 64\, Prairie Ridge 30
+DESCRIPTION:Prairie Ridge at Burlington Central https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-02-prairie-ridge-at-burlington-centr
+ al
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-pra
+ irie-ridge-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-mchenry-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Burlington Central 68\, McHenry 34
+DESCRIPTION:McHenry at Burlington Central https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-04-mchenry-at-burlington-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mch
+ enry-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-crystal-lake-central-at-burlington-central@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Burlington Central 62\, Crystal Lake Central 56
+DESCRIPTION:Crystal Lake Central at Burlington Central https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-09-crystal-lake-central-at-bu
+ rlington-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-cry
+ stal-lake-central-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-crystal-lake-south-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Burlington Central 56\, Crystal Lake South 45
+DESCRIPTION:Crystal Lake South at Burlington Central https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-11-crystal-lake-south-at-burlin
+ gton-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-cry
+ stal-lake-south-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-rockford-east-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Burlington Central 64\, Rockford East 62
+DESCRIPTION:Rockford East vs. Burlington Central https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-12-rockford-east-at-burlington-cent
+ ral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-roc
+ kford-east-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-antioch-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Burlington Central 75\, Antioch 40
+DESCRIPTION:Antioch vs. Burlington Central https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-19-antioch-at-burlington-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-ant
+ ioch-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-waukegan-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Burlington Central 63\, Waukegan 45
+DESCRIPTION:Waukegan vs. Burlington Central https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-21-waukegan-at-burlington-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-wau
+ kegan-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-palos-heights-shepard-at-burlington-central@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Burlington Central 68\, Palos Heights Shepard 63
+DESCRIPTION:Palos Heights Shepard vs. Burlington Central https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-22-palos-heights-shepard-at
+ -burlington-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-pal
+ os-heights-shepard-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-burlington-central-at-hersey@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Hersey 74\, Burlington Central 45
+DESCRIPTION:Burlington Central vs. Hersey https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-23-burlington-central-at-hersey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-bur
+ lington-central-at-hersey
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

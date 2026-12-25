@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-bismarck-henning-rossville-alvin-at-paris@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Paris 56\, Bismarck-Henning-Rossville-Alvin 52
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-bismarck-henning-rossville-alvin-at-danville-schlarman@
  sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Bismarck-Henning-Rossville-Alvin 61\, Danville Schlarman 36
@@ -52,9 +52,37 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-04-danville-schlarman-at-bismarck-henning-rossville-alvin@
+ sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Bismarck-Henning-Rossville-Alvin 47\, Danville Schlarman 25
+DESCRIPTION:Danville Schlarman at Bismarck-Henning-Rossville-Alvin https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-danville-schla
+ rman-at-bismarck-henning-rossville-alvin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-dan
+ ville-schlarman-at-bismarck-henning-rossville-alvin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-prairie-central-at-bismarck-henning-rossville-alvin@sic
+ rystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Bismarck-Henning-Rossville-Alvin 38\, Prairie Central 36
+DESCRIPTION:Prairie Central at Bismarck-Henning-Rossville-Alvin https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2026-12-05-prairie-central-a
+ t-bismarck-henning-rossville-alvin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-pra
+ irie-central-at-bismarck-henning-rossville-alvin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-14-bismarck-henning-rossville-alvin-at-st-joseph-ogden@sic
  rystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Final: St. Joseph-Ogden 77\, Bismarck-Henning-Rossville-Alvin 37
@@ -68,13 +96,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-chrisman-at-bismarck-henning-rossville-alvin@sicrystalb
  all
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Chrisman at Bismarck-Henning-Rossville-Alvin
-DESCRIPTION:Forecast: Bismarck-Henning-Rossville-Alvin 93% to win\, by abou
- t 23 (projected Bismarck-Henning-Rossville-Alvin 63\, Chrisman 41). Rating
- s through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#gam
+DESCRIPTION:Forecast: Bismarck-Henning-Rossville-Alvin 95% to win\, by abou
+ t 26 (projected Bismarck-Henning-Rossville-Alvin 61\, Chrisman 35). Rating
+ s through Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#gam
  e-2027-02-02-chrisman-at-bismarck-henning-rossville-alvin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-chr
  isman-at-bismarck-henning-rossville-alvin

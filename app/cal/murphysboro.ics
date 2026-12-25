@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-30-chester-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Murphysboro 65\, Chester 58
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-carmi-white-county-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Murphysboro 83\, Carmi-White County 28
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-murphysboro-at-du-quoin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Murphysboro 68\, Du Quoin 56
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-murphysboro-at-sparta@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Sparta 63\, Murphysboro 46
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-murphysboro-at-massac-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Massac County 67\, Murphysboro 48
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-mt-zion-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261212T110000
 DTEND;TZID=America/Chicago:20261212T120030
 SUMMARY:Final: Murphysboro 66\, Mt. Zion 51
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-murphysboro-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Benton 52\, Murphysboro 48
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-herrin-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Murphysboro 50\, Herrin 40
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-du-quoin-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Murphysboro 74\, Du Quoin 40
@@ -134,12 +134,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-jerseyville-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T120000
 DTEND;TZID=America/Chicago:20261228T130030
 SUMMARY:Jerseyville vs. Murphysboro
-DESCRIPTION:Forecast: Murphysboro 95% to win\, by about 26 (projected Murph
- ysboro 67\, Jerseyville 41). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Murphysboro 96% to win\, by about 27 (projected Murph
+ ysboro 67\, Jerseyville 41). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2026-12-28-jerseyville-at-murphysboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-jer
  seyville-at-murphysboro
@@ -147,12 +147,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-murphysboro-at-salem@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Murphysboro at Salem
 DESCRIPTION:Forecast: Salem 57% to win\, by about 2 (projected Salem 57\, M
- urphysboro 55). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ urphysboro 55). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-05-murphysboro-at-salem
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mur
  physboro-at-salem
@@ -160,12 +160,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-harrisburg-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Harrisburg at Murphysboro
-DESCRIPTION:Forecast: Murphysboro 92% to win\, by about 21 (projected Murph
- ysboro 66\, Harrisburg 45). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Murphysboro 92% to win\, by about 22 (projected Murph
+ ysboro 67\, Harrisburg 45). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-08-harrisburg-at-murphysboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-har
  risburg-at-murphysboro
@@ -173,25 +173,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-murphysboro-at-mt-vernon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Murphysboro at Mt. Vernon
-DESCRIPTION:Forecast: Mt. Vernon 78% to win\, by about 11 (projected Mt. Ve
- rnon 63\, Murphysboro 52). Ratings through Dec. 22. https://aaronneallucas
- .github.io/sicrystalball/app/#game-2027-01-09-murphysboro-at-mt-vernon
+DESCRIPTION:Forecast: Mt. Vernon 63% to win\, by about 5 (projected Mt. Ver
+ non 59\, Murphysboro 55). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-09-murphysboro-at-mt-vernon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mur
  physboro-at-mt-vernon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-11-murphysboro-at-west-frankfort@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Murphysboro at West Frankfort
 DESCRIPTION:Forecast: Murphysboro 87% to win\, by about 16 (projected West 
- Frankfort 47\, Murphysboro 64). Ratings through Dec. 22. https://aaronneal
+ Frankfort 47\, Murphysboro 64). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-11-murphysboro-at-west-fra
  nkfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-mur
@@ -200,12 +200,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-murphysboro-at-carterville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Murphysboro at Carterville
-DESCRIPTION:Forecast: Murphysboro 56% to win\, by about 2 (projected Carter
- ville 55\, Murphysboro 57). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Murphysboro 59% to win\, by about 3 (projected Carter
+ ville 54\, Murphysboro 57). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-15-murphysboro-at-carterville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mur
  physboro-at-carterville
@@ -213,12 +213,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-cairo-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Cairo at Murphysboro
-DESCRIPTION:Forecast: Murphysboro 65% to win\, by about 6 (projected Murphy
- sboro 63\, Cairo 58). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Murphysboro 66% to win\, by about 6 (projected Murphy
+ sboro 64\, Cairo 58). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-26-cairo-at-murphysboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cai
  ro-at-murphysboro
@@ -226,26 +226,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-massac-county-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Massac County at Murphysboro
-DESCRIPTION:Forecast: Murphysboro 75% to win\, by about 9 (projected Murphy
- sboro 62\, Massac County 52). Ratings through Dec. 22. https://aaronneallu
- cas.github.io/sicrystalball/app/#game-2027-01-29-massac-county-at-murphysb
- oro
+DESCRIPTION:Forecast: Murphysboro 75% to win\, by about 10 (projected Murph
+ ysboro 62\, Massac County 52). Ratings through Dec. 23. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2027-01-29-massac-county-at-murphys
+ boro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-mas
  sac-county-at-murphysboro
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-murphysboro-at-nashville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Murphysboro at Nashville
-DESCRIPTION:Forecast: Nashville 81% to win\, by about 13 (projected Nashvil
- le 63\, Murphysboro 50). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Nashville 80% to win\, by about 12 (projected Nashvil
+ le 62\, Murphysboro 50). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-02-murphysboro-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mur
  physboro-at-nashville
@@ -253,12 +253,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-murphysboro-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Murphysboro at Herrin
-DESCRIPTION:Forecast: Herrin 52% to win\, by about 1 (projected Herrin 57\,
-  Murphysboro 57). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Herrin 51% to win\, by about 0 (projected Herrin 57\,
+  Murphysboro 57). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-05-murphysboro-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mur
  physboro-at-herrin
@@ -266,12 +266,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-salem-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Salem at Murphysboro
-DESCRIPTION:Forecast: Salem 52% to win\, by about 0 (projected Murphysboro 
- 56\, Salem 56). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Salem 51% to win\, by about 0 (projected Murphysboro 
+ 56\, Salem 56). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-09-salem-at-murphysboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-sal
  em-at-murphysboro
@@ -279,12 +279,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-murphysboro-at-harrisburg@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Murphysboro at Harrisburg
-DESCRIPTION:Forecast: Murphysboro 90% to win\, by about 19 (projected Harri
- sburg 46\, Murphysboro 65). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Murphysboro 90% to win\, by about 20 (projected Harri
+ sburg 46\, Murphysboro 66). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-12-murphysboro-at-harrisburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mur
  physboro-at-harrisburg
@@ -292,12 +292,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-carterville-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Carterville at Murphysboro
-DESCRIPTION:Forecast: Murphysboro 62% to win\, by about 4 (projected Murphy
- sboro 58\, Carterville 54). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Murphysboro 64% to win\, by about 5 (projected Murphy
+ sboro 58\, Carterville 53). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-19-carterville-at-murphysboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-car
  terville-at-murphysboro

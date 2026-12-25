@@ -25,8 +25,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-st-louis-mo-normandy-at-east-st-louis@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: East St. Louis 83\, St. Louis (MO.) Normandy 29
+DESCRIPTION:St. Louis (MO.) Normandy at East St. Louis https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-24-st-louis-mo-normandy-at-ea
+ st-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-st-
+ louis-mo-normandy-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-11-27-east-st-louis-at-plano-tx-east@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Plano (TX.) East 71\, East St. Louis 64
@@ -38,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-east-st-louis-at-dallas-tx-carter@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Dallas (TX.) Carter 83\, East St. Louis 68
@@ -51,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-mascoutah-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: East St. Louis 69\, Mascoutah 68
@@ -63,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-belleville-east-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: East St. Louis 89\, Belleville East 71
@@ -75,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-collinsville-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: East St. Louis 94\, Collinsville 66
@@ -87,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-east-st-louis-at-peoria@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Peoria 75\, East St. Louis 70
@@ -99,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-17-dillard-fl-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Final: East St. Louis 81\, Dillard (FL.) 48
@@ -111,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-east-st-louis-at-holy-cross-ny@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Holy Cross (NY.) 66\, East St. Louis 64
@@ -123,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-coral-springs-fl-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: East St. Louis 74\, Coral Springs (FL.) 67
@@ -136,12 +149,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-granite-city-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Granite City at East St. Louis
-DESCRIPTION:Forecast: Granite City 63% to win\, by about 5 (projected East 
- St. Louis 62\, Granite City 67). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Granite City 54% to win\, by about 2 (projected East 
+ St. Louis 63\, Granite City 65). Ratings through Dec. 23. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-08-granite-city-at-east-s
  t-louis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-gra
@@ -150,12 +163,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-east-st-louis-at-alton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:East St. Louis at Alton
-DESCRIPTION:Forecast: East St. Louis 62% to win\, by about 4 (projected Alt
- on 64\, East St. Louis 69). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: East St. Louis 71% to win\, by about 8 (projected Alt
+ on 62\, East St. Louis 70). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-15-east-st-louis-at-alton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-eas
  t-st-louis-at-alton
@@ -163,12 +176,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-o-fallon-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:O'Fallon at East St. Louis
-DESCRIPTION:Forecast: O'Fallon 62% to win\, by about 4 (projected East St. 
- Louis 62\, O'Fallon 66). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: O'Fallon 50% to win\, by about 0 (projected East St. 
+ Louis 64\, O'Fallon 64). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-26-o-fallon-at-east-st-louis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-o-f
  allon-at-east-st-louis
@@ -176,12 +189,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-east-st-louis-at-edwardsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:East St. Louis at Edwardsville
-DESCRIPTION:Forecast: Edwardsville 91% to win\, by about 20 (projected Edwa
- rdsville 70\, East St. Louis 50). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Edwardsville 86% to win\, by about 16 (projected Edwa
+ rdsville 67\, East St. Louis 52). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-29-east-st-louis-at-edwa
  rdsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-eas
@@ -190,26 +203,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-east-st-louis-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:East St. Louis at Belleville West
-DESCRIPTION:Forecast: Belleville West 82% to win\, by about 13 (projected B
- elleville West 71\, East St. Louis 58). Ratings through Dec. 22. https://a
- aronneallucas.github.io/sicrystalball/app/#game-2027-02-02-east-st-louis-a
- t-belleville-west
+DESCRIPTION:Forecast: Belleville West 75% to win\, by about 9 (projected Be
+ lleville West 69\, East St. Louis 59). Ratings through Dec. 23. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-02-east-st-louis-at
+ -belleville-west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-eas
  t-st-louis-at-belleville-west
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-belleville-east-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Belleville East at East St. Louis
-DESCRIPTION:Forecast: East St. Louis 69% to win\, by about 7 (projected Eas
- t St. Louis 67\, Belleville East 60). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: East St. Louis 71% to win\, by about 8 (projected Eas
+ t St. Louis 67\, Belleville East 59). Ratings through Dec. 23. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-02-05-belleville-east-a
  t-east-st-louis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-bel
@@ -218,12 +231,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-east-st-louis-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:East St. Louis at O'Fallon
-DESCRIPTION:Forecast: O'Fallon 67% to win\, by about 6 (projected O'Fallon 
- 67\, East St. Louis 61). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: O'Fallon 56% to win\, by about 2 (projected O'Fallon 
+ 65\, East St. Louis 63). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-09-east-st-louis-at-o-fallon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-eas
  t-st-louis-at-o-fallon
@@ -231,12 +244,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-triad-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Triad at East St. Louis
-DESCRIPTION:Forecast: East St. Louis 62% to win\, by about 4 (projected Eas
- t St. Louis 62\, Triad 58). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: East St. Louis 70% to win\, by about 7 (projected Eas
+ t St. Louis 63\, Triad 56). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-12-triad-at-east-st-louis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-tri
  ad-at-east-st-louis
@@ -244,12 +257,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-edwardsville-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Edwardsville at East St. Louis
-DESCRIPTION:Forecast: Edwardsville 89% to win\, by about 18 (projected East
-  St. Louis 51\, Edwardsville 69). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Edwardsville 83% to win\, by about 14 (projected East
+  St. Louis 53\, Edwardsville 66). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-16-edwardsville-at-east-
  st-louis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-edw
@@ -258,14 +271,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-belleville-west-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Belleville West at East St. Louis
-DESCRIPTION:Forecast: Belleville West 79% to win\, by about 11 (projected E
- ast St. Louis 59\, Belleville West 70). Ratings through Dec. 22. https://a
- aronneallucas.github.io/sicrystalball/app/#game-2027-02-19-belleville-west
- -at-east-st-louis
+DESCRIPTION:Forecast: Belleville West 70% to win\, by about 7 (projected Ea
+ st St. Louis 60\, Belleville West 68). Ratings through Dec. 23. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-19-belleville-west-
+ at-east-st-louis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-bel
  leville-west-at-east-st-louis
 TRANSP:TRANSPARENT

@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lowpoint-Washburn basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-depue-at-lowpoint-washburn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Lowpoint-Washburn 56\, DePue 53
+DESCRIPTION:DePue at Lowpoint-Washburn https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-27-depue-at-lowpoint-washburn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-dep
+ ue-at-lowpoint-washburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-lowpoint-washburn-at-midland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Midland 76\, Lowpoint-Washburn 32
+DESCRIPTION:Lowpoint-Washburn at Midland https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-lowpoint-washburn-at-midland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-low
+ point-washburn-at-midland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-calvary-christian-academy-at-lowpoint-washburn@sicrysta
+ lball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Lowpoint-Washburn 53\, Calvary Christian Academy 47
+DESCRIPTION:Calvary Christian Academy at Lowpoint-Washburn https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-01-calvary-christian-acad
+ emy-at-lowpoint-washburn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cal
+ vary-christian-academy-at-lowpoint-washburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-lowpoint-washburn-at-lamoille@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: LaMoille 56\, Lowpoint-Washburn 36
+DESCRIPTION:Lowpoint-Washburn at LaMoille https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-03-lowpoint-washburn-at-lamoille
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-low
+ point-washburn-at-lamoille
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-lowpoint-washburn-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Ottawa Marquette 58\, Lowpoint-Washburn 24
+DESCRIPTION:Lowpoint-Washburn at Ottawa Marquette https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-11-lowpoint-washburn-at-ottawa-mar
+ quette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-low
+ point-washburn-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

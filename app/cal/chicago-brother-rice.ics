@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Brother Rice basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-thornwood-at-chicago-brother-rice@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Brother Rice 67\, Thornwood 52
+DESCRIPTION:Thornwood vs. Chicago Brother Rice https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-23-thornwood-at-chicago-brother-rice
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-tho
+ rnwood-at-chicago-brother-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-joliet-west-at-chicago-brother-rice@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Brother Rice 50\, Joliet West 37
+DESCRIPTION:Joliet West vs. Chicago Brother Rice https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-27-joliet-west-at-chicago-brother-r
+ ice
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-jol
+ iet-west-at-chicago-brother-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-brother-rice-at-riverside-brookfield@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Brother Rice 57\, Riverside-Brookfield 55
+DESCRIPTION:Chicago Brother Rice at Riverside-Brookfield https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-28-chicago-brother-rice-at-
+ riverside-brookfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-brother-rice-at-riverside-brookfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-bradley-bourbonnais-at-chicago-brother-rice@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Chicago Brother Rice 60\, Bradley-Bourbonnais 43
+DESCRIPTION:Bradley-Bourbonnais at Chicago Brother Rice https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-02-bradley-bourbonnais-at-ch
+ icago-brother-rice
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-bra
+ dley-bourbonnais-at-chicago-brother-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-joliet-catholic-at-chicago-brother-rice@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Brother Rice 62\, Joliet Catholic 34
+DESCRIPTION:Joliet Catholic at Chicago Brother Rice https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-08-joliet-catholic-at-chicago-br
+ other-rice
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-jol
+ iet-catholic-at-chicago-brother-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-montini-at-chicago-brother-rice@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Brother Rice 59\, Montini 42
+DESCRIPTION:Montini at Chicago Brother Rice https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-11-montini-at-chicago-brother-rice
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mon
+ tini-at-chicago-brother-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-huntsville-lee-ala-at-chicago-brother-rice@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Chicago Brother Rice 60\, Huntsville Lee (Ala.) 41
+DESCRIPTION:Huntsville Lee (Ala.) vs. Chicago Brother Rice https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-12-huntsville-lee-ala-at-
+ chicago-brother-rice
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-hun
+ tsville-lee-ala-at-chicago-brother-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-brother-rice-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Benet 64\, Chicago Brother Rice 35
+DESCRIPTION:Chicago Brother Rice at Benet https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-17-chicago-brother-rice-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-brother-rice-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-lemont-at-chicago-brother-rice@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Chicago Brother Rice 48\, Lemont 38
+DESCRIPTION:Lemont vs. Chicago Brother Rice https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-19-lemont-at-chicago-brother-rice
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-lem
+ ont-at-chicago-brother-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-christ-the-king-at-chicago-brother-rice@sicryst
+ alball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Chicago Brother Rice 47\, Chicago Christ the King 34
+DESCRIPTION:Chicago Christ the King at Chicago Brother Rice https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-22-chicago-christ-the-ki
+ ng-at-chicago-brother-rice
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-christ-the-king-at-chicago-brother-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

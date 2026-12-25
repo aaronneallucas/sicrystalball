@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Lycee basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-lycee-at-downers-grove-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Downers Grove South 89\, Chicago Lycee 56
+DESCRIPTION:Chicago Lycee vs. Downers Grove South https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-23-chicago-lycee-at-downers-grove-
+ south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-lycee-at-downers-grove-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-lycee-at-downers-grove-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Downers Grove North 60\, Chicago Lycee 56
+DESCRIPTION:Chicago Lycee vs. Downers Grove North https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-24-chicago-lycee-at-downers-grove-
+ north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-lycee-at-downers-grove-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-proviso-east-at-chicago-lycee@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Lycee 80\, Proviso East 71
+DESCRIPTION:Proviso East vs. Chicago Lycee https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-28-proviso-east-at-chicago-lycee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-pro
+ viso-east-at-chicago-lycee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-beacon-at-chicago-lycee@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Chicago Lycee 70\, Beacon 32
+DESCRIPTION:Beacon at Chicago Lycee https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-30-beacon-at-chicago-lycee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-bea
+ con-at-chicago-lycee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-holy-trinity-at-chicago-lycee@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Lycee 63\, Chicago Holy Trinity 62
+DESCRIPTION:Chicago Holy Trinity at Chicago Lycee https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-01-chicago-holy-trinity-at-chicago
+ -lycee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-holy-trinity-at-chicago-lycee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-christian-heritage-academy-at-chicago-lycee@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Chicago Lycee 63\, Christian Heritage Academy 28
+DESCRIPTION:Christian Heritage Academy at Chicago Lycee https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-04-christian-heritage-academ
+ y-at-chicago-lycee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chr
+ istian-heritage-academy-at-chicago-lycee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-chicago-intrinsic-downtown-at-chicago-lycee@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Chicago Lycee 65\, Chicago Intrinsic-Downtown 53
+DESCRIPTION:Chicago Intrinsic-Downtown at Chicago Lycee https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-07-chicago-intrinsic-downtow
+ n-at-chicago-lycee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-chi
+ cago-intrinsic-downtown-at-chicago-lycee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-amundsen-at-chicago-lycee@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Lycee 48\, Chicago Amundsen 41
+DESCRIPTION:Chicago Amundsen at Chicago Lycee https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-chicago-amundsen-at-chicago-lycee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-amundsen-at-chicago-lycee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-lycee-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Chicago Dyett 82\, Chicago Lycee 60
+DESCRIPTION:Chicago Lycee at Chicago Dyett https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-12-chicago-lycee-at-chicago-dyett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-lycee-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

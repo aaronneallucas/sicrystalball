@@ -923,7 +923,7 @@ function confTable(conf) {
       ${multi ? `<td class="n">${r[t].dw}-${r[t].dl}</td>` : ""}<td class="n">${r[t].lw}-${r[t].ll}</td><td class="n">${r[t].w}-${r[t].l}</td>
       <td class="n">${t in R ? Math.round(rating(t)) : "–"}</td></tr>`).join("");
     const title = conf.name === "Independents" ? "Independents and others" : dv.name ? `${conf.name}: ${dv.name}` : conf.name;
-    return `<div><h3 style="font-size:26px;margin-bottom:8px">${esc(title)}</h3>${conf.standings_only ? `<p class="note" style="margin-top:-4px">Results only: we don't have this league's remaining schedule yet, so there are no title odds.</p>` : ""}<div class="scroll"><table class="stack">
+    return `<div><h3 style="font-size:26px;margin-bottom:8px">${esc(title)}</h3>${conf.standings_only ? `<p class="note" style="margin-top:-4px">Results only: we don't have this league's remaining schedule yet, so there are no title odds.${conf.inferred ? " Members are worked out from the Chicago Sun-Times league headings, so a school that hasn't played a league game yet won't show up." : ""}</p>` : ""}<div class="scroll"><table class="stack">
       <thead><tr><th>Team</th>${multi ? `<th class="n">Division</th>` : ""}<th class="n">${conf.name === "Independents" ? "Vs. group" : "League"}</th><th class="n">Overall</th><th class="n">Rating</th></tr></thead>
       <tbody>${rows}</tbody></table></div></div>`;
   }).join("");

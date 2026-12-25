@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IC Catholic basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-ic-catholic-at-peotone@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Peotone 66\, IC Catholic 50
+DESCRIPTION:IC Catholic vs. Peotone https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-23-ic-catholic-at-peotone
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-ic-
+ catholic-at-peotone
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-ic-catholic-at-manteno@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Manteno 66\, IC Catholic 39
+DESCRIPTION:IC Catholic vs. Manteno https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-24-ic-catholic-at-manteno
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-ic-
+ catholic-at-manteno
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-beecher-at-ic-catholic@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: IC Catholic 58\, Beecher 48
+DESCRIPTION:Beecher vs. IC Catholic https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-27-beecher-at-ic-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bee
+ cher-at-ic-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-coal-city-at-ic-catholic@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: IC Catholic 65\, Coal City 63 (OT)
+DESCRIPTION:Coal City vs. IC Catholic https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-28-coal-city-at-ic-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-coa
+ l-city-at-ic-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-ic-catholic-at-yorkville-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Yorkville Christian 64\, IC Catholic 54
+DESCRIPTION:IC Catholic at Yorkville Christian https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-02-ic-catholic-at-yorkville-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-ic-
+ catholic-at-yorkville-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-ic-catholic-at-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Carmel 62\, IC Catholic 36
+DESCRIPTION:IC Catholic at Carmel https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-ic-catholic-at-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ic-
+ catholic-at-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-ic-catholic-at-nazareth@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Nazareth 58\, IC Catholic 54
+DESCRIPTION:IC Catholic at Nazareth https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-08-ic-catholic-at-nazareth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ic-
+ catholic-at-nazareth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-ic-catholic-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: DePaul Prep 68\, IC Catholic 38
+DESCRIPTION:IC Catholic at DePaul Prep https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-11-ic-catholic-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-ic-
+ catholic-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-walther-christian-at-ic-catholic@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: IC Catholic 54\, Walther Christian 42
+DESCRIPTION:Walther Christian at IC Catholic https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-12-walther-christian-at-ic-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wal
+ ther-christian-at-ic-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-ic-catholic-at-niles-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Niles Notre Dame 57\, IC Catholic 30
+DESCRIPTION:IC Catholic at Niles Notre Dame https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-18-ic-catholic-at-niles-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-ic-
+ catholic-at-niles-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-ic-catholic-at-york@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: York 63\, IC Catholic 34
+DESCRIPTION:IC Catholic at York https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-22-ic-catholic-at-york
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-ic-
+ catholic-at-york
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

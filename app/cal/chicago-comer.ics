@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Comer basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-comer-at-coal-city@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Coal City 69\, Chicago Comer 61
+DESCRIPTION:Chicago Comer vs. Coal City https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-23-chicago-comer-at-coal-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-comer-at-coal-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-morris-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Comer 55\, Morris 37
+DESCRIPTION:Morris vs. Chicago Comer https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-24-morris-at-chicago-comer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-mor
+ ris-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-manteno-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Comer 57\, Manteno 43
+DESCRIPTION:Manteno vs. Chicago Comer https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-28-manteno-at-chicago-comer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-man
+ teno-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-rauner-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Comer 68\, Chicago Rauner 62
+DESCRIPTION:Chicago Rauner at Chicago Comer https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-01-chicago-rauner-at-chicago-comer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-rauner-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-comer-at-chicago-hansberry@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Hansberry 63\, Chicago Comer 57
+DESCRIPTION:Chicago Comer at Chicago Hansberry https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-03-chicago-comer-at-chicago-hansberry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-comer-at-chicago-hansberry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-comer-at-butler@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Butler 62\, Chicago Comer 50
+DESCRIPTION:Chicago Comer at Butler https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-08-chicago-comer-at-butler
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-comer-at-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-uic-prep-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Comer 65\, Chicago UIC Prep 25
+DESCRIPTION:Chicago UIC Prep at Chicago Comer https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-10-chicago-uic-prep-at-chicago-comer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-uic-prep-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-noble-academy-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Comer 54\, Chicago Noble Academy 46
+DESCRIPTION:Chicago Noble Academy at Chicago Comer https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-15-chicago-noble-academy-at-chica
+ go-comer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-noble-academy-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-bulls-prep-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Comer 70\, Chicago Bulls Prep 49
+DESCRIPTION:Chicago Bulls Prep at Chicago Comer https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-17-chicago-bulls-prep-at-chicago-com
+ er
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-bulls-prep-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-chicago-washington-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Chicago Comer 61\, Chicago Washington 56
+DESCRIPTION:Chicago Washington at Chicago Comer https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-21-chicago-washington-at-chicago-com
+ er
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-chi
+ cago-washington-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

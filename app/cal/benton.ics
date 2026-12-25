@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-benton-at-trico@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Trico 50\, Benton 36
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-johnston-city-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Benton 74\, Johnston City 33
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-cape-girardeau-mo-notre-dame-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Benton 50\, Cape Girardeau (MO.) Notre Dame 41
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-benton-at-goreville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Goreville 51\, Benton 43
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-benton-at-du-quoin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Benton 76\, Du Quoin 67
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-chester-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Benton 60\, Chester 52
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-murphysboro-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Benton 52\, Murphysboro 48
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-benton-at-anna-jonesboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Anna-Jonesboro 63\, Benton 46
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-madison-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261222T133000
 DTEND;TZID=America/Chicago:20261222T143030
 SUMMARY:Final: Benton 66\, Madison 59
@@ -135,12 +135,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-hamilton-county-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Hamilton County vs. Benton
-DESCRIPTION:Forecast: Benton 83% to win\, by about 14 (projected Benton 59\
- , Hamilton County 45). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Benton 82% to win\, by about 13 (projected Benton 59\
+ , Hamilton County 45). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2026-12-26-hamilton-county-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ham
  ilton-county-at-benton
@@ -148,12 +148,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-benton-at-nashville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Benton at Nashville
-DESCRIPTION:Forecast: Nashville 92% to win\, by about 21 (projected Nashvil
- le 66\, Benton 45). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Nashville 91% to win\, by about 20 (projected Nashvil
+ le 66\, Benton 45). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-05-benton-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-ben
  ton-at-nashville
@@ -161,12 +161,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-benton-at-west-frankfort@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Benton at West Frankfort
-DESCRIPTION:Forecast: Benton 73% to win\, by about 8 (projected West Frankf
- ort 50\, Benton 59). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Benton 72% to win\, by about 8 (projected West Frankf
+ ort 51\, Benton 59). Ratings through Dec. 23. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-08-benton-at-west-frankfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ben
  ton-at-west-frankfort
@@ -174,12 +174,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-benton-at-fairfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Benton at Fairfield
 DESCRIPTION:Forecast: Fairfield 80% to win\, by about 12 (projected Fairfie
- ld 59\, Benton 47). Ratings through Dec. 22. https://aaronneallucas.github
+ ld 59\, Benton 47). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-09-benton-at-fairfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-ben
  ton-at-fairfield
@@ -187,12 +187,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-benton-at-massac-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Benton at Massac County
-DESCRIPTION:Forecast: Massac County 51% to win\, by about 0 (projected Mass
- ac County 57\, Benton 56). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Massac County 52% to win\, by about 1 (projected Mass
+ ac County 57\, Benton 56). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-12-benton-at-massac-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-ben
  ton-at-massac-county
@@ -200,12 +200,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-pinckneyville-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Pinckneyville at Benton
-DESCRIPTION:Forecast: Pinckneyville 51% to win\, by about 0 (projected Bent
- on 54\, Pinckneyville 55). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Pinckneyville 52% to win\, by about 1 (projected Bent
+ on 54\, Pinckneyville 55). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-15-pinckneyville-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-pin
  ckneyville-at-benton
@@ -213,12 +213,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-du-quoin-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Du Quoin at Benton
-DESCRIPTION:Forecast: Benton 57% to win\, by about 2 (projected Benton 59\,
-  Du Quoin 57). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Benton 56% to win\, by about 2 (projected Benton 59\,
+  Du Quoin 57). Ratings through Dec. 23. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-29-du-quoin-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-du-
  quoin-at-benton
@@ -226,12 +226,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-benton-at-carterville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Benton at Carterville
-DESCRIPTION:Forecast: Carterville 66% to win\, by about 6 (projected Carter
- ville 58\, Benton 52). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Carterville 64% to win\, by about 5 (projected Carter
+ ville 58\, Benton 52). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-30-benton-at-carterville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-ben
  ton-at-carterville
@@ -239,12 +239,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-benton-at-harrisburg@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Benton at Harrisburg
-DESCRIPTION:Forecast: Benton 78% to win\, by about 11 (projected Harrisburg
-  49\, Benton 60). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Benton 79% to win\, by about 11 (projected Harrisburg
+  49\, Benton 61). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-02-benton-at-harrisburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-ben
  ton-at-harrisburg
@@ -252,12 +252,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-anna-jonesboro-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Anna-Jonesboro at Benton
-DESCRIPTION:Forecast: Benton 69% to win\, by about 7 (projected Benton 58\,
-  Anna-Jonesboro 51). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Benton 73% to win\, by about 8 (projected Benton 59\,
+  Anna-Jonesboro 51). Ratings through Dec. 23. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-05-anna-jonesboro-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-ann
  a-jonesboro-at-benton
@@ -265,12 +265,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-nashville-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Nashville at Benton
-DESCRIPTION:Forecast: Nashville 90% to win\, by about 19 (projected Benton 
- 46\, Nashville 65). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Nashville 89% to win\, by about 18 (projected Benton 
+ 46\, Nashville 65). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-09-nashville-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-nas
  hville-at-benton
@@ -278,12 +278,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-west-frankfort-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:West Frankfort at Benton
 DESCRIPTION:Forecast: Benton 77% to win\, by about 10 (projected Benton 60\
- , West Frankfort 49). Ratings through Dec. 22. https://aaronneallucas.gith
+ , West Frankfort 50). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-12-west-frankfort-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-wes
  t-frankfort-at-benton
@@ -291,12 +291,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-hamilton-county-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Hamilton County at Benton
-DESCRIPTION:Forecast: Benton 84% to win\, by about 15 (projected Benton 59\
- , Hamilton County 45). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Benton 84% to win\, by about 14 (projected Benton 59\
+ , Hamilton County 45). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-16-hamilton-county-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-ham
  ilton-county-at-benton
@@ -304,12 +304,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-benton-at-pinckneyville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Benton at Pinckneyville
-DESCRIPTION:Forecast: Pinckneyville 57% to win\, by about 2 (projected Pinc
- kneyville 56\, Benton 53). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Pinckneyville 58% to win\, by about 3 (projected Pinc
+ kneyville 56\, Benton 53). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-19-benton-at-pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ben
  ton-at-pinckneyville

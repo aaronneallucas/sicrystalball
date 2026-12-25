@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plano basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-plano-at-lasalle-peru@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: LaSalle-Peru 63\, Plano 60
+DESCRIPTION:Plano vs. LaSalle-Peru https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-plano-at-lasalle-peru
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pla
+ no-at-lasalle-peru
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-joliet-catholic-at-plano@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Plano 68\, Joliet Catholic 53
+DESCRIPTION:Joliet Catholic vs. Plano https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-27-joliet-catholic-at-plano
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-jol
+ iet-catholic-at-plano
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-plano-at-pontiac@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Pontiac 85\, Plano 69
+DESCRIPTION:Plano vs. Pontiac https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-27-plano-at-pontiac
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-pla
+ no-at-pontiac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-plano-at-ottawa@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Ottawa 58\, Plano 45
+DESCRIPTION:Plano at Ottawa https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-11-28-plano-at-ottawa
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-pla
+ no-at-ottawa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-hinckley-big-rock-at-plano@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Plano 76\, Hinckley-Big Rock 64
+DESCRIPTION:Hinckley-Big Rock at Plano https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-30-hinckley-big-rock-at-plano
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-hin
+ ckley-big-rock-at-plano
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-newark-at-plano@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Plano 70\, Newark 43
+DESCRIPTION:Newark at Plano https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-02-newark-at-plano
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-new
+ ark-at-plano
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-plano-at-johnsburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Johnsburg 68\, Plano 62
+DESCRIPTION:Plano at Johnsburg https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-07-plano-at-johnsburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-pla
+ no-at-johnsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-richmond-burton-at-plano@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Plano 66\, Richmond-Burton 48
+DESCRIPTION:Richmond-Burton at Plano https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-11-richmond-burton-at-plano
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-ric
+ hmond-burton-at-plano
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-plano-at-yorkville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Yorkville 62\, Plano 37
+DESCRIPTION:Plano at Yorkville https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-12-plano-at-yorkville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-pla
+ no-at-yorkville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-plano-at-ottawa@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Ottawa 58\, Plano 51
+DESCRIPTION:Plano at Ottawa https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-15-plano-at-ottawa
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-pla
+ no-at-ottawa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-harvard-at-plano@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Plano 96\, Harvard 53
+DESCRIPTION:Harvard at Plano https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-17-harvard-at-plano
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-har
+ vard-at-plano
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-plano-at-kaneland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Kaneland 81\, Plano 68
+DESCRIPTION:Plano at Kaneland https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-18-plano-at-kaneland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pla
+ no-at-kaneland
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

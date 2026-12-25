@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quincy Notre Dame basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-mccluer-mo-at-quincy-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Quincy Notre Dame 61\, McCluer (MO.) 53
+DESCRIPTION:McCluer (MO.) at Quincy Notre Dame https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-27-mccluer-mo-at-quincy-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mcc
+ luer-mo-at-quincy-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-north-mac-at-quincy-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Quincy Notre Dame 78\, North Mac 50
+DESCRIPTION:North Mac at Quincy Notre Dame https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-01-north-mac-at-quincy-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-nor
+ th-mac-at-quincy-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-payson-seymour-at-quincy-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Quincy Notre Dame 78\, Payson-Seymour 46
+DESCRIPTION:Payson-Seymour at Quincy Notre Dame https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-04-payson-seymour-at-quincy-notre-da
+ me
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pay
+ son-seymour-at-quincy-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-keokuk-ia-at-quincy-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Quincy Notre Dame 68\, Keokuk (IA.) 56
+DESCRIPTION:Keokuk (IA.) at Quincy Notre Dame https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-07-keokuk-ia-at-quincy-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-keo
+ kuk-ia-at-quincy-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

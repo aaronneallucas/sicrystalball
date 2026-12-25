@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-wayne-city-at-mt-carmel@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Mt. Carmel 56\, Wayne City 43
@@ -37,8 +37,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-way
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-11-30-frankfort-at-wayne-city@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Wayne City 70\, Frankfort 69
+DESCRIPTION:Frankfort at Wayne City https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-30-frankfort-at-wayne-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-fra
+ nkfort-at-wayne-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-11-30-west-frankfort-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Wayne City 70\, West Frankfort 69
@@ -50,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-wayne-city-at-gallatin-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Gallatin County 48\, Wayne City 38
@@ -62,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-edwards-county-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Wayne City 63\, Edwards County 53
@@ -74,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-wayne-city-at-hamilton-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Hamilton County 49\, Wayne City 48
@@ -86,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-wayne-city-at-norris-city-omaha-enfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Norris City-Omaha-Enfield 72\, Wayne City 70 (OT)
@@ -99,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-cisne-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Wayne City 54\, Cisne 46
@@ -111,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-wayne-city-at-hardin-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Hardin County 62\, Wayne City 48
@@ -123,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-carmi-white-county-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Wayne City 52\, Carmi-White County 38
@@ -135,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-grayville-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Wayne City 63\, Grayville 34
@@ -147,12 +159,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-grayville-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Grayville at Wayne City
-DESCRIPTION:Forecast: Wayne City 96% to win\, by about 28 (projected Wayne 
- City 69\, Grayville 40). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Wayne City 97% to win\, by about 29 (projected Wayne 
+ City 70\, Grayville 41). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-28-grayville-at-wayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-gra
  yville-at-wayne-city
@@ -160,12 +172,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-02-neoga-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Neoga vs. Wayne City
-DESCRIPTION:Forecast: Wayne City 53% to win\, by about 1 (projected Wayne C
- ity 55\, Neoga 54). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Wayne City 54% to win\, by about 1 (projected Wayne C
+ ity 55\, Neoga 54). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-02-neoga-at-wayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-neo
  ga-at-wayne-city
@@ -173,25 +185,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-wayne-city-at-red-hill@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Wayne City at Red Hill
-DESCRIPTION:Forecast: Wayne City 52% to win\, by about 1 (projected Red Hil
- l 54\, Wayne City 55). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2027-01-05-wayne-city-at-red-hill
+DESCRIPTION:Forecast: Red Hill 52% to win\, by about 1 (projected Red Hill 
+ 56\, Wayne City 55). Ratings through Dec. 23. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-05-wayne-city-at-red-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-way
  ne-city-at-red-hill
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-wayne-city-at-patoka-odin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Wayne City at Patoka/Odin
-DESCRIPTION:Forecast: Patoka/Odin 62% to win\, by about 4 (projected Patoka
- /Odin 55\, Wayne City 51). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Patoka/Odin 61% to win\, by about 4 (projected Patoka
+ /Odin 56\, Wayne City 52). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-08-wayne-city-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-way
  ne-city-at-patoka-odin
@@ -199,12 +211,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-wayne-city-at-south-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Wayne City at South Central
 DESCRIPTION:Forecast: Wayne City 72% to win\, by about 8 (projected South C
- entral 50\, Wayne City 58). Ratings through Dec. 22. https://aaronnealluca
+ entral 50\, Wayne City 59). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-09-wayne-city-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-way
  ne-city-at-south-central
@@ -212,12 +224,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-waltonville-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Waltonville at Wayne City
-DESCRIPTION:Forecast: Waltonville 87% to win\, by about 16 (projected Wayne
-  City 44\, Waltonville 60). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Waltonville 86% to win\, by about 16 (projected Wayne
+  City 45\, Waltonville 61). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-15-waltonville-at-wayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wal
  tonville-at-wayne-city
@@ -225,12 +237,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-webber-township-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Webber Township at Wayne City
-DESCRIPTION:Forecast: Webber Township 52% to win\, by about 1 (projected Wa
- yne City 57\, Webber Township 57). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Webber Township 51% to win\, by about 0 (projected Wa
+ yne City 57\, Webber Township 58). Ratings through Dec. 23. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-26-webber-township-at-w
  ayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-web
@@ -239,12 +251,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-wayne-city-at-edwards-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Wayne City at Edwards County
 DESCRIPTION:Forecast: Wayne City 67% to win\, by about 6 (projected Edwards
-  County 54\, Wayne City 60). Ratings through Dec. 22. https://aaronnealluc
+  County 55\, Wayne City 61). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-29-wayne-city-at-edwards-coun
  ty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-way
@@ -253,12 +265,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-wayne-city-at-johnston-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Wayne City at Johnston City
 DESCRIPTION:Forecast: Wayne City 95% to win\, by about 26 (projected Johnst
- on City 43\, Wayne City 69). Ratings through Dec. 22. https://aaronnealluc
+ on City 43\, Wayne City 69). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-30-wayne-city-at-johnston-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-way
  ne-city-at-johnston-city
@@ -266,12 +278,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-fairfield-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Fairfield at Wayne City
-DESCRIPTION:Forecast: Fairfield 94% to win\, by about 23 (projected Wayne C
- ity 41\, Fairfield 65). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Fairfield 93% to win\, by about 23 (projected Wayne C
+ ity 42\, Fairfield 65). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-02-fairfield-at-wayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-fai
  rfield-at-wayne-city
@@ -279,12 +291,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-wayne-city-at-christopher@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Wayne City at Christopher
-DESCRIPTION:Forecast: Wayne City 91% to win\, by about 20 (projected Christ
- opher 40\, Wayne City 60). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Wayne City 92% to win\, by about 22 (projected Christ
+ opher 39\, Wayne City 61). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-06-wayne-city-at-christopher
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-way
  ne-city-at-christopher
@@ -292,12 +304,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-woodlawn-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Woodlawn at Wayne City
 DESCRIPTION:Forecast: Woodlawn 90% to win\, by about 19 (projected Wayne Ci
- ty 45\, Woodlawn 64). Ratings through Dec. 22. https://aaronneallucas.gith
+ ty 46\, Woodlawn 64). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-09-woodlawn-at-wayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-woo
  dlawn-at-wayne-city
@@ -305,12 +317,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-wayne-city-at-sandoval@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Wayne City at Sandoval
 DESCRIPTION:Forecast: Wayne City 91% to win\, by about 20 (projected Sandov
- al 46\, Wayne City 67). Ratings through Dec. 22. https://aaronneallucas.gi
+ al 47\, Wayne City 67). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-12-wayne-city-at-sandoval
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-way
  ne-city-at-sandoval
@@ -318,12 +330,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-wayne-city-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Wayne City at Centralia CORL
-DESCRIPTION:Forecast: Wayne City 79% to win\, by about 11 (projected Centra
- lia CORL 46\, Wayne City 57). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Wayne City 80% to win\, by about 12 (projected Centra
+ lia CORL 46\, Wayne City 58). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-16-wayne-city-at-centralia-c
  orl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-way
@@ -332,13 +344,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-norris-city-omaha-enfield-at-wayne-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Norris City-Omaha-Enfield at Wayne City
-DESCRIPTION:Forecast: Norris City-Omaha-Enfield 72% to win\, by about 8 (pr
- ojected Wayne City 51\, Norris City-Omaha-Enfield 59). Ratings through Dec
- . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 74% to win\, by about 9 (pr
+ ojected Wayne City 52\, Norris City-Omaha-Enfield 61). Ratings through Dec
+ . 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-
  norris-city-omaha-enfield-at-wayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-nor
  ris-city-omaha-enfield-at-wayne-city

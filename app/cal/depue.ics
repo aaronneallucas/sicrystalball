@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DePue basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-depue-at-lowpoint-washburn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Lowpoint-Washburn 56\, DePue 53
+DESCRIPTION:DePue at Lowpoint-Washburn https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-27-depue-at-lowpoint-washburn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-dep
+ ue-at-lowpoint-washburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-depue-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Ottawa Marquette 78\, DePue 56
+DESCRIPTION:DePue at Ottawa Marquette https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-02-depue-at-ottawa-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-dep
+ ue-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-depue-at-imsa@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: IMSA 48\, DePue 29
+DESCRIPTION:DePue at IMSA https://aaronneallucas.github.io/sicrystalball/ap
+ p/#game-2026-12-04-depue-at-imsa
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-dep
+ ue-at-imsa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-greenview-at-depue@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: DePue 53\, Greenview 29
+DESCRIPTION:Greenview at DePue https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-05-greenview-at-depue
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gre
+ enview-at-depue
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-depue-at-somonauk@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Somonauk 65\, DePue 42
+DESCRIPTION:DePue at Somonauk https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-11-depue-at-somonauk
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-dep
+ ue-at-somonauk
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

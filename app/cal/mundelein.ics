@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mundelein basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-carmel-at-mundelein@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Carmel 51\, Mundelein 33
+DESCRIPTION:Carmel at Mundelein https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-23-carmel-at-mundelein
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-car
+ mel-at-mundelein
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-st-viator-at-mundelein@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: St. Viator 56\, Mundelein 51
+DESCRIPTION:St. Viator at Mundelein https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-24-st-viator-at-mundelein
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-st-
+ viator-at-mundelein
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-mchenry-at-mundelein@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Mundelein 55\, McHenry 44
+DESCRIPTION:McHenry at Mundelein https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-27-mchenry-at-mundelein
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mch
+ enry-at-mundelein
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-mundelein-at-niles-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Niles West 49\, Mundelein 35
+DESCRIPTION:Mundelein at Niles West https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-01-mundelein-at-niles-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mun
+ delein-at-niles-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-mundelein-at-hersey@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Hersey 56\, Mundelein 33
+DESCRIPTION:Mundelein at Hersey https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-05-mundelein-at-hersey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mun
+ delein-at-hersey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-mundelein-at-waukegan@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Waukegan 46\, Mundelein 40
+DESCRIPTION:Mundelein at Waukegan https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-09-mundelein-at-waukegan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-mun
+ delein-at-waukegan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-mundelein-at-grayslake-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Grayslake North 43\, Mundelein 40
+DESCRIPTION:Mundelein at Grayslake North https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-15-mundelein-at-grayslake-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-mun
+ delein-at-grayslake-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-mundelein-at-warren@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Warren 62\, Mundelein 21
+DESCRIPTION:Mundelein at Warren https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-17-mundelein-at-warren
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-mun
+ delein-at-warren
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-streamwood-at-mundelein@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Mundelein 58\, Streamwood 26
+DESCRIPTION:Streamwood at Mundelein https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-19-streamwood-at-mundelein
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-str
+ eamwood-at-mundelein
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

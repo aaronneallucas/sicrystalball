@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bloomington Cornerstone Christian basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-illini-central-at-bloomington-cornerstone-christian@sic
+ rystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Bloomington Cornerstone Christian 61\, Illini Central 43
+DESCRIPTION:Illini Central at Bloomington Cornerstone Christian https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2026-12-01-illini-central-at
+ -bloomington-cornerstone-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-ill
+ ini-central-at-bloomington-cornerstone-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-bloomington-cornerstone-christian-at-heyworth@sicrystal
+ ball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Heyworth 62\, Bloomington Cornerstone Christian 42
+DESCRIPTION:Bloomington Cornerstone Christian at Heyworth https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-02-bloomington-cornerstone
+ -christian-at-heyworth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-blo
+ omington-cornerstone-christian-at-heyworth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-st-anne-at-bloomington-cornerstone-christian@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Bloomington Cornerstone Christian 65\, St. Anne 22
+DESCRIPTION:St. Anne at Bloomington Cornerstone Christian https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-05-st-anne-at-bloomington-
+ cornerstone-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-st-
+ anne-at-bloomington-cornerstone-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-bloomington-cornerstone-christian-at-tuscola@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Tuscola 56\, Bloomington Cornerstone Christian 41
+DESCRIPTION:Bloomington Cornerstone Christian at Tuscola https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-09-bloomington-cornerstone-
+ christian-at-tuscola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-blo
+ omington-cornerstone-christian-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Steinmetz basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-30-chicago-steinmetz-at-chicago-francis-parker@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Chicago Francis Parker 77\, Chicago Steinmetz 46
+DESCRIPTION:Chicago Steinmetz at Chicago Francis Parker https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-11-30-chicago-steinmetz-at-chic
+ ago-francis-parker
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-chi
+ cago-steinmetz-at-chicago-francis-parker
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-steinmetz-at-chicago-mather@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Mather 65\, Chicago Steinmetz 48
+DESCRIPTION:Chicago Steinmetz at Chicago Mather https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-01-chicago-steinmetz-at-chicago-math
+ er
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-steinmetz-at-chicago-mather
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-chicago-steinmetz-at-chicago-prosser@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Chicago Prosser 97\, Chicago Steinmetz 25
+DESCRIPTION:Chicago Steinmetz at Chicago Prosser https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-02-chicago-steinmetz-at-chicago-pro
+ sser
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-chi
+ cago-steinmetz-at-chicago-prosser
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-steinmetz-at-chicago-uplift@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Uplift 64\, Chicago Steinmetz 36
+DESCRIPTION:Chicago Steinmetz at Chicago Uplift https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-08-chicago-steinmetz-at-chicago-upli
+ ft
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-steinmetz-at-chicago-uplift
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Illinois Lutheran basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-illinois-lutheran-at-hope-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Hope Christian 69\, Illinois Lutheran 36
+DESCRIPTION:Illinois Lutheran at Hope Christian https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-23-illinois-lutheran-at-hope-christi
+ an
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-ill
+ inois-lutheran-at-hope-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-illinois-lutheran-at-heritage-christian-in@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Heritage Christian (IN.) 68\, Illinois Lutheran 48
+DESCRIPTION:Illinois Lutheran at Heritage Christian (IN.) https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-11-24-illinois-lutheran-at-he
+ ritage-christian-in
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-ill
+ inois-lutheran-at-heritage-christian-in
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-illinois-lutheran-at-clifton-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Clifton Central 66\, Illinois Lutheran 22
+DESCRIPTION:Illinois Lutheran at Clifton Central https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-04-illinois-lutheran-at-clifton-cen
+ tral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ill
+ inois-lutheran-at-clifton-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-illinois-lutheran-at-gardner-south-wilmington@sicrystal
+ ball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Gardner-South Wilmington 77\, Illinois Lutheran 27
+DESCRIPTION:Illinois Lutheran at Gardner-South Wilmington https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-11-illinois-lutheran-at-ga
+ rdner-south-wilmington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-ill
+ inois-lutheran-at-gardner-south-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-illinois-lutheran-at-beecher@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Beecher 71\, Illinois Lutheran 27
+DESCRIPTION:Illinois Lutheran at Beecher https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-15-illinois-lutheran-at-beecher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-ill
+ inois-lutheran-at-beecher
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plainfield North basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-schaumburg-at-plainfield-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Plainfield North 66\, Schaumburg 45
+DESCRIPTION:Schaumburg vs. Plainfield North https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-23-schaumburg-at-plainfield-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-sch
+ aumburg-at-plainfield-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-st-charles-east-at-plainfield-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Plainfield North 56\, St. Charles East 31
+DESCRIPTION:St. Charles East vs. Plainfield North https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-24-st-charles-east-at-plainfield-n
+ orth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-st-
+ charles-east-at-plainfield-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-plainfield-north-at-yorkville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Yorkville 47\, Plainfield North 45
+DESCRIPTION:Plainfield North vs. Yorkville https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-plainfield-north-at-yorkville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-pla
+ infield-north-at-yorkville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-plainfield-east-at-plainfield-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Plainfield North 56\, Plainfield East 55
+DESCRIPTION:Plainfield East at Plainfield North https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-01-plainfield-east-at-plainfield-nor
+ th
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-pla
+ infield-east-at-plainfield-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-yorkville-at-plainfield-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Plainfield North 59\, Yorkville 47
+DESCRIPTION:Yorkville at Plainfield North https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-04-yorkville-at-plainfield-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-yor
+ kville-at-plainfield-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-plainfield-north-at-bolingbrook@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Bolingbrook 70\, Plainfield North 38
+DESCRIPTION:Plainfield North at Bolingbrook https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-08-plainfield-north-at-bolingbrook
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-pla
+ infield-north-at-bolingbrook
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-minooka-at-plainfield-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Plainfield North 67\, Minooka 36
+DESCRIPTION:Minooka at Plainfield North https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-11-minooka-at-plainfield-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-min
+ ooka-at-plainfield-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-plainfield-north-at-oswego@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Oswego 95\, Plainfield North 71
+DESCRIPTION:Plainfield North at Oswego https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-18-plainfield-north-at-oswego
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pla
+ infield-north-at-oswego
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

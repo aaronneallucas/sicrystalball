@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olympia basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-hoopeston-area-at-olympia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Olympia 78\, Hoopeston Area 69
+DESCRIPTION:Hoopeston Area at Olympia https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-24-hoopeston-area-at-olympia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-hoo
+ peston-area-at-olympia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-lexington-at-olympia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Olympia 64\, Lexington 59
+DESCRIPTION:Lexington at Olympia https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-27-lexington-at-olympia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-lex
+ ington-at-olympia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-st-teresa-at-olympia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Olympia 61\, St. Teresa 46
+DESCRIPTION:St. Teresa at Olympia https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-30-st-teresa-at-olympia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-st-
+ teresa-at-olympia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-clinton-at-olympia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Olympia 60\, Clinton 49
+DESCRIPTION:Clinton at Olympia https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-01-clinton-at-olympia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cli
+ nton-at-olympia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-olympia-at-deer-creek-mackinaw@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Deer Creek-Mackinaw 65\, Olympia 58
+DESCRIPTION:Olympia at Deer Creek-Mackinaw https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-08-olympia-at-deer-creek-mackinaw
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-oly
+ mpia-at-deer-creek-mackinaw
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

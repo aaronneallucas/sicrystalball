@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northridge basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-wheeling-at-northridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Northridge 71\, Wheeling 38
+DESCRIPTION:Wheeling at Northridge https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-24-wheeling-at-northridge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-whe
+ eling-at-northridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-vernon-hills-at-northridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Vernon Hills 56\, Northridge 46
+DESCRIPTION:Vernon Hills at Northridge https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-27-vernon-hills-at-northridge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ver
+ non-hills-at-northridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-oak-park-river-forest-at-northridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Oak Park-River Forest 63\, Northridge 59
+DESCRIPTION:Oak Park-River Forest at Northridge https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-28-oak-park-river-forest-at-northrid
+ ge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-oak
+ -park-river-forest-at-northridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-rockford-lutheran-at-northridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Northridge 73\, Rockford Lutheran 52
+DESCRIPTION:Rockford Lutheran at Northridge https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-04-rockford-lutheran-at-northridge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-roc
+ kford-lutheran-at-northridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-northridge-at-aurora-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Aurora Christian 79\, Northridge 61
+DESCRIPTION:Northridge at Aurora Christian https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-08-northridge-at-aurora-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-nor
+ thridge-at-aurora-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-northridge-at-elmwood-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Elmwood Park 52\, Northridge 48
+DESCRIPTION:Northridge at Elmwood Park https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-11-northridge-at-elmwood-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-nor
+ thridge-at-elmwood-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-chicago-bulls-prep-at-northridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Northridge 65\, Chicago Bulls Prep 26
+DESCRIPTION:Chicago Bulls Prep at Northridge https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-19-chicago-bulls-prep-at-northridge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
+ cago-bulls-prep-at-northridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-northridge-at-skokie-ida-crown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Skokie Ida Crown 55\, Northridge 47
+DESCRIPTION:Northridge at Skokie Ida Crown https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-22-northridge-at-skokie-ida-crown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-nor
+ thridge-at-skokie-ida-crown
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

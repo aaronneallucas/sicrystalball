@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-north-greene-at-carlinville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Carlinville 59\, North Greene 39
+SUMMARY:Final: Carlinville 59\, North Greene 36
 DESCRIPTION:North Greene at Carlinville https://aaronneallucas.github.io/si
  crystalball/app/#game-2026-11-24-north-greene-at-carlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-nor
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-carlinville-at-auburn@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Auburn 65\, Carlinville 42
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-03-carlinville-at-greenfield-northwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Final: Greenfield/Northwestern 73\, Carlinville 49
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-carlinville-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261205T190000
 DTEND;TZID=America/Chicago:20261205T200030
 SUMMARY:Final: Edinburg/South Fork 58\, Carlinville 38
@@ -75,10 +75,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-carlinville-at-new-berlin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Final: New Berlin 56\, Carlinville 55
+SUMMARY:Final: New Berlin 55\, Carlinville 54
 DESCRIPTION:Carlinville at New Berlin https://aaronneallucas.github.io/sicr
  ystalball/app/#game-2026-12-08-carlinville-at-new-berlin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-car
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-carlinville-at-greenville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Greenville 70\, Carlinville 26
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-carlinville-at-nokomis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261212T170000
 DTEND;TZID=America/Chicago:20261212T180030
 SUMMARY:Final: Nokomis 57\, Carlinville 31
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-14-carlinville-at-carrollton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Final: Carrollton 65\, Carlinville 42
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-pana-at-carlinville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Pana 47\, Carlinville 32
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-carlinville-at-pawnee@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Pawnee 63\, Carlinville 51
@@ -147,12 +147,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-hardin-calhoun-at-carlinville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Hardin Calhoun at Carlinville
-DESCRIPTION:Forecast: Hardin Calhoun 98% to win\, by about 34 (projected Ca
- rlinville 35\, Hardin Calhoun 69). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Hardin Calhoun 98% to win\, by about 33 (projected Ca
+ rlinville 36\, Hardin Calhoun 69). Ratings through Dec. 23. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2026-12-28-hardin-calhoun-at-ca
  rlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-har
@@ -161,12 +161,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-carlinville-at-maryville-christian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Carlinville at Maryville Christian
-DESCRIPTION:Forecast: Maryville Christian 95% to win\, by about 26 (project
- ed Maryville Christian 64\, Carlinville 38). Ratings through Dec. 22. http
+DESCRIPTION:Forecast: Maryville Christian 96% to win\, by about 27 (project
+ ed Maryville Christian 64\, Carlinville 38). Ratings through Dec. 23. http
  s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-carlinvill
  e-at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-car
@@ -175,12 +175,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-carlinville-at-vandalia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Carlinville at Vandalia
-DESCRIPTION:Forecast: Vandalia 97% to win\, by about 29 (projected Vandalia
-  69\, Carlinville 40). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Vandalia 97% to win\, by about 30 (projected Vandalia
+  70\, Carlinville 40). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-08-carlinville-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-car
  linville-at-vandalia
@@ -188,39 +188,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-springfield-lutheran-at-carlinville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Springfield Lutheran at Carlinville
-DESCRIPTION:Forecast: Springfield Lutheran 67% to win\, by about 6 (project
- ed Carlinville 48\, Springfield Lutheran 54). Ratings through Dec. 22. htt
- ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-springfie
- ld-lutheran-at-carlinville
+DESCRIPTION:Forecast: Springfield Lutheran 75% to win\, by about 10 (projec
+ ted Carlinville 46\, Springfield Lutheran 56). Ratings through Dec. 23. ht
+ tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-springfi
+ eld-lutheran-at-carlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-spr
  ingfield-lutheran-at-carlinville
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-litchfield-at-carlinville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Litchfield at Carlinville
-DESCRIPTION:Forecast: Litchfield 75% to win\, by about 10 (projected Carlin
- ville 48\, Litchfield 57). Ratings through Dec. 22. https://aaronneallucas
- .github.io/sicrystalball/app/#game-2027-01-29-litchfield-at-carlinville
+DESCRIPTION:Forecast: Litchfield 75% to win\, by about 9 (projected Carlinv
+ ille 48\, Litchfield 57). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-29-litchfield-at-carlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-lit
  chfield-at-carlinville
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-01-carlinville-at-bunker-hill@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Carlinville at Bunker Hill
 DESCRIPTION:Forecast: Bunker Hill 90% to win\, by about 19 (projected Bunke
- r Hill 59\, Carlinville 40). Ratings through Dec. 22. https://aaronnealluc
+ r Hill 59\, Carlinville 40). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-01-carlinville-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-car
  linville-at-bunker-hill
@@ -228,12 +228,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-carlinville-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Carlinville at Piasa Southwestern
 DESCRIPTION:Forecast: Piasa Southwestern 97% to win\, by about 30 (projecte
- d Piasa Southwestern 64\, Carlinville 35). Ratings through Dec. 22. https:
+ d Piasa Southwestern 64\, Carlinville 35). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-carlinville-
  at-piasa-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-car
@@ -242,12 +242,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-carlinville-at-lincolnwood-morrisonville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Carlinville at Lincolnwood/Morrisonville
 DESCRIPTION:Forecast: Carlinville 52% to win\, by about 1 (projected Lincol
- nwood/Morrisonville 48\, Carlinville 49). Ratings through Dec. 22. https:/
+ nwood/Morrisonville 49\, Carlinville 50). Ratings through Dec. 23. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-carlinville-a
  t-lincolnwood-morrisonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-car
@@ -256,25 +256,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-hillsboro-at-carlinville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Hillsboro at Carlinville
-DESCRIPTION:Forecast: Hillsboro 75% to win\, by about 9 (projected Carlinvi
- lle 49\, Hillsboro 58). Ratings through Dec. 22. https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2027-02-09-hillsboro-at-carlinville
+DESCRIPTION:Forecast: Hillsboro 76% to win\, by about 10 (projected Carlinv
+ ille 49\, Hillsboro 59). Ratings through Dec. 23. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-09-hillsboro-at-carlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-hil
  lsboro-at-carlinville
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-carlinville-at-gillespie@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Carlinville at Gillespie
-DESCRIPTION:Forecast: Carlinville 81% to win\, by about 13 (projected Gille
- spie 43\, Carlinville 56). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Carlinville 80% to win\, by about 12 (projected Gille
+ spie 44\, Carlinville 56). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-12-carlinville-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-car
  linville-at-gillespie
@@ -282,12 +282,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-staunton-at-carlinville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Staunton at Carlinville
-DESCRIPTION:Forecast: Staunton >99% to win\, by about 47 (projected Carlinv
- ille 30\, Staunton 77). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Staunton >99% to win\, by about 48 (projected Carlinv
+ ille 30\, Staunton 77). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-16-staunton-at-carlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-sta
  unton-at-carlinville
@@ -295,12 +295,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-carlinville-at-north-mac@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Carlinville at North Mac
-DESCRIPTION:Forecast: North Mac 88% to win\, by about 17 (projected North M
- ac 63\, Carlinville 46). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: North Mac 87% to win\, by about 16 (projected North M
+ ac 63\, Carlinville 46). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-19-carlinville-at-north-mac
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-car
  linville-at-north-mac

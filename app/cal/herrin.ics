@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-30-sesser-valier-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Herrin 92\, Sesser-Valier 49
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-cairo-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Herrin 79\, Cairo 69
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-herrin-at-sparta@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Sparta 71\, Herrin 57
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-herrin-at-du-quoin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Du Quoin 68\, Herrin 66
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-herrin-at-carterville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Herrin 45\, Carterville 39
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-carbondale-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Herrin 63\, Carbondale 53
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-herrin-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Murphysboro 50\, Herrin 40
@@ -110,12 +110,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-carmi-white-county-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Carmi-White County vs. Herrin
 DESCRIPTION:Forecast: Herrin 98% to win\, by about 35 (projected Herrin 72\
- , Carmi-White County 37). Ratings through Dec. 22. https://aaronneallucas.
+ , Carmi-White County 37). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2026-12-26-carmi-white-county-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-car
  mi-white-county-at-herrin
@@ -123,12 +123,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-massac-county-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Massac County at Herrin
 DESCRIPTION:Forecast: Herrin 74% to win\, by about 9 (projected Herrin 63\,
-  Massac County 54). Ratings through Dec. 22. https://aaronneallucas.github
+  Massac County 55). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-05-massac-county-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mas
  sac-county-at-herrin
@@ -136,12 +136,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-salem-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Salem at Herrin
 DESCRIPTION:Forecast: Salem 53% to win\, by about 1 (projected Herrin 57\, 
- Salem 58). Ratings through Dec. 22. https://aaronneallucas.github.io/sicry
+ Salem 58). Ratings through Dec. 23. https://aaronneallucas.github.io/sicry
  stalball/app/#game-2027-01-08-salem-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-sal
  em-at-herrin
@@ -149,12 +149,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-du-quoin-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Du Quoin at Herrin
-DESCRIPTION:Forecast: Herrin 76% to win\, by about 10 (projected Herrin 65\
- , Du Quoin 55). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Herrin 75% to win\, by about 10 (projected Herrin 65\
+ , Du Quoin 56). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-09-du-quoin-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-du-
  quoin-at-herrin
@@ -162,12 +162,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-herrin-at-pinckneyville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Herrin at Pinckneyville
-DESCRIPTION:Forecast: Herrin 64% to win\, by about 5 (projected Pinckneyvil
- le 55\, Herrin 60). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Herrin 63% to win\, by about 5 (projected Pinckneyvil
+ le 55\, Herrin 60). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-12-herrin-at-pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-her
  rin-at-pinckneyville
@@ -175,12 +175,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-herrin-at-harrisburg@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Herrin at Harrisburg
 DESCRIPTION:Forecast: Herrin 90% to win\, by about 19 (projected Harrisburg
-  48\, Herrin 67). Ratings through Dec. 22. https://aaronneallucas.github.i
+  48\, Herrin 67). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-15-herrin-at-harrisburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-her
  rin-at-harrisburg
@@ -188,12 +188,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-herrin-at-richland-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Herrin at Richland County
-DESCRIPTION:Forecast: Herrin 93% to win\, by about 22 (projected Richland C
- ounty 46\, Herrin 68). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Herrin 92% to win\, by about 22 (projected Richland C
+ ounty 46\, Herrin 68). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-16-herrin-at-richland-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-her
  rin-at-richland-county
@@ -201,12 +201,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-23-herrin-at-west-frankfort@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Herrin at West Frankfort
 DESCRIPTION:Forecast: Herrin 86% to win\, by about 16 (projected West Frank
- fort 49\, Herrin 65). Ratings through Dec. 22. https://aaronneallucas.gith
+ fort 49\, Herrin 65). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-23-herrin-at-west-frankfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-her
  rin-at-west-frankfort
@@ -214,12 +214,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-carterville-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Carterville at Herrin
-DESCRIPTION:Forecast: Herrin 61% to win\, by about 4 (projected Herrin 59\,
-  Carterville 56). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Herrin 62% to win\, by about 4 (projected Herrin 60\,
+  Carterville 55). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-29-carterville-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-car
  terville-at-herrin
@@ -227,12 +227,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-vienna-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Vienna at Herrin
-DESCRIPTION:Forecast: Herrin 92% to win\, by about 22 (projected Herrin 66\
- , Vienna 44). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: Herrin 92% to win\, by about 21 (projected Herrin 65\
+ , Vienna 45). Ratings through Dec. 23. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-02-02-vienna-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-vie
  nna-at-herrin
@@ -240,12 +240,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-murphysboro-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Murphysboro at Herrin
-DESCRIPTION:Forecast: Herrin 52% to win\, by about 1 (projected Herrin 57\,
-  Murphysboro 57). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Herrin 51% to win\, by about 0 (projected Herrin 57\,
+  Murphysboro 57). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-05-murphysboro-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mur
  physboro-at-herrin
@@ -253,12 +253,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-madison-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Madison at Herrin
-DESCRIPTION:Forecast: Herrin 93% to win\, by about 22 (projected Herrin 68\
- , Madison 45). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Herrin 93% to win\, by about 22 (projected Herrin 67\
+ , Madison 46). Ratings through Dec. 23. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-02-06-madison-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-mad
  ison-at-herrin
@@ -266,12 +266,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-herrin-at-massac-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Herrin at Massac County
 DESCRIPTION:Forecast: Herrin 69% to win\, by about 7 (projected Massac Coun
- ty 55\, Herrin 62). Ratings through Dec. 22. https://aaronneallucas.github
+ ty 56\, Herrin 62). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-09-herrin-at-massac-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-her
  rin-at-massac-county
@@ -279,12 +279,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-herrin-at-salem@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Herrin at Salem
-DESCRIPTION:Forecast: Salem 58% to win\, by about 3 (projected Salem 59\, H
- errin 56). Ratings through Dec. 22. https://aaronneallucas.github.io/sicry
+DESCRIPTION:Forecast: Salem 59% to win\, by about 3 (projected Salem 59\, H
+ errin 56). Ratings through Dec. 23. https://aaronneallucas.github.io/sicry
  stalball/app/#game-2027-02-12-herrin-at-salem
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-her
  rin-at-salem
@@ -292,12 +292,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-mascoutah-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Mascoutah at Herrin
 DESCRIPTION:Forecast: Herrin 52% to win\, by about 1 (projected Herrin 60\,
-  Mascoutah 60). Ratings through Dec. 22. https://aaronneallucas.github.io/
+  Mascoutah 60). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-13-mascoutah-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mas
  coutah-at-herrin
@@ -305,12 +305,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-herrin-at-marion@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Herrin at Marion
-DESCRIPTION:Forecast: Marion 50% to win\, by about 0 (projected Marion 56\,
-  Herrin 56). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Herrin 56% to win\, by about 2 (projected Marion 55\,
+  Herrin 57). Ratings through Dec. 23. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-02-16-herrin-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-her
  rin-at-marion
@@ -318,12 +318,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-harrisburg-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Harrisburg at Herrin
 DESCRIPTION:Forecast: Herrin 92% to win\, by about 21 (projected Herrin 68\
- , Harrisburg 47). Ratings through Dec. 22. https://aaronneallucas.github.i
+ , Harrisburg 47). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-18-harrisburg-at-herrin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-har
  risburg-at-herrin

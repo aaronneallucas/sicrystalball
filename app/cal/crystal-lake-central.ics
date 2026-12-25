@@ -1,0 +1,177 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crystal Lake Central basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-elgin-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Crystal Lake Central 51\, Elgin 17
+DESCRIPTION:Elgin at Crystal Lake Central https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-elgin-at-crystal-lake-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-elg
+ in-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-hampshire-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Hampshire 68\, Crystal Lake Central 56
+DESCRIPTION:Hampshire at Crystal Lake Central https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-27-hampshire-at-crystal-lake-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ham
+ pshire-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-dundee-crown-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Crystal Lake Central 46\, Dundee-Crown 43
+DESCRIPTION:Dundee-Crown at Crystal Lake Central https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-02-dundee-crown-at-crystal-lake-cen
+ tral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-dun
+ dee-crown-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-crystal-lake-central-at-huntley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Huntley 60\, Crystal Lake Central 40
+DESCRIPTION:Crystal Lake Central at Huntley https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-04-crystal-lake-central-at-huntley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-cry
+ stal-lake-central-at-huntley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-crystal-lake-central-at-burlington-central@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Burlington Central 62\, Crystal Lake Central 56
+DESCRIPTION:Crystal Lake Central at Burlington Central https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-09-crystal-lake-central-at-bu
+ rlington-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-cry
+ stal-lake-central-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-crystal-lake-central-at-hampshire@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Hampshire 52\, Crystal Lake Central 51
+DESCRIPTION:Crystal Lake Central at Hampshire https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-crystal-lake-central-at-hampshire
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-cry
+ stal-lake-central-at-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-crystal-lake-central-at-woodstock@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Woodstock 67\, Crystal Lake Central 66
+DESCRIPTION:Crystal Lake Central at Woodstock https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-12-crystal-lake-central-at-woodstock
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-cry
+ stal-lake-central-at-woodstock
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-lakes-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Crystal Lake Central 69\, Lakes 54
+DESCRIPTION:Lakes at Crystal Lake Central https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-15-lakes-at-crystal-lake-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-lak
+ es-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-marian-central-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Crystal Lake Central 59\, Marian Central 49
+DESCRIPTION:Marian Central vs. Crystal Lake Central https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-19-marian-central-at-crystal-lak
+ e-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-mar
+ ian-central-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-stillman-valley-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Crystal Lake Central 83\, Stillman Valley 52
+DESCRIPTION:Stillman Valley vs. Crystal Lake Central https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-21-stillman-valley-at-crystal-l
+ ake-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-sti
+ llman-valley-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-crystal-lake-central-at-marengo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Crystal Lake Central 53\, Marengo 48
+DESCRIPTION:Crystal Lake Central at Marengo https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-22-crystal-lake-central-at-marengo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-cry
+ stal-lake-central-at-marengo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-glenbard-south-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Crystal Lake Central 65\, Glenbard South 59
+DESCRIPTION:Glenbard South vs. Crystal Lake Central https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-23-glenbard-south-at-crystal-lak
+ e-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-gle
+ nbard-south-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

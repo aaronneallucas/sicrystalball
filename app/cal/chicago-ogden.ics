@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Ogden basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-ogden-at-chicago-wells@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Wells 64\, Chicago Ogden 49
+DESCRIPTION:Chicago Ogden at Chicago Wells https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-23-chicago-ogden-at-chicago-wells
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-ogden-at-chicago-wells
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-wolcott-at-chicago-ogden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Ogden 55\, Chicago Wolcott 35
+DESCRIPTION:Chicago Wolcott vs. Chicago Ogden https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-24-chicago-wolcott-at-chicago-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-wolcott-at-chicago-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-austin-at-chicago-ogden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Ogden 72\, Chicago Austin 30
+DESCRIPTION:Chicago Austin at Chicago Ogden https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-03-chicago-austin-at-chicago-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-austin-at-chicago-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-ogden-at-chicago-little-village@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Little Village 58\, Chicago Ogden 40
+DESCRIPTION:Chicago Ogden at Chicago Little Village https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-08-chicago-ogden-at-chicago-litt
+ le-village
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-ogden-at-chicago-little-village
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-military-at-chicago-ogden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Ogden 69\, Chicago Military 58
+DESCRIPTION:Chicago Military at Chicago Ogden https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-10-chicago-military-at-chicago-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-military-at-chicago-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-kelvyn-park-at-chicago-ogden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Chicago Ogden 62\, Chicago Kelvyn Park 37
+DESCRIPTION:Chicago Kelvyn Park at Chicago Ogden https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-14-chicago-kelvyn-park-at-chicago-o
+ gden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-kelvyn-park-at-chicago-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-ogden-at-chicago-collins@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Collins 64\, Chicago Ogden 44
+DESCRIPTION:Chicago Ogden at Chicago Collins https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-17-chicago-ogden-at-chicago-collins
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-ogden-at-chicago-collins
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-chicago-air-force-at-chicago-ogden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Chicago Ogden 62\, Chicago Air Force 33
+DESCRIPTION:Chicago Air Force vs. Chicago Ogden https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-21-chicago-air-force-at-chicago-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-chi
+ cago-air-force-at-chicago-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-northside-at-chicago-ogden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Chicago Ogden 49\, Chicago Northside 35
+DESCRIPTION:Chicago Northside vs. Chicago Ogden https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-22-chicago-northside-at-chicago-ogden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-northside-at-chicago-ogden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-chicago-ogden-at-chicago-holy-trinity@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Chicago Holy Trinity 44\, Chicago Ogden 36
+DESCRIPTION:Chicago Ogden vs. Chicago Holy Trinity https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-23-chicago-ogden-at-chicago-holy-
+ trinity
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
+ cago-ogden-at-chicago-holy-trinity
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

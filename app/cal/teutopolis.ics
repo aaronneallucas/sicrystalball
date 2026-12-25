@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-altamont-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Teutopolis 52\, Altamont 41
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-mt-carmel-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Teutopolis 57\, Mt. Carmel 43
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-richland-county-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Teutopolis 79\, Richland County 21
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-teutopolis-at-red-hill@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Teutopolis 75\, Red Hill 29
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-salem-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Teutopolis 67\, Salem 50
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-tolono-unity-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Teutopolis 67\, Tolono Unity 49
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-paris-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Teutopolis 74\, Paris 60
@@ -111,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-teutopolis-at-bloomington-central-catholic@sicrystalbal
  l
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Bloomington Central Catholic 86\, Teutopolis 80
@@ -124,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-teutopolis-at-collinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261212T140000
 DTEND;TZID=America/Chicago:20261212T150030
 SUMMARY:Final: Collinsville 55\, Teutopolis 52 (OT)
@@ -136,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-effingham-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Teutopolis 56\, Effingham 40
@@ -148,7 +148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-teutopolis-at-edwardsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261219T180000
 DTEND;TZID=America/Chicago:20261219T190030
 SUMMARY:Final: Edwardsville 52\, Teutopolis 23
@@ -160,24 +160,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-belvidere-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T193000
 DTEND;TZID=America/Chicago:20261228T203030
 SUMMARY:Belvidere at Teutopolis
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-28-belvidere-at-teutopolis
+DESCRIPTION:Forecast: Teutopolis >99% to win\, by about 57 (projected Teuto
+ polis 82\, Belvidere 25). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-28-belvidere-at-teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-bel
  videre-at-teutopolis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-teutopolis-at-monticello@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Teutopolis at Monticello
-DESCRIPTION:Forecast: Teutopolis 86% to win\, by about 16 (projected Montic
- ello 47\, Teutopolis 63). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Teutopolis 79% to win\, by about 12 (projected Montic
+ ello 48\, Teutopolis 60). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-05-teutopolis-at-monticello
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-teu
  topolis-at-monticello
@@ -185,26 +186,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-warrensburg-latham-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Warrensburg-Latham at Teutopolis
-DESCRIPTION:Forecast: Warrensburg-Latham 58% to win\, by about 3 (projected
-  Teutopolis 55\, Warrensburg-Latham 58). Ratings through Dec. 22. https://
- aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-warrensburg-la
- tham-at-teutopolis
+DESCRIPTION:Forecast: Teutopolis 56% to win\, by about 2 (projected Teutopo
+ lis 57\, Warrensburg-Latham 55). Ratings through Dec. 23. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-08-warrensburg-latham-at-
+ teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-war
  rensburg-latham-at-teutopolis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-teutopolis-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Teutopolis at Tuscola
-DESCRIPTION:Forecast: Teutopolis 78% to win\, by about 11 (projected Tuscol
- a 50\, Teutopolis 61). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Teutopolis 77% to win\, by about 10 (projected Tuscol
+ a 51\, Teutopolis 61). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-15-teutopolis-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-teu
  topolis-at-tuscola
@@ -212,12 +213,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-mt-zion-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Mt. Zion at Teutopolis
-DESCRIPTION:Forecast: Teutopolis 92% to win\, by about 21 (projected Teutop
- olis 67\, Mt. Zion 46). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Teutopolis 90% to win\, by about 19 (projected Teutop
+ olis 66\, Mt. Zion 47). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-26-mt-zion-at-teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-mt-
  zion-at-teutopolis
@@ -225,12 +226,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-teutopolis-at-breese-mater-dei@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Teutopolis at Breese Mater Dei
-DESCRIPTION:Forecast: Teutopolis 72% to win\, by about 8 (projected Breese 
- Mater Dei 52\, Teutopolis 60). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Teutopolis 64% to win\, by about 5 (projected Breese 
+ Mater Dei 53\, Teutopolis 58). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-29-teutopolis-at-breese-mat
  er-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-teu
@@ -239,12 +240,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-newton-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Newton at Teutopolis
 DESCRIPTION:Forecast: Teutopolis 93% to win\, by about 22 (projected Teutop
- olis 64\, Newton 42). Ratings through Dec. 22. https://aaronneallucas.gith
+ olis 65\, Newton 42). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-02-newton-at-teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-new
  ton-at-teutopolis
@@ -252,12 +253,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-effingham-st-anthony-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Effingham St. Anthony at Teutopolis
-DESCRIPTION:Forecast: Teutopolis 53% to win\, by about 1 (projected Teutopo
- lis 55\, Effingham St. Anthony 54). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Teutopolis 56% to win\, by about 2 (projected Teutopo
+ lis 56\, Effingham St. Anthony 54). Ratings through Dec. 23. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-05-effingham-st-anthon
  y-at-teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-eff
@@ -266,12 +267,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-teutopolis-at-robinson@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Teutopolis at Robinson
 DESCRIPTION:Forecast: Teutopolis 87% to win\, by about 16 (projected Robins
- on 49\, Teutopolis 65). Ratings through Dec. 22. https://aaronneallucas.gi
+ on 49\, Teutopolis 65). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-06-teutopolis-at-robinson
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-teu
  topolis-at-robinson
@@ -279,12 +280,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-teutopolis-at-casey-westfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Teutopolis at Casey-Westfield
 DESCRIPTION:Forecast: Teutopolis 78% to win\, by about 11 (projected Casey-
- Westfield 47\, Teutopolis 58). Ratings through Dec. 22. https://aaronneall
+ Westfield 47\, Teutopolis 58). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-teutopolis-at-casey-west
  field
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-teu
@@ -293,12 +294,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-marshall-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Marshall at Teutopolis
-DESCRIPTION:Forecast: Teutopolis >99% to win\, by about 47 (projected Teuto
- polis 74\, Marshall 28). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Teutopolis >99% to win\, by about 48 (projected Teuto
+ polis 75\, Marshall 27). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-12-marshall-at-teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
  shall-at-teutopolis
@@ -306,12 +307,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-teutopolis-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Teutopolis at St. Joseph-Ogden
-DESCRIPTION:Forecast: Teutopolis 66% to win\, by about 6 (projected St. Jos
- eph-Ogden 53\, Teutopolis 58). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Teutopolis 64% to win\, by about 5 (projected St. Jos
+ eph-Ogden 55\, Teutopolis 60). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-16-teutopolis-at-st-joseph-
  ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-teu
@@ -320,12 +321,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-richland-county-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Richland County at Teutopolis
-DESCRIPTION:Forecast: Teutopolis 97% to win\, by about 29 (projected Teutop
- olis 69\, Richland County 40). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Teutopolis 96% to win\, by about 29 (projected Teutop
+ olis 69\, Richland County 41). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-19-richland-county-at-teuto
  polis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ric

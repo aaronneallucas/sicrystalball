@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:West Aurora basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-west-aurora-at-oswego@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Oswego 70\, West Aurora 57
+DESCRIPTION:West Aurora at Oswego https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-23-west-aurora-at-oswego
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-wes
+ t-aurora-at-oswego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-west-aurora-at-neuqua-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Neuqua Valley 68\, West Aurora 34
+DESCRIPTION:West Aurora vs. Neuqua Valley https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-west-aurora-at-neuqua-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wes
+ t-aurora-at-neuqua-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-bradley-bourbonnais-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: West Aurora 81\, Bradley-Bourbonnais 73
+DESCRIPTION:Bradley-Bourbonnais vs. West Aurora https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-27-bradley-bourbonnais-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bra
+ dley-bourbonnais-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-waukegan-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: West Aurora 68\, Waukegan 51
+DESCRIPTION:Waukegan at West Aurora https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-02-waukegan-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-wau
+ kegan-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-east-aurora-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: West Aurora 66\, East Aurora 36
+DESCRIPTION:East Aurora at West Aurora https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-04-east-aurora-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-eas
+ t-aurora-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-glenbard-north-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: West Aurora 66\, Glenbard North 42
+DESCRIPTION:Glenbard North vs. West Aurora https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-05-glenbard-north-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gle
+ nbard-north-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-glenbard-east-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: West Aurora 84\, Glenbard East 36
+DESCRIPTION:Glenbard East at West Aurora https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-08-glenbard-east-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-gle
+ nbard-east-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-streamwood-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: West Aurora 98\, Streamwood 39
+DESCRIPTION:Streamwood at West Aurora https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-10-streamwood-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-str
+ eamwood-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-metea-valley-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: West Aurora 59\, Metea Valley 53
+DESCRIPTION:Metea Valley at West Aurora https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-12-metea-valley-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-met
+ ea-valley-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-south-elgin-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: West Aurora 56\, South Elgin 33
+DESCRIPTION:South Elgin at West Aurora https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-15-south-elgin-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-sou
+ th-elgin-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-elgin-larkin-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: West Aurora 75\, Elgin Larkin 31
+DESCRIPTION:Elgin Larkin at West Aurora https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-18-elgin-larkin-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-elg
+ in-larkin-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

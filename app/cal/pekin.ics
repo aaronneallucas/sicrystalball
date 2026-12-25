@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pekin basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-monmouth-roseville-at-pekin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Pekin 65\, Monmouth-Roseville 41
+DESCRIPTION:Monmouth-Roseville at Pekin https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-monmouth-roseville-at-pekin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mon
+ mouth-roseville-at-pekin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-galesburg-at-pekin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Pekin 68\, Galesburg 52
+DESCRIPTION:Galesburg at Pekin https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-01-galesburg-at-pekin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gal
+ esburg-at-pekin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-pekin-at-east-peoria@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: East Peoria 67\, Pekin 64
+DESCRIPTION:Pekin at East Peoria https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-05-pekin-at-east-peoria
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-pek
+ in-at-east-peoria
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

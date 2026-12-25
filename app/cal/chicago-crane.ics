@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Crane basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-crane-at-rockford-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Rockford East 84\, Chicago Crane 56
+DESCRIPTION:Chicago Crane vs. Rockford East https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-chicago-crane-at-rockford-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-crane-at-rockford-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-elgin-larkin-at-chicago-crane@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Crane 89\, Elgin Larkin 38
+DESCRIPTION:Elgin Larkin vs. Chicago Crane https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-28-elgin-larkin-at-chicago-crane
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-elg
+ in-larkin-at-chicago-crane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-crane-at-chicago-perspectives-leadership@sicrys
+ talball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Perspectives-Leadership 86\, Chicago Crane 65
+DESCRIPTION:Chicago Crane at Chicago Perspectives-Leadership https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2026-12-01-chicago-crane-at-chi
+ cago-perspectives-leadership
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-crane-at-chicago-perspectives-leadership
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-lindblom-at-chicago-crane@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Crane 80\, Chicago Lindblom 61
+DESCRIPTION:Chicago Lindblom at Chicago Crane https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-chicago-lindblom-at-chicago-crane
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-lindblom-at-chicago-crane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-north-lawndale-at-chicago-crane@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Crane 85\, Chicago North Lawndale 55
+DESCRIPTION:Chicago North Lawndale at Chicago Crane https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-10-chicago-north-lawndale-at-chi
+ cago-crane
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-north-lawndale-at-chicago-crane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-crane-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Farragut 84\, Chicago Crane 75
+DESCRIPTION:Chicago Crane at Chicago Farragut https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-15-chicago-crane-at-chicago-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-crane-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-crane-at-chicago-kenwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Kenwood 64\, Chicago Crane 59
+DESCRIPTION:Chicago Crane at Chicago Kenwood https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-17-chicago-crane-at-chicago-kenwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-crane-at-chicago-kenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-chicago-crane-at-fenwick@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Fenwick 55\, Chicago Crane 43
+DESCRIPTION:Chicago Crane vs. Fenwick https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-19-chicago-crane-at-fenwick
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
+ cago-crane-at-fenwick
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

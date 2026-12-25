@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rolling Meadows basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-uic-prep-at-rolling-meadows@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Rolling Meadows 59\, Chicago UIC Prep 25
+DESCRIPTION:Chicago UIC Prep vs. Rolling Meadows https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-24-chicago-uic-prep-at-rolling-mead
+ ows
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-uic-prep-at-rolling-meadows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-willowbrook-at-rolling-meadows@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Rolling Meadows 55\, Willowbrook 41
+DESCRIPTION:Willowbrook vs. Rolling Meadows https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-willowbrook-at-rolling-meadows
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-wil
+ lowbrook-at-rolling-meadows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-montini-at-rolling-meadows@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Rolling Meadows 47\, Montini 45
+DESCRIPTION:Montini vs. Rolling Meadows https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-28-montini-at-rolling-meadows
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mon
+ tini-at-rolling-meadows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-tinley-park-at-rolling-meadows@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Rolling Meadows 62\, Tinley Park 37
+DESCRIPTION:Tinley Park at Rolling Meadows https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-30-tinley-park-at-rolling-meadows
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-tin
+ ley-park-at-rolling-meadows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-schaumburg-at-rolling-meadows@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Rolling Meadows 46\, Schaumburg 45
+DESCRIPTION:Schaumburg at Rolling Meadows https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-03-schaumburg-at-rolling-meadows
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-sch
+ aumburg-at-rolling-meadows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-rolling-meadows-at-conant@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Conant 46\, Rolling Meadows 37
+DESCRIPTION:Rolling Meadows at Conant https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-08-rolling-meadows-at-conant
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-rol
+ ling-meadows-at-conant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-rolling-meadows-at-hoffman-estates@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Hoffman Estates 61\, Rolling Meadows 48
+DESCRIPTION:Rolling Meadows at Hoffman Estates https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-11-rolling-meadows-at-hoffman-estates
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-rol
+ ling-meadows-at-hoffman-estates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-maine-south-at-rolling-meadows@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Rolling Meadows 48\, Maine South 37
+DESCRIPTION:Maine South at Rolling Meadows https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-12-maine-south-at-rolling-meadows
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-mai
+ ne-south-at-rolling-meadows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-rolling-meadows-at-hersey@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Hersey 62\, Rolling Meadows 41
+DESCRIPTION:Rolling Meadows at Hersey https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-18-rolling-meadows-at-hersey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-rol
+ ling-meadows-at-hersey
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

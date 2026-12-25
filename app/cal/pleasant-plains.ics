@@ -25,8 +25,45 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-monticello-at-pleasant-plains@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Pleasant Plains 65\, Monticello 59
+DESCRIPTION:Monticello at Pleasant Plains https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-monticello-at-pleasant-plains
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-mon
+ ticello-at-pleasant-plains
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-springfield-calvary-at-pleasant-plains@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Pleasant Plains 67\, Springfield Calvary 37
+DESCRIPTION:Springfield Calvary at Pleasant Plains https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-01-springfield-calvary-at-pleasan
+ t-plains
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-spr
+ ingfield-calvary-at-pleasant-plains
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-beardstown-at-pleasant-plains@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Pleasant Plains 51\, Beardstown 47
+DESCRIPTION:Beardstown at Pleasant Plains https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-04-beardstown-at-pleasant-plains
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-bea
+ rdstown-at-pleasant-plains
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-pana-at-pleasant-plains@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261205T160000
 DTEND;TZID=America/Chicago:20261205T170030
 SUMMARY:Final: Pleasant Plains 62\, Pana 54
@@ -38,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-pleasant-plains-at-tolono-unity@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Tolono Unity 59\, Pleasant Plains 47
@@ -50,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-north-mac-at-pleasant-plains@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Pleasant Plains 63\, North Mac 38
@@ -62,13 +99,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-pleasant-plains-at-dixon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T163000
 DTEND;TZID=America/Chicago:20261228T173030
 SUMMARY:Pleasant Plains vs. Dixon
-DESCRIPTION:Forecast: Dixon 65% to win\, by about 5 (projected Dixon 55\, P
- leasant Plains 50). Ratings through Dec. 22. https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-28-pleasant-plains-at-dixon
+DESCRIPTION:Forecast: Pleasant Plains 79% to win\, by about 11 (projected D
+ ixon 47\, Pleasant Plains 58). Ratings through Dec. 23. https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-28-pleasant-plains-at-dixon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ple
  asant-plains-at-dixon
 TRANSP:TRANSPARENT

@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Joliet Catholic basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-joliet-catholic-at-pontiac@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Pontiac 67\, Joliet Catholic 43
+DESCRIPTION:Joliet Catholic vs. Pontiac https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-24-joliet-catholic-at-pontiac
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-jol
+ iet-catholic-at-pontiac
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-lasalle-peru-at-joliet-catholic@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Joliet Catholic 62\, LaSalle-Peru 60
+DESCRIPTION:LaSalle-Peru vs. Joliet Catholic https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-27-lasalle-peru-at-joliet-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-las
+ alle-peru-at-joliet-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-joliet-catholic-at-plano@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Plano 68\, Joliet Catholic 53
+DESCRIPTION:Joliet Catholic vs. Plano https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-27-joliet-catholic-at-plano
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-jol
+ iet-catholic-at-plano
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-joliet-catholic-at-streator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Streator 67\, Joliet Catholic 64
+DESCRIPTION:Joliet Catholic vs. Streator https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-28-joliet-catholic-at-streator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-jol
+ iet-catholic-at-streator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-joliet-catholic-at-chicago-brother-rice@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Brother Rice 62\, Joliet Catholic 34
+DESCRIPTION:Joliet Catholic at Chicago Brother Rice https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-08-joliet-catholic-at-chicago-br
+ other-rice
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-jol
+ iet-catholic-at-chicago-brother-rice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-joliet-catholic-at-aurora-marmion@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Aurora Marmion 65\, Joliet Catholic 45
+DESCRIPTION:Joliet Catholic at Aurora Marmion https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-joliet-catholic-at-aurora-marmion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-jol
+ iet-catholic-at-aurora-marmion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-carmel-at-joliet-catholic@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Joliet Catholic 48\, Carmel 43
+DESCRIPTION:Carmel at Joliet Catholic https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-17-carmel-at-joliet-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-car
+ mel-at-joliet-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-joliet-catholic-at-byron@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Byron 55\, Joliet Catholic 44
+DESCRIPTION:Joliet Catholic vs. Byron https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-19-joliet-catholic-at-byron
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-jol
+ iet-catholic-at-byron
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-galva-at-joliet-catholic@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Joliet Catholic 61\, Galva 52
+DESCRIPTION:Galva vs. Joliet Catholic https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-19-galva-at-joliet-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-gal
+ va-at-joliet-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

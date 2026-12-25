@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rock Island basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-bowen-at-rock-island@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Rock Island 86\, Chicago Bowen 53
+DESCRIPTION:Chicago Bowen at Rock Island https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-chicago-bowen-at-rock-island
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-bowen-at-rock-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-wells-at-rock-island@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Rock Island 83\, Chicago Wells 60
+DESCRIPTION:Chicago Wells at Rock Island https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-chicago-wells-at-rock-island
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-wells-at-rock-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-rauner-at-rock-island@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Rock Island 81\, Chicago Rauner 29
+DESCRIPTION:Chicago Rauner at Rock Island https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-28-chicago-rauner-at-rock-island
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-rauner-at-rock-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-dekalb-at-rock-island@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Rock Island 73\, DeKalb 58
+DESCRIPTION:DeKalb at Rock Island https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-dekalb-at-rock-island
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-dek
+ alb-at-rock-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-quincy-at-rock-island@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Rock Island 68\, Quincy 62
+DESCRIPTION:Quincy at Rock Island https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-quincy-at-rock-island
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-qui
+ ncy-at-rock-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-dunlap-at-rock-island@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Rock Island 64\, Dunlap 55
+DESCRIPTION:Dunlap at Rock Island https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-05-dunlap-at-rock-island
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-dun
+ lap-at-rock-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-galesburg-at-rock-island@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Rock Island 68\, Galesburg 65
+DESCRIPTION:Galesburg at Rock Island https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-08-galesburg-at-rock-island
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-gal
+ esburg-at-rock-island
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

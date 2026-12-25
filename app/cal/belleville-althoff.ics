@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-belleville-althoff-at-staunton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Staunton 72\, Belleville Althoff 50
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-jerseyville-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Belleville Althoff 67\, Jerseyville 39
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-belleville-althoff-at-roxana@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Belleville Althoff 66\, Roxana 46
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-belleville-althoff-at-granite-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Granite City 64\, Belleville Althoff 60
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-breese-mater-dei-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Belleville Althoff 46\, Breese Mater Dei 44
@@ -88,10 +88,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-glen-carbon-father-mcgivney-at-belleville-althoff@sicry
  stalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Belleville Althoff 74\, Glen Carbon Father McGivney 41
+SUMMARY:Final: Belleville Althoff 79\, Glen Carbon Father McGivney 41
 DESCRIPTION:Glen Carbon Father McGivney at Belleville Althoff https://aaron
  neallucas.github.io/sicrystalball/app/#game-2026-12-08-glen-carbon-father-
  mcgivney-at-belleville-althoff
@@ -101,7 +101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-alton-marquette-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Belleville Althoff 58\, Alton Marquette 52
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-alton-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Belleville Althoff 74\, Alton 66
@@ -126,7 +126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-maryville-christian-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Belleville Althoff 42\, Maryville Christian 39
@@ -139,7 +139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-centralia-corl-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Belleville Althoff 78\, Centralia CORL 35
@@ -152,7 +152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-belleville-althoff-at-oakville-mo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Oakville (MO.) 64\, Belleville Althoff 60
@@ -164,12 +164,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-belleville-althoff-at-columbia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Belleville Althoff at Columbia
-DESCRIPTION:Forecast: Belleville Althoff 82% to win\, by about 13 (projecte
- d Columbia 51\, Belleville Althoff 64). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: Belleville Althoff 84% to win\, by about 15 (projecte
+ d Columbia 50\, Belleville Althoff 65). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-05-belleville-alth
  off-at-columbia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-bel
@@ -178,12 +178,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-madison-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Madison at Belleville Althoff
-DESCRIPTION:Forecast: Belleville Althoff 93% to win\, by about 23 (projecte
- d Belleville Althoff 67\, Madison 44). Ratings through Dec. 22. https://aa
+DESCRIPTION:Forecast: Belleville Althoff 94% to win\, by about 23 (projecte
+ d Belleville Althoff 67\, Madison 44). Ratings through Dec. 23. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-01-08-madison-at-belle
  ville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mad
@@ -193,13 +193,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-belleville-althoff-at-edwardsville-metro-east-lutheran@
  sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Belleville Althoff at Edwardsville Metro-East Lutheran
 DESCRIPTION:Forecast: Belleville Althoff 99% to win\, by about 42 (projecte
  d Edwardsville Metro-East Lutheran 36\, Belleville Althoff 78). Ratings th
- rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+ rough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-20
  27-01-12-belleville-althoff-at-edwardsville-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-bel
  leville-althoff-at-edwardsville-metro-east-lutheran
@@ -207,14 +207,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-13-belleville-althoff-at-belleville-east@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Belleville Althoff at Belleville East
-DESCRIPTION:Forecast: Belleville Althoff 76% to win\, by about 10 (projecte
- d Belleville East 52\, Belleville Althoff 62). Ratings through Dec. 22. ht
- tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bellevil
- le-althoff-at-belleville-east
+DESCRIPTION:Forecast: Belleville Althoff 72% to win\, by about 8 (projected
+  Belleville East 53\, Belleville Althoff 61). Ratings through Dec. 23. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bellevill
+ e-althoff-at-belleville-east
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-bel
  leville-althoff-at-belleville-east
 TRANSP:TRANSPARENT
@@ -222,13 +222,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-glen-carbon-father-mcgivney-at-belleville-althoff@sicry
  stalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Glen Carbon Father McGivney at Belleville Althoff
-DESCRIPTION:Forecast: Belleville Althoff 97% to win\, by about 30 (projecte
- d Belleville Althoff 70\, Glen Carbon Father McGivney 41). Ratings through
-  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+DESCRIPTION:Forecast: Belleville Althoff 97% to win\, by about 31 (projecte
+ d Belleville Althoff 71\, Glen Carbon Father McGivney 40). Ratings through
+  Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
  -15-glen-carbon-father-mcgivney-at-belleville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-gle
  n-carbon-father-mcgivney-at-belleville-althoff
@@ -236,12 +236,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-granite-city-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Granite City at Belleville Althoff
-DESCRIPTION:Forecast: Belleville Althoff 51% to win\, by about 0 (projected
-  Belleville Althoff 58\, Granite City 58). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: Belleville Althoff 53% to win\, by about 1 (projected
+  Belleville Althoff 59\, Granite City 58). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-granite-city
  -at-belleville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-gra
@@ -250,12 +250,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-belleville-althoff-at-collinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Belleville Althoff at Collinsville
-DESCRIPTION:Forecast: Belleville Althoff 82% to win\, by about 13 (projecte
- d Collinsville 50\, Belleville Althoff 63). Ratings through Dec. 22. https
+DESCRIPTION:Forecast: Belleville Althoff 83% to win\, by about 14 (projecte
+ d Collinsville 50\, Belleville Althoff 63). Ratings through Dec. 23. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-belleville-
  althoff-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-bel
@@ -264,12 +264,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-belleville-althoff-at-alton-marquette@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Belleville Althoff at Alton Marquette
-DESCRIPTION:Forecast: Alton Marquette 57% to win\, by about 2 (projected Al
- ton Marquette 56\, Belleville Althoff 54). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: Alton Marquette 55% to win\, by about 2 (projected Al
+ ton Marquette 56\, Belleville Althoff 54). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-belleville-a
  lthoff-at-alton-marquette
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-bel
@@ -278,12 +278,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-belleville-althoff-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Belleville Althoff at Centralia CORL
-DESCRIPTION:Forecast: Belleville Althoff 98% to win\, by about 33 (projecte
- d Centralia CORL 36\, Belleville Althoff 69). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: Belleville Althoff 98% to win\, by about 34 (projecte
+ d Centralia CORL 36\, Belleville Althoff 69). Ratings through Dec. 23. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-bellevill
  e-althoff-at-centralia-corl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-bel
@@ -292,14 +292,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-maryville-christian-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Maryville Christian vs. Belleville Althoff
-DESCRIPTION:Forecast: Belleville Althoff 75% to win\, by about 9 (projected
-  Belleville Althoff 58\, Maryville Christian 49). Ratings through Dec. 22.
-  https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-maryv
- ille-christian-at-belleville-althoff
+DESCRIPTION:Forecast: Belleville Althoff 76% to win\, by about 10 (projecte
+ d Belleville Althoff 58\, Maryville Christian 48). Ratings through Dec. 23
+ . https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-mary
+ ville-christian-at-belleville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-mar
  yville-christian-at-belleville-althoff
 TRANSP:TRANSPARENT
@@ -307,13 +307,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-edwardsville-metro-east-lutheran-at-belleville-althoff@
  sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Edwardsville Metro-East Lutheran at Belleville Althoff
 DESCRIPTION:Forecast: Belleville Althoff 99% to win\, by about 44 (projecte
  d Belleville Althoff 79\, Edwardsville Metro-East Lutheran 35). Ratings th
- rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+ rough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-20
  27-02-12-edwardsville-metro-east-lutheran-at-belleville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-edw
  ardsville-metro-east-lutheran-at-belleville-althoff
@@ -321,12 +321,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-17-mt-vernon-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Mt. Vernon at Belleville Althoff
-DESCRIPTION:Forecast: Mt. Vernon 73% to win\, by about 9 (projected Bellevi
- lle Althoff 53\, Mt. Vernon 62). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Mt. Vernon 56% to win\, by about 2 (projected Bellevi
+ lle Althoff 56\, Mt. Vernon 58). Ratings through Dec. 23. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-17-mt-vernon-at-bellevill
  e-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-mt-

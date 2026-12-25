@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-georgetown-ridge-farm-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Martinsville 74\, Georgetown-Ridge Farm 53
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-georgetown-ridge-farm-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Neoga 58\, Georgetown-Ridge Farm 36
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-georgetown-ridge-farm-at-arcola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Arcola 65\, Georgetown-Ridge Farm 25
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-georgetown-ridge-farm-at-nokomis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Nokomis 72\, Georgetown-Ridge Farm 53
@@ -74,13 +74,25 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-geo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-07-georgetown-ridge-farm-at-milford@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Milford 61\, Georgetown-Ridge Farm 55
+DESCRIPTION:Georgetown-Ridge Farm at Milford https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-07-georgetown-ridge-farm-at-milford
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-geo
+ rgetown-ridge-farm-at-milford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-29-georgetown-ridge-farm-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Georgetown-Ridge Farm at Chrisman
-DESCRIPTION:Forecast: Chrisman 60% to win\, by about 3 (projected Chrisman 
- 54\, Georgetown-Ridge Farm 51). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Chrisman 54% to win\, by about 1 (projected Chrisman 
+ 52\, Georgetown-Ridge Farm 50). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-29-georgetown-ridge-farm-a
  t-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-geo

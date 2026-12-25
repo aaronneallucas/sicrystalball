@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Catlin Salt Fork basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-catlin-salt-fork-at-arcola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Arcola 41\, Catlin Salt Fork 38
+DESCRIPTION:Catlin Salt Fork at Arcola https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-01-catlin-salt-fork-at-arcola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cat
+ lin-salt-fork-at-arcola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-catlin-salt-fork-at-tuscola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Tuscola 70\, Catlin Salt Fork 47
+DESCRIPTION:Catlin Salt Fork at Tuscola https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-04-catlin-salt-fork-at-tuscola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-cat
+ lin-salt-fork-at-tuscola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-catlin-salt-fork-at-judah-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Judah Christian 48\, Catlin Salt Fork 22
+DESCRIPTION:Catlin Salt Fork at Judah Christian https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-08-catlin-salt-fork-at-judah-christi
+ an
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-cat
+ lin-salt-fork-at-judah-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

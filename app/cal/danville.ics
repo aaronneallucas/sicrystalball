@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-danville-at-springfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Springfield 61\, Danville 37
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-danville-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Belleville West 70\, Danville 40
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-mt-zion-at-danville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Danville 71\, Mt. Zion 60
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-danville-at-champaign-centennial@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Champaign Centennial 67\, Danville 63
@@ -70,6 +70,30 @@ DESCRIPTION:Danville vs. Champaign Centennial https://aaronneallucas.github
  .io/sicrystalball/app/#game-2026-11-28-danville-at-champaign-centennial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-dan
  ville-at-champaign-centennial
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-leroy-at-danville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Danville 58\, LeRoy 49
+DESCRIPTION:LeRoy at Danville https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-05-leroy-at-danville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ler
+ oy-at-danville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-rantoul-at-danville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Danville 67\, Rantoul 64
+DESCRIPTION:Rantoul at Danville https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-08-rantoul-at-danville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ran
+ toul-at-danville
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

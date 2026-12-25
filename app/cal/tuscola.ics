@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-paxton-buckley-loda-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Tuscola 61\, Paxton-Buckley-Loda 26
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-villa-grove-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Tuscola 74\, Villa Grove 39
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-catlin-salt-fork-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Tuscola 70\, Catlin Salt Fork 47
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-okaw-valley-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Tuscola 78\, Okaw Valley 24
@@ -75,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-arthur-lovington-atwood-hammond-at-tuscola@sicrystalbal
  l
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Tuscola 64\, Arthur-Lovington-Atwood-Hammond 33
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-bloomington-cornerstone-christian-at-tuscola@sicrystalb
  all
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Tuscola 56\, Bloomington Cornerstone Christian 41
@@ -102,7 +102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-tuscola-at-sullivan@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Sullivan 62\, Tuscola 52
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-heritage-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Tuscola 69\, Heritage 54
@@ -126,7 +126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-altamont-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Altamont 78\, Tuscola 71
@@ -138,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-tuscola-at-tri-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Tuscola 71\, Tri-County 59
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-webber-township-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Tuscola 70\, Webber Township 55
@@ -162,12 +162,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-paxton-buckley-loda-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Paxton-Buckley-Loda vs. Tuscola
-DESCRIPTION:Forecast: Tuscola 96% to win\, by about 28 (projected Tuscola 6
- 8\, Paxton-Buckley-Loda 40). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Tuscola 95% to win\, by about 26 (projected Tuscola 6
+ 6\, Paxton-Buckley-Loda 40). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2026-12-26-paxton-buckley-loda-at-tus
  cola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-pax
@@ -176,12 +176,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-tuscola-at-oakwood@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Tuscola vs. Oakwood
-DESCRIPTION:Forecast: Tuscola 95% to win\, by about 25 (projected Oakwood 4
- 3\, Tuscola 68). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Tuscola 96% to win\, by about 29 (projected Oakwood 4
+ 5\, Tuscola 73). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2026-12-28-tuscola-at-oakwood
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-tus
  cola-at-oakwood
@@ -189,25 +189,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-maroa-forsyth-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Maroa-Forsyth vs. Tuscola
-DESCRIPTION:Forecast: Tuscola 84% to win\, by about 15 (projected Tuscola 6
- 3\, Maroa-Forsyth 48). Ratings through Dec. 22. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-28-maroa-forsyth-at-tuscola
+DESCRIPTION:Forecast: Tuscola 51% to win\, by about 0 (projected Tuscola 57
+ \, Maroa-Forsyth 57). Ratings through Dec. 23. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-28-maroa-forsyth-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mar
  oa-forsyth-at-tuscola
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-shelbyville-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Shelbyville at Tuscola
-DESCRIPTION:Forecast: Tuscola 63% to win\, by about 5 (projected Tuscola 60
- \, Shelbyville 56). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Tuscola 65% to win\, by about 5 (projected Tuscola 60
+ \, Shelbyville 55). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-08-shelbyville-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-she
  lbyville-at-tuscola
@@ -215,12 +215,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-arcola-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Arcola at Tuscola
-DESCRIPTION:Forecast: Tuscola 80% to win\, by about 12 (projected Tuscola 6
- 0\, Arcola 48). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Tuscola 78% to win\, by about 11 (projected Tuscola 5
+ 9\, Arcola 48). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-09-arcola-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-arc
  ola-at-tuscola
@@ -228,25 +228,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-tolono-unity-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Tolono Unity at Tuscola
-DESCRIPTION:Forecast: Tuscola 69% to win\, by about 7 (projected Tuscola 59
- \, Tolono Unity 52). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-01-12-tolono-unity-at-tuscola
+DESCRIPTION:Forecast: Tuscola 76% to win\, by about 10 (projected Tuscola 6
+ 1\, Tolono Unity 51). Ratings through Dec. 23. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-12-tolono-unity-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-tol
  ono-unity-at-tuscola
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-teutopolis-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Teutopolis at Tuscola
-DESCRIPTION:Forecast: Teutopolis 78% to win\, by about 11 (projected Tuscol
- a 50\, Teutopolis 61). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Teutopolis 77% to win\, by about 10 (projected Tuscol
+ a 51\, Teutopolis 61). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-15-teutopolis-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-teu
  topolis-at-tuscola
@@ -254,26 +254,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-warrensburg-latham-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Warrensburg-Latham at Tuscola
-DESCRIPTION:Forecast: Warrensburg-Latham 84% to win\, by about 15 (projecte
- d Tuscola 50\, Warrensburg-Latham 65). Ratings through Dec. 22. https://aa
- ronneallucas.github.io/sicrystalball/app/#game-2027-01-19-warrensburg-lath
- am-at-tuscola
+DESCRIPTION:Forecast: Warrensburg-Latham 74% to win\, by about 9 (projected
+  Tuscola 53\, Warrensburg-Latham 62). Ratings through Dec. 23. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-01-19-warrensburg-latha
+ m-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-war
  rensburg-latham-at-tuscola
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-clinton-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Clinton at Tuscola
-DESCRIPTION:Forecast: Tuscola 85% to win\, by about 15 (projected Tuscola 6
- 2\, Clinton 47). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Tuscola 87% to win\, by about 16 (projected Tuscola 6
+ 3\, Clinton 47). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-22-clinton-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cli
  nton-at-tuscola
@@ -281,12 +281,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-tuscola-at-arthur-unity-christian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Tuscola at Arthur Unity Christian
-DESCRIPTION:Forecast: Tuscola 97% to win\, by about 29 (projected Arthur Un
- ity Christian 41\, Tuscola 70). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Tuscola 97% to win\, by about 30 (projected Arthur Un
+ ity Christian 41\, Tuscola 71). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-26-tuscola-at-arthur-unity
  -christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-tus
@@ -295,12 +295,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-tuscola-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Tuscola at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 66% to win\, by about 6 (projected S
- t. Joseph-Ogden 59\, Tuscola 53). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: St. Joseph-Ogden 68% to win\, by about 6 (projected S
+ t. Joseph-Ogden 61\, Tuscola 55). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-29-tuscola-at-st-joseph-
  ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-tus
@@ -309,12 +309,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-tuscola-at-macon-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Tuscola at Macon Meridian
-DESCRIPTION:Forecast: Tuscola 95% to win\, by about 25 (projected Macon Mer
- idian 42\, Tuscola 67). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Tuscola 94% to win\, by about 24 (projected Macon Mer
+ idian 42\, Tuscola 67). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-09-tuscola-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-tus
  cola-at-macon-meridian
@@ -322,12 +322,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-tuscola-at-decatur-st-teresa@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Tuscola at Decatur St. Teresa
 DESCRIPTION:Forecast: Tuscola 93% to win\, by about 22 (projected Decatur S
- t. Teresa 45\, Tuscola 66). Ratings through Dec. 22. https://aaronnealluca
+ t. Teresa 45\, Tuscola 67). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-12-tuscola-at-decatur-st-teresa
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-tus
  cola-at-decatur-st-teresa
@@ -335,12 +335,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-central-a-m-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Central A&M at Tuscola
-DESCRIPTION:Forecast: Tuscola 69% to win\, by about 7 (projected Tuscola 59
- \, Central A&M 52). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Tuscola 70% to win\, by about 7 (projected Tuscola 59
+ \, Central A&M 52). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-19-central-a-m-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cen
  tral-a-m-at-tuscola

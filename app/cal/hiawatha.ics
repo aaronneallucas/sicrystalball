@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hiawatha basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-durand-at-hiawatha@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Hiawatha 70\, Durand 30
+DESCRIPTION:Durand at Hiawatha https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-23-durand-at-hiawatha
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-dur
+ and-at-hiawatha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-hiawatha-at-ashton-franklin-center@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Ashton-Franklin Center 67\, Hiawatha 63
+DESCRIPTION:Hiawatha at Ashton-Franklin Center https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-24-hiawatha-at-ashton-franklin-center
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-hia
+ watha-at-ashton-franklin-center
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-hiawatha-at-rockford-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Rockford Christian 81\, Hiawatha 45
+DESCRIPTION:Hiawatha at Rockford Christian https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-02-hiawatha-at-rockford-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-hia
+ watha-at-rockford-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-ashton-franklin-center-at-hiawatha@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Hiawatha 58\, Ashton-Franklin Center 55
+DESCRIPTION:Ashton-Franklin Center at Hiawatha https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-07-ashton-franklin-center-at-hiawatha
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-ash
+ ton-franklin-center-at-hiawatha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-alden-hebron-at-hiawatha@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Hiawatha 56\, Alden-Hebron 44
+DESCRIPTION:Alden-Hebron at Hiawatha https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-08-alden-hebron-at-hiawatha
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ald
+ en-hebron-at-hiawatha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-hiawatha-at-schaumburg-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Schaumburg Christian 73\, Hiawatha 47
+DESCRIPTION:Hiawatha at Schaumburg Christian https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-11-hiawatha-at-schaumburg-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-hia
+ watha-at-schaumburg-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-our-lady-sacred-heart-at-hiawatha@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Hiawatha 55\, Our Lady Sacred Heart 21
+DESCRIPTION:Our Lady Sacred Heart at Hiawatha https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-15-our-lady-sacred-heart-at-hiawatha
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-our
+ -lady-sacred-heart-at-hiawatha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-st-edward-at-hiawatha@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: St. Edward 60\, Hiawatha 54
+DESCRIPTION:St. Edward at Hiawatha https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-23-st-edward-at-hiawatha
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-st-
+ edward-at-hiawatha
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

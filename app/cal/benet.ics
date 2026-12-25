@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Benet basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-downers-grove-north-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Benet 54\, Downers Grove North 51
+DESCRIPTION:Downers Grove North vs. Benet https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-23-downers-grove-north-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-dow
+ ners-grove-north-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-downers-grove-south-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Benet 66\, Downers Grove South 41
+DESCRIPTION:Downers Grove South vs. Benet https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-downers-grove-south-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-dow
+ ners-grove-south-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-benet-at-lyons@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Lyons 61\, Benet 59
+DESCRIPTION:Benet vs. Lyons https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-11-28-benet-at-lyons
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ben
+ et-at-lyons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-de-la-salle-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Benet 73\, Chicago De La Salle 64
+DESCRIPTION:Chicago De La Salle at Benet https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-01-chicago-de-la-salle-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-de-la-salle-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-st-joseph-prep-pa-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: St. Joseph Prep (PA.) 63\, Benet 53
+DESCRIPTION:St. Joseph Prep (PA.) at Benet https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-04-st-joseph-prep-pa-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-st-
+ joseph-prep-pa-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-la-salle-prep-pa-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Benet 77\, La Salle Prep (PA.) 66
+DESCRIPTION:La Salle Prep (PA.) vs. Benet https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-05-la-salle-prep-pa-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-la-
+ salle-prep-pa-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-st-viator-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Benet 68\, St. Viator 67 (OT)
+DESCRIPTION:St. Viator at Benet https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-08-st-viator-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-st-
+ viator-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-carmel-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Benet 53\, Carmel 32
+DESCRIPTION:Carmel at Benet https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-11-carmel-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-car
+ mel-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-phillips-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Benet 73\, Chicago Phillips 50
+DESCRIPTION:Chicago Phillips vs. Benet https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-12-chicago-phillips-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-phillips-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-brother-rice-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Benet 64\, Chicago Brother Rice 35
+DESCRIPTION:Chicago Brother Rice at Benet https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-17-chicago-brother-rice-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-brother-rice-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-verona-wi-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Benet 79\, Verona (WI.) 71
+DESCRIPTION:Verona (WI.) vs. Benet https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-18-verona-wi-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-ver
+ ona-wi-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-benet-at-slinger-wi@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Slinger (WI.) 84\, Benet 74
+DESCRIPTION:Benet vs. Slinger (WI.) https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-19-benet-at-slinger-wi
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-ben
+ et-at-slinger-wi
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

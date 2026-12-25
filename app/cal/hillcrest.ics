@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hillcrest basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-lincoln-way-central-at-hillcrest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Hillcrest 60\, Lincoln-Way Central 50
+DESCRIPTION:Lincoln-Way Central vs. Hillcrest https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-24-lincoln-way-central-at-hillcrest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-lin
+ coln-way-central-at-hillcrest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-hammond-central-in-at-hillcrest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Hillcrest 56\, Hammond Central (IN.) 44
+DESCRIPTION:Hammond Central (IN.) vs. Hillcrest https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-27-hammond-central-in-at-hillcrest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ham
+ mond-central-in-at-hillcrest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-reavis-at-hillcrest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Hillcrest 70\, Reavis 45
+DESCRIPTION:Reavis at Hillcrest https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-04-reavis-at-hillcrest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-rea
+ vis-at-hillcrest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-argo-at-hillcrest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Hillcrest 76\, Argo 22
+DESCRIPTION:Argo at Hillcrest https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-08-argo-at-hillcrest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-arg
+ o-at-hillcrest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-hillcrest-at-palos-heights-shepard@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Palos Heights Shepard 48\, Hillcrest 36
+DESCRIPTION:Hillcrest at Palos Heights Shepard https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-11-hillcrest-at-palos-heights-shepard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-hil
+ lcrest-at-palos-heights-shepard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-13-hillcrest-at-chicago-king@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Final: Chicago King 67\, Hillcrest 47
+DESCRIPTION:Hillcrest vs. Chicago King https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-13-hillcrest-at-chicago-king
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-13-hil
+ lcrest-at-chicago-king
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-chicago-curie-at-hillcrest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Chicago Curie 74\, Hillcrest 40
+DESCRIPTION:Chicago Curie at Hillcrest https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-19-chicago-curie-at-hillcrest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
+ cago-curie-at-hillcrest
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-carterville-agape-christian-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Dongola 63\, Carterville Agape Christian 46
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-carrier-mills-stonefort-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Dongola 54\, Carrier Mills-Stonefort 20
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-dongola-at-cobden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Cobden 61\, Dongola 48
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-dongola-at-galatia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Galatia 58\, Dongola 47
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-shawnee-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Dongola 64\, Shawnee 57
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-carrier-mills-stonefort-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Dongola 76\, Carrier Mills-Stonefort 43
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-03-joppa-maple-grove-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Final: Dongola 104\, Joppa-Maple Grove 39
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-dongola-at-hickman-county-ky@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Hickman County (KY.) 70\, Dongola 52
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-10-dongola-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Final: Cairo 88\, Dongola 44
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-elverado-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Dongola 53\, Elverado 46
@@ -147,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-dongola-at-cobden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Cobden 62\, Dongola 51
@@ -159,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-eagle-ridge-mo-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Dongola 63\, Eagle Ridge (MO.) 39
@@ -171,7 +171,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-joppa-maple-grove-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261219T190000
 DTEND;TZID=America/Chicago:20261219T200030
 SUMMARY:Final: Dongola 82\, Joppa-Maple Grove 35
@@ -183,7 +183,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-egyptian-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261221T190000
 DTEND;TZID=America/Chicago:20261221T200030
 SUMMARY:Final: Dongola 61\, Egyptian 29
@@ -195,7 +195,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-ullin-century-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261222T190000
 DTEND;TZID=America/Chicago:20261222T200030
 SUMMARY:Final: Ullin Century 61\, Dongola 33
@@ -207,26 +207,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-paducah-ky-cca-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Paducah (KY.) CCA at Dongola
-DESCRIPTION:Forecast: Paducah (KY.) CCA 72% to win\, by about 8 (projected 
- Dongola 49\, Paducah (KY.) CCA 57). Ratings through Dec. 22. https://aaron
- neallucas.github.io/sicrystalball/app/#game-2027-01-05-paducah-ky-cca-at-d
- ongola
+DESCRIPTION:Forecast: Paducah (KY.) CCA 82% to win\, by about 13 (projected
+  Dongola 46\, Paducah (KY.) CCA 59). Ratings through Dec. 23. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-01-05-paducah-ky-cca-at-
+ dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-pad
  ucah-ky-cca-at-dongola
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-carterville-agape-christian-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Carterville Agape Christian at Dongola
 DESCRIPTION:Forecast: Dongola 85% to win\, by about 15 (projected Dongola 6
- 0\, Carterville Agape Christian 45). Ratings through Dec. 22. https://aaro
+ 0\, Carterville Agape Christian 45). Ratings through Dec. 23. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-01-08-carterville-agape-
  christian-at-dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-car
@@ -235,12 +235,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-dongola-at-ullin-century@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Dongola at Ullin Century
 DESCRIPTION:Forecast: Ullin Century 83% to win\, by about 14 (projected Ull
- in Century 60\, Dongola 46). Ratings through Dec. 22. https://aaronnealluc
+ in Century 60\, Dongola 47). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-12-dongola-at-ullin-century
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-don
  gola-at-ullin-century
@@ -248,12 +248,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-14-egyptian-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Egyptian vs. Dongola
 DESCRIPTION:Forecast: Dongola 94% to win\, by about 24 (projected Dongola 6
- 5\, Egyptian 42). Ratings through Dec. 22. https://aaronneallucas.github.i
+ 6\, Egyptian 42). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-14-egyptian-at-dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-egy
  ptian-at-dongola
@@ -261,12 +261,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-18-dongola-at-zeigler-royalton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Dongola at Zeigler-Royalton
 DESCRIPTION:Forecast: Dongola 54% to win\, by about 1 (projected Zeigler-Ro
- yalton 53\, Dongola 54). Ratings through Dec. 22. https://aaronneallucas.g
+ yalton 53\, Dongola 54). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-18-dongola-at-zeigler-royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-don
  gola-at-zeigler-royalton
@@ -274,12 +274,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-grayville-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Grayville vs. Dongola
 DESCRIPTION:Forecast: Dongola 66% to win\, by about 6 (projected Dongola 58
- \, Grayville 52). Ratings through Dec. 22. https://aaronneallucas.github.i
+ \, Grayville 52). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-19-grayville-at-dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-gra
  yville-at-dongola
@@ -287,12 +287,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-21-dongola-at-shawnee@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Dongola vs. Shawnee
-DESCRIPTION:Forecast: Dongola 80% to win\, by about 12 (projected Shawnee 4
- 8\, Dongola 60). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Dongola 81% to win\, by about 12 (projected Shawnee 4
+ 7\, Dongola 59). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-21-dongola-at-shawnee
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-don
  gola-at-shawnee
@@ -300,12 +300,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-dongola-at-mounds-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Dongola at Mounds Meridian
 DESCRIPTION:Forecast: Mounds Meridian 80% to win\, by about 12 (projected M
- ounds Meridian 62\, Dongola 51). Ratings through Dec. 22. https://aaronnea
+ ounds Meridian 63\, Dongola 51). Ratings through Dec. 23. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-26-dongola-at-mounds-meri
  dian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-don
@@ -314,12 +314,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-28-dongola-at-carterville-agape-christian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Dongola at Carterville Agape Christian
 DESCRIPTION:Forecast: Dongola 82% to win\, by about 13 (projected Cartervil
- le Agape Christian 46\, Dongola 59). Ratings through Dec. 22. https://aaro
+ le Agape Christian 46\, Dongola 59). Ratings through Dec. 23. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-01-28-dongola-at-carterv
  ille-agape-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-don
@@ -328,12 +328,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-dongola-at-shawnee@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Dongola at Shawnee
 DESCRIPTION:Forecast: Dongola 79% to win\, by about 11 (projected Shawnee 4
- 8\, Dongola 59). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 8\, Dongola 59). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-29-dongola-at-shawnee
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-don
  gola-at-shawnee
@@ -341,12 +341,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-joppa-maple-grove-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Joppa-Maple Grove at Dongola
 DESCRIPTION:Forecast: Dongola 99% to win\, by about 44 (projected Dongola 7
- 7\, Joppa-Maple Grove 33). Ratings through Dec. 22. https://aaronneallucas
+ 7\, Joppa-Maple Grove 33). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-02-joppa-maple-grove-at-dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-jop
  pa-maple-grove-at-dongola
@@ -354,12 +354,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-shawnee-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Shawnee at Dongola
 DESCRIPTION:Forecast: Dongola 82% to win\, by about 13 (projected Dongola 6
- 0\, Shawnee 47). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 0\, Shawnee 47). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-shawnee-at-dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-sha
  wnee-at-dongola
@@ -367,12 +367,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-hardin-county-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Hardin County at Dongola
-DESCRIPTION:Forecast: Hardin County 93% to win\, by about 23 (projected Don
- gola 43\, Hardin County 66). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Hardin County 94% to win\, by about 24 (projected Don
+ gola 43\, Hardin County 66). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-09-hardin-county-at-dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-har
  din-county-at-dongola
@@ -380,12 +380,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-dongola-at-galatia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Dongola at Galatia
-DESCRIPTION:Forecast: Galatia 73% to win\, by about 9 (projected Galatia 59
- \, Dongola 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Galatia 74% to win\, by about 9 (projected Galatia 60
+ \, Dongola 50). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-18-dongola-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-don
  gola-at-galatia

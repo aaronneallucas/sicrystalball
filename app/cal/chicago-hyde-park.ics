@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Hyde Park basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-hyde-park-at-chicago-curie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Curie 59\, Chicago Hyde Park 52
+DESCRIPTION:Chicago Hyde Park vs. Chicago Curie https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-23-chicago-hyde-park-at-chicago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-hyde-park-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-legacy-varsity-tx-at-chicago-hyde-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Hyde Park 74\, Legacy-Varsity (TX.) 58
+DESCRIPTION:Legacy-Varsity (TX.) vs. Chicago Hyde Park https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-24-legacy-varsity-tx-at-chica
+ go-hyde-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-leg
+ acy-varsity-tx-at-chicago-hyde-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-chicago-hyde-park-at-chicago-christ-the-king@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Chicago Christ the King 62\, Chicago Hyde Park 55
+DESCRIPTION:Chicago Hyde Park at Chicago Christ the King https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-02-chicago-hyde-park-at-chi
+ cago-christ-the-king
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-chi
+ cago-hyde-park-at-chicago-christ-the-king
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-chicago-hyde-park-at-chicago-lincoln-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Chicago Lincoln Park 60\, Chicago Hyde Park 58 (OT)
+DESCRIPTION:Chicago Hyde Park vs. Chicago Lincoln Park https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-05-chicago-hyde-park-at-chica
+ go-lincoln-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chi
+ cago-hyde-park-at-chicago-lincoln-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-hyde-park-at-chicago-king@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago King 75\, Chicago Hyde Park 69
+DESCRIPTION:Chicago Hyde Park at Chicago King https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-10-chicago-hyde-park-at-chicago-king
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-hyde-park-at-chicago-king
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-hyde-park-at-lemont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Lemont 57\, Chicago Hyde Park 54
+DESCRIPTION:Chicago Hyde Park vs. Lemont https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-12-chicago-hyde-park-at-lemont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-hyde-park-at-lemont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-hyde-park-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Dyett 66\, Chicago Hyde Park 64
+DESCRIPTION:Chicago Hyde Park at Chicago Dyett https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-15-chicago-hyde-park-at-chicago-dyett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-hyde-park-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-chicago-longwood-at-chicago-hyde-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Chicago Hyde Park 64\, Chicago Longwood 25
+DESCRIPTION:Chicago Longwood at Chicago Hyde Park https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-23-chicago-longwood-at-chicago-hyd
+ e-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
+ cago-longwood-at-chicago-hyde-park
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

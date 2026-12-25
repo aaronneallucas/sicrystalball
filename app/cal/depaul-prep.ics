@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DePaul Prep basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-phillips-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: DePaul Prep 73\, Chicago Phillips 51
+DESCRIPTION:Chicago Phillips at DePaul Prep https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-23-chicago-phillips-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-phillips-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-niles-north-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: DePaul Prep 67\, Niles North 52
+DESCRIPTION:Niles North at DePaul Prep https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-niles-north-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-nil
+ es-north-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-depaul-prep-at-la-salle-prep-pa@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: La Salle Prep (PA.) 51\, DePaul Prep 47
+DESCRIPTION:DePaul Prep vs. La Salle Prep (PA.) https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-04-depaul-prep-at-la-salle-prep-pa
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-dep
+ aul-prep-at-la-salle-prep-pa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-st-joseph-prep-pa-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: St. Joseph Prep (PA.) 54\, DePaul Prep 35
+DESCRIPTION:St. Joseph Prep (PA.) at DePaul Prep https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-05-st-joseph-prep-pa-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-st-
+ joseph-prep-pa-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-marian-catholic-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: DePaul Prep 59\, Marian Catholic 41
+DESCRIPTION:Marian Catholic at DePaul Prep https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-08-marian-catholic-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-mar
+ ian-catholic-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-ic-catholic-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: DePaul Prep 68\, IC Catholic 38
+DESCRIPTION:IC Catholic at DePaul Prep https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-11-ic-catholic-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-ic-
+ catholic-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-13-downers-grove-north-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Final: DePaul Prep 44\, Downers Grove North 39
+DESCRIPTION:Downers Grove North vs. DePaul Prep https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-13-downers-grove-north-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-13-dow
+ ners-grove-north-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chicago-st-patrick-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: DePaul Prep 58\, Chicago St. Patrick 43
+DESCRIPTION:Chicago St. Patrick at DePaul Prep https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-18-chicago-st-patrick-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
+ cago-st-patrick-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-maine-east-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: DePaul Prep 75\, Maine East 42
+DESCRIPTION:Maine East at DePaul Prep https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-19-maine-east-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-mai
+ ne-east-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-fenwick-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: DePaul Prep 48\, Fenwick 26
+DESCRIPTION:Fenwick at DePaul Prep https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-22-fenwick-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-fen
+ wick-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

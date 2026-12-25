@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-marshall-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Dieterich 64\, Marshall 28
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-dieterich-at-cumberland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Dieterich 55\, Cumberland 39
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-vandalia-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Dieterich 56\, Vandalia 43
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-cisne-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Dieterich 77\, Cisne 40
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-windsor-stewardson-strasburg-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Dieterich 79\, Windsor/Stewardson-Strasburg 58
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-dieterich-at-nashville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261205T114500
 DTEND;TZID=America/Chicago:20261205T124530
 SUMMARY:Final: Nashville 66\, Dieterich 34
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-neoga-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Dieterich 71\, Neoga 52
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-chbc-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Dieterich 57\, CHBC 36
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-lawrenceville-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Dieterich 54\, Lawrenceville 36
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-dieterich-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Effingham St. Anthony 56\, Dieterich 41
@@ -147,12 +147,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-chbc-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:CHBC at Dieterich
-DESCRIPTION:Forecast: Dieterich 91% to win\, by about 20 (projected Dieteri
- ch 65\, CHBC 45). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Dieterich 91% to win\, by about 21 (projected Dieteri
+ ch 65\, CHBC 44). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2026-12-26-chbc-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-chb
  c-at-dieterich
@@ -160,12 +160,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-charleston-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Charleston at Dieterich
-DESCRIPTION:Forecast: Dieterich 98% to win\, by about 34 (projected Dieteri
- ch 68\, Charleston 34). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Dieterich 98% to win\, by about 33 (projected Dieteri
+ ch 68\, Charleston 35). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2026-12-26-charleston-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cha
  rleston-at-dieterich
@@ -173,12 +173,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-sullivan-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Sullivan at Dieterich
-DESCRIPTION:Forecast: Dieterich 73% to win\, by about 9 (projected Dieteric
- h 58\, Sullivan 49). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Dieterich 71% to win\, by about 8 (projected Dieteric
+ h 58\, Sullivan 50). Ratings through Dec. 23. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2026-12-28-sullivan-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-sul
  livan-at-dieterich
@@ -186,12 +186,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-paris-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Paris at Dieterich
-DESCRIPTION:Forecast: Dieterich 81% to win\, by about 12 (projected Dieteri
- ch 61\, Paris 48). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Dieterich 78% to win\, by about 11 (projected Dieteri
+ ch 60\, Paris 49). Ratings through Dec. 23. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-05-paris-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-par
  is-at-dieterich
@@ -199,12 +199,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-dieterich-at-altamont@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Dieterich at Altamont
-DESCRIPTION:Forecast: Dieterich 54% to win\, by about 1 (projected Altamont
-  52\, Dieterich 54). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Dieterich 52% to win\, by about 1 (projected Altamont
+  53\, Dieterich 54). Ratings through Dec. 23. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-08-dieterich-at-altamont
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-die
  terich-at-altamont
@@ -212,12 +212,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-patoka-odin-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Patoka/Odin at Dieterich
-DESCRIPTION:Forecast: Dieterich 86% to win\, by about 16 (projected Dieteri
- ch 60\, Patoka/Odin 44). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Dieterich 85% to win\, by about 15 (projected Dieteri
+ ch 60\, Patoka/Odin 45). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-12-patoka-odin-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-pat
  oka-odin-at-dieterich
@@ -225,12 +225,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-dieterich-at-south-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Dieterich at South Central
 DESCRIPTION:Forecast: Dieterich 95% to win\, by about 26 (projected South C
- entral 40\, Dieterich 66). Ratings through Dec. 22. https://aaronneallucas
+ entral 40\, Dieterich 66). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-15-dieterich-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-die
  terich-at-south-central
@@ -238,12 +238,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-dieterich-at-shelbyville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20270116T173000
 DTEND;TZID=America/Chicago:20270116T183030
 SUMMARY:Dieterich vs. Shelbyville
-DESCRIPTION:Forecast: Dieterich 71% to win\, by about 8 (projected Shelbyvi
- lle 52\, Dieterich 60). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Dieterich 70% to win\, by about 8 (projected Shelbyvi
+ lle 52\, Dieterich 59). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-16-dieterich-at-shelbyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-die
  terich-at-shelbyville
@@ -251,12 +251,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-dieterich-at-effingham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Dieterich at Effingham
 DESCRIPTION:Forecast: Dieterich 72% to win\, by about 8 (projected Effingha
- m 49\, Dieterich 57). Ratings through Dec. 22. https://aaronneallucas.gith
+ m 49\, Dieterich 58). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-19-dieterich-at-effingham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-die
  terich-at-effingham
@@ -264,12 +264,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-21-dieterich-at-newton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Dieterich at Newton
-DESCRIPTION:Forecast: Dieterich 81% to win\, by about 13 (projected Newton 
- 46\, Dieterich 58). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Dieterich 81% to win\, by about 12 (projected Newton 
+ 46\, Dieterich 58). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-21-dieterich-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-die
  terich-at-newton
@@ -277,12 +277,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-dieterich-at-cumberland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Dieterich at Cumberland
-DESCRIPTION:Forecast: Dieterich 76% to win\, by about 10 (projected Cumberl
- and 46\, Dieterich 56). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Dieterich 75% to win\, by about 10 (projected Cumberl
+ and 47\, Dieterich 56). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-22-dieterich-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-die
  terich-at-cumberland
@@ -290,12 +290,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-dieterich-at-st-elmo-brownstown@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Dieterich at St. Elmo/Brownstown
-DESCRIPTION:Forecast: Dieterich 90% to win\, by about 19 (projected St. Elm
- o/Brownstown 47\, Dieterich 65). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Dieterich 89% to win\, by about 18 (projected St. Elm
+ o/Brownstown 47\, Dieterich 65). Ratings through Dec. 23. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-02-dieterich-at-st-elmo-b
  rownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-die
@@ -304,12 +304,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-north-clay-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:North Clay at Dieterich
-DESCRIPTION:Forecast: Dieterich 82% to win\, by about 13 (projected Dieteri
- ch 62\, North Clay 49). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Dieterich 81% to win\, by about 13 (projected Dieteri
+ ch 62\, North Clay 49). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-05-north-clay-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-nor
  th-clay-at-dieterich
@@ -317,12 +317,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-martinsville-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Martinsville at Dieterich
-DESCRIPTION:Forecast: Dieterich 99% to win\, by about 40 (projected Dieteri
- ch 73\, Martinsville 33). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Dieterich 99% to win\, by about 39 (projected Dieteri
+ ch 72\, Martinsville 33). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-09-martinsville-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-mar
  tinsville-at-dieterich
@@ -330,12 +330,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-richland-county-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Richland County at Dieterich
-DESCRIPTION:Forecast: Dieterich 92% to win\, by about 22 (projected Dieteri
- ch 64\, Richland County 43). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Dieterich 91% to win\, by about 20 (projected Dieteri
+ ch 64\, Richland County 44). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-13-richland-county-at-dieteri
  ch
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-ric
@@ -344,12 +344,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-dieterich-at-woodlawn@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Dieterich at Woodlawn
-DESCRIPTION:Forecast: Woodlawn 59% to win\, by about 3 (projected Woodlawn 
- 55\, Dieterich 52). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Woodlawn 60% to win\, by about 4 (projected Woodlawn 
+ 56\, Dieterich 52). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-16-dieterich-at-woodlawn
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-die
  terich-at-woodlawn
@@ -357,12 +357,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-robinson-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Robinson at Dieterich
-DESCRIPTION:Forecast: Dieterich 77% to win\, by about 11 (projected Dieteri
- ch 61\, Robinson 50). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Dieterich 76% to win\, by about 10 (projected Dieteri
+ ch 61\, Robinson 51). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-19-robinson-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-rob
  inson-at-dieterich

@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Orr basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-north-grand-at-chicago-orr@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Orr 48\, Chicago North Grand 46
+DESCRIPTION:Chicago North Grand at Chicago Orr https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-03-chicago-north-grand-at-chicago-orr
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-north-grand-at-chicago-orr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-legal-prep-at-chicago-orr@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Orr 52\, Chicago Legal Prep 42
+DESCRIPTION:Chicago Legal Prep at Chicago Orr https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-chicago-legal-prep-at-chicago-orr
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-legal-prep-at-chicago-orr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-clemente-at-chicago-orr@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Orr 50\, Chicago Clemente 46
+DESCRIPTION:Chicago Clemente at Chicago Orr https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-17-chicago-clemente-at-chicago-orr
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-clemente-at-chicago-orr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-chicago-richards-at-chicago-orr@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Chicago Orr 65\, Chicago Richards 30
+DESCRIPTION:Chicago Richards vs. Chicago Orr https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-21-chicago-richards-at-chicago-orr
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-chi
+ cago-richards-at-chicago-orr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-orr-at-chicago-holy-trinity@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Chicago Holy Trinity 72\, Chicago Orr 64
+DESCRIPTION:Chicago Orr vs. Chicago Holy Trinity https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-22-chicago-orr-at-chicago-holy-trin
+ ity
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-orr-at-chicago-holy-trinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-chicago-northside-at-chicago-orr@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Chicago Orr 45\, Chicago Northside 43
+DESCRIPTION:Chicago Northside vs. Chicago Orr https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-23-chicago-northside-at-chicago-orr
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
+ cago-northside-at-chicago-orr
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

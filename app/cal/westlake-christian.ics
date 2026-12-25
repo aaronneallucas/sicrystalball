@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Westlake Christian basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-westlake-christian-at-hsrc@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: HSRC 74\, Westlake Christian 46
+DESCRIPTION:Westlake Christian at HSRC https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-westlake-christian-at-hsrc
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wes
+ tlake-christian-at-hsrc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-westlake-christian-at-grayslake-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Grayslake North 69\, Westlake Christian 34
+DESCRIPTION:Westlake Christian at Grayslake North https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-01-westlake-christian-at-grayslake
+ -north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-wes
+ tlake-christian-at-grayslake-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-trinity-oaks-at-westlake-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Westlake Christian 73\, Trinity Oaks 46
+DESCRIPTION:Trinity Oaks at Westlake Christian https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-04-trinity-oaks-at-westlake-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-tri
+ nity-oaks-at-westlake-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-westlake-christian-at-south-beloit@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: South Beloit 61\, Westlake Christian 51
+DESCRIPTION:Westlake Christian at South Beloit https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-08-westlake-christian-at-south-beloit
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-wes
+ tlake-christian-at-south-beloit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-westlake-christian-at-quentin-road@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Quentin Road 50\, Westlake Christian 48
+DESCRIPTION:Westlake Christian at Quentin Road https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-10-westlake-christian-at-quentin-road
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-wes
+ tlake-christian-at-quentin-road
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-our-lady-sacred-heart-at-westlake-christian@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Westlake Christian 64\, Our Lady Sacred Heart 23
+DESCRIPTION:Our Lady Sacred Heart at Westlake Christian https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-11-our-lady-sacred-heart-at-
+ westlake-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-our
+ -lady-sacred-heart-at-westlake-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-westlake-christian-at-alden-hebron@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Alden-Hebron 60\, Westlake Christian 46
+DESCRIPTION:Westlake Christian at Alden-Hebron https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-15-westlake-christian-at-alden-hebron
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-wes
+ tlake-christian-at-alden-hebron
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

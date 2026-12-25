@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pearl City basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-pearl-city-at-galena@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Galena 53\, Pearl City 49
+DESCRIPTION:Pearl City at Galena https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-23-pearl-city-at-galena
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pea
+ rl-city-at-galena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-warren-at-pearl-city@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Pearl City 76\, Warren 60
+DESCRIPTION:Warren at Pearl City https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-01-warren-at-pearl-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-war
+ ren-at-pearl-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-pearl-city-at-fulton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Fulton 44\, Pearl City 35
+DESCRIPTION:Pearl City at Fulton https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-04-pearl-city-at-fulton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pea
+ rl-city-at-fulton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-pearl-city-at-lena-winslow@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Lena-Winslow 58\, Pearl City 41
+DESCRIPTION:Pearl City at Lena-Winslow https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-08-pearl-city-at-lena-winslow
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-pea
+ rl-city-at-lena-winslow
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

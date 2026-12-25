@@ -25,8 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-27-villa-grove-at-tri-county@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Tri-County 73\, Villa Grove 45
+DESCRIPTION:Villa Grove at Tri-County https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-27-villa-grove-at-tri-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-vil
+ la-grove-at-tri-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-01-villa-grove-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Tuscola 74\, Villa Grove 39
@@ -38,12 +50,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-villa-grove-at-okaw-valley@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Villa Grove at Okaw Valley
-DESCRIPTION:Forecast: Villa Grove 56% to win\, by about 2 (projected Okaw V
- alley 52\, Villa Grove 54). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Villa Grove 52% to win\, by about 1 (projected Okaw V
+ alley 53\, Villa Grove 54). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-15-villa-grove-at-okaw-valley
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-vil
  la-grove-at-okaw-valley
@@ -51,12 +63,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-villa-grove-at-arcola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Villa Grove at Arcola
-DESCRIPTION:Forecast: Arcola 94% to win\, by about 24 (projected Arcola 65\
- , Villa Grove 41). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Arcola 95% to win\, by about 26 (projected Arcola 66\
+ , Villa Grove 40). Ratings through Dec. 23. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-12-villa-grove-at-arcola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-vil
  la-grove-at-arcola

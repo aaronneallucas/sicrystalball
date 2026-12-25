@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Faith Christian basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-rockford-fire-homeschool-at-faith-christian@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Faith Christian 57\, Rockford FIRE HomeSchool 30
+DESCRIPTION:Rockford FIRE HomeSchool at Faith Christian https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-11-24-rockford-fire-homeschool-
+ at-faith-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-roc
+ kford-fire-homeschool-at-faith-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-galesburg-christian-high-school-at-faith-christian@sicr
+ ystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Faith Christian 53\, Galesburg Christian High School 19
+DESCRIPTION:Galesburg Christian High School at Faith Christian https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-11-30-galesburg-christia
+ n-high-school-at-faith-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-gal
+ esburg-christian-high-school-at-faith-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-quad-cities-christian-at-faith-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Faith Christian 64\, Quad Cities Christian 30
+DESCRIPTION:Quad Cities Christian at Faith Christian https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-01-quad-cities-christian-at-fai
+ th-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-qua
+ d-cities-christian-at-faith-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-pathway-christian-ia-at-faith-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Faith Christian 74\, Pathway Christian (IA.) 22
+DESCRIPTION:Pathway Christian (IA.) at Faith Christian https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-03-pathway-christian-ia-at-fa
+ ith-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-pat
+ hway-christian-ia-at-faith-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-amboy-at-faith-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Faith Christian 49\, Amboy 36
+DESCRIPTION:Amboy at Faith Christian https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-04-amboy-at-faith-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-amb
+ oy-at-faith-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

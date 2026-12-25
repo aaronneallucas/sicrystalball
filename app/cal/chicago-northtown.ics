@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Northtown basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-northtown-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Niles North 93\, Chicago Northtown 33
+DESCRIPTION:Chicago Northtown at Niles North https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-28-chicago-northtown-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-northtown-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-chicago-northtown-at-chicago-ellison@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Chicago Ellison 82\, Chicago Northtown 45
+DESCRIPTION:Chicago Northtown at Chicago Ellison https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-04-chicago-northtown-at-chicago-ell
+ ison
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
+ cago-northtown-at-chicago-ellison
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-chicago-northtown-at-rochelle-zell@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Rochelle Zell 60\, Chicago Northtown 46
+DESCRIPTION:Chicago Northtown at Rochelle Zell https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-07-chicago-northtown-at-rochelle-zell
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-chi
+ cago-northtown-at-rochelle-zell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-chicago-northtown-at-chicago-cristo-rey@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Chicago Cristo Rey 53\, Chicago Northtown 47
+DESCRIPTION:Chicago Northtown at Chicago Cristo Rey https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-09-chicago-northtown-at-chicago-
+ cristo-rey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-chi
+ cago-northtown-at-chicago-cristo-rey
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

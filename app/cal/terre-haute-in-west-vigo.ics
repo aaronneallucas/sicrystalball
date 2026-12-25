@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-12-01-marshall-at-terre-haute-in-west-vigo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Terre Haute (IN.) West Vigo 61\, Marshall 17
@@ -39,13 +39,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-03-marshall-at-terre-haute-in-west-vigo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Marshall at Terre Haute (IN.) West Vigo
 DESCRIPTION:Forecast: Terre Haute (IN.) West Vigo 99% to win\, by about 38 
  (projected Terre Haute (IN.) West Vigo 67\, Marshall 29). Ratings through 
- Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-
+ Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-
  03-marshall-at-terre-haute-in-west-vigo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-mar
  shall-at-terre-haute-in-west-vigo
@@ -53,13 +53,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-terre-haute-in-west-vigo-at-paris@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Terre Haute (IN.) West Vigo at Paris
-DESCRIPTION:Forecast: Terre Haute (IN.) West Vigo 74% to win\, by about 9 (
- projected Paris 48\, Terre Haute (IN.) West Vigo 57). Ratings through Dec.
-  22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-t
+DESCRIPTION:Forecast: Terre Haute (IN.) West Vigo 70% to win\, by about 8 (
+ projected Paris 49\, Terre Haute (IN.) West Vigo 57). Ratings through Dec.
+  23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-t
  erre-haute-in-west-vigo-at-paris
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ter
  re-haute-in-west-vigo-at-paris

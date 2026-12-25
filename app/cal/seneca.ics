@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seneca basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-somonauk-at-seneca@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Seneca 83\, Somonauk 57
+DESCRIPTION:Somonauk vs. Seneca https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-24-somonauk-at-seneca
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-som
+ onauk-at-seneca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-seneca-at-hall@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Hall 75\, Seneca 55
+DESCRIPTION:Seneca vs. Hall https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-11-27-seneca-at-hall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-sen
+ eca-at-hall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-seneca-at-sandwich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Sandwich 56\, Seneca 46
+DESCRIPTION:Seneca vs. Sandwich https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-28-seneca-at-sandwich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-sen
+ eca-at-sandwich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-princeton-at-seneca@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Seneca 73\, Princeton 54
+DESCRIPTION:Princeton at Seneca https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-01-princeton-at-seneca
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-pri
+ nceton-at-seneca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-seneca-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Ottawa Marquette 71\, Seneca 46
+DESCRIPTION:Seneca at Ottawa Marquette https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-04-seneca-at-ottawa-marquette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-sen
+ eca-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-serena-at-seneca@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Seneca 64\, Serena 41
+DESCRIPTION:Serena at Seneca https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-08-serena-at-seneca
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ser
+ ena-at-seneca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-herscher-at-seneca@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Seneca 65\, Herscher 34
+DESCRIPTION:Herscher at Seneca https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-12-herscher-at-seneca
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-her
+ scher-at-seneca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-seneca-at-putnam-county@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Seneca 72\, Putnam County 55
+DESCRIPTION:Seneca at Putnam County https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-18-seneca-at-putnam-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-sen
+ eca-at-putnam-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-seneca-at-clinton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Clinton 71\, Seneca 50
+DESCRIPTION:Seneca vs. Clinton https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-19-seneca-at-clinton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-sen
+ eca-at-clinton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-seneca-at-st-bede@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: St. Bede 89\, Seneca 69
+DESCRIPTION:Seneca at St. Bede https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-22-seneca-at-st-bede
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-sen
+ eca-at-st-bede
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

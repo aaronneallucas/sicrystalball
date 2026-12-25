@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-urbana-u-high-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Warrensburg-Latham 92\, Urbana U-High 28
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-windsor-stewardson-strasburg-at-warrensburg-latham@sicr
  ystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Warrensburg-Latham 98\, Windsor/Stewardson-Strasburg 58
@@ -53,10 +53,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-heyworth-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Warrensburg-Latham 62\, Heyworth 29
+SUMMARY:Final: Warrensburg-Latham 62\, Heyworth 46
 DESCRIPTION:Heyworth vs. Warrensburg-Latham https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2026-11-27-heyworth-at-warrensburg-latham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-hey
@@ -65,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-leroy-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Warrensburg-Latham 64\, LeRoy 62
@@ -76,8 +76,33 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ler
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-mt-pulaski-at-warrensburg-latham@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Warrensburg-Latham 63\, Mt. Pulaski 36
+DESCRIPTION:Mt. Pulaski at Warrensburg-Latham https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-01-mt-pulaski-at-warrensburg-latham
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mt-
+ pulaski-at-warrensburg-latham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-argenta-oreana-at-warrensburg-latham@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Warrensburg-Latham 74\, Argenta-Oreana 28
+DESCRIPTION:Argenta-Oreana at Warrensburg-Latham https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-07-argenta-oreana-at-warrensburg-la
+ tham
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-arg
+ enta-oreana-at-warrensburg-latham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-12-tolono-unity-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Warrensburg-Latham 60\, Tolono Unity 46
@@ -89,26 +114,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-warrensburg-latham-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Warrensburg-Latham at Teutopolis
-DESCRIPTION:Forecast: Warrensburg-Latham 58% to win\, by about 3 (projected
-  Teutopolis 55\, Warrensburg-Latham 58). Ratings through Dec. 22. https://
- aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-warrensburg-la
- tham-at-teutopolis
+DESCRIPTION:Forecast: Teutopolis 56% to win\, by about 2 (projected Teutopo
+ lis 57\, Warrensburg-Latham 55). Ratings through Dec. 23. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2027-01-08-warrensburg-latham-at-
+ teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-war
  rensburg-latham-at-teutopolis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-central-a-m-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Central A&M at Warrensburg-Latham
-DESCRIPTION:Forecast: Warrensburg-Latham 93% to win\, by about 22 (projecte
- d Warrensburg-Latham 68\, Central A&M 45). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: Warrensburg-Latham 88% to win\, by about 17 (projecte
+ d Warrensburg-Latham 65\, Central A&M 47). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-central-a-m-
  at-warrensburg-latham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cen
@@ -117,26 +142,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-warrensburg-latham-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Warrensburg-Latham at Tuscola
-DESCRIPTION:Forecast: Warrensburg-Latham 84% to win\, by about 15 (projecte
- d Tuscola 50\, Warrensburg-Latham 65). Ratings through Dec. 22. https://aa
- ronneallucas.github.io/sicrystalball/app/#game-2027-01-19-warrensburg-lath
- am-at-tuscola
+DESCRIPTION:Forecast: Warrensburg-Latham 74% to win\, by about 9 (projected
+  Tuscola 53\, Warrensburg-Latham 62). Ratings through Dec. 23. https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2027-01-19-warrensburg-latha
+ m-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-war
  rensburg-latham-at-tuscola
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-macon-meridian-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Macon Meridian at Warrensburg-Latham
-DESCRIPTION:Forecast: Warrensburg-Latham 99% to win\, by about 42 (projecte
- d Warrensburg-Latham 77\, Macon Meridian 34). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: Warrensburg-Latham 99% to win\, by about 36 (projecte
+ d Warrensburg-Latham 73\, Macon Meridian 37). Ratings through Dec. 23. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-macon-mer
  idian-at-warrensburg-latham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-mac
@@ -145,12 +170,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-nashville-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Nashville at Warrensburg-Latham
-DESCRIPTION:Forecast: Nashville 57% to win\, by about 2 (projected Warrensb
- urg-Latham 57\, Nashville 59). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Nashville 69% to win\, by about 7 (projected Warrensb
+ urg-Latham 54\, Nashville 61). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-30-nashville-at-warrensburg
  -latham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-nas

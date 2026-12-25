@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Frankfort basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-30-frankfort-at-wayne-city@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Wayne City 70\, Frankfort 69
+DESCRIPTION:Frankfort at Wayne City https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-30-frankfort-at-wayne-city
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-fra
+ nkfort-at-wayne-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-frankfort-at-norris-city-omaha-enfield@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Norris City-Omaha-Enfield 86\, Frankfort 58
+DESCRIPTION:Frankfort at Norris City-Omaha-Enfield https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-02-frankfort-at-norris-city-omaha
+ -enfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-fra
+ nkfort-at-norris-city-omaha-enfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-hamilton-county-at-frankfort@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Frankfort 45\, Hamilton County 39
+DESCRIPTION:Hamilton County at Frankfort https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-04-hamilton-county-at-frankfort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ham
+ ilton-county-at-frankfort
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-gallatin-county-at-frankfort@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Frankfort 55\, Gallatin County 43
+DESCRIPTION:Gallatin County at Frankfort https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-05-gallatin-county-at-frankfort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gal
+ latin-county-at-frankfort
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-christopher-at-frankfort@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Frankfort 50\, Christopher 16
+DESCRIPTION:Christopher at Frankfort https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-08-christopher-at-frankfort
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chr
+ istopher-at-frankfort
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

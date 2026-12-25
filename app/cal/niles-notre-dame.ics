@@ -1,0 +1,188 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Niles Notre Dame basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-skokie-fasman-yeshiva-at-niles-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Niles Notre Dame 68\, Skokie Fasman Yeshiva 38
+DESCRIPTION:Skokie Fasman Yeshiva vs. Niles Notre Dame https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-23-skokie-fasman-yeshiva-at-n
+ iles-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-sko
+ kie-fasman-yeshiva-at-niles-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-niles-notre-dame-at-chicago-simeon@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Simeon 56\, Niles Notre Dame 55
+DESCRIPTION:Niles Notre Dame vs. Chicago Simeon https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-24-niles-notre-dame-at-chicago-simeon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-nil
+ es-notre-dame-at-chicago-simeon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-conant-at-niles-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Niles Notre Dame 59\, Conant 47
+DESCRIPTION:Conant vs. Niles Notre Dame https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-conant-at-niles-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-con
+ ant-at-niles-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-chicago-roosevelt-at-niles-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Niles Notre Dame 87\, Chicago Roosevelt 14
+DESCRIPTION:Chicago Roosevelt at Niles Notre Dame https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-30-chicago-roosevelt-at-niles-notr
+ e-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-chi
+ cago-roosevelt-at-niles-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-niles-notre-dame-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Loyola 63\, Niles Notre Dame 47
+DESCRIPTION:Niles Notre Dame at Loyola https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-03-niles-notre-dame-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-nil
+ es-notre-dame-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-chicago-latin-at-niles-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Niles Notre Dame 62\, Chicago Latin 41
+DESCRIPTION:Chicago Latin at Niles Notre Dame https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-04-chicago-latin-at-niles-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
+ cago-latin-at-niles-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-niles-notre-dame-at-chicago-mt-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Mt. Carmel 68\, Niles Notre Dame 53
+DESCRIPTION:Niles Notre Dame at Chicago Mt. Carmel https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-08-niles-notre-dame-at-chicago-mt
+ -carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-nil
+ es-notre-dame-at-chicago-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-niles-notre-dame-at-chicago-leo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Leo 51\, Niles Notre Dame 50
+DESCRIPTION:Niles Notre Dame at Chicago Leo https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-11-niles-notre-dame-at-chicago-leo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-nil
+ es-notre-dame-at-chicago-leo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-francis-parker-at-niles-notre-dame@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Niles Notre Dame 63\, Chicago Francis Parker 44
+DESCRIPTION:Chicago Francis Parker at Niles Notre Dame https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-12-chicago-francis-parker-at-
+ niles-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-francis-parker-at-niles-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-ic-catholic-at-niles-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Niles Notre Dame 57\, IC Catholic 30
+DESCRIPTION:IC Catholic at Niles Notre Dame https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-18-ic-catholic-at-niles-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-ic-
+ catholic-at-niles-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-niles-notre-dame-at-deerfield@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Deerfield 48\, Niles Notre Dame 43
+DESCRIPTION:Niles Notre Dame vs. Deerfield https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-21-niles-notre-dame-at-deerfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-nil
+ es-notre-dame-at-deerfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-niles-notre-dame-at-wheeling@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Niles Notre Dame 58\, Wheeling 34
+DESCRIPTION:Niles Notre Dame at Wheeling https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-22-niles-notre-dame-at-wheeling
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-nil
+ es-notre-dame-at-wheeling
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-oak-forest-at-niles-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Niles Notre Dame 52\, Oak Forest 44
+DESCRIPTION:Oak Forest vs. Niles Notre Dame https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-23-oak-forest-at-niles-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-oak
+ -forest-at-niles-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

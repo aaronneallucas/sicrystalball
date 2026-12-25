@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2027-02-09-st-louis-mo-lutheran-south-at-columbia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:St. Louis (MO.) Lutheran South at Columbia
-DESCRIPTION:Forecast: Columbia 63% to win\, by about 5 (projected Columbia 
- 59\, St. Louis (MO.) Lutheran South 54). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Columbia 61% to win\, by about 4 (projected Columbia 
+ 59\, St. Louis (MO.) Lutheran South 55). Ratings through Dec. 23. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-st-louis-mo-lu
  theran-south-at-columbia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-st-

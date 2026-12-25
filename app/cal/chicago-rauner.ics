@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Rauner basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-wolcott-at-chicago-rauner@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Rauner 55\, Chicago Wolcott 45
+DESCRIPTION:Chicago Wolcott vs. Chicago Rauner https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-23-chicago-wolcott-at-chicago-rauner
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-wolcott-at-chicago-rauner
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-rauner-at-chicago-latin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Latin 56\, Chicago Rauner 43
+DESCRIPTION:Chicago Rauner vs. Chicago Latin https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-24-chicago-rauner-at-chicago-latin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-rauner-at-chicago-latin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-rauner-at-chicago-wells@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Wells 78\, Chicago Rauner 38
+DESCRIPTION:Chicago Rauner vs. Chicago Wells https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-27-chicago-rauner-at-chicago-wells
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-rauner-at-chicago-wells
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-rauner-at-dekalb@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: DeKalb 78\, Chicago Rauner 21
+DESCRIPTION:Chicago Rauner vs. DeKalb https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-27-chicago-rauner-at-dekalb
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-rauner-at-dekalb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-rauner-at-chicago-bowen@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Bowen 59\, Chicago Rauner 55
+DESCRIPTION:Chicago Rauner vs. Chicago Bowen https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-28-chicago-rauner-at-chicago-bowen
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-rauner-at-chicago-bowen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-rauner-at-rock-island@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Rock Island 81\, Chicago Rauner 29
+DESCRIPTION:Chicago Rauner at Rock Island https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-28-chicago-rauner-at-rock-island
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-rauner-at-rock-island
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-rauner-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Comer 68\, Chicago Rauner 62
+DESCRIPTION:Chicago Rauner at Chicago Comer https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-01-chicago-rauner-at-chicago-comer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-rauner-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-chicago-rauner-at-chicago-bulls-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Chicago Bulls Prep 81\, Chicago Rauner 79
+DESCRIPTION:Chicago Rauner at Chicago Bulls Prep https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-07-chicago-rauner-at-chicago-bulls-
+ prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-chi
+ cago-rauner-at-chicago-bulls-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-rauner-at-chicago-hansberry@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Hansberry 69\, Chicago Rauner 60
+DESCRIPTION:Chicago Rauner at Chicago Hansberry https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-10-chicago-rauner-at-chicago-hansber
+ ry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-rauner-at-chicago-hansberry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-rauner-at-butler@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Butler 62\, Chicago Rauner 36
+DESCRIPTION:Chicago Rauner at Butler https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-14-chicago-rauner-at-butler
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-rauner-at-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-uic-prep-at-chicago-rauner@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Rauner 70\, Chicago UIC Prep 54
+DESCRIPTION:Chicago UIC Prep at Chicago Rauner https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-17-chicago-uic-prep-at-chicago-rauner
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-uic-prep-at-chicago-rauner
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

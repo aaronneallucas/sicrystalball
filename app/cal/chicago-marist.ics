@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Marist basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-morgan-park-academy-at-chicago-marist@sicrystal
+ ball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Marist 81\, Chicago Morgan Park Academy 37
+DESCRIPTION:Chicago Morgan Park Academy vs. Chicago Marist https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-11-23-chicago-morgan-park-ac
+ ademy-at-chicago-marist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-morgan-park-academy-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-brooks-at-chicago-marist@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Marist 61\, Chicago Brooks 46
+DESCRIPTION:Chicago Brooks vs. Chicago Marist https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-27-chicago-brooks-at-chicago-marist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-brooks-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-curie-at-chicago-marist@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Marist 68\, Chicago Curie 55
+DESCRIPTION:Chicago Curie vs. Chicago Marist https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-28-chicago-curie-at-chicago-marist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-curie-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-brooks-at-chicago-marist@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Marist 53\, Chicago Brooks 49
+DESCRIPTION:Chicago Brooks at Chicago Marist https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-01-chicago-brooks-at-chicago-marist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-brooks-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-chicago-marist-at-chicago-curie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Chicago Curie 62\, Chicago Marist 49
+DESCRIPTION:Chicago Marist vs. Chicago Curie https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-04-chicago-marist-at-chicago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
+ cago-marist-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-wheaton-st-francis-at-chicago-marist@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Chicago Marist 52\, Wheaton St. Francis 43
+DESCRIPTION:Wheaton St. Francis at Chicago Marist https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-07-wheaton-st-francis-at-chicago-m
+ arist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-whe
+ aton-st-francis-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-new-lenox-providence-at-chicago-marist@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Marist 76\, New Lenox Providence 39
+DESCRIPTION:New Lenox Providence at Chicago Marist https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-11-new-lenox-providence-at-chicag
+ o-marist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-new
+ -lenox-providence-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-kenwood-at-chicago-marist@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Chicago Marist 55\, Chicago Kenwood 52
+DESCRIPTION:Chicago Kenwood vs. Chicago Marist https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-12-chicago-kenwood-at-chicago-marist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-kenwood-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-chicago-ag-science-at-chicago-marist@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Chicago Marist 66\, Chicago Ag. Science 54
+DESCRIPTION:Chicago Ag. Science at Chicago Marist https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-16-chicago-ag-science-at-chicago-m
+ arist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-chi
+ cago-ag-science-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chicago-marist-at-chicago-st-ignatius@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Chicago St. Ignatius 51\, Chicago Marist 41
+DESCRIPTION:Chicago Marist at Chicago St. Ignatius https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-18-chicago-marist-at-chicago-st-i
+ gnatius
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
+ cago-marist-at-chicago-st-ignatius
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

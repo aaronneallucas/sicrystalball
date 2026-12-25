@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-12-26-orchard-farm-mo-at-breese-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Orchard Farm (MO.) vs. Breese Central
-DESCRIPTION:Forecast: Breese Central 58% to win\, by about 3 (projected Bre
- ese Central 54\, Orchard Farm (MO.) 51). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Breese Central 56% to win\, by about 2 (projected Bre
+ ese Central 54\, Orchard Farm (MO.) 52). Ratings through Dec. 23. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-orchard-farm-m
  o-at-breese-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-orc
@@ -40,12 +40,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-centralia-corl-at-orchard-farm-mo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Centralia CORL vs. Orchard Farm (MO.)
-DESCRIPTION:Forecast: Orchard Farm (MO.) 99% to win\, by about 39 (projecte
- d Orchard Farm (MO.) 71\, Centralia CORL 32). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: Orchard Farm (MO.) 99% to win\, by about 38 (projecte
+ d Orchard Farm (MO.) 71\, Centralia CORL 33). Ratings through Dec. 23. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-centralia
  -corl-at-orchard-farm-mo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cen

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-decatur-unity-christian-at-leroy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: LeRoy 74\, Decatur Unity Christian 43
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-champaign-st-thomas-more-at-leroy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: LeRoy 55\, Champaign St. Thomas More 52
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-leroy-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Warrensburg-Latham 64\, LeRoy 62
@@ -61,8 +61,32 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ler
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-argenta-oreana-at-leroy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: LeRoy 63\, Argenta-Oreana 30
+DESCRIPTION:Argenta-Oreana at LeRoy https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-01-argenta-oreana-at-leroy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-arg
+ enta-oreana-at-leroy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-leroy-at-danville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Danville 58\, LeRoy 49
+DESCRIPTION:LeRoy at Danville https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-05-leroy-at-danville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ler
+ oy-at-danville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-okaw-valley-at-leroy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: LeRoy 58\, Okaw Valley 30

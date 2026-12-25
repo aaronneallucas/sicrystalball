@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calvary Christian Academy basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-calvary-christian-academy-at-farmer-city-blue-ridge@sic
+ rystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Farmer City Blue Ridge 62\, Calvary Christian Academy 60
+DESCRIPTION:Calvary Christian Academy at Farmer City Blue Ridge https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2026-11-24-calvary-christian
+ -academy-at-farmer-city-blue-ridge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-cal
+ vary-christian-academy-at-farmer-city-blue-ridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-donovan-at-calvary-christian-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Calvary Christian Academy 50\, Donovan 36
+DESCRIPTION:Donovan at Calvary Christian Academy https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-27-donovan-at-calvary-christian-aca
+ demy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-don
+ ovan-at-calvary-christian-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-hartsburg-emden-at-calvary-christian-academy@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Calvary Christian Academy 65\, Hartsburg-Emden 63
+DESCRIPTION:Hartsburg-Emden at Calvary Christian Academy https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-27-hartsburg-emden-at-calva
+ ry-christian-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-har
+ tsburg-emden-at-calvary-christian-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-calvary-christian-academy-at-lowpoint-washburn@sicrysta
+ lball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Lowpoint-Washburn 53\, Calvary Christian Academy 47
+DESCRIPTION:Calvary Christian Academy at Lowpoint-Washburn https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-01-calvary-christian-acad
+ emy-at-lowpoint-washburn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cal
+ vary-christian-academy-at-lowpoint-washburn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-calvary-christian-academy-at-urbana-u-high@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Urbana U-High 60\, Calvary Christian Academy 45
+DESCRIPTION:Calvary Christian Academy at Urbana U-High https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-03-calvary-christian-academy-
+ at-urbana-u-high
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-cal
+ vary-christian-academy-at-urbana-u-high
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

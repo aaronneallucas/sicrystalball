@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lake Zurich basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-lake-zurich-at-lake-forest-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Lake Forest Academy 51\, Lake Zurich 35
+DESCRIPTION:Lake Zurich vs. Lake Forest Academy https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-23-lake-zurich-at-lake-forest-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-lak
+ e-zurich-at-lake-forest-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-niles-west-at-lake-zurich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Lake Zurich 51\, Niles West 33
+DESCRIPTION:Niles West vs. Lake Zurich https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-niles-west-at-lake-zurich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-nil
+ es-west-at-lake-zurich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-bulls-prep-at-lake-zurich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Lake Zurich 58\, Chicago Bulls Prep 50
+DESCRIPTION:Chicago Bulls Prep vs. Lake Zurich https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-28-chicago-bulls-prep-at-lake-zurich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-bulls-prep-at-lake-zurich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-prospect-at-lake-zurich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Lake Zurich 53\, Prospect 50
+DESCRIPTION:Prospect at Lake Zurich https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-01-prospect-at-lake-zurich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-pro
+ spect-at-lake-zurich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-lake-zurich-at-stevenson@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Stevenson 62\, Lake Zurich 55
+DESCRIPTION:Lake Zurich at Stevenson https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-08-lake-zurich-at-stevenson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-lak
+ e-zurich-at-stevenson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-waukegan-at-lake-zurich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Lake Zurich 52\, Waukegan 41
+DESCRIPTION:Waukegan at Lake Zurich https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-12-waukegan-at-lake-zurich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wau
+ kegan-at-lake-zurich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-jacobs-at-lake-zurich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Lake Zurich 58\, Jacobs 47
+DESCRIPTION:Jacobs at Lake Zurich https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-14-jacobs-at-lake-zurich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-jac
+ obs-at-lake-zurich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-lake-zurich-at-york@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: York 61\, Lake Zurich 54
+DESCRIPTION:Lake Zurich at York https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-19-lake-zurich-at-york
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-lak
+ e-zurich-at-york
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

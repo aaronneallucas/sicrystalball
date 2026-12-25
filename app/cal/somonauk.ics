@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Somonauk basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-somonauk-at-seneca@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Seneca 83\, Somonauk 57
+DESCRIPTION:Somonauk vs. Seneca https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-24-somonauk-at-seneca
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-som
+ onauk-at-seneca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-newark-at-somonauk@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Somonauk 54\, Newark 44
+DESCRIPTION:Newark vs. Somonauk https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-27-newark-at-somonauk
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-new
+ ark-at-somonauk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-somonauk-at-serena@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Serena 69\, Somonauk 55
+DESCRIPTION:Somonauk at Serena https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-28-somonauk-at-serena
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-som
+ onauk-at-serena
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-somonauk-at-reed-custer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Reed-Custer 56\, Somonauk 43
+DESCRIPTION:Somonauk at Reed-Custer https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-02-somonauk-at-reed-custer
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-som
+ onauk-at-reed-custer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-earlville-at-somonauk@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Somonauk 47\, Earlville 35
+DESCRIPTION:Earlville at Somonauk https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-earlville-at-somonauk
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ear
+ lville-at-somonauk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-amboy-at-somonauk@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Somonauk 56\, Amboy 38
+DESCRIPTION:Amboy at Somonauk https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-08-amboy-at-somonauk
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-amb
+ oy-at-somonauk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-depue-at-somonauk@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Somonauk 65\, DePue 42
+DESCRIPTION:DePue at Somonauk https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-11-depue-at-somonauk
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-dep
+ ue-at-somonauk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-somonauk-at-putnam-county@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Putnam County 40\, Somonauk 34
+DESCRIPTION:Somonauk at Putnam County https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-15-somonauk-at-putnam-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-som
+ onauk-at-putnam-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-newark-at-somonauk@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Somonauk 66\, Newark 60
+DESCRIPTION:Newark at Somonauk https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-18-newark-at-somonauk
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-new
+ ark-at-somonauk
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

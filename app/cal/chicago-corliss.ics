@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Corliss basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-intrinsic-downtown-at-chicago-corliss@sicrystal
+ ball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Corliss 61\, Chicago Intrinsic-Downtown 31
+DESCRIPTION:Chicago Intrinsic-Downtown at Chicago Corliss https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-11-27-chicago-intrinsic-downt
+ own-at-chicago-corliss
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-intrinsic-downtown-at-chicago-corliss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-chicago-corliss-at-thornwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Thornwood 72\, Chicago Corliss 70
+DESCRIPTION:Chicago Corliss at Thornwood https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-02-chicago-corliss-at-thornwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-chi
+ cago-corliss-at-thornwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-corliss-at-chicago-payton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Payton 60\, Chicago Corliss 52
+DESCRIPTION:Chicago Corliss at Chicago Payton https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-03-chicago-corliss-at-chicago-payton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-corliss-at-chicago-payton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-morgan-park-at-chicago-corliss@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Corliss 65\, Chicago Morgan Park 53
+DESCRIPTION:Chicago Morgan Park at Chicago Corliss https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-08-chicago-morgan-park-at-chicago
+ -corliss
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-morgan-park-at-chicago-corliss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-longwood-at-chicago-corliss@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Corliss 69\, Chicago Longwood 43
+DESCRIPTION:Chicago Longwood at Chicago Corliss https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-10-chicago-longwood-at-chicago-corli
+ ss
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-longwood-at-chicago-corliss
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-richards-at-chicago-corliss@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Corliss 54\, Chicago Richards 16
+DESCRIPTION:Chicago Richards at Chicago Corliss https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-15-chicago-richards-at-chicago-corli
+ ss
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-richards-at-chicago-corliss
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Conant basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-conant-at-glenbrook-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Glenbrook South 63\, Conant 42
+DESCRIPTION:Conant vs. Glenbrook South https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-23-conant-at-glenbrook-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-con
+ ant-at-glenbrook-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-conant-at-glenbrook-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Glenbrook North 61\, Conant 39
+DESCRIPTION:Conant vs. Glenbrook North https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-conant-at-glenbrook-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-con
+ ant-at-glenbrook-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-conant-at-niles-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Niles Notre Dame 59\, Conant 47
+DESCRIPTION:Conant vs. Niles Notre Dame https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-conant-at-niles-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-con
+ ant-at-niles-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-conant-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Buffalo Grove 70\, Conant 48
+DESCRIPTION:Conant at Buffalo Grove https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-03-conant-at-buffalo-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-con
+ ant-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-conant-at-stevenson@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Stevenson 64\, Conant 45
+DESCRIPTION:Conant at Stevenson https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-05-conant-at-stevenson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-con
+ ant-at-stevenson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-rolling-meadows-at-conant@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Conant 46\, Rolling Meadows 37
+DESCRIPTION:Rolling Meadows at Conant https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-08-rolling-meadows-at-conant
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-rol
+ ling-meadows-at-conant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-wheeling-at-conant@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Conant 61\, Wheeling 32
+DESCRIPTION:Wheeling at Conant https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-11-wheeling-at-conant
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-whe
+ eling-at-conant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-fenton-at-conant@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Conant 48\, Fenton 46
+DESCRIPTION:Fenton at Conant https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-12-fenton-at-conant
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-fen
+ ton-at-conant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-elk-grove-at-conant@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Conant 63\, Elk Grove 57
+DESCRIPTION:Elk Grove at Conant https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-18-elk-grove-at-conant
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-elk
+ -grove-at-conant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-conant-at-palatine@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Palatine 56\, Conant 41
+DESCRIPTION:Conant at Palatine https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-19-conant-at-palatine
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-con
+ ant-at-palatine
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

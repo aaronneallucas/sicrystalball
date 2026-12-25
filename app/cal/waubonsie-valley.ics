@@ -1,0 +1,163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Waubonsie Valley basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-proviso-east-at-waubonsie-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Waubonsie Valley 75\, Proviso East 46
+DESCRIPTION:Proviso East vs. Waubonsie Valley https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-proviso-east-at-waubonsie-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pro
+ viso-east-at-waubonsie-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-morgan-park-at-waubonsie-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Waubonsie Valley 67\, Chicago Morgan Park 42
+DESCRIPTION:Chicago Morgan Park vs. Waubonsie Valley https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-11-24-chicago-morgan-park-at-waubo
+ nsie-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-morgan-park-at-waubonsie-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-lincoln-park-at-waubonsie-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Waubonsie Valley 57\, Chicago Lincoln Park 49
+DESCRIPTION:Chicago Lincoln Park vs. Waubonsie Valley https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-11-28-chicago-lincoln-park-at-wau
+ bonsie-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-lincoln-park-at-waubonsie-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-waubonsie-valley-at-dekalb@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: DeKalb 52\, Waubonsie Valley 47
+DESCRIPTION:Waubonsie Valley at DeKalb https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-04-waubonsie-valley-at-dekalb
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-wau
+ bonsie-valley-at-dekalb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-glenbard-east-at-waubonsie-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Waubonsie Valley 66\, Glenbard East 29
+DESCRIPTION:Glenbard East at Waubonsie Valley https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-05-glenbard-east-at-waubonsie-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gle
+ nbard-east-at-waubonsie-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-waubonsie-valley-at-neuqua-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Neuqua Valley 69\, Waubonsie Valley 49
+DESCRIPTION:Waubonsie Valley at Neuqua Valley https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-waubonsie-valley-at-neuqua-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-wau
+ bonsie-valley-at-neuqua-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-schaumburg-at-waubonsie-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Waubonsie Valley 66\, Schaumburg 48
+DESCRIPTION:Schaumburg at Waubonsie Valley https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-12-schaumburg-at-waubonsie-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-sch
+ aumburg-at-waubonsie-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-naperville-north-at-waubonsie-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Waubonsie Valley 72\, Naperville North 42
+DESCRIPTION:Naperville North at Waubonsie Valley https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-18-naperville-north-at-waubonsie-va
+ lley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-nap
+ erville-north-at-waubonsie-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-waubonsie-valley-at-bolingbrook@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Bolingbrook 71\, Waubonsie Valley 69
+DESCRIPTION:Waubonsie Valley vs. Bolingbrook https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-19-waubonsie-valley-at-bolingbrook
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-wau
+ bonsie-valley-at-bolingbrook
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-lane-at-waubonsie-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Waubonsie Valley 58\, Chicago Lane 47
+DESCRIPTION:Chicago Lane vs. Waubonsie Valley https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-22-chicago-lane-at-waubonsie-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-lane-at-waubonsie-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-plainfield-east-at-waubonsie-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Waubonsie Valley 56\, Plainfield East 40
+DESCRIPTION:Plainfield East vs. Waubonsie Valley https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-23-plainfield-east-at-waubonsie-val
+ ley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-pla
+ infield-east-at-waubonsie-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

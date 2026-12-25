@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aurora Marmion basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-aurora-marmion-at-quincy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Aurora Marmion 75\, Quincy 66
+DESCRIPTION:Aurora Marmion at Quincy https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-27-aurora-marmion-at-quincy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-aur
+ ora-marmion-at-quincy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-belleville-east-at-aurora-marmion@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Aurora Marmion 69\, Belleville East 53
+DESCRIPTION:Belleville East vs. Aurora Marmion https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-28-belleville-east-at-aurora-marmion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-bel
+ leville-east-at-aurora-marmion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-lindblom-at-aurora-marmion@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Aurora Marmion 81\, Chicago Lindblom 51
+DESCRIPTION:Chicago Lindblom vs. Aurora Marmion https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-28-chicago-lindblom-at-aurora-marmion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-lindblom-at-aurora-marmion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-st-edward-at-aurora-marmion@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Aurora Marmion 76\, St. Edward 38
+DESCRIPTION:St. Edward vs. Aurora Marmion https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-02-st-edward-at-aurora-marmion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-st-
+ edward-at-aurora-marmion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-crossroads-christian-at-aurora-marmion@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Aurora Marmion 67\, Crossroads Christian 36
+DESCRIPTION:Crossroads Christian vs. Aurora Marmion https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-04-crossroads-christian-at-auror
+ a-marmion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-cro
+ ssroads-christian-at-aurora-marmion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-aurora-marmion-at-aurora-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Aurora Marmion 49\, Aurora Christian 45
+DESCRIPTION:Aurora Marmion at Aurora Christian https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-05-aurora-marmion-at-aurora-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-aur
+ ora-marmion-at-aurora-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-aurora-marmion-at-chicago-st-patrick@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago St. Patrick 54\, Aurora Marmion 36
+DESCRIPTION:Aurora Marmion at Chicago St. Patrick https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-08-aurora-marmion-at-chicago-st-pa
+ trick
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-aur
+ ora-marmion-at-chicago-st-patrick
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-joliet-catholic-at-aurora-marmion@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Aurora Marmion 65\, Joliet Catholic 45
+DESCRIPTION:Joliet Catholic at Aurora Marmion https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-joliet-catholic-at-aurora-marmion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-jol
+ iet-catholic-at-aurora-marmion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-west-chicago-at-aurora-marmion@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Aurora Marmion 73\, West Chicago 20
+DESCRIPTION:West Chicago at Aurora Marmion https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-12-west-chicago-at-aurora-marmion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wes
+ t-chicago-at-aurora-marmion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-new-lenox-providence-at-aurora-marmion@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Aurora Marmion 65\, New Lenox Providence 50
+DESCRIPTION:New Lenox Providence at Aurora Marmion https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-18-new-lenox-providence-at-aurora
+ -marmion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-new
+ -lenox-providence-at-aurora-marmion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-aurora-central-at-aurora-marmion@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Aurora Marmion 60\, Aurora Central 47
+DESCRIPTION:Aurora Central at Aurora Marmion https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-19-aurora-central-at-aurora-marmion
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-aur
+ ora-central-at-aurora-marmion
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

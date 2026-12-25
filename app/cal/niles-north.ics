@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Niles North basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-lane-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Niles North 84\, Chicago Lane 57
+DESCRIPTION:Chicago Lane vs. Niles North https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-23-chicago-lane-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-lane-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-niles-north-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: DePaul Prep 67\, Niles North 52
+DESCRIPTION:Niles North at DePaul Prep https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-niles-north-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-nil
+ es-north-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-northtown-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Niles North 93\, Chicago Northtown 33
+DESCRIPTION:Chicago Northtown at Niles North https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-28-chicago-northtown-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-northtown-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-lake-forest-academy-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Niles North 67\, Lake Forest Academy 51
+DESCRIPTION:Lake Forest Academy at Niles North https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-01-lake-forest-academy-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-lak
+ e-forest-academy-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-deerfield-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Niles North 67\, Deerfield 58
+DESCRIPTION:Deerfield at Niles North https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-04-deerfield-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-dee
+ rfield-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-northside-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Niles North 98\, Chicago Northside 29
+DESCRIPTION:Chicago Northside at Niles North https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-08-chicago-northside-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-northside-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-maine-west-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Niles North 87\, Maine West 39
+DESCRIPTION:Maine West at Niles North https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-11-maine-west-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mai
+ ne-west-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-vernon-hills-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Niles North 86\, Vernon Hills 67
+DESCRIPTION:Vernon Hills at Niles North https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-18-vernon-hills-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-ver
+ non-hills-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-round-lake-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Niles North 90\, Round Lake 52
+DESCRIPTION:Round Lake at Niles North https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-19-round-lake-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-rou
+ nd-lake-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-schaumburg-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Niles North 70\, Schaumburg 50
+DESCRIPTION:Schaumburg vs. Niles North https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-22-schaumburg-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-sch
+ aumburg-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-lincoln-way-central-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Niles North 76\, Lincoln-Way Central 56
+DESCRIPTION:Lincoln-Way Central vs. Niles North https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-23-lincoln-way-central-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-lin
+ coln-way-central-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

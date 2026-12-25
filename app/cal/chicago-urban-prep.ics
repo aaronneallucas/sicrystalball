@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Urban Prep basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-longwood-at-chicago-urban-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Longwood 52\, Chicago Urban Prep 35
+DESCRIPTION:Chicago Longwood at Chicago Urban Prep https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-11-23-chicago-longwood-at-chicago-ur
+ ban-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-longwood-at-chicago-urban-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-air-force-at-chicago-urban-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Urban Prep 59\, Chicago Air Force 27
+DESCRIPTION:Chicago Air Force at Chicago Urban Prep https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-24-chicago-air-force-at-chicago-
+ urban-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-air-force-at-chicago-urban-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-urban-prep-at-chicago-bowen@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Bowen 62\, Chicago Urban Prep 39
+DESCRIPTION:Chicago Urban Prep at Chicago Bowen https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-03-chicago-urban-prep-at-chicago-bow
+ en
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-urban-prep-at-chicago-bowen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-chicago-urban-prep-at-chicago-westinghouse@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Chicago Westinghouse 79\, Chicago Urban Prep 25
+DESCRIPTION:Chicago Urban Prep at Chicago Westinghouse https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-07-chicago-urban-prep-at-chic
+ ago-westinghouse
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-chi
+ cago-urban-prep-at-chicago-westinghouse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-urban-prep-at-chicago-south-shore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago South Shore 53\, Chicago Urban Prep 44
+DESCRIPTION:Chicago Urban Prep at Chicago South Shore https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-08-chicago-urban-prep-at-chica
+ go-south-shore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-urban-prep-at-chicago-south-shore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-urban-prep-at-chicago-military@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Military 61\, Chicago Urban Prep 46
+DESCRIPTION:Chicago Urban Prep at Chicago Military https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-17-chicago-urban-prep-at-chicago-
+ military
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-urban-prep-at-chicago-military
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

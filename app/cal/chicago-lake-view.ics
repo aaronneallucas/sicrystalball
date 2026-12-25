@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Lake View basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-lake-view-at-chicago-brooks@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Brooks 74\, Chicago Lake View 41
+DESCRIPTION:Chicago Lake View vs. Chicago Brooks https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-24-chicago-lake-view-at-chicago-bro
+ oks
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-lake-view-at-chicago-brooks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-lake-view-at-chicago-hancock@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Lake View 37\, Chicago Hancock 34
+DESCRIPTION:Chicago Lake View at Chicago Hancock https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-27-chicago-lake-view-at-chicago-han
+ cock
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-lake-view-at-chicago-hancock
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-schurz-at-chicago-lake-view@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Lake View 52\, Chicago Schurz 51
+DESCRIPTION:Chicago Schurz vs. Chicago Lake View https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-28-chicago-schurz-at-chicago-lake-v
+ iew
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-schurz-at-chicago-lake-view
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-lake-view-at-chicago-francis-parker@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Francis Parker 52\, Chicago Lake View 45
+DESCRIPTION:Chicago Lake View at Chicago Francis Parker https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-03-chicago-lake-view-at-chic
+ ago-francis-parker
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-lake-view-at-chicago-francis-parker
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-chicago-hansberry-at-chicago-lake-view@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Chicago Lake View 62\, Chicago Hansberry 57
+DESCRIPTION:Chicago Hansberry at Chicago Lake View https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-07-chicago-hansberry-at-chicago-l
+ ake-view
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-chi
+ cago-hansberry-at-chicago-lake-view
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-chicago-lake-view-at-chicago-young@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Chicago Young 71\, Chicago Lake View 17
+DESCRIPTION:Chicago Lake View at Chicago Young https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-09-chicago-lake-view-at-chicago-young
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-chi
+ cago-lake-view-at-chicago-young
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-lake-view-at-chicago-lane@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Lane 65\, Chicago Lake View 45
+DESCRIPTION:Chicago Lake View at Chicago Lane https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-15-chicago-lake-view-at-chicago-lane
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-lake-view-at-chicago-lane
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-chicago-senn-at-chicago-lake-view@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Chicago Lake View 60\, Chicago Senn 25
+DESCRIPTION:Chicago Senn at Chicago Lake View https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-16-chicago-senn-at-chicago-lake-view
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-chi
+ cago-senn-at-chicago-lake-view
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-chicago-lake-view-at-waukegan@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Waukegan 70\, Chicago Lake View 36
+DESCRIPTION:Chicago Lake View vs. Waukegan https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-19-chicago-lake-view-at-waukegan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
+ cago-lake-view-at-waukegan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-antioch-at-chicago-lake-view@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Chicago Lake View 59\, Antioch 30
+DESCRIPTION:Antioch vs. Chicago Lake View https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-21-antioch-at-chicago-lake-view
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-ant
+ ioch-at-chicago-lake-view
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-lake-view-at-joliet-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Joliet Central 45\, Chicago Lake View 19
+DESCRIPTION:Chicago Lake View vs. Joliet Central https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-22-chicago-lake-view-at-joliet-cent
+ ral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-lake-view-at-joliet-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-north-chicago-at-chicago-lake-view@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Chicago Lake View 71\, North Chicago 64
+DESCRIPTION:North Chicago vs. Chicago Lake View https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-23-north-chicago-at-chicago-lake-view
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-nor
+ th-chicago-at-chicago-lake-view
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

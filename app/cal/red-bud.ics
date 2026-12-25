@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-valmeyer-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Red Bud 60\, Valmeyer 49
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-red-bud-at-trico@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Trico 54\, Red Bud 35
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-steeleville-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Red Bud 56\, Steeleville 44
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-red-bud-at-waterloo-gibault@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Waterloo Gibault 48\, Red Bud 35
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-red-bud-at-carterville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Carterville 71\, Red Bud 53
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-marissa-coulterville-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Red Bud 62\, Marissa/Coulterville 59
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-east-alton-wood-river-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Red Bud 63\, East Alton-Wood River 36
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-lebanon-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Red Bud 59\, Lebanon 40
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-red-bud-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Chester 52\, Red Bud 25
@@ -134,12 +134,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-red-bud-at-waltonville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Red Bud vs. Waltonville
-DESCRIPTION:Forecast: Waltonville 93% to win\, by about 22 (projected Walto
- nville 62\, Red Bud 40). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Waltonville 93% to win\, by about 23 (projected Walto
+ nville 62\, Red Bud 39). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-26-red-bud-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-red
  -bud-at-waltonville
@@ -147,12 +147,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-carlyle-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Carlyle at Red Bud
 DESCRIPTION:Forecast: Carlyle 76% to win\, by about 10 (projected Red Bud 4
- 8\, Carlyle 58). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 8\, Carlyle 59). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-05-carlyle-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-car
  lyle-at-red-bud
@@ -160,12 +160,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-red-bud-at-sparta@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Red Bud at Sparta
 DESCRIPTION:Forecast: Sparta 99% to win\, by about 38 (projected Sparta 75\
- , Red Bud 38). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ , Red Bud 38). Ratings through Dec. 23. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-08-red-bud-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-red
  -bud-at-sparta
@@ -173,12 +173,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-carlyle-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Carlyle at Red Bud
 DESCRIPTION:Forecast: Carlyle 76% to win\, by about 10 (projected Red Bud 4
- 8\, Carlyle 58). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 8\, Carlyle 59). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-12-carlyle-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-car
  lyle-at-red-bud
@@ -186,12 +186,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-dupo-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Dupo at Red Bud
 DESCRIPTION:Forecast: Red Bud 96% to win\, by about 28 (projected Red Bud 6
- 6\, Dupo 37). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ 6\, Dupo 37). Ratings through Dec. 23. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-12-dupo-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-dup
  o-at-red-bud
@@ -199,12 +199,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-red-bud-at-okawville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Red Bud at Okawville
 DESCRIPTION:Forecast: Okawville 88% to win\, by about 18 (projected Okawvil
- le 62\, Red Bud 45). Ratings through Dec. 22. https://aaronneallucas.githu
+ le 62\, Red Bud 45). Ratings through Dec. 23. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-15-red-bud-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-red
  -bud-at-okawville
@@ -212,12 +212,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-red-bud-at-steeleville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Red Bud at Steeleville
 DESCRIPTION:Forecast: Red Bud 70% to win\, by about 7 (projected Steelevill
- e 48\, Red Bud 55). Ratings through Dec. 22. https://aaronneallucas.github
+ e 48\, Red Bud 55). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-16-red-bud-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-red
  -bud-at-steeleville
@@ -225,12 +225,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-red-bud-at-du-quoin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Red Bud at Du Quoin
 DESCRIPTION:Forecast: Du Quoin 89% to win\, by about 18 (projected Du Quoin
-  65\, Red Bud 48). Ratings through Dec. 22. https://aaronneallucas.github.
+  66\, Red Bud 47). Ratings through Dec. 23. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-26-red-bud-at-du-quoin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-red
  -bud-at-du-quoin
@@ -238,12 +238,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-wesclin-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Wesclin at Red Bud
 DESCRIPTION:Forecast: Wesclin 97% to win\, by about 31 (projected Red Bud 3
- 8\, Wesclin 69). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 8\, Wesclin 69). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-29-wesclin-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-wes
  clin-at-red-bud
@@ -251,12 +251,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-waterloo-gibault-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Waterloo Gibault at Red Bud
-DESCRIPTION:Forecast: Waterloo Gibault 56% to win\, by about 2 (projected R
- ed Bud 48\, Waterloo Gibault 50). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Waterloo Gibault 57% to win\, by about 2 (projected R
+ ed Bud 48\, Waterloo Gibault 50). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-30-waterloo-gibault-at-r
  ed-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-wat
@@ -265,12 +265,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-okawville-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Okawville at Red Bud
 DESCRIPTION:Forecast: Okawville 86% to win\, by about 16 (projected Red Bud
-  46\, Okawville 61). Ratings through Dec. 22. https://aaronneallucas.githu
+  46\, Okawville 61). Ratings through Dec. 23. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-02-okawville-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-oka
  wville-at-red-bud
@@ -278,12 +278,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-chester-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Chester at Red Bud
 DESCRIPTION:Forecast: Chester 85% to win\, by about 15 (projected Red Bud 4
- 6\, Chester 61). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 6\, Chester 61). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-chester-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-che
  ster-at-red-bud
@@ -291,12 +291,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-red-bud-at-litchfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20270206T120000
 DTEND;TZID=America/Chicago:20270206T130030
 SUMMARY:Red Bud vs. Litchfield
-DESCRIPTION:Forecast: Litchfield 56% to win\, by about 2 (projected Litchfi
- eld 53\, Red Bud 51). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Litchfield 55% to win\, by about 2 (projected Litchfi
+ eld 53\, Red Bud 51). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-06-red-bud-at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-red
  -bud-at-litchfield
@@ -304,12 +304,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-red-bud-at-east-alton-wood-river@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Red Bud at East Alton-Wood River
-DESCRIPTION:Forecast: Red Bud 82% to win\, by about 13 (projected East Alto
- n-Wood River 44\, Red Bud 57). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Red Bud 83% to win\, by about 14 (projected East Alto
+ n-Wood River 43\, Red Bud 57). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-09-red-bud-at-east-alton-wo
  od-river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-red
@@ -318,12 +318,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-red-bud-at-carlyle@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Red Bud at Carlyle
-DESCRIPTION:Forecast: Carlyle 80% to win\, by about 12 (projected Carlyle 5
- 9\, Red Bud 47). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Carlyle 80% to win\, by about 12 (projected Carlyle 6
+ 0\, Red Bud 47). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-12-red-bud-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-red
  -bud-at-carlyle
@@ -331,12 +331,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-sparta-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Sparta at Red Bud
 DESCRIPTION:Forecast: Sparta 98% to win\, by about 36 (projected Red Bud 39
- \, Sparta 74). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+ \, Sparta 74). Ratings through Dec. 23. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-02-16-sparta-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-spa
  rta-at-red-bud
@@ -344,12 +344,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-red-bud-at-wesclin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Red Bud at Wesclin
 DESCRIPTION:Forecast: Wesclin 98% to win\, by about 33 (projected Wesclin 7
- 0\, Red Bud 37). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 0\, Red Bud 37). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-19-red-bud-at-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-red
  -bud-at-wesclin

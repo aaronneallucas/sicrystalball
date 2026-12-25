@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Bulls Prep basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-bulls-prep-at-new-trier@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: New Trier 76\, Chicago Bulls Prep 20
+DESCRIPTION:Chicago Bulls Prep vs. New Trier https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-23-chicago-bulls-prep-at-new-trier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-bulls-prep-at-new-trier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-bulls-prep-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Loyola 74\, Chicago Bulls Prep 44
+DESCRIPTION:Chicago Bulls Prep vs. Loyola https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-chicago-bulls-prep-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-bulls-prep-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-bulls-prep-at-lake-zurich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Lake Zurich 58\, Chicago Bulls Prep 50
+DESCRIPTION:Chicago Bulls Prep vs. Lake Zurich https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-28-chicago-bulls-prep-at-lake-zurich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-bulls-prep-at-lake-zurich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-uic-prep-at-chicago-bulls-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Bulls Prep 59\, Chicago UIC Prep 57 (OT)
+DESCRIPTION:Chicago UIC Prep at Chicago Bulls Prep https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-03-chicago-uic-prep-at-chicago-bu
+ lls-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-uic-prep-at-chicago-bulls-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-chicago-rauner-at-chicago-bulls-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Chicago Bulls Prep 81\, Chicago Rauner 79
+DESCRIPTION:Chicago Rauner at Chicago Bulls Prep https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-07-chicago-rauner-at-chicago-bulls-
+ prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-chi
+ cago-rauner-at-chicago-bulls-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-bulls-prep-at-evanston@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Evanston 81\, Chicago Bulls Prep 38
+DESCRIPTION:Chicago Bulls Prep at Evanston https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-08-chicago-bulls-prep-at-evanston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-bulls-prep-at-evanston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-noble-academy-at-chicago-bulls-prep@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Chicago Bulls Prep 76\, Chicago Noble Academy 72
+DESCRIPTION:Chicago Noble Academy at Chicago Bulls Prep https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-12-chicago-noble-academy-at-
+ chicago-bulls-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-noble-academy-at-chicago-bulls-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-bulls-prep-at-maine-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Maine South 64\, Chicago Bulls Prep 31
+DESCRIPTION:Chicago Bulls Prep at Maine South https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-14-chicago-bulls-prep-at-maine-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-bulls-prep-at-maine-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-bulls-prep-at-chicago-hansberry@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Hansberry 61\, Chicago Bulls Prep 50
+DESCRIPTION:Chicago Bulls Prep at Chicago Hansberry https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-15-chicago-bulls-prep-at-chicago
+ -hansberry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-bulls-prep-at-chicago-hansberry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-bulls-prep-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Comer 70\, Chicago Bulls Prep 49
+DESCRIPTION:Chicago Bulls Prep at Chicago Comer https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-17-chicago-bulls-prep-at-chicago-com
+ er
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-bulls-prep-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-chicago-bulls-prep-at-northridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Northridge 65\, Chicago Bulls Prep 26
+DESCRIPTION:Chicago Bulls Prep at Northridge https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-19-chicago-bulls-prep-at-northridge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
+ cago-bulls-prep-at-northridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-bulls-prep-at-glenbrook-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Glenbrook South 71\, Chicago Bulls Prep 42
+DESCRIPTION:Chicago Bulls Prep at Glenbrook South https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-22-chicago-bulls-prep-at-glenbrook
+ -south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-bulls-prep-at-glenbrook-south
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

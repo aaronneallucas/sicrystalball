@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-30-steeleville-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Red Bud 56\, Steeleville 44
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-steeleville-at-carterville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Carterville 71\, Steeleville 39
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-steeleville-at-trico@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Trico 52\, Steeleville 35
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-steeleville-at-waterloo-gibault@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Waterloo Gibault 53\, Steeleville 41
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-lebanon-at-steeleville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Steeleville 62\, Lebanon 60
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-steeleville-at-new-athens@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: New Athens 56\, Steeleville 34
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-steeleville-at-okawville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Okawville 73\, Steeleville 55
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-steeleville-at-marissa-coulterville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Marissa/Coulterville 47\, Steeleville 35
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-16-steeleville-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Final: Steeleville 65\, Dupo 47
@@ -135,12 +135,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-steeleville-at-sparta@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T160000
 DTEND;TZID=America/Chicago:20261228T170030
 SUMMARY:Steeleville vs. Sparta
-DESCRIPTION:Forecast: Sparta 99% to win\, by about 45 (projected Sparta 79\
- , Steeleville 35). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Sparta 99% to win\, by about 45 (projected Sparta 80\
+ , Steeleville 35). Ratings through Dec. 23. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2026-12-28-steeleville-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ste
  eleville-at-sparta
@@ -148,12 +148,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-02-steeleville-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Steeleville at Chester
 DESCRIPTION:Forecast: Chester 95% to win\, by about 25 (projected Chester 6
- 7\, Steeleville 42). Ratings through Dec. 22. https://aaronneallucas.githu
+ 7\, Steeleville 42). Ratings through Dec. 23. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-02-steeleville-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-ste
  eleville-at-chester
@@ -161,12 +161,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-valmeyer-at-steeleville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Valmeyer at Steeleville
 DESCRIPTION:Forecast: Steeleville 59% to win\, by about 3 (projected Steele
- ville 55\, Valmeyer 52). Ratings through Dec. 22. https://aaronneallucas.g
+ ville 56\, Valmeyer 52). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-05-valmeyer-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-val
  meyer-at-steeleville
@@ -174,12 +174,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-steeleville-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Steeleville at Centralia CORL
-DESCRIPTION:Forecast: Centralia CORL 55% to win\, by about 2 (projected Cen
- tralia CORL 51\, Steeleville 49). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Centralia CORL 56% to win\, by about 2 (projected Cen
+ tralia CORL 51\, Steeleville 49). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-08-steeleville-at-centra
  lia-corl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ste
@@ -188,12 +188,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-steeleville-at-waterloo-gibault@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Steeleville at Waterloo Gibault
-DESCRIPTION:Forecast: Waterloo Gibault 81% to win\, by about 12 (projected 
- Waterloo Gibault 56\, Steeleville 43). Ratings through Dec. 22. https://aa
+DESCRIPTION:Forecast: Waterloo Gibault 81% to win\, by about 13 (projected 
+ Waterloo Gibault 56\, Steeleville 43). Ratings through Dec. 23. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-01-15-steeleville-at-w
  aterloo-gibault
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-ste
@@ -202,12 +202,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-red-bud-at-steeleville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Red Bud at Steeleville
 DESCRIPTION:Forecast: Red Bud 70% to win\, by about 7 (projected Steelevill
- e 48\, Red Bud 55). Ratings through Dec. 22. https://aaronneallucas.github
+ e 48\, Red Bud 55). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-16-red-bud-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-red
  -bud-at-steeleville
@@ -215,12 +215,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-lebanon-at-steeleville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Lebanon at Steeleville
 DESCRIPTION:Forecast: Steeleville 72% to win\, by about 8 (projected Steele
- ville 58\, Lebanon 49). Ratings through Dec. 22. https://aaronneallucas.gi
+ ville 58\, Lebanon 49). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-26-lebanon-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-leb
  anon-at-steeleville
@@ -228,12 +228,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-steeleville-at-new-athens@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Steeleville at New Athens
-DESCRIPTION:Forecast: New Athens 91% to win\, by about 20 (projected New At
- hens 61\, Steeleville 42). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: New Athens 90% to win\, by about 20 (projected New At
+ hens 62\, Steeleville 43). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-29-steeleville-at-new-athens
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-ste
  eleville-at-new-athens
@@ -241,25 +241,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-christopher-at-steeleville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Christopher at Steeleville
-DESCRIPTION:Forecast: Steeleville 74% to win\, by about 9 (projected Steele
- ville 53\, Christopher 44). Ratings through Dec. 22. https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2027-01-30-christopher-at-steeleville
+DESCRIPTION:Forecast: Steeleville 75% to win\, by about 10 (projected Steel
+ eville 53\, Christopher 43). Ratings through Dec. 23. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-30-christopher-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-chr
  istopher-at-steeleville
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-cobden-at-steeleville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Cobden at Steeleville
-DESCRIPTION:Forecast: Steeleville 57% to win\, by about 2 (projected Steele
- ville 52\, Cobden 50). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Steeleville 56% to win\, by about 2 (projected Steele
+ ville 52\, Cobden 50). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-02-cobden-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cob
  den-at-steeleville
@@ -267,12 +267,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-steeleville-at-valmeyer@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Steeleville at Valmeyer
 DESCRIPTION:Forecast: Steeleville 54% to win\, by about 1 (projected Valmey
- er 53\, Steeleville 54). Ratings through Dec. 22. https://aaronneallucas.g
+ er 53\, Steeleville 55). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-05-steeleville-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-ste
  eleville-at-valmeyer
@@ -280,12 +280,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-trico-at-steeleville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Trico at Steeleville
 DESCRIPTION:Forecast: Trico 90% to win\, by about 19 (projected Steeleville
-  41\, Trico 60). Ratings through Dec. 22. https://aaronneallucas.github.io
+  41\, Trico 60). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-06-trico-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-tri
  co-at-steeleville
@@ -293,12 +293,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-08-cobden-at-steeleville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Cobden at Steeleville
-DESCRIPTION:Forecast: Steeleville 57% to win\, by about 2 (projected Steele
- ville 52\, Cobden 50). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Steeleville 56% to win\, by about 2 (projected Steele
+ ville 52\, Cobden 50). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-08-cobden-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-cob
  den-at-steeleville
@@ -306,25 +306,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-steeleville-at-sparta@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Steeleville at Sparta
-DESCRIPTION:Forecast: Sparta 99% to win\, by about 46 (projected Sparta 80\
- , Steeleville 34). Ratings through Dec. 22. https://aaronneallucas.github.
- io/sicrystalball/app/#game-2027-02-09-steeleville-at-sparta
+DESCRIPTION:Forecast: Sparta 100% to win\, by about 46 (projected Sparta 80
+ \, Steeleville 34). Ratings through Dec. 23. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-09-steeleville-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ste
  eleville-at-sparta
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-marissa-coulterville-at-steeleville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Marissa/Coulterville at Steeleville
-DESCRIPTION:Forecast: Marissa/Coulterville 51% to win\, by about 0 (project
- ed Steeleville 52\, Marissa/Coulterville 53). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: Marissa/Coulterville 50% to win\, by about 0 (project
+ ed Steeleville 52\, Marissa/Coulterville 53). Ratings through Dec. 23. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-marissa-c
  oulterville-at-steeleville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
@@ -333,12 +333,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-steeleville-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Steeleville vs. Dupo
 DESCRIPTION:Forecast: Steeleville 90% to win\, by about 19 (projected Dupo 
- 42\, Steeleville 61). Ratings through Dec. 22. https://aaronneallucas.gith
+ 42\, Steeleville 61). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-16-steeleville-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-ste
  eleville-at-dupo

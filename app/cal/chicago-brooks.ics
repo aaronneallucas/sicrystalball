@@ -25,15 +25,114 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-chicago-lake-view-at-chicago-brooks@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Brooks 74\, Chicago Lake View 41
+DESCRIPTION:Chicago Lake View vs. Chicago Brooks https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-24-chicago-lake-view-at-chicago-bro
+ oks
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-lake-view-at-chicago-brooks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-brooks-at-chicago-marist@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Marist 61\, Chicago Brooks 46
+DESCRIPTION:Chicago Brooks vs. Chicago Marist https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-27-chicago-brooks-at-chicago-marist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-brooks-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-brooks-at-chicago-perspectives-lt@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Perspectives-LT 66\, Chicago Brooks 43
+DESCRIPTION:Chicago Brooks vs. Chicago Perspectives-LT https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-28-chicago-brooks-at-chicago-
+ perspectives-lt
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-brooks-at-chicago-perspectives-lt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-chicago-washington-at-chicago-brooks@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Chicago Brooks 84\, Chicago Washington 31
+DESCRIPTION:Chicago Washington at Chicago Brooks https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-30-chicago-washington-at-chicago-br
+ ooks
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-chi
+ cago-washington-at-chicago-brooks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-brooks-at-chicago-marist@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Marist 53\, Chicago Brooks 49
+DESCRIPTION:Chicago Brooks at Chicago Marist https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-01-chicago-brooks-at-chicago-marist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-brooks-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-farragut-at-chicago-brooks@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Brooks 47\, Chicago Farragut 29
+DESCRIPTION:Chicago Farragut at Chicago Brooks https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-08-chicago-farragut-at-chicago-brooks
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-farragut-at-chicago-brooks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-brooks-at-rich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Rich 44\, Chicago Brooks 41
+DESCRIPTION:Chicago Brooks vs. Rich https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-12-chicago-brooks-at-rich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-brooks-at-rich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-brooks-at-dunbar@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Dunbar 62\, Chicago Brooks 54
+DESCRIPTION:Chicago Brooks at Dunbar https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-chicago-brooks-at-dunbar
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-brooks-at-dunbar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-28-chicago-brooks-at-richland-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T180000
 DTEND;TZID=America/Chicago:20261228T190030
 SUMMARY:Chicago Brooks vs. Richland County
-DESCRIPTION:Forecast: Chicago Brooks 71% to win\, by about 8 (projected Ric
- hland County 51\, Chicago Brooks 58). Ratings through Dec. 22. https://aar
- onneallucas.github.io/sicrystalball/app/#game-2026-12-28-chicago-brooks-at
- -richland-county
+DESCRIPTION:Forecast: Chicago Brooks 92% to win\, by about 22 (projected Ri
+ chland County 43\, Chicago Brooks 64). Ratings through Dec. 23. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chicago-brooks-a
+ t-richland-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
  cago-brooks-at-richland-county
 TRANSP:TRANSPARENT

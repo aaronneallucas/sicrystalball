@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaneland basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-kaneland-at-hampshire@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Hampshire 62\, Kaneland 36
+DESCRIPTION:Kaneland vs. Hampshire https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-kaneland-at-hampshire
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-kan
+ eland-at-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-elgin-at-kaneland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Kaneland 57\, Elgin 36
+DESCRIPTION:Elgin vs. Kaneland https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-27-elgin-at-kaneland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-elg
+ in-at-kaneland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-kaneland-at-mendota@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Mendota 69\, Kaneland 57
+DESCRIPTION:Kaneland at Mendota https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-01-kaneland-at-mendota
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-kan
+ eland-at-mendota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-kaneland-at-rochelle@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Rochelle 77\, Kaneland 61
+DESCRIPTION:Kaneland at Rochelle https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-04-kaneland-at-rochelle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-kan
+ eland-at-rochelle
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-kaneland-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Sycamore 51\, Kaneland 50
+DESCRIPTION:Kaneland at Sycamore https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-11-kaneland-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-kan
+ eland-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-st-edward-at-kaneland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Kaneland 79\, St. Edward 23
+DESCRIPTION:St. Edward at Kaneland https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-12-st-edward-at-kaneland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-st-
+ edward-at-kaneland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-plano-at-kaneland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Kaneland 81\, Plano 68
+DESCRIPTION:Plano at Kaneland https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-18-plano-at-kaneland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pla
+ no-at-kaneland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-hinsdale-south-at-kaneland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Kaneland 65\, Hinsdale South 59
+DESCRIPTION:Hinsdale South at Kaneland https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-19-hinsdale-south-at-kaneland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-hin
+ sdale-south-at-kaneland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-kaneland-at-wheaton-warrenville-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Wheaton-Warrenville South 66\, Kaneland 45
+DESCRIPTION:Kaneland at Wheaton-Warrenville South https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-22-kaneland-at-wheaton-warrenville
+ -south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-kan
+ eland-at-wheaton-warrenville-south
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

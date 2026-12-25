@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Momence basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-momence-at-gardner-south-wilmington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Gardner-South Wilmington 60\, Momence 43
+DESCRIPTION:Momence vs. Gardner-South Wilmington https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-23-momence-at-gardner-south-wilming
+ ton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mom
+ ence-at-gardner-south-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-grant-park-at-momence@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Momence 51\, Grant Park 20
+DESCRIPTION:Grant Park vs. Momence https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-24-grant-park-at-momence
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-gra
+ nt-park-at-momence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-momence-at-streator-woodland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Streator Woodland 49\, Momence 28
+DESCRIPTION:Momence vs. Streator Woodland https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-28-momence-at-streator-woodland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mom
+ ence-at-streator-woodland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-momence-at-tri-point@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Tri-Point 54\, Momence 34
+DESCRIPTION:Momence at Tri-Point https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-04-momence-at-tri-point
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mom
+ ence-at-tri-point
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-momence-at-warren@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Warren 70\, Momence 31
+DESCRIPTION:Momence at Warren https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-05-momence-at-warren
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mom
+ ence-at-warren
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-momence-at-warren-ill@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Warren (Ill.) 70\, Momence 31
+DESCRIPTION:Momence vs. Warren (Ill.) https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-05-momence-at-warren-ill
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mom
+ ence-at-warren-ill
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-momence-at-st-anne@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: St. Anne 62\, Momence 36
+DESCRIPTION:Momence at St. Anne https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-08-momence-at-st-anne
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-mom
+ ence-at-st-anne
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-momence-at-urbana-u-high@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Urbana U-High 29\, Momence 25
+DESCRIPTION:Momence at Urbana U-High https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-11-momence-at-urbana-u-high
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mom
+ ence-at-urbana-u-high
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-momence-at-hope-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Hope Christian 61\, Momence 47
+DESCRIPTION:Momence at Hope Christian https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-14-momence-at-hope-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-mom
+ ence-at-hope-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-momence-at-clifton-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Clifton Central 71\, Momence 35
+DESCRIPTION:Momence at Clifton Central https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-15-momence-at-clifton-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-mom
+ ence-at-clifton-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-momence-at-wilmington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Wilmington 56\, Momence 41
+DESCRIPTION:Momence at Wilmington https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-16-momence-at-wilmington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-mom
+ ence-at-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

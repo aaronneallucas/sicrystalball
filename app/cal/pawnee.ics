@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-25-gillespie-at-pawnee@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Pawnee 61\, Gillespie 19
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-madison-at-pawnee@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Pawnee 54\, Madison 53
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-pana-at-pawnee@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Pawnee 61\, Pana 54
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-pawnee-at-north-mac@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: North Mac 57\, Pawnee 56
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-carlinville-at-pawnee@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Pawnee 63\, Carlinville 51
@@ -86,12 +86,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-pawnee-at-bunker-hill@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Pawnee at Bunker Hill
 DESCRIPTION:Forecast: Bunker Hill 50% to win\, by about 0 (projected Bunker
-  Hill 50\, Pawnee 50). Ratings through Dec. 22. https://aaronneallucas.git
+  Hill 50\, Pawnee 50). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-08-pawnee-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-paw
  nee-at-bunker-hill
@@ -99,12 +99,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-pawnee-at-nokomis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Pawnee at Nokomis
 DESCRIPTION:Forecast: Pawnee 64% to win\, by about 5 (projected Nokomis 50\
- , Pawnee 55). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ , Pawnee 55). Ratings through Dec. 23. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-02-09-pawnee-at-nokomis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-paw
  nee-at-nokomis

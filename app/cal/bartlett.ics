@@ -1,0 +1,195 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bartlett basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-bartlett-at-batavia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Batavia 43\, Bartlett 40
+DESCRIPTION:Bartlett vs. Batavia https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-23-bartlett-at-batavia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-bar
+ tlett-at-batavia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-maine-east-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Bartlett 78\, Maine East 70
+DESCRIPTION:Maine East vs. Bartlett https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-24-maine-east-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-mai
+ ne-east-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-imsa-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Bartlett 57\, IMSA 54
+DESCRIPTION:IMSA vs. Bartlett https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-27-imsa-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ims
+ a-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-naperville-central-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Bartlett 56\, Naperville Central 49
+DESCRIPTION:Naperville Central vs. Bartlett https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-28-naperville-central-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-nap
+ erville-central-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-bartlett-at-geneva@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Geneva 77\, Bartlett 64
+DESCRIPTION:Bartlett at Geneva https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-01-bartlett-at-geneva
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-bar
+ tlett-at-geneva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-streamwood-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Bartlett 66\, Streamwood 27
+DESCRIPTION:Streamwood at Bartlett https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-04-streamwood-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-str
+ eamwood-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-elgin-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Bartlett 61\, Elgin 35
+DESCRIPTION:Elgin at Bartlett https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-08-elgin-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-elg
+ in-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-east-aurora-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Bartlett 50\, East Aurora 35
+DESCRIPTION:East Aurora at Bartlett https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-11-east-aurora-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-eas
+ t-aurora-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-ridgewood-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Bartlett 74\, Ridgewood 70 (OT)
+DESCRIPTION:Ridgewood at Bartlett https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-15-ridgewood-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-rid
+ gewood-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-bartlett-at-south-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: South Elgin 38\, Bartlett 37
+DESCRIPTION:Bartlett at South Elgin https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-18-bartlett-at-south-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-bar
+ tlett-at-south-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-barrington-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Bartlett 70\, Barrington 68
+DESCRIPTION:Barrington vs. Bartlett https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-19-barrington-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-bar
+ rington-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-bartlett-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Crystal Lake South 71\, Bartlett 49
+DESCRIPTION:Bartlett vs. Crystal Lake South https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-21-bartlett-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-bar
+ tlett-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-lakes-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Bartlett 74\, Lakes 65
+DESCRIPTION:Lakes vs. Bartlett https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-22-lakes-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-lak
+ es-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-bartlett-at-chicago-de-la-salle@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Chicago De La Salle 64\, Bartlett 53
+DESCRIPTION:Bartlett vs. Chicago De La Salle https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-23-bartlett-at-chicago-de-la-salle
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-bar
+ tlett-at-chicago-de-la-salle
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

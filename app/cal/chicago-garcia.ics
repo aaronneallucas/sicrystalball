@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Garcia basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-garcia-at-chicago-ellison@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Ellison 68\, Chicago Garcia 20
+DESCRIPTION:Chicago Garcia at Chicago Ellison https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-chicago-garcia-at-chicago-ellison
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-garcia-at-chicago-ellison
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-garcia-at-chicago-south-shore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago South Shore 52\, Chicago Garcia 15
+DESCRIPTION:Chicago Garcia vs. Chicago South Shore https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-11-24-chicago-garcia-at-chicago-sout
+ h-shore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-garcia-at-chicago-south-shore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-hirsch-at-chicago-garcia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Garcia 48\, Chicago Hirsch 36
+DESCRIPTION:Chicago Hirsch at Chicago Garcia https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-08-chicago-hirsch-at-chicago-garcia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-hirsch-at-chicago-garcia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-garcia-at-chicago-excel-englewood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Chicago Excel-Englewood 64\, Chicago Garcia 38
+DESCRIPTION:Chicago Garcia at Chicago Excel-Englewood https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-14-chicago-garcia-at-chicago-e
+ xcel-englewood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-garcia-at-chicago-excel-englewood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-garcia-at-chicago-vocational@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Vocational 92\, Chicago Garcia 21
+DESCRIPTION:Chicago Garcia at Chicago Vocational https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-17-chicago-garcia-at-chicago-vocati
+ onal
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-garcia-at-chicago-vocational
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

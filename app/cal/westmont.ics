@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Westmont basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-westmont-at-timothy-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Timothy Christian 66\, Westmont 20
+DESCRIPTION:Westmont vs. Timothy Christian https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-24-westmont-at-timothy-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wes
+ tmont-at-timothy-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-westmont-at-universal@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Universal 73\, Westmont 57
+DESCRIPTION:Westmont at Universal https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-30-westmont-at-universal
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-wes
+ tmont-at-universal
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-westmont-at-chicago-holy-trinity@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Chicago Holy Trinity 47\, Westmont 33
+DESCRIPTION:Westmont at Chicago Holy Trinity https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-04-westmont-at-chicago-holy-trinity
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-wes
+ tmont-at-chicago-holy-trinity
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-westmont-at-islamic-foundation@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Islamic Foundation 57\, Westmont 54
+DESCRIPTION:Westmont at Islamic Foundation https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-07-westmont-at-islamic-foundation
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-wes
+ tmont-at-islamic-foundation
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-westmont-at-skokie-ida-crown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Skokie Ida Crown 68\, Westmont 20
+DESCRIPTION:Westmont at Skokie Ida Crown https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-09-westmont-at-skokie-ida-crown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-wes
+ tmont-at-skokie-ida-crown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-westmont-at-imsa@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: IMSA 53\, Westmont 48
+DESCRIPTION:Westmont at IMSA https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-12-westmont-at-imsa
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wes
+ tmont-at-imsa
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

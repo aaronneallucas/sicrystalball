@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-dupo-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Centralia CORL 62\, Dupo 37
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-st-louis-mo-soldan-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Centralia CORL 56\, St. Louis (MO.) Soldan 45
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-freeburg-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Freeburg 46\, Centralia CORL 16
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-centralia-corl-at-patoka-odin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Patoka/Odin 46\, Centralia CORL 35
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-sandoval-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Centralia CORL 54\, Sandoval 47
@@ -88,7 +88,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-edwardsville-metro-east-lutheran-at-centralia-corl@sicr
  ystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Centralia CORL 55\, Edwardsville Metro-East Lutheran 34
@@ -101,7 +101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-centralia-corl-at-maryville-christian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Maryville Christian 63\, Centralia CORL 31
@@ -115,7 +115,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-centralia-corl-at-glen-carbon-father-mcgivney@sicrystal
  ball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Glen Carbon Father McGivney 52\, Centralia CORL 48
@@ -128,7 +128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-centralia-corl-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261219T093000
 DTEND;TZID=America/Chicago:20261219T103030
 SUMMARY:Final: Neoga 67\, Centralia CORL 47
@@ -140,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-centralia-corl-at-belleville-althoff@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Belleville Althoff 78\, Centralia CORL 35
@@ -153,12 +153,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-breese-central-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Breese Central vs. Centralia CORL
 DESCRIPTION:Forecast: Breese Central 99% to win\, by about 41 (projected Ce
- ntralia CORL 29\, Breese Central 70). Ratings through Dec. 22. https://aar
+ ntralia CORL 29\, Breese Central 70). Ratings through Dec. 23. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2026-12-28-breese-central-at
  -centralia-corl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-bre
@@ -167,12 +167,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-centralia-corl-at-orchard-farm-mo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Centralia CORL vs. Orchard Farm (MO.)
-DESCRIPTION:Forecast: Orchard Farm (MO.) 99% to win\, by about 39 (projecte
- d Orchard Farm (MO.) 71\, Centralia CORL 32). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: Orchard Farm (MO.) 99% to win\, by about 38 (projecte
+ d Orchard Farm (MO.) 71\, Centralia CORL 33). Ratings through Dec. 23. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-centralia
  -corl-at-orchard-farm-mo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cen
@@ -181,12 +181,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-centralia-corl-at-south-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Centralia CORL at South Central
-DESCRIPTION:Forecast: South Central 62% to win\, by about 4 (projected Sout
- h Central 53\, Centralia CORL 49). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: South Central 63% to win\, by about 4 (projected Sout
+ h Central 54\, Centralia CORL 49). Ratings through Dec. 23. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-05-centralia-corl-at-so
  uth-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-cen
@@ -195,12 +195,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-06-centralia-corl-at-nokomis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Centralia CORL at Nokomis
-DESCRIPTION:Forecast: Nokomis 81% to win\, by about 13 (projected Nokomis 5
- 7\, Centralia CORL 44). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Nokomis 80% to win\, by about 12 (projected Nokomis 5
+ 7\, Centralia CORL 44). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-06-centralia-corl-at-nokomis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-cen
  tralia-corl-at-nokomis
@@ -208,12 +208,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-steeleville-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Steeleville at Centralia CORL
-DESCRIPTION:Forecast: Centralia CORL 55% to win\, by about 2 (projected Cen
- tralia CORL 51\, Steeleville 49). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Centralia CORL 56% to win\, by about 2 (projected Cen
+ tralia CORL 51\, Steeleville 49). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-08-steeleville-at-centra
  lia-corl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ste
@@ -222,12 +222,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-alton-marquette-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Alton Marquette at Centralia CORL
 DESCRIPTION:Forecast: Alton Marquette 98% to win\, by about 34 (projected C
- entralia CORL 34\, Alton Marquette 68). Ratings through Dec. 22. https://a
+ entralia CORL 34\, Alton Marquette 69). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-12-alton-marquette
  -at-centralia-corl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-alt
@@ -237,13 +237,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-centralia-corl-at-edwardsville-metro-east-lutheran@sicr
  ystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Centralia CORL at Edwardsville Metro-East Lutheran
-DESCRIPTION:Forecast: Centralia CORL 71% to win\, by about 8 (projected Edw
+DESCRIPTION:Forecast: Centralia CORL 72% to win\, by about 8 (projected Edw
  ardsville Metro-East Lutheran 49\, Centralia CORL 57). Ratings through Dec
- . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-
+ . 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-
  centralia-corl-at-edwardsville-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cen
  tralia-corl-at-edwardsville-metro-east-lutheran
@@ -251,12 +251,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-centralia-corl-at-mulberry-grove@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Centralia CORL at Mulberry Grove
 DESCRIPTION:Forecast: Centralia CORL 94% to win\, by about 24 (projected Mu
- lberry Grove 39\, Centralia CORL 63). Ratings through Dec. 22. https://aar
+ lberry Grove 39\, Centralia CORL 63). Ratings through Dec. 23. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-26-centralia-corl-at
  -mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cen
@@ -265,12 +265,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-centralia-corl-at-marissa-coulterville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Centralia CORL at Marissa/Coulterville
-DESCRIPTION:Forecast: Marissa/Coulterville 54% to win\, by about 2 (project
- ed Marissa/Coulterville 52\, Centralia CORL 50). Ratings through Dec. 22. 
+DESCRIPTION:Forecast: Marissa/Coulterville 53% to win\, by about 1 (project
+ ed Marissa/Coulterville 52\, Centralia CORL 50). Ratings through Dec. 23. 
  https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-centra
  lia-corl-at-marissa-coulterville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-cen
@@ -279,12 +279,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-maryville-christian-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Maryville Christian at Centralia CORL
 DESCRIPTION:Forecast: Maryville Christian 94% to win\, by about 23 (project
- ed Centralia CORL 38\, Maryville Christian 61). Ratings through Dec. 22. h
+ ed Centralia CORL 38\, Maryville Christian 61). Ratings through Dec. 23. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-maryvil
  le-christian-at-centralia-corl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mar
@@ -293,12 +293,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-belleville-althoff-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Belleville Althoff at Centralia CORL
-DESCRIPTION:Forecast: Belleville Althoff 98% to win\, by about 33 (projecte
- d Centralia CORL 36\, Belleville Althoff 69). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: Belleville Althoff 98% to win\, by about 34 (projecte
+ d Centralia CORL 36\, Belleville Althoff 69). Ratings through Dec. 23. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-bellevill
  e-althoff-at-centralia-corl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-bel
@@ -307,12 +307,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-new-athens-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:New Athens at Centralia CORL
-DESCRIPTION:Forecast: New Athens 87% to win\, by about 17 (projected Centra
- lia CORL 41\, New Athens 58). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: New Athens 87% to win\, by about 16 (projected Centra
+ lia CORL 43\, New Athens 59). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-06-new-athens-at-centralia-c
  orl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-new
@@ -322,13 +322,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-glen-carbon-father-mcgivney-at-centralia-corl@sicrystal
  ball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Glen Carbon Father McGivney at Centralia CORL
-DESCRIPTION:Forecast: Glen Carbon Father McGivney 62% to win\, by about 4 (
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 60% to win\, by about 4 (
  projected Centralia CORL 50\, Glen Carbon Father McGivney 54). Ratings thr
- ough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-202
+ ough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-202
  7-02-09-glen-carbon-father-mcgivney-at-centralia-corl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-gle
  n-carbon-father-mcgivney-at-centralia-corl
@@ -336,12 +336,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-centralia-corl-at-alton-marquette@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Centralia CORL at Alton Marquette
 DESCRIPTION:Forecast: Alton Marquette 98% to win\, by about 36 (projected A
- lton Marquette 69\, Centralia CORL 33). Ratings through Dec. 22. https://a
+ lton Marquette 70\, Centralia CORL 33). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-02-12-centralia-corl-
  at-alton-marquette
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-cen
@@ -350,12 +350,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-wayne-city-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Wayne City at Centralia CORL
-DESCRIPTION:Forecast: Wayne City 79% to win\, by about 11 (projected Centra
- lia CORL 46\, Wayne City 57). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Wayne City 80% to win\, by about 12 (projected Centra
+ lia CORL 46\, Wayne City 58). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-16-wayne-city-at-centralia-c
  orl
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-way

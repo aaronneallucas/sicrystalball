@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Sullivan basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-sullivan-at-chicago-disney@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Disney 71\, Chicago Sullivan 46
+DESCRIPTION:Chicago Sullivan at Chicago Disney https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-01-chicago-sullivan-at-chicago-disney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-sullivan-at-chicago-disney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-sullivan-at-chicago-von-steuben@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Von Steuben 70\, Chicago Sullivan 34
+DESCRIPTION:Chicago Sullivan at Chicago Von Steuben https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-03-chicago-sullivan-at-chicago-v
+ on-steuben
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-sullivan-at-chicago-von-steuben
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-chicago-sullivan-at-thornwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Thornwood 116\, Chicago Sullivan 21
+DESCRIPTION:Chicago Sullivan at Thornwood https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-04-chicago-sullivan-at-thornwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
+ cago-sullivan-at-thornwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-alcott-at-chicago-sullivan@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Sullivan 46\, Chicago Alcott 43
+DESCRIPTION:Chicago Alcott at Chicago Sullivan https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-08-chicago-alcott-at-chicago-sullivan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-alcott-at-chicago-sullivan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-sullivan-at-chicago-senn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Chicago Senn 77\, Chicago Sullivan 41
+DESCRIPTION:Chicago Sullivan at Chicago Senn https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-14-chicago-sullivan-at-chicago-senn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-sullivan-at-chicago-senn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-sullivan-at-chicago-mather@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Mather 91\, Chicago Sullivan 46
+DESCRIPTION:Chicago Sullivan at Chicago Mather https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-17-chicago-sullivan-at-chicago-mather
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-sullivan-at-chicago-mather
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

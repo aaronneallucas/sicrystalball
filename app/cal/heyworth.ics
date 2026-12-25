@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-argenta-oreana-at-heyworth@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Heyworth 69\, Argenta-Oreana 29
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-fisher-at-heyworth@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Heyworth 62\, Fisher 44
@@ -50,10 +50,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-heyworth-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Warrensburg-Latham 62\, Heyworth 29
+SUMMARY:Final: Warrensburg-Latham 62\, Heyworth 46
 DESCRIPTION:Heyworth vs. Warrensburg-Latham https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2026-11-27-heyworth-at-warrensburg-latham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-hey
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-heyworth-at-champaign-st-thomas-more@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Champaign St. Thomas More 70\, Heyworth 54
@@ -74,8 +74,34 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-hey
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-02-bloomington-cornerstone-christian-at-heyworth@sicrystal
+ ball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Heyworth 62\, Bloomington Cornerstone Christian 42
+DESCRIPTION:Bloomington Cornerstone Christian at Heyworth https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-02-bloomington-cornerstone
+ -christian-at-heyworth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-blo
+ omington-cornerstone-christian-at-heyworth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-roanoke-benson-at-heyworth@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Heyworth 60\, Roanoke-Benson 42
+DESCRIPTION:Roanoke-Benson at Heyworth https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-07-roanoke-benson-at-heyworth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-roa
+ noke-benson-at-heyworth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-19-heyworth-at-bunker-hill@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Bunker Hill 40\, Heyworth 38

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-champaign-centennial-at-east-peoria@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: East Peoria 59\, Champaign Centennial 28
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-dunbar-at-east-peoria@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: East Peoria 75\, Dunbar 48
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-east-peoria-at-lincoln@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: East Peoria 56\, Lincoln 28
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-east-peoria-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Belleville West 74\, East Peoria 68
@@ -74,13 +74,25 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-eas
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-05-pekin-at-east-peoria@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: East Peoria 67\, Pekin 64
+DESCRIPTION:Pekin at East Peoria https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-05-pekin-at-east-peoria
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-pek
+ in-at-east-peoria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-02-east-peoria-at-tolono-unity@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:East Peoria at Tolono Unity
-DESCRIPTION:Forecast: East Peoria 91% to win\, by about 20 (projected Tolon
- o Unity 44\, East Peoria 65). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: East Peoria 94% to win\, by about 23 (projected Tolon
+ o Unity 44\, East Peoria 67). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-01-02-east-peoria-at-tolono-uni
  ty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-eas

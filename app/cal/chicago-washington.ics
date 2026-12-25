@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Washington basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-roosevelt-at-chicago-washington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Washington 58\, Chicago Roosevelt 21
+DESCRIPTION:Chicago Roosevelt vs. Chicago Washington https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-11-23-chicago-roosevelt-at-chicago
+ -washington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-roosevelt-at-chicago-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-washington-at-blue-island-eisenhower@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Washington 47\, Blue Island Eisenhower 32
+DESCRIPTION:Chicago Washington at Blue Island Eisenhower https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-24-chicago-washington-at-bl
+ ue-island-eisenhower
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-washington-at-blue-island-eisenhower
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-chicago-washington-at-chicago-brooks@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Chicago Brooks 84\, Chicago Washington 31
+DESCRIPTION:Chicago Washington at Chicago Brooks https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-30-chicago-washington-at-chicago-br
+ ooks
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-chi
+ cago-washington-at-chicago-brooks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-washington-at-chicago-bowen@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Bowen 67\, Chicago Washington 37
+DESCRIPTION:Chicago Washington at Chicago Bowen https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-01-chicago-washington-at-chicago-bow
+ en
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-washington-at-chicago-bowen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-woodlawn-at-chicago-washington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Washington 47\, Chicago Woodlawn 40
+DESCRIPTION:Chicago Woodlawn at Chicago Washington https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-03-chicago-woodlawn-at-chicago-wa
+ shington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-woodlawn-at-chicago-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-washington-at-chicago-fenger@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Fenger 71\, Chicago Washington 60
+DESCRIPTION:Chicago Washington at Chicago Fenger https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-11-chicago-washington-at-chicago-fe
+ nger
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-washington-at-chicago-fenger
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-dusable-at-chicago-washington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Chicago Washington 71\, Chicago DuSable 66
+DESCRIPTION:Chicago DuSable at Chicago Washington https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-14-chicago-dusable-at-chicago-wash
+ ington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-dusable-at-chicago-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-carver-at-chicago-washington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Washington 63\, Chicago Carver 54
+DESCRIPTION:Chicago Carver at Chicago Washington https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-17-chicago-carver-at-chicago-washin
+ gton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-carver-at-chicago-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chicago-juarez-at-chicago-washington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Chicago Washington 64\, Chicago Juarez 40
+DESCRIPTION:Chicago Juarez at Chicago Washington https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-18-chicago-juarez-at-chicago-washin
+ gton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
+ cago-juarez-at-chicago-washington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-chicago-washington-at-chicago-comer@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Chicago Comer 61\, Chicago Washington 56
+DESCRIPTION:Chicago Washington at Chicago Comer https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-21-chicago-washington-at-chicago-com
+ er
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-chi
+ cago-washington-at-chicago-comer
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

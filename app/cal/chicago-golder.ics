@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Golder basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-back-of-the-yards-at-chicago-golder@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Golder 63\, Chicago Back of the Yards 43
+DESCRIPTION:Chicago Back of the Yards vs. Chicago Golder https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-23-chicago-back-of-the-yard
+ s-at-chicago-golder
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-back-of-the-yards-at-chicago-golder
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-golder-at-chicago-horizon-mckinley@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Horizon-McKinley 56\, Chicago Golder 30
+DESCRIPTION:Chicago Golder vs. Chicago Horizon-McKinley https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-11-24-chicago-golder-at-chicago
+ -horizon-mckinley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-golder-at-chicago-horizon-mckinley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-golder-at-chicago-johnson@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Johnson 62\, Chicago Golder 58
+DESCRIPTION:Chicago Golder at Chicago Johnson https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-03-chicago-golder-at-chicago-johnson
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-golder-at-chicago-johnson
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-golder-at-chicago-hancock@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Hancock 48\, Chicago Golder 27
+DESCRIPTION:Chicago Golder at Chicago Hancock https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-chicago-golder-at-chicago-hancock
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-golder-at-chicago-hancock
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-rowe-clark-at-chicago-golder@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Chicago Golder 49\, Chicago Rowe-Clark 16
+DESCRIPTION:Chicago Rowe-Clark at Chicago Golder https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-14-chicago-rowe-clark-at-chicago-go
+ lder
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-rowe-clark-at-chicago-golder
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-chicago-golder-at-skokie-ida-crown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Skokie Ida Crown 58\, Chicago Golder 15
+DESCRIPTION:Chicago Golder at Skokie Ida Crown https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-21-chicago-golder-at-skokie-ida-crown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-chi
+ cago-golder-at-skokie-ida-crown
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Solorio basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-kelly-at-chicago-solorio@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Solorio 56\, Chicago Kelly 27
+DESCRIPTION:Chicago Kelly at Chicago Solorio https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-03-chicago-kelly-at-chicago-solorio
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-kelly-at-chicago-solorio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-chicago-solorio-at-chicago-kennedy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Chicago Kennedy 57\, Chicago Solorio 34
+DESCRIPTION:Chicago Solorio at Chicago Kennedy https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-04-chicago-solorio-at-chicago-kennedy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
+ cago-solorio-at-chicago-kennedy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-juarez-at-chicago-solorio@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Solorio 64\, Chicago Juarez 51
+DESCRIPTION:Chicago Juarez at Chicago Solorio https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-chicago-juarez-at-chicago-solorio
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-juarez-at-chicago-solorio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-gage-park-at-chicago-solorio@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Chicago Solorio 66\, Chicago Gage Park 63
+DESCRIPTION:Chicago Gage Park at Chicago Solorio https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-14-chicago-gage-park-at-chicago-sol
+ orio
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-gage-park-at-chicago-solorio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-solorio-at-chicago-back-of-the-yards@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Back of the Yards 55\, Chicago Solorio 43
+DESCRIPTION:Chicago Solorio at Chicago Back of the Yards https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-17-chicago-solorio-at-chica
+ go-back-of-the-yards
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-solorio-at-chicago-back-of-the-yards
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

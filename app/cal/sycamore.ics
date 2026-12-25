@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sycamore basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-harlem-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Sycamore 76\, Harlem 60
+DESCRIPTION:Harlem at Sycamore https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-24-harlem-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-har
+ lem-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-burlington-central-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Burlington Central 60\, Sycamore 45
+DESCRIPTION:Burlington Central at Sycamore https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-burlington-central-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bur
+ lington-central-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-dundee-crown-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Sycamore 59\, Dundee-Crown 51
+DESCRIPTION:Dundee-Crown at Sycamore https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-28-dundee-crown-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-dun
+ dee-crown-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-north-boone-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Sycamore 68\, North Boone 50
+DESCRIPTION:North Boone at Sycamore https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-01-north-boone-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-nor
+ th-boone-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-lasalle-peru-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Sycamore 63\, LaSalle-Peru 51
+DESCRIPTION:LaSalle-Peru at Sycamore https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-04-lasalle-peru-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-las
+ alle-peru-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-belvidere-north-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Sycamore 74\, Belvidere North 38
+DESCRIPTION:Belvidere North at Sycamore https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-07-belvidere-north-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-bel
+ videre-north-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-naperville-central-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Sycamore 71\, Naperville Central 66
+DESCRIPTION:Naperville Central at Sycamore https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-09-naperville-central-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-nap
+ erville-central-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-kaneland-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Sycamore 51\, Kaneland 50
+DESCRIPTION:Kaneland at Sycamore https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-11-kaneland-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-kan
+ eland-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-sycamore-at-mendota@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Sycamore 62\, Mendota 61
+DESCRIPTION:Sycamore at Mendota https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-16-sycamore-at-mendota
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-syc
+ amore-at-mendota
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-addison-trail-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Sycamore 74\, Addison Trail 53
+DESCRIPTION:Addison Trail vs. Sycamore https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-19-addison-trail-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-add
+ ison-trail-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-st-charles-north-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Sycamore 66\, St. Charles North 61 (OT)
+DESCRIPTION:St. Charles North vs. Sycamore https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-21-st-charles-north-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-st-
+ charles-north-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-sycamore-at-hersey@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Hersey 70\, Sycamore 40
+DESCRIPTION:Sycamore vs. Hersey https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-22-sycamore-at-hersey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-syc
+ amore-at-hersey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-sycamore-at-palos-heights-shepard@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Palos Heights Shepard 71\, Sycamore 55
+DESCRIPTION:Sycamore vs. Palos Heights Shepard https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-23-sycamore-at-palos-heights-shepard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-syc
+ amore-at-palos-heights-shepard
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

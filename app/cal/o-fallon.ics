@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-o-fallon-at-st-louis-mo-miller-career-academy@sicrystal
  ball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: St. Louis (MO.) Miller Career Academy 81\, O'Fallon 79 (OT)
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-jennings-mo-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: O'Fallon 88\, Jennings (MO.) 87
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-st-louis-mo-sumner-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: O'Fallon 73\, St. Louis (MO.) Sumner 34
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-triad-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: O'Fallon 45\, Triad 41
@@ -76,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-highland-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: O'Fallon 78\, Highland 40
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-o-fallon-at-mascoutah@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Mascoutah 64\, O'Fallon 63
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-o-fallon-at-mt-vernon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Mt. Vernon 57\, O'Fallon 50
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-freeburg-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: O'Fallon 64\, Freeburg 45
@@ -124,12 +124,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-collinsville-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Collinsville at O'Fallon
-DESCRIPTION:Forecast: O'Fallon 86% to win\, by about 16 (projected O'Fallon
-  66\, Collinsville 51). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: O'Fallon 84% to win\, by about 14 (projected O'Fallon
+  66\, Collinsville 51). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-08-collinsville-at-o-fallon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-col
  linsville-at-o-fallon
@@ -137,12 +137,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-edwardsville-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Edwardsville at O'Fallon
-DESCRIPTION:Forecast: Edwardsville 81% to win\, by about 13 (projected O'Fa
- llon 49\, Edwardsville 62). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Edwardsville 81% to win\, by about 12 (projected O'Fa
+ llon 50\, Edwardsville 62). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-12-edwardsville-at-o-fallon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-edw
  ardsville-at-o-fallon
@@ -150,12 +150,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-o-fallon-at-granite-city@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:O'Fallon at Granite City
-DESCRIPTION:Forecast: Granite City 54% to win\, by about 1 (projected Grani
- te City 61\, O'Fallon 60). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Granite City 57% to win\, by about 2 (projected Grani
+ te City 62\, O'Fallon 59). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-15-o-fallon-at-granite-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-o-f
  allon-at-granite-city
@@ -163,12 +163,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-20-o-fallon-at-jerseyville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:O'Fallon at Jerseyville
-DESCRIPTION:Forecast: O'Fallon 95% to win\, by about 26 (projected Jerseyvi
- lle 44\, O'Fallon 69). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: O'Fallon 95% to win\, by about 25 (projected Jerseyvi
+ lle 44\, O'Fallon 69). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-20-o-fallon-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-o-f
  allon-at-jerseyville
@@ -176,12 +176,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-o-fallon-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:O'Fallon at East St. Louis
-DESCRIPTION:Forecast: O'Fallon 62% to win\, by about 4 (projected East St. 
- Louis 62\, O'Fallon 66). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: O'Fallon 50% to win\, by about 0 (projected East St. 
+ Louis 64\, O'Fallon 64). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-26-o-fallon-at-east-st-louis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-o-f
  allon-at-east-st-louis
@@ -189,12 +189,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-o-fallon-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:O'Fallon at Belleville West
 DESCRIPTION:Forecast: Belleville West 72% to win\, by about 8 (projected Be
- lleville West 65\, O'Fallon 57). Ratings through Dec. 22. https://aaronnea
+ lleville West 65\, O'Fallon 56). Ratings through Dec. 23. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-29-o-fallon-at-belleville
  -west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-o-f
@@ -203,25 +203,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-o-fallon-at-belleville-east@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:O'Fallon at Belleville East
-DESCRIPTION:Forecast: O'Fallon 76% to win\, by about 10 (projected Bellevil
- le East 54\, O'Fallon 64). Ratings through Dec. 22. https://aaronneallucas
- .github.io/sicrystalball/app/#game-2027-02-02-o-fallon-at-belleville-east
+DESCRIPTION:Forecast: O'Fallon 69% to win\, by about 7 (projected Bellevill
+ e East 56\, O'Fallon 63). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-02-o-fallon-at-belleville-east
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-o-f
  allon-at-belleville-east
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-04-alton-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Alton at O'Fallon
-DESCRIPTION:Forecast: O'Fallon 79% to win\, by about 12 (projected O'Fallon
-  68\, Alton 57). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: O'Fallon 78% to win\, by about 11 (projected O'Fallon
+  68\, Alton 57). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-04-alton-at-o-fallon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-alt
  on-at-o-fallon
@@ -229,12 +229,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-east-st-louis-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:East St. Louis at O'Fallon
-DESCRIPTION:Forecast: O'Fallon 67% to win\, by about 6 (projected O'Fallon 
- 67\, East St. Louis 61). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: O'Fallon 56% to win\, by about 2 (projected O'Fallon 
+ 65\, East St. Louis 63). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-09-east-st-louis-at-o-fallon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-eas
  t-st-louis-at-o-fallon
@@ -242,12 +242,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-o-fallon-at-edwardsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:O'Fallon at Edwardsville
-DESCRIPTION:Forecast: Edwardsville 84% to win\, by about 15 (projected Edwa
- rdsville 63\, O'Fallon 48). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Edwardsville 84% to win\, by about 14 (projected Edwa
+ rdsville 63\, O'Fallon 49). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-12-o-fallon-at-edwardsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-o-f
  allon-at-edwardsville
@@ -255,12 +255,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-belleville-west-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Belleville West at O'Fallon
 DESCRIPTION:Forecast: Belleville West 67% to win\, by about 6 (projected O'
- Fallon 58\, Belleville West 64). Ratings through Dec. 22. https://aaronnea
+ Fallon 57\, Belleville West 64). Ratings through Dec. 23. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-16-belleville-west-at-o-f
  allon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bel
@@ -269,13 +269,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-belleville-east-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Belleville East at O'Fallon
-DESCRIPTION:Forecast: O'Fallon 80% to win\, by about 12 (projected O'Fallon
-  65\, Belleville East 53). Ratings through Dec. 22. https://aaronneallucas
- .github.io/sicrystalball/app/#game-2027-02-19-belleville-east-at-o-fallon
+DESCRIPTION:Forecast: O'Fallon 73% to win\, by about 9 (projected O'Fallon 
+ 64\, Belleville East 55). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-02-19-belleville-east-at-o-fallon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-bel
  leville-east-at-o-fallon
 TRANSP:TRANSPARENT

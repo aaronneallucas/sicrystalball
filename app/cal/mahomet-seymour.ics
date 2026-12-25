@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mahomet-Seymour basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-chatham-glenwood-at-mahomet-seymour@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Mahomet-Seymour 66\, Chatham Glenwood 57
+DESCRIPTION:Chatham Glenwood at Mahomet-Seymour https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-24-chatham-glenwood-at-mahomet-seymo
+ ur
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-cha
+ tham-glenwood-at-mahomet-seymour
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-kankakee-at-mahomet-seymour@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Mahomet-Seymour 75\, Kankakee 71
+DESCRIPTION:Kankakee at Mahomet-Seymour https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-01-kankakee-at-mahomet-seymour
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-kan
+ kakee-at-mahomet-seymour
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-champaign-centennial-at-mahomet-seymour@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Mahomet-Seymour 74\, Champaign Centennial 67
+DESCRIPTION:Champaign Centennial at Mahomet-Seymour https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-05-champaign-centennial-at-mahom
+ et-seymour
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-cha
+ mpaign-centennial-at-mahomet-seymour
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

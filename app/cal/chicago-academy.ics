@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Academy basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-academy-at-chicago-intrinsic-belmont@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Intrinsic-Belmont 51\, Chicago Academy 49
+DESCRIPTION:Chicago Academy at Chicago Intrinsic-Belmont https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-08-chicago-academy-at-chica
+ go-intrinsic-belmont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-academy-at-chicago-intrinsic-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-marine-at-chicago-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Academy 55\, Chicago Marine 26
+DESCRIPTION:Chicago Marine at Chicago Academy https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-10-chicago-marine-at-chicago-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-marine-at-chicago-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-academy-at-chicago-pritzker@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Pritzker 51\, Chicago Academy 45
+DESCRIPTION:Chicago Academy at Chicago Pritzker https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-11-chicago-academy-at-chicago-pritzk
+ er
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-academy-at-chicago-pritzker
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-rickover-at-chicago-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Academy 59\, Chicago Rickover 16
+DESCRIPTION:Chicago Rickover at Chicago Academy https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-15-chicago-rickover-at-chicago-acade
+ my
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-rickover-at-chicago-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chicago-academy-at-chicago-kelvyn-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Chicago Kelvyn Park 45\, Chicago Academy 44
+DESCRIPTION:Chicago Academy at Chicago Kelvyn Park https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-18-chicago-academy-at-chicago-kel
+ vyn-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
+ cago-academy-at-chicago-kelvyn-park
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

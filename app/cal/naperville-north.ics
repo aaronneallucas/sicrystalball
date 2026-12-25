@@ -1,0 +1,202 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Naperville North basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-crete-monee-at-naperville-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Naperville North 48\, Crete-Monee 45
+DESCRIPTION:Crete-Monee vs. Naperville North https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-24-crete-monee-at-naperville-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-cre
+ te-monee-at-naperville-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-ag-science-at-naperville-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Naperville North 60\, Chicago Ag. Science 58
+DESCRIPTION:Chicago Ag. Science vs. Naperville North https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-11-27-chicago-ag-science-at-naperv
+ ille-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-ag-science-at-naperville-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-naperville-north-at-oak-lawn@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Oak Lawn 47\, Naperville North 43
+DESCRIPTION:Naperville North at Oak Lawn https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-28-naperville-north-at-oak-lawn
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-nap
+ erville-north-at-oak-lawn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-naperville-north-at-palos-heights-shepard@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Palos Heights Shepard 61\, Naperville North 54
+DESCRIPTION:Naperville North at Palos Heights Shepard https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-01-naperville-north-at-palos-h
+ eights-shepard
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-nap
+ erville-north-at-palos-heights-shepard
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-naperville-central-at-naperville-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Naperville North 61\, Naperville Central 53
+DESCRIPTION:Naperville Central at Naperville North https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-04-naperville-central-at-napervil
+ le-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-nap
+ erville-central-at-naperville-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-naperville-north-at-wheaton-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Wheaton North 65\, Naperville North 44
+DESCRIPTION:Naperville North vs. Wheaton North https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-05-naperville-north-at-wheaton-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-nap
+ erville-north-at-wheaton-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-naperville-north-at-hinsdale-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Hinsdale Central 70\, Naperville North 53
+DESCRIPTION:Naperville North at Hinsdale Central https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-08-naperville-north-at-hinsdale-cen
+ tral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-nap
+ erville-north-at-hinsdale-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-naperville-north-at-metea-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Metea Valley 60\, Naperville North 48
+DESCRIPTION:Naperville North at Metea Valley https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-11-naperville-north-at-metea-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-nap
+ erville-north-at-metea-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-east-aurora-at-naperville-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Naperville North 63\, East Aurora 58
+DESCRIPTION:East Aurora at Naperville North https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-12-east-aurora-at-naperville-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-eas
+ t-aurora-at-naperville-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-naperville-north-at-waubonsie-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Waubonsie Valley 72\, Naperville North 42
+DESCRIPTION:Naperville North at Waubonsie Valley https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-18-naperville-north-at-waubonsie-va
+ lley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-nap
+ erville-north-at-waubonsie-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-naperville-north-at-cary-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Cary-Grove 54\, Naperville North 46
+DESCRIPTION:Naperville North vs. Cary-Grove https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-19-naperville-north-at-cary-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-nap
+ erville-north-at-cary-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-south-elgin-at-naperville-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Naperville North 61\, South Elgin 34
+DESCRIPTION:South Elgin vs. Naperville North https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-21-south-elgin-at-naperville-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-sou
+ th-elgin-at-naperville-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-grayslake-central-at-naperville-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Naperville North 52\, Grayslake Central 34
+DESCRIPTION:Grayslake Central vs. Naperville North https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-22-grayslake-central-at-napervill
+ e-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-gra
+ yslake-central-at-naperville-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-rockford-boylan-at-naperville-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Naperville North 72\, Rockford Boylan 66
+DESCRIPTION:Rockford Boylan vs. Naperville North https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-23-rockford-boylan-at-naperville-no
+ rth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-roc
+ kford-boylan-at-naperville-north
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

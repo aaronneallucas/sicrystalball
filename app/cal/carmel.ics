@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carmel basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-carmel-at-mundelein@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Carmel 51\, Mundelein 33
+DESCRIPTION:Carmel at Mundelein https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-11-23-carmel-at-mundelein
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-car
+ mel-at-mundelein
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-carmel-at-warren@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Warren 65\, Carmel 41
+DESCRIPTION:Carmel vs. Warren https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-24-carmel-at-warren
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-car
+ mel-at-warren
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-carmel-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: St. Viator 43\, Carmel 41
+DESCRIPTION:Carmel vs. St. Viator https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-carmel-at-st-viator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-car
+ mel-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-wauconda-at-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Carmel 54\, Wauconda 39
+DESCRIPTION:Wauconda at Carmel https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-01-wauconda-at-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-wau
+ conda-at-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-ic-catholic-at-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Carmel 62\, IC Catholic 36
+DESCRIPTION:IC Catholic at Carmel https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-ic-catholic-at-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ic-
+ catholic-at-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-montini-at-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Carmel 37\, Montini 30
+DESCRIPTION:Montini at Carmel https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-08-montini-at-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-mon
+ tini-at-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-carmel-at-benet@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Benet 53\, Carmel 32
+DESCRIPTION:Carmel at Benet https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-11-carmel-at-benet
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-car
+ mel-at-benet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-carmel-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Marian Central 53\, Carmel 41
+DESCRIPTION:Carmel at Marian Central https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-carmel-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-car
+ mel-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-carmel-at-joliet-catholic@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Joliet Catholic 48\, Carmel 43
+DESCRIPTION:Carmel at Joliet Catholic https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-17-carmel-at-joliet-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-car
+ mel-at-joliet-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-leyden-at-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Carmel 42\, Leyden 41
+DESCRIPTION:Leyden vs. Carmel https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-23-leyden-at-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-ley
+ den-at-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

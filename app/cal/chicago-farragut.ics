@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Farragut basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-proviso-west-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Farragut 92\, Proviso West 74
+DESCRIPTION:Proviso West vs. Chicago Farragut https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-proviso-west-at-chicago-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pro
+ viso-west-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-elk-grove-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Farragut 75\, Elk Grove 48
+DESCRIPTION:Elk Grove vs. Chicago Farragut https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-elk-grove-at-chicago-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-elk
+ -grove-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-bogan-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Farragut 70\, Chicago Bogan 47
+DESCRIPTION:Chicago Bogan vs. Chicago Farragut https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-28-chicago-bogan-at-chicago-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-bogan-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-gary-21st-century-in-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Farragut 86\, Gary 21st Century (IN.) 71
+DESCRIPTION:Gary 21st Century (IN.) at Chicago Farragut https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-01-gary-21st-century-in-at-c
+ hicago-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gar
+ y-21st-century-in-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-lindblom-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Farragut 85\, Chicago Lindblom 78
+DESCRIPTION:Chicago Lindblom at Chicago Farragut https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-03-chicago-lindblom-at-chicago-farr
+ agut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-lindblom-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-gary-west-side-in-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Chicago Farragut 66\, Gary West Side (IN.) 57
+DESCRIPTION:Gary West Side (IN.) vs. Chicago Farragut https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-05-gary-west-side-in-at-chicag
+ o-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gar
+ y-west-side-in-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-farragut-at-chicago-brooks@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Brooks 47\, Chicago Farragut 29
+DESCRIPTION:Chicago Farragut at Chicago Brooks https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-08-chicago-farragut-at-chicago-brooks
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-farragut-at-chicago-brooks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-clark-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Farragut 70\, Chicago Clark 61
+DESCRIPTION:Chicago Clark at Chicago Farragut https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-10-chicago-clark-at-chicago-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-clark-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-crane-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Farragut 84\, Chicago Crane 75
+DESCRIPTION:Chicago Crane at Chicago Farragut https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-15-chicago-crane-at-chicago-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-crane-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-dyett-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Chicago Dyett 77\, Chicago Farragut 67
+DESCRIPTION:Chicago Dyett at Chicago Farragut https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-22-chicago-dyett-at-chicago-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-dyett-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

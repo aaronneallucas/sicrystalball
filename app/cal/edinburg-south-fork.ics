@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-litchfield-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Edinburg/South Fork 52\, Litchfield 51
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-illini-central-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Edinburg/South Fork 54\, Illini Central 32
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-clinton-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Edinburg/South Fork 54\, Clinton 49
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-delavan-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Edinburg/South Fork 60\, Delavan 48
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-carlinville-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261205T190000
 DTEND;TZID=America/Chicago:20261205T200030
 SUMMARY:Final: Edinburg/South Fork 58\, Carlinville 38
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-14-bunker-hill-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Final: Edinburg/South Fork 46\, Bunker Hill 42
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-edinburg-south-fork-at-central-a-m@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Central A&M 58\, Edinburg/South Fork 48
@@ -111,12 +111,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-gillespie-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Gillespie at Edinburg/South Fork
-DESCRIPTION:Forecast: Edinburg/South Fork 97% to win\, by about 32 (project
- ed Edinburg/South Fork 65\, Gillespie 33). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: Edinburg/South Fork 97% to win\, by about 31 (project
+ ed Edinburg/South Fork 65\, Gillespie 34). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gillespie-at
  -edinburg-south-fork
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gil
@@ -125,12 +125,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-11-edinburg-south-fork-at-mulberry-grove@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Edinburg/South Fork at Mulberry Grove
-DESCRIPTION:Forecast: Edinburg/South Fork 99% to win\, by about 40 (project
- ed Mulberry Grove 32\, Edinburg/South Fork 72). Ratings through Dec. 22. h
+DESCRIPTION:Forecast: Edinburg/South Fork 99% to win\, by about 39 (project
+ ed Mulberry Grove 32\, Edinburg/South Fork 72). Ratings through Dec. 23. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-edinbur
  g-south-fork-at-mulberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-edi
@@ -139,12 +139,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-nokomis-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Nokomis at Edinburg/South Fork
 DESCRIPTION:Forecast: Edinburg/South Fork 65% to win\, by about 6 (projecte
- d Edinburg/South Fork 54\, Nokomis 48). Ratings through Dec. 22. https://a
+ d Edinburg/South Fork 54\, Nokomis 49). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nokomis-at-edin
  burg-south-fork
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nok
@@ -153,13 +153,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-03-st-elmo-brownstown-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:St. Elmo/Brownstown at Edinburg/South Fork
 DESCRIPTION:Forecast: Edinburg/South Fork 67% to win\, by about 6 (projecte
  d Edinburg/South Fork 58\, St. Elmo/Brownstown 52). Ratings through Dec. 2
- 2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st-
+ 3. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st-
  elmo-brownstown-at-edinburg-south-fork
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st-
  elmo-brownstown-at-edinburg-south-fork
@@ -167,12 +167,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-edinburg-south-fork-at-ramsey@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Edinburg/South Fork at Ramsey
-DESCRIPTION:Forecast: Edinburg/South Fork 99% to win\, by about 40 (project
- ed Ramsey 33\, Edinburg/South Fork 73). Ratings through Dec. 22. https://a
+DESCRIPTION:Forecast: Edinburg/South Fork 99% to win\, by about 39 (project
+ ed Ramsey 34\, Edinburg/South Fork 73). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-02-09-edinburg-south-
  fork-at-ramsey
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-edi

@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Highland Park basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-round-lake-at-highland-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Highland Park 54\, Round Lake 36
+DESCRIPTION:Round Lake vs. Highland Park https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-23-round-lake-at-highland-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-rou
+ nd-lake-at-highland-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-highland-park-at-chicago-payton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Payton 67\, Highland Park 49
+DESCRIPTION:Highland Park vs. Chicago Payton https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-24-highland-park-at-chicago-payton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-hig
+ hland-park-at-chicago-payton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-leyden-at-highland-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Highland Park 64\, Leyden 63
+DESCRIPTION:Leyden vs. Highland Park https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-28-leyden-at-highland-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ley
+ den-at-highland-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-highland-park-at-vernon-hills@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Vernon Hills 51\, Highland Park 42
+DESCRIPTION:Highland Park at Vernon Hills https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-04-highland-park-at-vernon-hills
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-hig
+ hland-park-at-vernon-hills
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-highland-park-at-new-trier@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: New Trier 58\, Highland Park 35
+DESCRIPTION:Highland Park at New Trier https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-05-highland-park-at-new-trier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-hig
+ hland-park-at-new-trier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-highland-park-at-maine-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Maine East 50\, Highland Park 49
+DESCRIPTION:Highland Park at Maine East https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-11-highland-park-at-maine-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-hig
+ hland-park-at-maine-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-maine-west-at-highland-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Highland Park 62\, Maine West 50
+DESCRIPTION:Maine West at Highland Park https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-17-maine-west-at-highland-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-mai
+ ne-west-at-highland-park
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-illini-central-at-clinton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Clinton 66\, Illini Central 30
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-clinton-at-litchfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Litchfield 59\, Clinton 44
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-clinton-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Edinburg/South Fork 54\, Clinton 49
@@ -61,13 +61,61 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-cli
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-clinton-at-olympia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Olympia 60\, Clinton 49
+DESCRIPTION:Clinton at Olympia https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-01-clinton-at-olympia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cli
+ nton-at-olympia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-clinton-at-maroa-forsyth@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Maroa-Forsyth 76\, Clinton 52
+DESCRIPTION:Clinton at Maroa-Forsyth https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-04-clinton-at-maroa-forsyth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-cli
+ nton-at-maroa-forsyth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-clinton-at-williamsville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Williamsville 60\, Clinton 30
+DESCRIPTION:Clinton at Williamsville https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-07-clinton-at-williamsville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-cli
+ nton-at-williamsville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-seneca-at-clinton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Clinton 71\, Seneca 50
+DESCRIPTION:Seneca vs. Clinton https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-19-seneca-at-clinton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-sen
+ eca-at-clinton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-26-clinton-at-monticello@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Clinton at Monticello
-DESCRIPTION:Forecast: Monticello 75% to win\, by about 10 (projected Montic
- ello 58\, Clinton 48). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Monticello 85% to win\, by about 15 (projected Montic
+ ello 61\, Clinton 46). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2026-12-26-clinton-at-monticello
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cli
  nton-at-monticello
@@ -75,12 +123,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-clinton-at-ridgeview@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Clinton vs. Ridgeview
-DESCRIPTION:Forecast: Ridgeview 51% to win\, by about 0 (projected Ridgevie
- w 54\, Clinton 54). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Ridgeview 68% to win\, by about 6 (projected Ridgevie
+ w 58\, Clinton 51). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2026-12-26-clinton-at-ridgeview
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cli
  nton-at-ridgeview
@@ -88,25 +136,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-neoga-at-clinton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Neoga vs. Clinton
-DESCRIPTION:Forecast: Clinton 53% to win\, by about 1 (projected Clinton 54
- \, Neoga 53). Ratings through Dec. 22. https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-28-neoga-at-clinton
+DESCRIPTION:Forecast: Neoga 50% to win\, by about 0 (projected Clinton 54\,
+  Neoga 54). Ratings through Dec. 23. https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-28-neoga-at-clinton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-neo
  ga-at-clinton
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-macon-meridian-at-clinton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Macon Meridian at Clinton
-DESCRIPTION:Forecast: Clinton 82% to win\, by about 13 (projected Clinton 5
- 9\, Macon Meridian 46). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Clinton 78% to win\, by about 11 (projected Clinton 5
+ 9\, Macon Meridian 48). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-19-macon-meridian-at-clinton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-mac
  on-meridian-at-clinton
@@ -114,12 +162,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-clinton-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Clinton at Tuscola
-DESCRIPTION:Forecast: Tuscola 85% to win\, by about 15 (projected Tuscola 6
- 2\, Clinton 47). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Tuscola 87% to win\, by about 16 (projected Tuscola 6
+ 3\, Clinton 47). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-22-clinton-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cli
  nton-at-tuscola
@@ -127,13 +175,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-clinton-at-central-a-m@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Clinton at Central A&M
-DESCRIPTION:Forecast: Central A&M 74% to win\, by about 9 (projected Centra
- l A&M 58\, Clinton 49). Ratings through Dec. 22. https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2027-02-12-clinton-at-central-a-m
+DESCRIPTION:Forecast: Central A&M 76% to win\, by about 10 (projected Centr
+ al A&M 59\, Clinton 49). Ratings through Dec. 23. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2027-02-12-clinton-at-central-a-m
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-cli
  nton-at-central-a-m
 TRANSP:TRANSPARENT

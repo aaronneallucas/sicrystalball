@@ -25,8 +25,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-27-rushville-industry-at-carrollton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Carrollton 62\, Rushville-Industry 54
+DESCRIPTION:Rushville-Industry at Carrollton https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-27-rushville-industry-at-carrollton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-rus
+ hville-industry-at-carrollton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-01-carrollton-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Piasa Southwestern 45\, Carrollton 38
@@ -37,8 +49,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-car
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-03-carrollton-at-griggsville-perry@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Griggsville-Perry 63\, Carrollton 37
+DESCRIPTION:Carrollton at Griggsville-Perry https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-03-carrollton-at-griggsville-perry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-car
+ rollton-at-griggsville-perry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-04-gillespie-at-carrollton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Carrollton 63\, Gillespie 23
@@ -50,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-07-greenfield-northwestern-at-carrollton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Final: Carrollton 61\, Greenfield/Northwestern 51
@@ -63,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-barry-western-at-carrollton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Carrollton 50\, Barry Western 42
@@ -75,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-10-carrollton-at-north-greene@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Final: Carrollton 60\, North Greene 35
@@ -87,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-carrollton-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Hardin Calhoun 68\, Carrollton 62
@@ -99,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-14-carlinville-at-carrollton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Final: Carrollton 65\, Carlinville 42
@@ -111,12 +135,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-freeburg-at-carrollton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20270206T133000
 DTEND;TZID=America/Chicago:20270206T143030
 SUMMARY:Freeburg vs. Carrollton
-DESCRIPTION:Forecast: Freeburg 57% to win\, by about 3 (projected Carrollto
- n 48\, Freeburg 51). Ratings through Dec. 22. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Freeburg 64% to win\, by about 5 (projected Carrollto
+ n 48\, Freeburg 53). Ratings through Dec. 23. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-06-freeburg-at-carrollton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-fre
  eburg-at-carrollton
@@ -124,12 +148,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-carrollton-at-jerseyville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Carrollton at Jerseyville
-DESCRIPTION:Forecast: Carrollton 84% to win\, by about 14 (projected Jersey
- ville 45\, Carrollton 59). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Carrollton 79% to win\, by about 11 (projected Jersey
+ ville 47\, Carrollton 58). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-09-carrollton-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-car
  rollton-at-jerseyville
@@ -137,12 +161,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-hardin-calhoun-at-carrollton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Hardin Calhoun at Carrollton
-DESCRIPTION:Forecast: Hardin Calhoun 77% to win\, by about 11 (projected Ca
- rrollton 47\, Hardin Calhoun 57). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Hardin Calhoun 81% to win\, by about 12 (projected Ca
+ rrollton 46\, Hardin Calhoun 59). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-12-hardin-calhoun-at-car
  rollton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-har
@@ -151,12 +175,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-bunker-hill-at-carrollton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Bunker Hill at Carrollton
-DESCRIPTION:Forecast: Carrollton 68% to win\, by about 7 (projected Carroll
- ton 52\, Bunker Hill 46). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Carrollton 61% to win\, by about 4 (projected Carroll
+ ton 51\, Bunker Hill 47). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-16-bunker-hill-at-carrollton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bun
  ker-hill-at-carrollton

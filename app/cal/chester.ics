@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-chester-at-anna-jonesboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Anna-Jonesboro 72\, Chester 65
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-chester-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Murphysboro 65\, Chester 58
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-carmi-white-county-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Chester 61\, Carmi-White County 29
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-chester-at-du-quoin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Du Quoin 71\, Chester 61
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-cairo-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Chester 65\, Cairo 64
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-carlyle-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Chester 60\, Carlyle 45
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-chester-at-okawville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Okawville 66\, Chester 61
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-chester-at-benton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Benton 60\, Chester 52
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-16-east-alton-wood-river-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Final: Chester 70\, East Alton-Wood River 41
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-red-bud-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Chester 52\, Red Bud 25
@@ -146,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-chester-at-red-bay-al@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T090000
 DTEND;TZID=America/Chicago:20261228T100030
 SUMMARY:Chester vs. Red Bay (AL.)
@@ -158,12 +158,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-02-steeleville-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Steeleville at Chester
 DESCRIPTION:Forecast: Chester 95% to win\, by about 25 (projected Chester 6
- 7\, Steeleville 42). Ratings through Dec. 22. https://aaronneallucas.githu
+ 7\, Steeleville 42). Ratings through Dec. 23. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-02-steeleville-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-ste
  eleville-at-chester
@@ -171,12 +171,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-04-chester-at-sparta@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Chester at Sparta
-DESCRIPTION:Forecast: Sparta 92% to win\, by about 21 (projected Sparta 70\
- , Chester 49). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Sparta 92% to win\, by about 22 (projected Sparta 70\
+ , Chester 49). Ratings through Dec. 23. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-04-chester-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-che
  ster-at-sparta
@@ -184,12 +184,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-chester-at-wesclin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Chester at Wesclin
 DESCRIPTION:Forecast: Wesclin 88% to win\, by about 17 (projected Wesclin 6
- 5\, Chester 48). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 5\, Chester 48). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-08-chester-at-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-che
  ster-at-wesclin
@@ -197,12 +197,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-chester-at-east-alton-wood-river@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Chester at East Alton-Wood River
-DESCRIPTION:Forecast: Chester 97% to win\, by about 29 (projected East Alto
- n-Wood River 39\, Chester 68). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Chester 97% to win\, by about 30 (projected East Alto
+ n-Wood River 38\, Chester 68). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-22-chester-at-east-alton-wo
  od-river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-che
@@ -211,12 +211,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-25-west-frankfort-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:West Frankfort at Chester
 DESCRIPTION:Forecast: Chester 72% to win\, by about 8 (projected Chester 60
- \, West Frankfort 52). Ratings through Dec. 22. https://aaronneallucas.git
+ \, West Frankfort 52). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-25-west-frankfort-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-25-wes
  t-frankfort-at-chester
@@ -224,12 +224,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-chester-at-carterville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Chester at Carterville
-DESCRIPTION:Forecast: Carterville 71% to win\, by about 8 (projected Carter
- ville 60\, Chester 52). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Carterville 70% to win\, by about 7 (projected Carter
+ ville 60\, Chester 53). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-26-chester-at-carterville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-che
  ster-at-carterville
@@ -237,12 +237,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-okawville-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Okawville at Chester
-DESCRIPTION:Forecast: Chester 52% to win\, by about 1 (projected Chester 57
- \, Okawville 56). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Chester 52% to win\, by about 0 (projected Chester 57
+ \, Okawville 56). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-29-okawville-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-oka
  wville-at-chester
@@ -250,12 +250,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-01-marissa-coulterville-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Marissa/Coulterville vs. Chester
 DESCRIPTION:Forecast: Chester 93% to win\, by about 23 (projected Chester 6
- 6\, Marissa/Coulterville 43). Ratings through Dec. 22. https://aaronneallu
+ 7\, Marissa/Coulterville 43). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-01-marissa-coulterville-at-c
  hester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-mar
@@ -264,12 +264,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-carlyle-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Carlyle at Chester
 DESCRIPTION:Forecast: Chester 67% to win\, by about 6 (projected Chester 59
- \, Carlyle 53). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ \, Carlyle 53). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-02-carlyle-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-car
  lyle-at-chester
@@ -277,12 +277,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-chester-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Chester at Red Bud
 DESCRIPTION:Forecast: Chester 85% to win\, by about 15 (projected Red Bud 4
- 6\, Chester 61). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 6\, Chester 61). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-chester-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-che
  ster-at-red-bud
@@ -290,12 +290,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-waterloo-gibault-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Waterloo Gibault vs. Chester
-DESCRIPTION:Forecast: Chester 82% to win\, by about 13 (projected Chester 5
- 8\, Waterloo Gibault 45). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Chester 81% to win\, by about 13 (projected Chester 5
+ 8\, Waterloo Gibault 46). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-09-waterloo-gibault-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-wat
  erloo-gibault-at-chester
@@ -303,12 +303,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-sparta-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Sparta at Chester
-DESCRIPTION:Forecast: Sparta 90% to win\, by about 19 (projected Chester 50
- \, Sparta 69). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Sparta 91% to win\, by about 20 (projected Chester 50
+ \, Sparta 69). Ratings through Dec. 23. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-02-12-sparta-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-spa
  rta-at-chester
@@ -316,12 +316,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-wesclin-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Wesclin at Chester
 DESCRIPTION:Forecast: Wesclin 85% to win\, by about 15 (projected Chester 4
- 9\, Wesclin 64). Ratings through Dec. 22. https://aaronneallucas.github.io
+ 9\, Wesclin 64). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-16-wesclin-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-wes
  clin-at-chester

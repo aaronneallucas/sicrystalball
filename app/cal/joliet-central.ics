@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Joliet Central basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-joliet-central-at-lincoln-way-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Lincoln-Way West 51\, Joliet Central 44
+DESCRIPTION:Joliet Central vs. Lincoln-Way West https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-23-joliet-central-at-lincoln-way-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-jol
+ iet-central-at-lincoln-way-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-tf-north-at-joliet-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Joliet Central 52\, TF North 47
+DESCRIPTION:TF North vs. Joliet Central https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-tf-north-at-joliet-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-tf-
+ north-at-joliet-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-joliet-central-at-lemont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Lemont 64\, Joliet Central 34
+DESCRIPTION:Joliet Central vs. Lemont https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-28-joliet-central-at-lemont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-jol
+ iet-central-at-lemont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-joliet-central-at-bolingbrook@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Bolingbrook 65\, Joliet Central 26
+DESCRIPTION:Joliet Central at Bolingbrook https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-01-joliet-central-at-bolingbrook
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-jol
+ iet-central-at-bolingbrook
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-joliet-central-at-plainfield-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Plainfield South 49\, Joliet Central 42
+DESCRIPTION:Joliet Central at Plainfield South https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-04-joliet-central-at-plainfield-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-jol
+ iet-central-at-plainfield-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-joliet-central-at-romeoville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Romeoville 53\, Joliet Central 37
+DESCRIPTION:Joliet Central at Romeoville https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-08-joliet-central-at-romeoville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-jol
+ iet-central-at-romeoville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-plainfield-central-at-joliet-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Joliet Central 61\, Plainfield Central 46
+DESCRIPTION:Plainfield Central at Joliet Central https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-11-plainfield-central-at-joliet-cen
+ tral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-pla
+ infield-central-at-joliet-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-harlem-at-joliet-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Joliet Central 65\, Harlem 45
+DESCRIPTION:Harlem at Joliet Central https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-12-harlem-at-joliet-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-har
+ lem-at-joliet-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-lockport-at-joliet-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Lockport 46\, Joliet Central 38
+DESCRIPTION:Lockport at Joliet Central https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-16-lockport-at-joliet-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-loc
+ kport-at-joliet-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-joliet-central-at-joliet-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Joliet West 51\, Joliet Central 42
+DESCRIPTION:Joliet Central at Joliet West https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-18-joliet-central-at-joliet-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-jol
+ iet-central-at-joliet-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-joliet-central-at-woodstock@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Woodstock 40\, Joliet Central 32
+DESCRIPTION:Joliet Central vs. Woodstock https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-19-joliet-central-at-woodstock
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-jol
+ iet-central-at-woodstock
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-west-chicago-at-joliet-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Joliet Central 75\, West Chicago 26
+DESCRIPTION:West Chicago vs. Joliet Central https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-21-west-chicago-at-joliet-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-wes
+ t-chicago-at-joliet-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-lake-view-at-joliet-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Joliet Central 45\, Chicago Lake View 19
+DESCRIPTION:Chicago Lake View vs. Joliet Central https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-22-chicago-lake-view-at-joliet-cent
+ ral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-lake-view-at-joliet-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-mchenry-at-joliet-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Joliet Central 72\, McHenry 43
+DESCRIPTION:McHenry vs. Joliet Central https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-23-mchenry-at-joliet-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-mch
+ enry-at-joliet-central
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:North Fulton basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-04-north-fulton-at-galva@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Galva 49\, North Fulton 46
+DESCRIPTION:North Fulton at Galva https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-north-fulton-at-galva
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-nor
+ th-fulton-at-galva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-knoxville-at-north-fulton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: North Fulton 56\, Knoxville 42
+DESCRIPTION:Knoxville at North Fulton https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-05-knoxville-at-north-fulton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-kno
+ xville-at-north-fulton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-north-fulton-at-illini-bluffs@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Illini Bluffs 49\, North Fulton 36
+DESCRIPTION:North Fulton at Illini Bluffs https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-08-north-fulton-at-illini-bluffs
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-nor
+ th-fulton-at-illini-bluffs
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

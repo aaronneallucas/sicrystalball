@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grant Park basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-grant-park-at-dwight@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Dwight 80\, Grant Park 22
+DESCRIPTION:Grant Park vs. Dwight https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-23-grant-park-at-dwight
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-gra
+ nt-park-at-dwight
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-grant-park-at-momence@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Momence 51\, Grant Park 20
+DESCRIPTION:Grant Park vs. Momence https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-24-grant-park-at-momence
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-gra
+ nt-park-at-momence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-grant-park-at-flanagan-cornell@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Flanagan-Cornell 67\, Grant Park 31
+DESCRIPTION:Grant Park vs. Flanagan-Cornell https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-28-grant-park-at-flanagan-cornell
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-gra
+ nt-park-at-flanagan-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-grant-park-at-beecher@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Beecher 62\, Grant Park 14
+DESCRIPTION:Grant Park at Beecher https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-01-grant-park-at-beecher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gra
+ nt-park-at-beecher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-grant-park-at-gardner-south-wilmington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Gardner-South Wilmington 72\, Grant Park 25
+DESCRIPTION:Grant Park at Gardner-South Wilmington https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-15-grant-park-at-gardner-south-wi
+ lmington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-gra
+ nt-park-at-gardner-south-wilmington
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

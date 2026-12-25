@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maine East basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-maine-east-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Burlington Central 63\, Maine East 34
+DESCRIPTION:Maine East vs. Burlington Central https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-maine-east-at-burlington-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mai
+ ne-east-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-maine-east-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Bartlett 78\, Maine East 70
+DESCRIPTION:Maine East vs. Bartlett https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-24-maine-east-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-mai
+ ne-east-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-maine-east-at-wheaton-st-francis@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Wheaton St. Francis 49\, Maine East 47
+DESCRIPTION:Maine East vs. Wheaton St. Francis https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-28-maine-east-at-wheaton-st-francis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mai
+ ne-east-at-wheaton-st-francis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-maine-east-at-addison-trail@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Addison Trail 68\, Maine East 66
+DESCRIPTION:Maine East at Addison Trail https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-01-maine-east-at-addison-trail
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mai
+ ne-east-at-addison-trail
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-maine-east-at-maine-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Maine West 72\, Maine East 71
+DESCRIPTION:Maine East at Maine West https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-04-maine-east-at-maine-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mai
+ ne-east-at-maine-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-maine-east-at-niles-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Niles West 64\, Maine East 58
+DESCRIPTION:Maine East at Niles West https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-05-maine-east-at-niles-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mai
+ ne-east-at-niles-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-maine-east-at-glenbrook-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Glenbrook North 64\, Maine East 36
+DESCRIPTION:Maine East at Glenbrook North https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-08-maine-east-at-glenbrook-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-mai
+ ne-east-at-glenbrook-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-highland-park-at-maine-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Maine East 50\, Highland Park 49
+DESCRIPTION:Highland Park at Maine East https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-11-highland-park-at-maine-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-hig
+ hland-park-at-maine-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-maine-east-at-deerfield@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Maine East 67\, Deerfield 66
+DESCRIPTION:Maine East at Deerfield https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-18-maine-east-at-deerfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mai
+ ne-east-at-deerfield
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-maine-east-at-depaul-prep@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: DePaul Prep 75\, Maine East 42
+DESCRIPTION:Maine East at DePaul Prep https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-19-maine-east-at-depaul-prep
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-mai
+ ne-east-at-depaul-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -25,8 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-springfield-calvary-at-winchester-west-central@sicrysta
+ lball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Winchester West Central 78\, Springfield Calvary 38
+DESCRIPTION:Springfield Calvary at Winchester West Central https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-11-24-springfield-calvary-at
+ -winchester-west-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-spr
+ ingfield-calvary-at-winchester-west-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-01-springfield-calvary-at-nokomis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Nokomis 54\, Springfield Calvary 41
@@ -37,8 +51,33 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-spr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-springfield-calvary-at-pleasant-plains@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Pleasant Plains 67\, Springfield Calvary 37
+DESCRIPTION:Springfield Calvary at Pleasant Plains https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-01-springfield-calvary-at-pleasan
+ t-plains
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-spr
+ ingfield-calvary-at-pleasant-plains
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-springfield-calvary-at-st-teresa@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: St. Teresa 74\, Springfield Calvary 46
+DESCRIPTION:Springfield Calvary at St. Teresa https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-05-springfield-calvary-at-st-teresa
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-spr
+ ingfield-calvary-at-st-teresa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-18-bunker-hill-at-springfield-calvary@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Bunker Hill 61\, Springfield Calvary 30
@@ -50,26 +89,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-litchfield-at-springfield-calvary@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Litchfield at Springfield Calvary
-DESCRIPTION:Forecast: Litchfield 72% to win\, by about 8 (projected Springf
- ield Calvary 48\, Litchfield 56). Ratings through Dec. 22. https://aaronne
- allucas.github.io/sicrystalball/app/#game-2027-01-26-litchfield-at-springf
- ield-calvary
+DESCRIPTION:Forecast: Litchfield 85% to win\, by about 15 (projected Spring
+ field Calvary 46\, Litchfield 61). Ratings through Dec. 23. https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2027-01-26-litchfield-at-spring
+ field-calvary
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-lit
  chfield-at-springfield-calvary
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-springfield-calvary-at-nokomis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Springfield Calvary at Nokomis
-DESCRIPTION:Forecast: Nokomis 80% to win\, by about 12 (projected Nokomis 5
- 7\, Springfield Calvary 45). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Nokomis 90% to win\, by about 20 (projected Nokomis 6
+ 2\, Springfield Calvary 43). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-05-springfield-calvary-at-nok
  omis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-spr

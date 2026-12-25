@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rockford Guilford basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-rockford-guilford-at-crowley-tx@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Crowley (TX.) 70\, Rockford Guilford 66
+DESCRIPTION:Rockford Guilford at Crowley (TX.) https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-23-rockford-guilford-at-crowley-tx
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-roc
+ kford-guilford-at-crowley-tx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-belvidere-at-rockford-guilford@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Rockford Guilford 72\, Belvidere 22
+DESCRIPTION:Belvidere at Rockford Guilford https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-02-belvidere-at-rockford-guilford
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-bel
+ videre-at-rockford-guilford
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-rockford-guilford-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Crystal Lake South 59\, Rockford Guilford 47
+DESCRIPTION:Rockford Guilford vs. Crystal Lake South https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-12-rockford-guilford-at-crystal
+ -lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-roc
+ kford-guilford-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

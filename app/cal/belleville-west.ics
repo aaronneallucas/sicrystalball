@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-danville-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Belleville West 70\, Danville 40
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-mt-zion-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Belleville West 83\, Mt. Zion 51
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-springfield-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Belleville West 72\, Springfield 60
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-east-peoria-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Belleville West 74\, East Peoria 68
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-collinsville-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Belleville West 60\, Collinsville 28
@@ -85,8 +85,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-col
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-05-desmet-mo-at-belleville-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Belleville West 60\, DeSmet (MO.) 58
+DESCRIPTION:DeSmet (MO.) at Belleville West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-05-desmet-mo-at-belleville-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-des
+ met-mo-at-belleville-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-st-louis-mo-desmet-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261205T174500
 DTEND;TZID=America/Chicago:20261205T184530
 SUMMARY:Final: Belleville West 60\, St. Louis (MO.) DeSmet 58
@@ -99,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-belleville-west-at-edwardsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Edwardsville 57\, Belleville West 48
@@ -111,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-granite-city-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Belleville West 77\, Granite City 64
@@ -123,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-mascoutah-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Belleville West 66\, Mascoutah 60 (OT)
@@ -135,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-belleville-west-at-webster-groves-mo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Webster Groves (MO.) 77\, Belleville West 57
@@ -148,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-belleville-west-at-st-louis-mo-chaminade@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: St. Louis (MO.) Chaminade 72\, Belleville West 63
@@ -161,12 +173,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-alton-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Alton at Belleville West
-DESCRIPTION:Forecast: Belleville West 89% to win\, by about 19 (projected B
- elleville West 72\, Alton 54). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Belleville West 89% to win\, by about 18 (projected B
+ elleville West 72\, Alton 54). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-08-alton-at-belleville-west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-alt
  on-at-belleville-west
@@ -174,12 +186,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-belleville-east-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Belleville East at Belleville West
-DESCRIPTION:Forecast: Belleville West 90% to win\, by about 19 (projected B
- elleville West 69\, Belleville East 50). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Belleville West 86% to win\, by about 16 (projected B
+ elleville West 67\, Belleville East 51). Ratings through Dec. 23. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-belleville-eas
  t-at-belleville-west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-bel
@@ -188,12 +200,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-belleville-west-at-triad@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Belleville West at Triad
-DESCRIPTION:Forecast: Belleville West 84% to win\, by about 14 (projected T
- riad 49\, Belleville West 63). Ratings through Dec. 22. https://aaronneall
+DESCRIPTION:Forecast: Belleville West 83% to win\, by about 14 (projected T
+ riad 49\, Belleville West 63). Ratings through Dec. 23. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-15-belleville-west-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-bel
  leville-west-at-triad
@@ -201,12 +213,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-o-fallon-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:O'Fallon at Belleville West
 DESCRIPTION:Forecast: Belleville West 72% to win\, by about 8 (projected Be
- lleville West 65\, O'Fallon 57). Ratings through Dec. 22. https://aaronnea
+ lleville West 65\, O'Fallon 56). Ratings through Dec. 23. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-29-o-fallon-at-belleville
  -west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-o-f
@@ -215,26 +227,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-east-st-louis-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:East St. Louis at Belleville West
-DESCRIPTION:Forecast: Belleville West 82% to win\, by about 13 (projected B
- elleville West 71\, East St. Louis 58). Ratings through Dec. 22. https://a
- aronneallucas.github.io/sicrystalball/app/#game-2027-02-02-east-st-louis-a
- t-belleville-west
+DESCRIPTION:Forecast: Belleville West 75% to win\, by about 9 (projected Be
+ lleville West 69\, East St. Louis 59). Ratings through Dec. 23. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-02-east-st-louis-at
+ -belleville-west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-eas
  t-st-louis-at-belleville-west
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-edwardsville-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Edwardsville at Belleville West
-DESCRIPTION:Forecast: Edwardsville 65% to win\, by about 6 (projected Belle
- ville West 53\, Edwardsville 59). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Edwardsville 65% to win\, by about 5 (projected Belle
+ ville West 53\, Edwardsville 59). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-05-edwardsville-at-belle
  ville-west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-edw
@@ -243,12 +255,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-belleville-west-at-belleville-east@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Belleville West at Belleville East
-DESCRIPTION:Forecast: Belleville West 88% to win\, by about 17 (projected B
- elleville East 51\, Belleville West 68). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Belleville West 83% to win\, by about 14 (projected B
+ elleville East 52\, Belleville West 66). Ratings through Dec. 23. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-belleville-wes
  t-at-belleville-east
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-bel
@@ -257,12 +269,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-belleville-west-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Belleville West at O'Fallon
 DESCRIPTION:Forecast: Belleville West 67% to win\, by about 6 (projected O'
- Fallon 58\, Belleville West 64). Ratings through Dec. 22. https://aaronnea
+ Fallon 57\, Belleville West 64). Ratings through Dec. 23. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-16-belleville-west-at-o-f
  allon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bel
@@ -271,14 +283,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-belleville-west-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Belleville West at East St. Louis
-DESCRIPTION:Forecast: Belleville West 79% to win\, by about 11 (projected E
- ast St. Louis 59\, Belleville West 70). Ratings through Dec. 22. https://a
- aronneallucas.github.io/sicrystalball/app/#game-2027-02-19-belleville-west
- -at-east-st-louis
+DESCRIPTION:Forecast: Belleville West 70% to win\, by about 7 (projected Ea
+ st St. Louis 60\, Belleville West 68). Ratings through Dec. 23. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-19-belleville-west-
+ at-east-st-louis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-bel
  leville-west-at-east-st-louis
 TRANSP:TRANSPARENT

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-paris-at-danville-schlarman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Paris 71\, Danville Schlarman 35
@@ -39,7 +39,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-bismarck-henning-rossville-alvin-at-danville-schlarman@
  sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Bismarck-Henning-Rossville-Alvin 61\, Danville Schlarman 36
@@ -51,13 +51,40 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-04-danville-schlarman-at-bismarck-henning-rossville-alvin@
+ sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Bismarck-Henning-Rossville-Alvin 47\, Danville Schlarman 25
+DESCRIPTION:Danville Schlarman at Bismarck-Henning-Rossville-Alvin https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-danville-schla
+ rman-at-bismarck-henning-rossville-alvin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-dan
+ ville-schlarman-at-bismarck-henning-rossville-alvin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-danville-schlarman-at-bishop-mcnamara@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Bishop McNamara 71\, Danville Schlarman 48
+DESCRIPTION:Danville Schlarman at Bishop McNamara https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-11-danville-schlarman-at-bishop-mc
+ namara
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-dan
+ ville-schlarman-at-bishop-mcnamara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-26-chrisman-at-danville-schlarman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Chrisman at Danville Schlarman
-DESCRIPTION:Forecast: Danville Schlarman 54% to win\, by about 1 (projected
-  Danville Schlarman 52\, Chrisman 51). Ratings through Dec. 22. https://aa
+DESCRIPTION:Forecast: Danville Schlarman 61% to win\, by about 4 (projected
+  Danville Schlarman 51\, Chrisman 47). Ratings through Dec. 23. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-01-26-chrisman-at-danv
  ille-schlarman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-chr

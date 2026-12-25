@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plainfield South basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-plainfield-south-at-sterling@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Plainfield South 56\, Sterling 48
+DESCRIPTION:Plainfield South at Sterling https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-23-plainfield-south-at-sterling
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pla
+ infield-south-at-sterling
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-rochelle-at-plainfield-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Plainfield South 67\, Rochelle 56
+DESCRIPTION:Rochelle vs. Plainfield South https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-rochelle-at-plainfield-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-roc
+ helle-at-plainfield-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-mendota-at-plainfield-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Plainfield South 54\, Mendota 39
+DESCRIPTION:Mendota vs. Plainfield South https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-mendota-at-plainfield-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-men
+ dota-at-plainfield-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-plainfield-south-at-yorkville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Yorkville 53\, Plainfield South 41
+DESCRIPTION:Plainfield South at Yorkville https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-01-plainfield-south-at-yorkville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-pla
+ infield-south-at-yorkville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-joliet-central-at-plainfield-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Plainfield South 49\, Joliet Central 42
+DESCRIPTION:Joliet Central at Plainfield South https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-04-joliet-central-at-plainfield-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-jol
+ iet-central-at-plainfield-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-plainfield-central-at-plainfield-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Plainfield South 53\, Plainfield Central 44
+DESCRIPTION:Plainfield Central at Plainfield South https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-08-plainfield-central-at-plainfie
+ ld-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-pla
+ infield-central-at-plainfield-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-plainfield-south-at-plainfield-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Plainfield East 76\, Plainfield South 56
+DESCRIPTION:Plainfield South at Plainfield East https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-10-plainfield-south-at-plainfield-ea
+ st
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-pla
+ infield-south-at-plainfield-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-romeoville-at-plainfield-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Romeoville 57\, Plainfield South 37
+DESCRIPTION:Romeoville at Plainfield South https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-18-romeoville-at-plainfield-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-rom
+ eoville-at-plainfield-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-morris-at-plainfield-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Plainfield South 62\, Morris 42
+DESCRIPTION:Morris at Plainfield South https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-22-morris-at-plainfield-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-mor
+ ris-at-plainfield-south
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

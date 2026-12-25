@@ -25,8 +25,32 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-27-lovejoy-at-barry-western@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Barry Western 53\, Lovejoy 42
+DESCRIPTION:Lovejoy at Barry Western https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-27-lovejoy-at-barry-western
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-lov
+ ejoy-at-barry-western
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-riverview-gardens-mo-at-lovejoy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Lovejoy 50\, Riverview Gardens (MO.) 45
+DESCRIPTION:Riverview Gardens (MO.) at Lovejoy https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-08-riverview-gardens-mo-at-lovejoy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-riv
+ erview-gardens-mo-at-lovejoy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-08-st-louis-mo-riverview-gardens-at-lovejoy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Lovejoy 50\, St. Louis (MO.) Riverview Gardens 45
@@ -39,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-16-st-louis-mo-sumner-at-lovejoy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Final: Lovejoy 46\, St. Louis (MO.) Sumner 40
@@ -51,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-lovejoy-at-roxana@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Roxana 80\, Lovejoy 55
@@ -63,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-payson-seymour-at-lovejoy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Lovejoy 48\, Payson-Seymour 44
@@ -75,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-arnold-mo-fox-at-lovejoy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Lovejoy 57\, Arnold (MO.) Fox 56
@@ -87,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-lovejoy-at-st-louis-mo-normandy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: St. Louis (MO.) Normandy 73\, Lovejoy 47
@@ -99,12 +123,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-lovejoy-at-greenville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Lovejoy at Greenville
-DESCRIPTION:Forecast: Greenville 95% to win\, by about 25 (projected Greenv
- ille 68\, Lovejoy 42). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Greenville 94% to win\, by about 24 (projected Greenv
+ ille 67\, Lovejoy 42). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-05-lovejoy-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-lov
  ejoy-at-greenville
@@ -112,12 +136,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-cairo-at-lovejoy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Cairo at Lovejoy
-DESCRIPTION:Forecast: Cairo 98% to win\, by about 32 (projected Lovejoy 44\
- , Cairo 76). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Cairo 97% to win\, by about 32 (projected Lovejoy 43\
+ , Cairo 75). Ratings through Dec. 23. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-01-08-cairo-at-lovejoy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-cai
  ro-at-lovejoy
@@ -125,12 +149,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-mounds-meridian-at-lovejoy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Mounds Meridian at Lovejoy
-DESCRIPTION:Forecast: Mounds Meridian 63% to win\, by about 5 (projected Lo
- vejoy 54\, Mounds Meridian 58). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Mounds Meridian 62% to win\, by about 4 (projected Lo
+ vejoy 53\, Mounds Meridian 58). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-09-mounds-meridian-at-love
  joy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mou
@@ -139,12 +163,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-lovejoy-at-madison@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Lovejoy at Madison
-DESCRIPTION:Forecast: Madison 88% to win\, by about 17 (projected Madison 6
- 2\, Lovejoy 45). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Madison 87% to win\, by about 17 (projected Madison 6
+ 2\, Lovejoy 45). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-lovejoy-at-madison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-lov
  ejoy-at-madison
@@ -152,12 +176,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-lovejoy-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Lovejoy at Cairo
-DESCRIPTION:Forecast: Cairo 98% to win\, by about 34 (projected Cairo 77\, 
- Lovejoy 43). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Cairo 98% to win\, by about 34 (projected Cairo 76\, 
+ Lovejoy 42). Ratings through Dec. 23. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-02-13-lovejoy-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-lov
  ejoy-at-cairo

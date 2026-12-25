@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Perspectives-Leadership basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-crane-at-chicago-perspectives-leadership@sicrys
+ talball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Perspectives-Leadership 86\, Chicago Crane 65
+DESCRIPTION:Chicago Crane at Chicago Perspectives-Leadership https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2026-12-01-chicago-crane-at-chi
+ cago-perspectives-leadership
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-crane-at-chicago-perspectives-leadership
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-chicago-perspectives-leadership-at-chicago-mt-carmel@si
+ crystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Chicago Mt. Carmel 42\, Chicago Perspectives-Leadership 40
+DESCRIPTION:Chicago Perspectives-Leadership vs. Chicago Mt. Carmel https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chicago-perspe
+ ctives-leadership-at-chicago-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chi
+ cago-perspectives-leadership-at-chicago-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-morgan-park-at-chicago-perspectives-leadership@
+ sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Perspectives-Leadership 78\, Chicago Morgan Park 27
+DESCRIPTION:Chicago Morgan Park at Chicago Perspectives-Leadership https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chicago-morgan
+ -park-at-chicago-perspectives-leadership
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-morgan-park-at-chicago-perspectives-leadership
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-perspectives-leadership-at-chicago-simeon@sicry
+ stalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Simeon 61\, Chicago Perspectives-Leadership 58
+DESCRIPTION:Chicago Perspectives-Leadership at Chicago Simeon https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2026-12-15-chicago-perspective
+ s-leadership-at-chicago-simeon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-perspectives-leadership-at-chicago-simeon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-crete-monee-at-chicago-perspectives-leadership@sicrysta
+ lball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Chicago Perspectives-Leadership 69\, Crete-Monee 51
+DESCRIPTION:Crete-Monee at Chicago Perspectives-Leadership https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-19-crete-monee-at-chicago
+ -perspectives-leadership
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-cre
+ te-monee-at-chicago-perspectives-leadership
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

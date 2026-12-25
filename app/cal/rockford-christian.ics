@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rockford Christian basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-rockford-christian-at-sterling-newman@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Sterling Newman 92\, Rockford Christian 40
+DESCRIPTION:Rockford Christian at Sterling Newman https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-24-rockford-christian-at-sterling-
+ newman
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-roc
+ kford-christian-at-sterling-newman
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-ashton-franklin-center-at-rockford-christian@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Rockford Christian 66\, Ashton-Franklin Center 50
+DESCRIPTION:Ashton-Franklin Center at Rockford Christian https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-01-ashton-franklin-center-a
+ t-rockford-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-ash
+ ton-franklin-center-at-rockford-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-hiawatha-at-rockford-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Rockford Christian 81\, Hiawatha 45
+DESCRIPTION:Hiawatha at Rockford Christian https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-02-hiawatha-at-rockford-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-hia
+ watha-at-rockford-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-rockford-christian-at-lasalle-peru@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: LaSalle-Peru 71\, Rockford Christian 24
+DESCRIPTION:Rockford Christian at LaSalle-Peru https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-09-rockford-christian-at-lasalle-peru
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-roc
+ kford-christian-at-lasalle-peru
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Julian basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-julian-at-chicago-leo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Leo 63\, Chicago Julian 34
+DESCRIPTION:Chicago Julian vs. Chicago Leo https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-23-chicago-julian-at-chicago-leo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-julian-at-chicago-leo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-chicago-julian-at-milwaukee-bradley-tech-wi@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Milwaukee Bradley Tech (WI.) 73\, Chicago Julian 72
+DESCRIPTION:Chicago Julian at Milwaukee Bradley Tech (WI.) https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-05-chicago-julian-at-milw
+ aukee-bradley-tech-wi
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chi
+ cago-julian-at-milwaukee-bradley-tech-wi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-unity-christian-christ-the-king-tournament-at-chicago-j
+ ulian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Chicago Julian 70\, Unity Christian (Christ the King tournam
+ ent) 61
+DESCRIPTION:Unity Christian (Christ the King tournament) at Chicago Julian 
+ https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-unity-
+ christian-christ-the-king-tournament-at-chicago-julian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-uni
+ ty-christian-christ-the-king-tournament-at-chicago-julian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-julian-at-dunbar@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Dunbar 72\, Chicago Julian 58
+DESCRIPTION:Chicago Julian at Dunbar https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-10-chicago-julian-at-dunbar
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-julian-at-dunbar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-englewood-at-chicago-julian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Julian 75\, Englewood 26
+DESCRIPTION:Englewood at Chicago Julian https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-15-englewood-at-chicago-julian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-eng
+ lewood-at-chicago-julian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-julian-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Dyett 93\, Chicago Julian 64
+DESCRIPTION:Chicago Julian at Chicago Dyett https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-17-chicago-julian-at-chicago-dyett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-julian-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

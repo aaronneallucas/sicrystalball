@@ -25,13 +25,25 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-02-abingdon-avon-at-brown-county@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Brown County 63\, Abingdon-Avon 54
+DESCRIPTION:Abingdon-Avon at Brown County https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-02-abingdon-avon-at-brown-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-abi
+ ngdon-avon-at-brown-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-06-brown-county-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Brown County at Hardin Calhoun
 DESCRIPTION:Forecast: Hardin Calhoun 81% to win\, by about 12 (projected Ha
- rdin Calhoun 60\, Brown County 47). Ratings through Dec. 22. https://aaron
+ rdin Calhoun 61\, Brown County 48). Ratings through Dec. 23. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-06-brown-county-at-har
  din-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-bro

@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:British School basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-30-british-school-at-chicago-morgan-park-academy@sicrystal
+ ball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Chicago Morgan Park Academy 81\, British School 42
+DESCRIPTION:British School at Chicago Morgan Park Academy https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-11-30-british-school-at-chica
+ go-morgan-park-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-bri
+ tish-school-at-chicago-morgan-park-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-british-school-at-chicago-horizon-belmont@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Chicago Horizon-Belmont 67\, British School 50
+DESCRIPTION:British School at Chicago Horizon-Belmont https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-07-british-school-at-chicago-h
+ orizon-belmont
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-bri
+ tish-school-at-chicago-horizon-belmont
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-british-school-at-chicago-wolcott@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Chicago Wolcott 75\, British School 42
+DESCRIPTION:British School at Chicago Wolcott https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-09-british-school-at-chicago-wolcott
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-bri
+ tish-school-at-chicago-wolcott
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-british-school-at-chicago-horizon-mckinley@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Horizon-McKinley 77\, British School 24
+DESCRIPTION:British School at Chicago Horizon-McKinley https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-11-british-school-at-chicago-
+ horizon-mckinley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-bri
+ tish-school-at-chicago-horizon-mckinley
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

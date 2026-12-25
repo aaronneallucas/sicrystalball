@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-paxton-buckley-loda-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Tuscola 61\, Paxton-Buckley-Loda 26
@@ -37,13 +37,61 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-pax
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-11-30-paxton-buckley-loda-at-cissna-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Cissna Park 51\, Paxton-Buckley-Loda 48
+DESCRIPTION:Paxton-Buckley-Loda at Cissna Park https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-30-paxton-buckley-loda-at-cissna-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-pax
+ ton-buckley-loda-at-cissna-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-paxton-buckley-loda-at-mcnamara@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: McNamara 59\, Paxton-Buckley-Loda 33
+DESCRIPTION:Paxton-Buckley-Loda vs. McNamara https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-01-paxton-buckley-loda-at-mcnamara
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-pax
+ ton-buckley-loda-at-mcnamara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-paxton-buckley-loda-at-charleston@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Charleston 47\, Paxton-Buckley-Loda 39
+DESCRIPTION:Paxton-Buckley-Loda at Charleston https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-05-paxton-buckley-loda-at-charleston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-pax
+ ton-buckley-loda-at-charleston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-watseka-at-paxton-buckley-loda@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Paxton-Buckley-Loda 67\, Watseka 39
+DESCRIPTION:Watseka at Paxton-Buckley-Loda https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-08-watseka-at-paxton-buckley-loda
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-wat
+ seka-at-paxton-buckley-loda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-26-paxton-buckley-loda-at-tuscola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Paxton-Buckley-Loda vs. Tuscola
-DESCRIPTION:Forecast: Tuscola 96% to win\, by about 28 (projected Tuscola 6
- 8\, Paxton-Buckley-Loda 40). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Tuscola 95% to win\, by about 26 (projected Tuscola 6
+ 6\, Paxton-Buckley-Loda 40). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2026-12-26-paxton-buckley-loda-at-tus
  cola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-pax
@@ -52,12 +100,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-paxton-buckley-loda-at-maroa-forsyth@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Paxton-Buckley-Loda vs. Maroa-Forsyth
-DESCRIPTION:Forecast: Maroa-Forsyth 82% to win\, by about 13 (projected Mar
- oa-Forsyth 59\, Paxton-Buckley-Loda 46). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Maroa-Forsyth 95% to win\, by about 26 (projected Mar
+ oa-Forsyth 67\, Paxton-Buckley-Loda 40). Ratings through Dec. 23. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-paxton-buckley
  -loda-at-maroa-forsyth
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pax
@@ -66,26 +114,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-oakwood-at-paxton-buckley-loda@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Oakwood vs. Paxton-Buckley-Loda
-DESCRIPTION:Forecast: Oakwood 59% to win\, by about 3 (projected Paxton-Buc
- kley-Loda 51\, Oakwood 54). Ratings through Dec. 22. https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2026-12-28-oakwood-at-paxton-buckley-l
- oda
+DESCRIPTION:Forecast: Paxton-Buckley-Loda 56% to win\, by about 2 (projecte
+ d Paxton-Buckley-Loda 56\, Oakwood 54). Ratings through Dec. 23. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2026-12-28-oakwood-at-paxt
+ on-buckley-loda
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-oak
  wood-at-paxton-buckley-loda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-14-paxton-buckley-loda-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Paxton-Buckley-Loda at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 98% to win\, by about 34 (projected 
- St. Joseph-Ogden 70\, Paxton-Buckley-Loda 37). Ratings through Dec. 22. ht
+DESCRIPTION:Forecast: St. Joseph-Ogden 98% to win\, by about 33 (projected 
+ St. Joseph-Ogden 71\, Paxton-Buckley-Loda 38). Ratings through Dec. 23. ht
  tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-paxton-b
  uckley-loda-at-st-joseph-ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-pax
@@ -94,12 +142,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-paxton-buckley-loda-at-tolono-unity@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Paxton-Buckley-Loda at Tolono Unity
-DESCRIPTION:Forecast: Tolono Unity 93% to win\, by about 23 (projected Tolo
- no Unity 64\, Paxton-Buckley-Loda 41). Ratings through Dec. 22. https://aa
+DESCRIPTION:Forecast: Tolono Unity 90% to win\, by about 19 (projected Tolo
+ no Unity 61\, Paxton-Buckley-Loda 43). Ratings through Dec. 23. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-02-paxton-buckley-l
  oda-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-pax

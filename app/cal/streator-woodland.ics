@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Streator Woodland basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-streator-woodland-at-st-bede@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: St. Bede 58\, Streator Woodland 43
+DESCRIPTION:Streator Woodland vs. St. Bede https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-23-streator-woodland-at-st-bede
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-str
+ eator-woodland-at-st-bede
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-streator-woodland-at-ridgeview@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Ridgeview 48\, Streator Woodland 39
+DESCRIPTION:Streator Woodland vs. Ridgeview https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-24-streator-woodland-at-ridgeview
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-str
+ eator-woodland-at-ridgeview
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-momence-at-streator-woodland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Streator Woodland 49\, Momence 28
+DESCRIPTION:Momence vs. Streator Woodland https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-28-momence-at-streator-woodland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mom
+ ence-at-streator-woodland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-lamoille-at-streator-woodland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Streator Woodland 80\, LaMoille 32
+DESCRIPTION:LaMoille at Streator Woodland https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-01-lamoille-at-streator-woodland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-lam
+ oille-at-streator-woodland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-streator-woodland-at-lexington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Lexington 53\, Streator Woodland 48
+DESCRIPTION:Streator Woodland at Lexington https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-08-streator-woodland-at-lexington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-str
+ eator-woodland-at-lexington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-streator-woodland-at-ottawa-marquette@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Ottawa Marquette 66\, Streator Woodland 59
+DESCRIPTION:Streator Woodland at Ottawa Marquette https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-18-streator-woodland-at-ottawa-mar
+ quette
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-str
+ eator-woodland-at-ottawa-marquette
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

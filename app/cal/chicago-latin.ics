@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Latin basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-rauner-at-chicago-latin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Latin 56\, Chicago Rauner 43
+DESCRIPTION:Chicago Rauner vs. Chicago Latin https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-24-chicago-rauner-at-chicago-latin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-rauner-at-chicago-latin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-latin-at-chicago-amundsen@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Amundsen 62\, Chicago Latin 39
+DESCRIPTION:Chicago Latin at Chicago Amundsen https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-01-chicago-latin-at-chicago-amundsen
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-latin-at-chicago-amundsen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-skokie-fasman-yeshiva-at-chicago-latin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Chicago Latin 61\, Skokie Fasman Yeshiva 57
+DESCRIPTION:Skokie Fasman Yeshiva at Chicago Latin https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-02-skokie-fasman-yeshiva-at-chica
+ go-latin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-sko
+ kie-fasman-yeshiva-at-chicago-latin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-chicago-latin-at-niles-notre-dame@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Niles Notre Dame 62\, Chicago Latin 41
+DESCRIPTION:Chicago Latin at Niles Notre Dame https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-04-chicago-latin-at-niles-notre-dame
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
+ cago-latin-at-niles-notre-dame
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-latin-at-southland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Southland 71\, Chicago Latin 53
+DESCRIPTION:Chicago Latin at Southland https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-10-chicago-latin-at-southland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-latin-at-southland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-latin-at-mcc-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: MCC Academy 64\, Chicago Latin 55
+DESCRIPTION:Chicago Latin at MCC Academy https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-11-chicago-latin-at-mcc-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-latin-at-mcc-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dundee-Crown basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-27-dundee-crown-at-harlem@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Harlem 66\, Dundee-Crown 53
+DESCRIPTION:Dundee-Crown vs. Harlem https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-27-dundee-crown-at-harlem
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-dun
+ dee-crown-at-harlem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-dundee-crown-at-sycamore@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Sycamore 59\, Dundee-Crown 51
+DESCRIPTION:Dundee-Crown at Sycamore https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-28-dundee-crown-at-sycamore
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-dun
+ dee-crown-at-sycamore
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-dundee-crown-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Crystal Lake Central 46\, Dundee-Crown 43
+DESCRIPTION:Dundee-Crown at Crystal Lake Central https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-02-dundee-crown-at-crystal-lake-cen
+ tral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-dun
+ dee-crown-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-dundee-crown-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Crystal Lake South 57\, Dundee-Crown 21
+DESCRIPTION:Dundee-Crown at Crystal Lake South https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-04-dundee-crown-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-dun
+ dee-crown-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-cary-grove-at-dundee-crown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Dundee-Crown 67\, Cary-Grove 49
+DESCRIPTION:Cary-Grove at Dundee-Crown https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-09-cary-grove-at-dundee-crown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-car
+ y-grove-at-dundee-crown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-jacobs-at-dundee-crown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Dundee-Crown 54\, Jacobs 46
+DESCRIPTION:Jacobs at Dundee-Crown https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-11-jacobs-at-dundee-crown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-jac
+ obs-at-dundee-crown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-wauconda-at-dundee-crown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Dundee-Crown 54\, Wauconda 48
+DESCRIPTION:Wauconda at Dundee-Crown https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-18-wauconda-at-dundee-crown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-wau
+ conda-at-dundee-crown
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

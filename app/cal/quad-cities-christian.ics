@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quad Cities Christian basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-coram-deo-academy-at-quad-cities-christian@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Quad Cities Christian 58\, Coram Deo Academy 55
+DESCRIPTION:Coram Deo Academy at Quad Cities Christian https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-23-coram-deo-academy-at-quad-
+ cities-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-cor
+ am-deo-academy-at-quad-cities-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-quad-cities-christian-at-faith-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Faith Christian 64\, Quad Cities Christian 30
+DESCRIPTION:Quad Cities Christian at Faith Christian https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-01-quad-cities-christian-at-fai
+ th-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-qua
+ d-cities-christian-at-faith-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-morning-star-at-quad-cities-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Quad Cities Christian 40\, Morning Star 9
+DESCRIPTION:Morning Star at Quad Cities Christian https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-03-morning-star-at-quad-cities-chr
+ istian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-mor
+ ning-star-at-quad-cities-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-east-moline-christian-at-quad-cities-christian@sicrysta
+ lball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Quad Cities Christian 54\, East Moline Christian 29
+DESCRIPTION:East Moline Christian at Quad Cities Christian https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-07-east-moline-christian-
+ at-quad-cities-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-eas
+ t-moline-christian-at-quad-cities-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -25,30 +25,42 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-01-illinois-valley-central-at-canton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Canton 64\, Illinois Valley Central 37
+DESCRIPTION:Illinois Valley Central at Canton https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-01-illinois-valley-central-at-canton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-ill
+ inois-valley-central-at-canton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-26-st-joseph-ogden-at-illinois-valley-central@sicrystalbal
  l
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:St. Joseph-Ogden at Illinois Valley Central
-DESCRIPTION:Forecast: Illinois Valley Central 53% to win\, by about 1 (proj
- ected Illinois Valley Central 56\, St. Joseph-Ogden 55). Ratings through D
- ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-2
- 6-st-joseph-ogden-at-illinois-valley-central
+DESCRIPTION:Forecast: St. Joseph-Ogden 91% to win\, by about 20 (projected 
+ Illinois Valley Central 47\, St. Joseph-Ogden 66). Ratings through Dec. 23
+ . https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-st-j
+ oseph-ogden-at-illinois-valley-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-st-
  joseph-ogden-at-illinois-valley-central
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-illinois-valley-central-at-tolono-unity@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Illinois Valley Central at Tolono Unity
-DESCRIPTION:Forecast: Illinois Valley Central 76% to win\, by about 10 (pro
- jected Tolono Unity 49\, Illinois Valley Central 59). Ratings through Dec.
-  22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-i
- llinois-valley-central-at-tolono-unity
+DESCRIPTION:Forecast: Tolono Unity 70% to win\, by about 7 (projected Tolon
+ o Unity 58\, Illinois Valley Central 50). Ratings through Dec. 23. https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-illinois-vall
+ ey-central-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ill
  inois-valley-central-at-tolono-unity
 TRANSP:TRANSPARENT

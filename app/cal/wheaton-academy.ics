@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wheaton Academy basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-wheaton-academy-at-yorkville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Yorkville 60\, Wheaton Academy 53
+DESCRIPTION:Wheaton Academy vs. Yorkville https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-23-wheaton-academy-at-yorkville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-whe
+ aton-academy-at-yorkville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-plainfield-east-at-wheaton-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Wheaton Academy 67\, Plainfield East 56
+DESCRIPTION:Plainfield East vs. Wheaton Academy https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-24-plainfield-east-at-wheaton-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-pla
+ infield-east-at-wheaton-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-schaumburg-at-wheaton-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Wheaton Academy 66\, Schaumburg 32
+DESCRIPTION:Schaumburg vs. Wheaton Academy https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-schaumburg-at-wheaton-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-sch
+ aumburg-at-wheaton-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-marian-catholic-at-wheaton-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Wheaton Academy 61\, Marian Catholic 45
+DESCRIPTION:Marian Catholic at Wheaton Academy https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-05-marian-catholic-at-wheaton-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mar
+ ian-catholic-at-wheaton-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-marian-central-at-wheaton-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Wheaton Academy 63\, Marian Central 55
+DESCRIPTION:Marian Central at Wheaton Academy https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-marian-central-at-wheaton-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-mar
+ ian-central-at-wheaton-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-fremd-at-wheaton-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Wheaton Academy 63\, Fremd 44
+DESCRIPTION:Fremd at Wheaton Academy https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-12-fremd-at-wheaton-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-fre
+ md-at-wheaton-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chicago-hope-academy-at-wheaton-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Wheaton Academy 63\, Chicago Hope Academy 37
+DESCRIPTION:Chicago Hope Academy at Wheaton Academy https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-18-chicago-hope-academy-at-wheat
+ on-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
+ cago-hope-academy-at-wheaton-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-wheaton-academy-at-carmel-in@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Carmel (IN.) 65\, Wheaton Academy 44
+DESCRIPTION:Wheaton Academy at Carmel (IN.) https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-22-wheaton-academy-at-carmel-in
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-whe
+ aton-academy-at-carmel-in
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

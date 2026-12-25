@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2027-01-14-evansville-in-homeschool-racers-at-grayville@sicrystalb
  all
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Evansville (IN.) Homeschool Racers at Grayville
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-evansville-in-homeschool-racers-at-johnston-city@sicrys
  talball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Evansville (IN.) Homeschool Racers at Johnston City

@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Streamwood basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-elk-grove-at-streamwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Elk Grove 66\, Streamwood 36
+DESCRIPTION:Elk Grove at Streamwood https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-23-elk-grove-at-streamwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-elk
+ -grove-at-streamwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-proviso-west-at-streamwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Proviso West 63\, Streamwood 29
+DESCRIPTION:Proviso West at Streamwood https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-proviso-west-at-streamwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-pro
+ viso-west-at-streamwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-bogan-at-streamwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Bogan 61\, Streamwood 38
+DESCRIPTION:Chicago Bogan at Streamwood https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-chicago-bogan-at-streamwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-bogan-at-streamwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-streamwood-at-st-charles-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: St. Charles East 61\, Streamwood 27
+DESCRIPTION:Streamwood at St. Charles East https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-02-streamwood-at-st-charles-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-str
+ eamwood-at-st-charles-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-streamwood-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Bartlett 66\, Streamwood 27
+DESCRIPTION:Streamwood at Bartlett https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-04-streamwood-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-str
+ eamwood-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-streamwood-at-elgin-larkin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Elgin Larkin 56\, Streamwood 53
+DESCRIPTION:Streamwood at Elgin Larkin https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-08-streamwood-at-elgin-larkin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-str
+ eamwood-at-elgin-larkin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-streamwood-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: West Aurora 98\, Streamwood 39
+DESCRIPTION:Streamwood at West Aurora https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-10-streamwood-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-str
+ eamwood-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-streamwood-at-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Elgin 55\, Streamwood 52
+DESCRIPTION:Streamwood at Elgin https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-15-streamwood-at-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-str
+ eamwood-at-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-streamwood-at-glenbard-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Glenbard South 75\, Streamwood 31
+DESCRIPTION:Streamwood at Glenbard South https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-18-streamwood-at-glenbard-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-str
+ eamwood-at-glenbard-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-streamwood-at-mundelein@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Mundelein 58\, Streamwood 26
+DESCRIPTION:Streamwood at Mundelein https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-19-streamwood-at-mundelein
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-str
+ eamwood-at-mundelein
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

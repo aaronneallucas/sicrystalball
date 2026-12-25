@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rockford Boylan basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-rockford-boylan-at-chicago-marshall@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Marshall 85\, Rockford Boylan 83
+DESCRIPTION:Rockford Boylan vs. Chicago Marshall https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-24-rockford-boylan-at-chicago-marsh
+ all
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-roc
+ kford-boylan-at-chicago-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-thornton-at-rockford-boylan@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Rockford Boylan 69\, Thornton 66
+DESCRIPTION:Thornton vs. Rockford Boylan https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-27-thornton-at-rockford-boylan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-tho
+ rnton-at-rockford-boylan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-rockford-boylan-at-rockford-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Rockford East 71\, Rockford Boylan 65
+DESCRIPTION:Rockford Boylan at Rockford East https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-02-rockford-boylan-at-rockford-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-roc
+ kford-boylan-at-rockford-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-woodstock-at-rockford-boylan@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Rockford Boylan 63\, Woodstock 56
+DESCRIPTION:Woodstock at Rockford Boylan https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-05-woodstock-at-rockford-boylan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-woo
+ dstock-at-rockford-boylan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-rockford-boylan-at-lakes@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Lakes 63\, Rockford Boylan 46
+DESCRIPTION:Rockford Boylan vs. Lakes https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-19-rockford-boylan-at-lakes
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-roc
+ kford-boylan-at-lakes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-rockford-boylan-at-jacobs@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Rockford Boylan 80\, Jacobs 59
+DESCRIPTION:Rockford Boylan at Jacobs https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-21-rockford-boylan-at-jacobs
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-roc
+ kford-boylan-at-jacobs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-barrington-at-rockford-boylan@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Rockford Boylan 74\, Barrington 67
+DESCRIPTION:Barrington vs. Rockford Boylan https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-22-barrington-at-rockford-boylan
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-bar
+ rington-at-rockford-boylan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-rockford-boylan-at-naperville-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Naperville North 72\, Rockford Boylan 66
+DESCRIPTION:Rockford Boylan vs. Naperville North https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-23-rockford-boylan-at-naperville-no
+ rth
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-roc
+ kford-boylan-at-naperville-north
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

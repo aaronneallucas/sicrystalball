@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Butler basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-butler-at-bradley-bourbonnais@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Bradley-Bourbonnais 69\, Butler 39
+DESCRIPTION:Butler vs. Bradley-Bourbonnais https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-23-butler-at-bradley-bourbonnais
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-but
+ ler-at-bradley-bourbonnais
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-butler-at-oswego@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Oswego 89\, Butler 70
+DESCRIPTION:Butler at Oswego https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-11-24-butler-at-oswego
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-but
+ ler-at-oswego
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-butler-at-oswego-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Oswego East 56\, Butler 47
+DESCRIPTION:Butler vs. Oswego East https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-27-butler-at-oswego-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-but
+ ler-at-oswego-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-uic-prep-at-butler@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Butler 81\, Chicago UIC Prep 36
+DESCRIPTION:Chicago UIC Prep at Butler https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-01-chicago-uic-prep-at-butler
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-uic-prep-at-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-noble-academy-at-butler@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Butler 79\, Chicago Noble Academy 59
+DESCRIPTION:Chicago Noble Academy at Butler https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-03-chicago-noble-academy-at-butler
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-noble-academy-at-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-comer-at-butler@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Butler 62\, Chicago Comer 50
+DESCRIPTION:Chicago Comer at Butler https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-08-chicago-comer-at-butler
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-comer-at-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-rauner-at-butler@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Butler 62\, Chicago Rauner 36
+DESCRIPTION:Chicago Rauner at Butler https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-14-chicago-rauner-at-butler
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-rauner-at-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-hansberry-at-butler@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Butler 56\, Chicago Hansberry 48
+DESCRIPTION:Chicago Hansberry at Butler https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-17-chicago-hansberry-at-butler
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-hansberry-at-butler
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

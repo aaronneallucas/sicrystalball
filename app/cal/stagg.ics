@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stagg basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-argo-at-stagg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Stagg 69\, Argo 42
+DESCRIPTION:Argo at Stagg https://aaronneallucas.github.io/sicrystalball/ap
+ p/#game-2026-11-23-argo-at-stagg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-arg
+ o-at-stagg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-nazareth-at-stagg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Stagg 47\, Nazareth 45
+DESCRIPTION:Nazareth at Stagg https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-11-24-nazareth-at-stagg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-naz
+ areth-at-stagg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-evergreen-park-at-stagg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Stagg 65\, Evergreen Park 54
+DESCRIPTION:Evergreen Park at Stagg https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-01-evergreen-park-at-stagg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-eve
+ rgreen-park-at-stagg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-stagg-at-lincoln-way-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Lincoln-Way East 49\, Stagg 26
+DESCRIPTION:Stagg at Lincoln-Way East https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-04-stagg-at-lincoln-way-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-sta
+ gg-at-lincoln-way-east
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-stagg-at-lincoln-way-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Lincoln-Way West 62\, Stagg 46
+DESCRIPTION:Stagg at Lincoln-Way West https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-08-stagg-at-lincoln-way-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-sta
+ gg-at-lincoln-way-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-stagg-at-bradley-bourbonnais@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Bradley-Bourbonnais 67\, Stagg 44
+DESCRIPTION:Stagg at Bradley-Bourbonnais https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-11-stagg-at-bradley-bourbonnais
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-sta
+ gg-at-bradley-bourbonnais
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-stagg-at-andrew@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Andrew 61\, Stagg 41
+DESCRIPTION:Stagg at Andrew https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-15-stagg-at-andrew
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-sta
+ gg-at-andrew
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-stagg-at-sandburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Sandburg 56\, Stagg 45
+DESCRIPTION:Stagg at Sandburg https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-18-stagg-at-sandburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-sta
+ gg-at-sandburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-hinsdale-central-at-stagg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Stagg 63\, Hinsdale Central 38
+DESCRIPTION:Hinsdale Central vs. Stagg https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-19-hinsdale-central-at-stagg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-hin
+ sdale-central-at-stagg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-oak-lawn-at-stagg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Stagg 47\, Oak Lawn 33
+DESCRIPTION:Oak Lawn at Stagg https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-22-oak-lawn-at-stagg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-oak
+ -lawn-at-stagg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-highland-at-civic-memorial@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Civic Memorial 47\, Highland 44
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-highland-at-centralia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Centralia 78\, Highland 51
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-glen-carbon-father-mcgivney-at-highland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Highland 63\, Glen Carbon Father McGivney 53
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-madison-at-highland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Highland 62\, Madison 58
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-highland-at-mascoutah@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Mascoutah 79\, Highland 58
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-carbondale-at-highland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Highland 60\, Carbondale 55
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-highland-at-o-fallon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: O'Fallon 78\, Highland 40
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-highland-at-breese-mater-dei@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Breese Mater Dei 66\, Highland 46
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-highland-at-mt-vernon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Mt. Vernon 66\, Highland 48
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-highland-at-breese-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Breese Central 74\, Highland 42
@@ -147,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-triad-at-highland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Highland 48\, Triad 44 (OT)
@@ -159,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-payson-seymour-at-highland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Highland 64\, Payson-Seymour 57
@@ -171,7 +171,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-highland-at-greenville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261219T163000
 DTEND;TZID=America/Chicago:20261219T173030
 SUMMARY:Final: Highland 73\, Greenville 66
@@ -183,7 +183,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-highland-at-cahokia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Cahokia 67\, Highland 50
@@ -195,12 +195,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-mascoutah-at-highland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Mascoutah vs. Highland
-DESCRIPTION:Forecast: Mascoutah 87% to win\, by about 16 (projected Highlan
- d 51\, Mascoutah 68). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Mascoutah 87% to win\, by about 17 (projected Highlan
+ d 51\, Mascoutah 68). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2026-12-26-mascoutah-at-highland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mas
  coutah-at-highland
@@ -208,12 +208,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-highland-at-waterloo-gibault@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Highland vs. Waterloo Gibault
-DESCRIPTION:Forecast: Highland 68% to win\, by about 7 (projected Waterloo 
- Gibault 49\, Highland 56). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Highland 66% to win\, by about 6 (projected Waterloo 
+ Gibault 50\, Highland 56). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2026-12-28-highland-at-waterloo-gibault
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-hig
  hland-at-waterloo-gibault
@@ -221,12 +221,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-marion-at-highland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Marion at Highland
-DESCRIPTION:Forecast: Marion 83% to win\, by about 14 (projected Highland 4
- 9\, Marion 63). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Marion 81% to win\, by about 12 (projected Highland 5
+ 0\, Marion 62). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-08-marion-at-highland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mar
  ion-at-highland
@@ -234,12 +234,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-highland-at-carbondale@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Highland at Carbondale
 DESCRIPTION:Forecast: Carbondale 69% to win\, by about 7 (projected Carbond
- ale 59\, Highland 52). Ratings through Dec. 22. https://aaronneallucas.git
+ ale 59\, Highland 52). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-15-highland-at-carbondale
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-hig
  hland-at-carbondale
@@ -247,12 +247,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-mt-vernon-at-highland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Mt. Vernon at Highland
-DESCRIPTION:Forecast: Mt. Vernon 95% to win\, by about 25 (projected Highla
- nd 46\, Mt. Vernon 71). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Mt. Vernon 91% to win\, by about 20 (projected Highla
+ nd 48\, Mt. Vernon 68). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-29-mt-vernon-at-highland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-mt-
  vernon-at-highland
@@ -260,12 +260,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-highland-at-wesclin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Highland at Wesclin
 DESCRIPTION:Forecast: Wesclin 94% to win\, by about 24 (projected Wesclin 6
- 9\, Highland 45). Ratings through Dec. 22. https://aaronneallucas.github.i
+ 9\, Highland 45). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-02-highland-at-wesclin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-hig
  hland-at-wesclin
@@ -273,12 +273,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-cahokia-at-highland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Cahokia at Highland
-DESCRIPTION:Forecast: Cahokia 82% to win\, by about 13 (projected Highland 
- 50\, Cahokia 64). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Cahokia 77% to win\, by about 11 (projected Highland 
+ 52\, Cahokia 63). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-12-cahokia-at-highland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-cah
  okia-at-highland
@@ -286,12 +286,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-highland-at-waterloo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Highland at Waterloo
-DESCRIPTION:Forecast: Highland 51% to win\, by about 0 (projected Waterloo 
- 57\, Highland 57). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Highland 52% to win\, by about 0 (projected Waterloo 
+ 57\, Highland 58). Ratings through Dec. 23. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-16-highland-at-waterloo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hig
  hland-at-waterloo
@@ -299,12 +299,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-highland-at-marion@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Highland at Marion
-DESCRIPTION:Forecast: Marion 86% to win\, by about 16 (projected Marion 64\
- , Highland 48). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Marion 84% to win\, by about 14 (projected Marion 63\
+ , Highland 49). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-19-highland-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-hig
  hland-at-marion

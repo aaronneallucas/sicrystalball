@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tri-Point basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-tri-point-at-lexington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Lexington 61\, Tri-Point 56
+DESCRIPTION:Tri-Point at Lexington https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-24-tri-point-at-lexington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-tri
+ -point-at-lexington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-tri-point-at-hoopeston-area@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Hoopeston Area 71\, Tri-Point 62
+DESCRIPTION:Tri-Point at Hoopeston Area https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-tri-point-at-hoopeston-area
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-tri
+ -point-at-hoopeston-area
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-momence-at-tri-point@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Tri-Point 54\, Momence 34
+DESCRIPTION:Momence at Tri-Point https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-04-momence-at-tri-point
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mom
+ ence-at-tri-point
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-iroquois-west-at-tri-point@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Tri-Point 55\, Iroquois West 46
+DESCRIPTION:Iroquois West at Tri-Point https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-05-iroquois-west-at-tri-point
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-iro
+ quois-west-at-tri-point
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-tri-point-at-beecher@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Beecher 53\, Tri-Point 40
+DESCRIPTION:Tri-Point at Beecher https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-08-tri-point-at-beecher
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-tri
+ -point-at-beecher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-st-anne-at-tri-point@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Tri-Point 59\, St. Anne 53
+DESCRIPTION:St. Anne at Tri-Point https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-11-st-anne-at-tri-point
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-st-
+ anne-at-tri-point
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

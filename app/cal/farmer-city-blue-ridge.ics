@@ -25,27 +25,67 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-calvary-christian-academy-at-farmer-city-blue-ridge@sic
+ rystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Farmer City Blue Ridge 62\, Calvary Christian Academy 60
+DESCRIPTION:Calvary Christian Academy at Farmer City Blue Ridge https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2026-11-24-calvary-christian
+ -academy-at-farmer-city-blue-ridge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-cal
+ vary-christian-academy-at-farmer-city-blue-ridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-farmer-city-blue-ridge-at-midland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Midland 68\, Farmer City Blue Ridge 36
+DESCRIPTION:Farmer City Blue Ridge at Midland https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-27-farmer-city-blue-ridge-at-midland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-far
+ mer-city-blue-ridge-at-midland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-farmer-city-blue-ridge-at-flanagan-cornell@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Flanagan-Cornell 57\, Farmer City Blue Ridge 29
+DESCRIPTION:Farmer City Blue Ridge at Flanagan-Cornell https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-01-farmer-city-blue-ridge-at-
+ flanagan-cornell
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-far
+ mer-city-blue-ridge-at-flanagan-cornell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-02-02-farmer-city-blue-ridge-at-okaw-valley@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Farmer City Blue Ridge at Okaw Valley
-DESCRIPTION:Forecast: Okaw Valley 84% to win\, by about 14 (projected Okaw 
- Valley 59\, Farmer City Blue Ridge 45). Ratings through Dec. 22. https://a
- aronneallucas.github.io/sicrystalball/app/#game-2027-02-02-farmer-city-blu
- e-ridge-at-okaw-valley
+DESCRIPTION:Forecast: Okaw Valley 70% to win\, by about 7 (projected Okaw V
+ alley 55\, Farmer City Blue Ridge 48). Ratings through Dec. 23. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-02-02-farmer-city-blue
+ -ridge-at-okaw-valley
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-far
  mer-city-blue-ridge-at-okaw-valley
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-farmer-city-blue-ridge-at-arcola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Farmer City Blue Ridge at Arcola
-DESCRIPTION:Forecast: Arcola 99% to win\, by about 40 (projected Arcola 73\
- , Farmer City Blue Ridge 33). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Arcola 98% to win\, by about 34 (projected Arcola 69\
+ , Farmer City Blue Ridge 34). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-05-farmer-city-blue-ridge-at
  -arcola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-far

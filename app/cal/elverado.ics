@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-27-elverado-at-ullin-century@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Ullin Century 77\, Elverado 28
@@ -38,10 +38,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-shawnee-at-elverado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Elverado 60\, Shawnee 43
+SUMMARY:Final: Elverado 47\, Shawnee 37
 DESCRIPTION:Shawnee at Elverado https://aaronneallucas.github.io/sicrystalb
  all/app/#game-2026-12-01-shawnee-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-sha
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-elverado-at-marissa-coulterville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Marissa/Coulterville 71\, Elverado 35
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-elverado-at-zeigler-royalton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Zeigler-Royalton 61\, Elverado 47
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-elverado-at-grayville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Grayville 62\, Elverado 45
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-elverado-at-dongola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Dongola 53\, Elverado 46
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-elverado-at-anna-jonesboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Anna-Jonesboro 72\, Elverado 30
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-elverado-at-ullin-century@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Ullin Century 81\, Elverado 54
@@ -122,12 +122,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-elverado-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T113000
 DTEND;TZID=America/Chicago:20261228T123030
 SUMMARY:Elverado vs. Cairo
-DESCRIPTION:Forecast: Cairo >99% to win\, by about 54 (projected Cairo 87\,
-  Elverado 33). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Cairo >99% to win\, by about 55 (projected Cairo 87\,
+  Elverado 32). Ratings through Dec. 23. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2026-12-28-elverado-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-elv
  erado-at-cairo
@@ -135,12 +135,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-31-zeigler-royalton-at-elverado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Zeigler-Royalton at Elverado
-DESCRIPTION:Forecast: Zeigler-Royalton 80% to win\, by about 12 (projected 
- Elverado 47\, Zeigler-Royalton 59). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Zeigler-Royalton 82% to win\, by about 13 (projected 
+ Elverado 46\, Zeigler-Royalton 59). Ratings through Dec. 23. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2026-12-31-zeigler-royalton-at
  -elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-31-zei
@@ -149,12 +149,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-mounds-meridian-at-elverado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Mounds Meridian at Elverado
-DESCRIPTION:Forecast: Mounds Meridian 95% to win\, by about 25 (projected E
- lverado 43\, Mounds Meridian 69). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Mounds Meridian 96% to win\, by about 27 (projected E
+ lverado 42\, Mounds Meridian 69). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-05-mounds-meridian-at-el
  verado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mou
@@ -163,12 +163,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-06-elverado-at-christopher@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Elverado at Christopher
 DESCRIPTION:Forecast: Christopher 88% to win\, by about 17 (projected Chris
- topher 58\, Elverado 41). Ratings through Dec. 22. https://aaronneallucas.
+ topher 57\, Elverado 40). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-06-elverado-at-christopher
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-elv
  erado-at-christopher
@@ -176,12 +176,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-elverado-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Elverado at Cairo
-DESCRIPTION:Forecast: Cairo >99% to win\, by about 55 (projected Cairo 87\,
-  Elverado 32). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Cairo >99% to win\, by about 56 (projected Cairo 88\,
+  Elverado 32). Ratings through Dec. 23. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-09-elverado-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-elv
  erado-at-cairo
@@ -189,12 +189,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-elverado-at-shawnee@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Elverado at Shawnee
-DESCRIPTION:Forecast: Shawnee 62% to win\, by about 4 (projected Shawnee 56
- \, Elverado 51). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Shawnee 65% to win\, by about 5 (projected Shawnee 55
+ \, Elverado 50). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-12-elverado-at-shawnee
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-elv
  erado-at-shawnee
@@ -202,12 +202,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-cobden-at-elverado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Cobden at Elverado
-DESCRIPTION:Forecast: Cobden 92% to win\, by about 22 (projected Elverado 4
- 1\, Cobden 63). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Cobden 93% to win\, by about 23 (projected Elverado 4
+ 0\, Cobden 63). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-15-cobden-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cob
  den-at-elverado
@@ -215,12 +215,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-elverado-at-christopher@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Elverado vs. Christopher
 DESCRIPTION:Forecast: Christopher 87% to win\, by about 16 (projected Chris
- topher 58\, Elverado 42). Ratings through Dec. 22. https://aaronneallucas.
+ topher 57\, Elverado 41). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-19-elverado-at-christopher
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-elv
  erado-at-christopher
@@ -228,12 +228,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-20-galatia-at-elverado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Galatia vs. Elverado
-DESCRIPTION:Forecast: Galatia 94% to win\, by about 23 (projected Elverado 
- 43\, Galatia 66). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Galatia 95% to win\, by about 25 (projected Elverado 
+ 42\, Galatia 67). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-20-galatia-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-gal
  atia-at-elverado
@@ -241,12 +241,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-cobden-at-elverado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Cobden vs. Elverado
-DESCRIPTION:Forecast: Cobden 93% to win\, by about 23 (projected Elverado 4
- 0\, Cobden 63). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Cobden 94% to win\, by about 24 (projected Elverado 3
+ 9\, Cobden 63). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-22-cobden-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cob
  den-at-elverado
@@ -254,12 +254,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-25-egyptian-at-elverado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Egyptian at Elverado
-DESCRIPTION:Forecast: Elverado 74% to win\, by about 9 (projected Elverado 
- 58\, Egyptian 49). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Elverado 71% to win\, by about 8 (projected Elverado 
+ 57\, Egyptian 49). Ratings through Dec. 23. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-25-egyptian-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-25-egy
  ptian-at-elverado
@@ -267,12 +267,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-joppa-maple-grove-at-elverado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Joppa-Maple Grove at Elverado
-DESCRIPTION:Forecast: Elverado 96% to win\, by about 29 (projected Elverado
-  69\, Joppa-Maple Grove 41). Ratings through Dec. 22. https://aaronnealluc
+DESCRIPTION:Forecast: Elverado 96% to win\, by about 27 (projected Elverado
+  68\, Joppa-Maple Grove 41). Ratings through Dec. 23. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-26-joppa-maple-grove-at-elver
  ado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-jop
@@ -281,12 +281,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-elverado-at-egyptian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Elverado at Egyptian
-DESCRIPTION:Forecast: Elverado 69% to win\, by about 7 (projected Egyptian 
- 50\, Elverado 57). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Elverado 66% to win\, by about 6 (projected Egyptian 
+ 50\, Elverado 56). Ratings through Dec. 23. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-02-elverado-at-egyptian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-elv
  erado-at-egyptian
@@ -294,12 +294,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-elverado-at-crab-orchard@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Elverado at Crab Orchard
-DESCRIPTION:Forecast: Crab Orchard 97% to win\, by about 30 (projected Crab
-  Orchard 70\, Elverado 41). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Crab Orchard 98% to win\, by about 32 (projected Crab
+  Orchard 71\, Elverado 39). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-05-elverado-at-crab-orchard
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-elv
  erado-at-crab-orchard
@@ -307,12 +307,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-08-thompsonville-at-elverado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Thompsonville at Elverado
-DESCRIPTION:Forecast: Thompsonville 96% to win\, by about 28 (projected Elv
- erado 38\, Thompsonville 67). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Thompsonville 97% to win\, by about 29 (projected Elv
+ erado 37\, Thompsonville 67). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-08-thompsonville-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-tho
  mpsonville-at-elverado
@@ -320,12 +320,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-galatia-at-elverado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Galatia at Elverado
-DESCRIPTION:Forecast: Galatia 93% to win\, by about 22 (projected Elverado 
- 43\, Galatia 66). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Galatia 94% to win\, by about 24 (projected Elverado 
+ 42\, Galatia 66). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-09-galatia-at-elverado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-gal
  atia-at-elverado
@@ -333,12 +333,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-elverado-at-zeigler-royalton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Elverado vs. Zeigler-Royalton
-DESCRIPTION:Forecast: Zeigler-Royalton 82% to win\, by about 13 (projected 
- Zeigler-Royalton 59\, Elverado 46). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Zeigler-Royalton 84% to win\, by about 14 (projected 
+ Zeigler-Royalton 60\, Elverado 45). Ratings through Dec. 23. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-16-elverado-at-zeigler
  -royalton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-elv

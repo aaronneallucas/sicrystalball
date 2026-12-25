@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Horizon-McKinley basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-johnson-at-chicago-horizon-mckinley@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Horizon-McKinley 66\, Chicago Johnson 34
+DESCRIPTION:Chicago Johnson vs. Chicago Horizon-McKinley https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-11-23-chicago-johnson-at-chica
+ go-horizon-mckinley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-johnson-at-chicago-horizon-mckinley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-golder-at-chicago-horizon-mckinley@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Horizon-McKinley 56\, Chicago Golder 30
+DESCRIPTION:Chicago Golder vs. Chicago Horizon-McKinley https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-11-24-chicago-golder-at-chicago
+ -horizon-mckinley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-golder-at-chicago-horizon-mckinley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-chicago-morgan-park-academy-at-chicago-horizon-mckinley
+ @sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Chicago Horizon-McKinley 57\, Chicago Morgan Park Academy 44
+DESCRIPTION:Chicago Morgan Park Academy at Chicago Horizon-McKinley https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-chicago-morga
+ n-park-academy-at-chicago-horizon-mckinley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-chi
+ cago-morgan-park-academy-at-chicago-horizon-mckinley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-chicago-horizon-mckinley-at-chicago-st-francis-de-sales
+ @sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Chicago St. Francis de Sales 77\, Chicago Horizon-McKinley 6
+ 8
+DESCRIPTION:Chicago Horizon-McKinley at Chicago St. Francis de Sales https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chicago-hori
+ zon-mckinley-at-chicago-st-francis-de-sales
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
+ cago-horizon-mckinley-at-chicago-st-francis-de-sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-beacon-at-chicago-horizon-mckinley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Chicago Horizon-McKinley 71\, Beacon 59
+DESCRIPTION:Beacon at Chicago Horizon-McKinley https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-09-beacon-at-chicago-horizon-mckinley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-bea
+ con-at-chicago-horizon-mckinley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-british-school-at-chicago-horizon-mckinley@sicrystalbal
+ l
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Horizon-McKinley 77\, British School 24
+DESCRIPTION:British School at Chicago Horizon-McKinley https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-11-british-school-at-chicago-
+ horizon-mckinley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-bri
+ tish-school-at-chicago-horizon-mckinley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-wolcott-at-chicago-horizon-mckinley@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Chicago Horizon-McKinley 49\, Chicago Wolcott 40
+DESCRIPTION:Chicago Wolcott at Chicago Horizon-McKinley https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-14-chicago-wolcott-at-chicag
+ o-horizon-mckinley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-wolcott-at-chicago-horizon-mckinley
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

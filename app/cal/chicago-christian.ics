@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Christian basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-kennedy-at-chicago-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Christian 71\, Chicago Kennedy 60
+DESCRIPTION:Chicago Kennedy vs. Chicago Christian https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-23-chicago-kennedy-at-chicago-chri
+ stian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-kennedy-at-chicago-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-christian-at-sandburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Sandburg 73\, Chicago Christian 44
+DESCRIPTION:Chicago Christian vs. Sandburg https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-24-chicago-christian-at-sandburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-christian-at-sandburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-tinley-park-at-chicago-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Chicago Christian 65\, Tinley Park 56
+DESCRIPTION:Tinley Park at Chicago Christian https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-02-tinley-park-at-chicago-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-tin
+ ley-park-at-chicago-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-argo-at-chicago-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Chicago Christian 65\, Argo 23
+DESCRIPTION:Argo at Chicago Christian https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-05-argo-at-chicago-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-arg
+ o-at-chicago-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-christian-at-aurora-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Aurora Christian 70\, Chicago Christian 64 (OT)
+DESCRIPTION:Chicago Christian at Aurora Christian https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-11-chicago-christian-at-aurora-chr
+ istian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-christian-at-aurora-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chicago-christian-at-illiana-christian-in@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Illiana Christian (IN.) 55\, Chicago Christian 30
+DESCRIPTION:Chicago Christian at Illiana Christian (IN.) https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-18-chicago-christian-at-ill
+ iana-christian-in
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
+ cago-christian-at-illiana-christian-in
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

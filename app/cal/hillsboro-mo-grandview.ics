@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-12-09-dupo-at-hillsboro-mo-grandview@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Hillsboro (MO.) Grandview 63\, Dupo 42
@@ -38,13 +38,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-18-valmeyer-at-hillsboro-mo-grandview@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Valmeyer at Hillsboro (MO.) Grandview
-DESCRIPTION:Forecast: Hillsboro (MO.) Grandview 63% to win\, by about 4 (pr
- ojected Hillsboro (MO.) Grandview 57\, Valmeyer 52). Ratings through Dec. 
- 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-va
+DESCRIPTION:Forecast: Hillsboro (MO.) Grandview 63% to win\, by about 5 (pr
+ ojected Hillsboro (MO.) Grandview 57\, Valmeyer 53). Ratings through Dec. 
+ 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-va
  lmeyer-at-hillsboro-mo-grandview
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-val
  meyer-at-hillsboro-mo-grandview

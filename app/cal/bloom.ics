@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bloom basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-st-francis-de-sales-at-bloom@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Bloom 81\, Chicago St. Francis de Sales 57
+DESCRIPTION:Chicago St. Francis de Sales at Bloom https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-24-chicago-st-francis-de-sales-at-
+ bloom
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-st-francis-de-sales-at-bloom
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-marian-catholic-at-bloom@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Bloom 70\, Marian Catholic 58
+DESCRIPTION:Marian Catholic at Bloom https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-27-marian-catholic-at-bloom
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mar
+ ian-catholic-at-bloom
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-southland-at-bloom@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Bloom 72\, Southland 61
+DESCRIPTION:Southland at Bloom https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-01-southland-at-bloom
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-sou
+ thland-at-bloom
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-bloom-at-duncanville-tx@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Duncanville (TX.) 77\, Bloom 57
+DESCRIPTION:Bloom at Duncanville (TX.) https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-04-bloom-at-duncanville-tx
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-blo
+ om-at-duncanville-tx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-bloom-at-chicago-kenwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Kenwood 71\, Bloom 56
+DESCRIPTION:Bloom at Chicago Kenwood https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-08-bloom-at-chicago-kenwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-blo
+ om-at-chicago-kenwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-lindblom-at-bloom@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Bloom 55\, Chicago Lindblom 49
+DESCRIPTION:Chicago Lindblom vs. Bloom https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-12-chicago-lindblom-at-bloom
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-lindblom-at-bloom
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-bloom-at-joliet-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Bloom 53\, Joliet West 46
+DESCRIPTION:Bloom at Joliet West https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-16-bloom-at-joliet-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-blo
+ om-at-joliet-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-bloom-at-rich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Rich 59\, Bloom 41
+DESCRIPTION:Bloom at Rich https://aaronneallucas.github.io/sicrystalball/ap
+ p/#game-2026-12-18-bloom-at-rich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-blo
+ om-at-rich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-glenbard-north-at-bloom@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Bloom 69\, Glenbard North 59
+DESCRIPTION:Glenbard North vs. Bloom https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-19-glenbard-north-at-bloom
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-gle
+ nbard-north-at-bloom
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-bloom-at-lincoln-way-east@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Lincoln-Way East 65\, Bloom 55
+DESCRIPTION:Bloom at Lincoln-Way East https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-21-bloom-at-lincoln-way-east
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-blo
+ om-at-lincoln-way-east
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

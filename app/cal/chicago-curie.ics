@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Curie basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-hyde-park-at-chicago-curie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Curie 59\, Chicago Hyde Park 52
+DESCRIPTION:Chicago Hyde Park vs. Chicago Curie https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-23-chicago-hyde-park-at-chicago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-hyde-park-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-perspectives-lt-at-chicago-curie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Curie 72\, Chicago Perspectives-LT 63
+DESCRIPTION:Chicago Perspectives-LT vs. Chicago Curie https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-11-27-chicago-perspectives-lt-at-
+ chicago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-perspectives-lt-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-curie-at-chicago-marist@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Marist 68\, Chicago Curie 55
+DESCRIPTION:Chicago Curie vs. Chicago Marist https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-28-chicago-curie-at-chicago-marist
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-curie-at-chicago-marist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-chicago-longwood-at-chicago-curie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Chicago Curie 70\, Chicago Longwood 41
+DESCRIPTION:Chicago Longwood at Chicago Curie https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-02-chicago-longwood-at-chicago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-chi
+ cago-longwood-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-chicago-marist-at-chicago-curie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Chicago Curie 62\, Chicago Marist 49
+DESCRIPTION:Chicago Marist vs. Chicago Curie https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-04-chicago-marist-at-chicago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
+ cago-marist-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-marshall-at-chicago-curie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Curie 77\, Chicago Marshall 62
+DESCRIPTION:Chicago Marshall at Chicago Curie https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-10-chicago-marshall-at-chicago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-marshall-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-plainfield-east-at-chicago-curie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Curie 82\, Plainfield East 54
+DESCRIPTION:Plainfield East vs. Chicago Curie https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-plainfield-east-at-chicago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-pla
+ infield-east-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-north-lawndale-at-chicago-curie@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Curie 78\, Chicago North Lawndale 43
+DESCRIPTION:Chicago North Lawndale at Chicago Curie https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-15-chicago-north-lawndale-at-chi
+ cago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-north-lawndale-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-chicago-curie-at-hillcrest@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Chicago Curie 74\, Hillcrest 40
+DESCRIPTION:Chicago Curie at Hillcrest https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-19-chicago-curie-at-hillcrest
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
+ cago-curie-at-hillcrest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-st-francis-de-sales-at-chicago-curie@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Chicago Curie 64\, Chicago St. Francis de Sales 36
+DESCRIPTION:Chicago St. Francis de Sales vs. Chicago Curie https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-22-chicago-st-francis-de-
+ sales-at-chicago-curie
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-st-francis-de-sales-at-chicago-curie
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

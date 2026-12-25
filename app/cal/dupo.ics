@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-dupo-at-centralia-corl@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Centralia CORL 62\, Dupo 37
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-dupo-at-freeburg@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Freeburg 64\, Dupo 22
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-dupo-at-st-louis-mo-soldan@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: St. Louis (MO.) Soldan 75\, Dupo 25
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-dupo-at-alton-marquette@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Alton Marquette 70\, Dupo 16
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-dupo-at-marissa-coulterville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Marissa/Coulterville 59\, Dupo 46
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-07-dupo-at-valmeyer@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Final: Valmeyer 66\, Dupo 51
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-dupo-at-hillsboro-mo-grandview@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Hillsboro (MO.) Grandview 63\, Dupo 42
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-dupo-at-lebanon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Lebanon 69\, Dupo 52
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-16-steeleville-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Final: Steeleville 65\, Dupo 47
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-dupo-at-new-athens@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: New Athens 62\, Dupo 32
@@ -146,13 +146,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-dupo-at-o-fallon-first-baptist-academy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Dupo vs. O'Fallon First Baptist Academy
 DESCRIPTION:Forecast: O'Fallon First Baptist Academy 68% to win\, by about 
- 7 (projected O'Fallon First Baptist Academy 52\, Dupo 45). Ratings through
-  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12
+ 6 (projected O'Fallon First Baptist Academy 52\, Dupo 45). Ratings through
+  Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12
  -28-dupo-at-o-fallon-first-baptist-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dup
  o-at-o-fallon-first-baptist-academy
@@ -160,12 +160,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-dupo-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Dupo at Piasa Southwestern
-DESCRIPTION:Forecast: Piasa Southwestern >99% to win\, by about 49 (project
- ed Piasa Southwestern 74\, Dupo 25). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: Piasa Southwestern >99% to win\, by about 48 (project
+ ed Piasa Southwestern 74\, Dupo 25). Ratings through Dec. 23. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2026-12-28-dupo-at-piasa-sout
  hwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dup
@@ -174,12 +174,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-dupo-at-valmeyer@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Dupo vs. Valmeyer
-DESCRIPTION:Forecast: Valmeyer 88% to win\, by about 17 (projected Valmeyer
-  62\, Dupo 45). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Valmeyer 87% to win\, by about 17 (projected Valmeyer
+  62\, Dupo 45). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2026-12-29-dupo-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-dup
  o-at-valmeyer
@@ -187,13 +187,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-o-fallon-first-baptist-academy-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:O'Fallon First Baptist Academy at Dupo
-DESCRIPTION:Forecast: O'Fallon First Baptist Academy 66% to win\, by about 
+DESCRIPTION:Forecast: O'Fallon First Baptist Academy 65% to win\, by about 
  6 (projected Dupo 46\, O'Fallon First Baptist Academy 51). Ratings through
-  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
+  Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01
  -05-o-fallon-first-baptist-academy-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-o-f
  allon-first-baptist-academy-at-dupo
@@ -201,12 +201,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-06-dupo-at-east-alton-wood-river@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Dupo at East Alton-Wood River
-DESCRIPTION:Forecast: East Alton-Wood River 84% to win\, by about 14 (proje
- cted East Alton-Wood River 58\, Dupo 44). Ratings through Dec. 22. https:/
+DESCRIPTION:Forecast: East Alton-Wood River 82% to win\, by about 13 (proje
+ cted East Alton-Wood River 58\, Dupo 44). Ratings through Dec. 23. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-dupo-at-east-
  alton-wood-river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-dup
@@ -215,12 +215,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-dupo-at-red-bud@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Dupo at Red Bud
 DESCRIPTION:Forecast: Red Bud 96% to win\, by about 28 (projected Red Bud 6
- 6\, Dupo 37). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ 6\, Dupo 37). Ratings through Dec. 23. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-12-dupo-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-dup
  o-at-red-bud
@@ -228,12 +228,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-marissa-coulterville-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Marissa/Coulterville at Dupo
 DESCRIPTION:Forecast: Marissa/Coulterville 90% to win\, by about 19 (projec
- ted Dupo 43\, Marissa/Coulterville 62). Ratings through Dec. 22. https://a
+ ted Dupo 43\, Marissa/Coulterville 62). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-01-15-marissa-coulter
  ville-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mar
@@ -242,12 +242,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-lebanon-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Lebanon at Dupo
 DESCRIPTION:Forecast: Lebanon 78% to win\, by about 11 (projected Dupo 48\,
-  Lebanon 59). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+  Lebanon 59). Ratings through Dec. 23. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-29-lebanon-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-leb
  anon-at-dupo
@@ -255,12 +255,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-04-maryville-christian-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Maryville Christian at Dupo
 DESCRIPTION:Forecast: Maryville Christian 99% to win\, by about 43 (project
- ed Dupo 29\, Maryville Christian 73). Ratings through Dec. 22. https://aar
+ ed Dupo 30\, Maryville Christian 73). Ratings through Dec. 23. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-02-04-maryville-christi
  an-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-mar
@@ -269,12 +269,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-new-athens-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:New Athens at Dupo
 DESCRIPTION:Forecast: New Athens 99% to win\, by about 37 (projected Dupo 3
- 3\, New Athens 70). Ratings through Dec. 22. https://aaronneallucas.github
+ 4\, New Athens 71). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-05-new-athens-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-new
  -athens-at-dupo
@@ -282,12 +282,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-10-st-louis-mo-hancock-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:St. Louis (MO.) Hancock at Dupo
 DESCRIPTION:Forecast: St. Louis (MO.) Hancock 98% to win\, by about 32 (pro
- jected Dupo 37\, St. Louis (MO.) Hancock 69). Ratings through Dec. 22. htt
+ jected Dupo 37\, St. Louis (MO.) Hancock 69). Ratings through Dec. 23. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-st-louis-
  mo-hancock-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-st-
@@ -296,12 +296,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-valmeyer-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Valmeyer at Dupo
 DESCRIPTION:Forecast: Valmeyer 86% to win\, by about 16 (projected Dupo 46\
- , Valmeyer 62). Ratings through Dec. 22. https://aaronneallucas.github.io/
+ , Valmeyer 62). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-12-valmeyer-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-val
  meyer-at-dupo
@@ -309,12 +309,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-steeleville-at-dupo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Steeleville vs. Dupo
 DESCRIPTION:Forecast: Steeleville 90% to win\, by about 19 (projected Dupo 
- 42\, Steeleville 61). Ratings through Dec. 22. https://aaronneallucas.gith
+ 42\, Steeleville 61). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-16-steeleville-at-dupo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-ste
  eleville-at-dupo

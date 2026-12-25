@@ -1,0 +1,163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Schurz basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-schurz-at-dolton-thornridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Dolton Thornridge 78\, Chicago Schurz 66
+DESCRIPTION:Chicago Schurz vs. Dolton Thornridge https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-23-chicago-schurz-at-dolton-thornri
+ dge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-schurz-at-dolton-thornridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-speer-at-chicago-schurz@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Chicago Schurz 64\, Chicago Speer 36
+DESCRIPTION:Chicago Speer vs. Chicago Schurz https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-27-chicago-speer-at-chicago-schurz
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-speer-at-chicago-schurz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-schurz-at-chicago-lake-view@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Lake View 52\, Chicago Schurz 51
+DESCRIPTION:Chicago Schurz vs. Chicago Lake View https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-28-chicago-schurz-at-chicago-lake-v
+ iew
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-schurz-at-chicago-lake-view
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-fenger-at-chicago-schurz@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Schurz 66\, Chicago Fenger 55
+DESCRIPTION:Chicago Fenger at Chicago Schurz https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-01-chicago-fenger-at-chicago-schurz
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-fenger-at-chicago-schurz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-schurz-at-glenbrook-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Glenbrook South 70\, Chicago Schurz 35
+DESCRIPTION:Chicago Schurz at Glenbrook South https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-chicago-schurz-at-glenbrook-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-schurz-at-glenbrook-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-schurz-at-chicago-prosser@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Prosser 64\, Chicago Schurz 50
+DESCRIPTION:Chicago Schurz at Chicago Prosser https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-10-chicago-schurz-at-chicago-prosser
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-schurz-at-chicago-prosser
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-schurz-at-chicago-wells@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Wells 72\, Chicago Schurz 42
+DESCRIPTION:Chicago Schurz at Chicago Wells https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-15-chicago-schurz-at-chicago-wells
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-schurz-at-chicago-wells
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-u-high-at-chicago-schurz@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Schurz 77\, Chicago U-High 73
+DESCRIPTION:Chicago U-High at Chicago Schurz https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-17-chicago-u-high-at-chicago-schurz
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-u-high-at-chicago-schurz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-chicago-schurz-at-tinley-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Tinley Park 75\, Chicago Schurz 43
+DESCRIPTION:Chicago Schurz vs. Tinley Park https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-21-chicago-schurz-at-tinley-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-chi
+ cago-schurz-at-tinley-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-schurz-at-chicago-morgan-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Chicago Morgan Park 60\, Chicago Schurz 49
+DESCRIPTION:Chicago Schurz vs. Chicago Morgan Park https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-22-chicago-schurz-at-chicago-morg
+ an-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-schurz-at-chicago-morgan-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-chicago-schurz-at-dolton-thornridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Dolton Thornridge 49\, Chicago Schurz 46
+DESCRIPTION:Chicago Schurz vs. Dolton Thornridge https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-23-chicago-schurz-at-dolton-thornri
+ dge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
+ cago-schurz-at-dolton-thornridge
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

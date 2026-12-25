@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Buffalo Grove basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-buffalo-grove-at-lakes@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Buffalo Grove 76\, Lakes 58
+DESCRIPTION:Buffalo Grove at Lakes https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-buffalo-grove-at-lakes
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-buf
+ falo-grove-at-lakes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-harvard-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Buffalo Grove 72\, Harvard 38
+DESCRIPTION:Harvard vs. Buffalo Grove https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-24-harvard-at-buffalo-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-har
+ vard-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-grayslake-central-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Buffalo Grove 70\, Grayslake Central 42
+DESCRIPTION:Grayslake Central at Buffalo Grove https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-01-grayslake-central-at-buffalo-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gra
+ yslake-central-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-conant-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Buffalo Grove 70\, Conant 48
+DESCRIPTION:Conant at Buffalo Grove https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-03-conant-at-buffalo-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-con
+ ant-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-hersey-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Buffalo Grove 68\, Hersey 52
+DESCRIPTION:Hersey at Buffalo Grove https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-08-hersey-at-buffalo-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-her
+ sey-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-buffalo-grove-at-barrington@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Buffalo Grove 81\, Barrington 57
+DESCRIPTION:Buffalo Grove at Barrington https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-18-buffalo-grove-at-barrington
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-buf
+ falo-grove-at-barrington
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-grayslake-north-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Buffalo Grove 86\, Grayslake North 44
+DESCRIPTION:Grayslake North vs. Buffalo Grove https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-21-grayslake-north-at-buffalo-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-gra
+ yslake-north-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-stevenson-at-buffalo-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Buffalo Grove 67\, Stevenson 61
+DESCRIPTION:Stevenson vs. Buffalo Grove https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-22-stevenson-at-buffalo-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-ste
+ venson-at-buffalo-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-buffalo-grove-at-downers-grove-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Downers Grove North 65\, Buffalo Grove 62
+DESCRIPTION:Buffalo Grove vs. Downers Grove North https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-23-buffalo-grove-at-downers-grove-
+ north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-buf
+ falo-grove-at-downers-grove-north
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

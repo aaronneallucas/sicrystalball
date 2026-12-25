@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-25-effingham-at-edwardsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Edwardsville 56\, Effingham 28
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-effingham-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Effingham St. Anthony 80\, Effingham 46
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-rantoul-at-effingham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Effingham 62\, Rantoul 56
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-casey-westfield-at-effingham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Effingham 66\, Casey-Westfield 49
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-carbondale-at-effingham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261205T150000
 DTEND;TZID=America/Chicago:20261205T160030
 SUMMARY:Final: Effingham 55\, Carbondale 54
@@ -85,8 +85,20 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-car
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-08-charleston-at-effingham@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Effingham 70\, Charleston 47
+DESCRIPTION:Charleston at Effingham https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-08-charleston-at-effingham
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-cha
+ rleston-at-effingham
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-15-effingham-at-teutopolis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Teutopolis 56\, Effingham 40
@@ -98,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-mt-carmel-at-effingham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Mt. Carmel 72\, Effingham 44
@@ -110,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-tolono-unity-at-effingham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Effingham 57\, Tolono Unity 40
@@ -122,40 +134,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-champaign-centennial-at-effingham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T193000
 DTEND;TZID=America/Chicago:20261228T203030
 SUMMARY:Champaign Centennial at Effingham
-DESCRIPTION:Forecast: Champaign Centennial 52% to win\, by about 1 (project
- ed Effingham 55\, Champaign Centennial 55). Ratings through Dec. 22. https
- ://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-champaign-c
- entennial-at-effingham
+DESCRIPTION:Forecast: Effingham 59% to win\, by about 3 (projected Effingha
+ m 58\, Champaign Centennial 55). Ratings through Dec. 23. https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-28-champaign-centennial-a
+ t-effingham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cha
  mpaign-centennial-at-effingham
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-effingham-at-richland-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Effingham at Richland County
-DESCRIPTION:Forecast: Effingham 76% to win\, by about 10 (projected Richlan
- d County 49\, Effingham 59). Ratings through Dec. 22. https://aaronnealluc
- as.github.io/sicrystalball/app/#game-2027-01-05-effingham-at-richland-coun
- ty
+DESCRIPTION:Forecast: Effingham 74% to win\, by about 9 (projected Richland
+  County 50\, Effingham 59). Ratings through Dec. 23. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-05-effingham-at-richland-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-eff
  ingham-at-richland-county
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-effingham-at-newton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Effingham at Newton
-DESCRIPTION:Forecast: Effingham 60% to win\, by about 3 (projected Newton 5
- 1\, Effingham 54). Ratings through Dec. 22. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Effingham 59% to win\, by about 3 (projected Newton 5
+ 2\, Effingham 55). Ratings through Dec. 23. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-12-effingham-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-eff
  ingham-at-newton
@@ -163,12 +174,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-13-civic-memorial-at-effingham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Civic Memorial at Effingham
 DESCRIPTION:Forecast: Effingham 52% to win\, by about 1 (projected Effingha
- m 53\, Civic Memorial 52). Ratings through Dec. 22. https://aaronneallucas
+ m 53\, Civic Memorial 53). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-13-civic-memorial-at-effingham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-civ
  ic-memorial-at-effingham
@@ -176,12 +187,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-dieterich-at-effingham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Dieterich at Effingham
 DESCRIPTION:Forecast: Dieterich 72% to win\, by about 8 (projected Effingha
- m 49\, Dieterich 57). Ratings through Dec. 22. https://aaronneallucas.gith
+ m 49\, Dieterich 58). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-19-dieterich-at-effingham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-die
  terich-at-effingham

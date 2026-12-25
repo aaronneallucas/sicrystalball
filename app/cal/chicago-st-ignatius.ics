@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago St. Ignatius basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-hope-academy-at-chicago-st-ignatius@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago St. Ignatius 73\, Chicago Hope Academy 43
+DESCRIPTION:Chicago Hope Academy vs. Chicago St. Ignatius https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-11-23-chicago-hope-academy-at
+ -chicago-st-ignatius
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-hope-academy-at-chicago-st-ignatius
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-westinghouse-at-chicago-st-ignatius@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago St. Ignatius 85\, Chicago Westinghouse 50
+DESCRIPTION:Chicago Westinghouse vs. Chicago St. Ignatius https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-11-24-chicago-westinghouse-at
+ -chicago-st-ignatius
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-westinghouse-at-chicago-st-ignatius
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-king-at-chicago-st-ignatius@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago St. Ignatius 67\, Chicago King 52
+DESCRIPTION:Chicago King vs. Chicago St. Ignatius https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-28-chicago-king-at-chicago-st-igna
+ tius
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-king-at-chicago-st-ignatius
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-chicago-st-ignatius-at-evanston@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Evanston 58\, Chicago St. Ignatius 48
+DESCRIPTION:Chicago St. Ignatius vs. Evanston https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-05-chicago-st-ignatius-at-evanston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chi
+ cago-st-ignatius-at-evanston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-fenwick-at-chicago-st-ignatius@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago St. Ignatius 52\, Fenwick 32
+DESCRIPTION:Fenwick at Chicago St. Ignatius https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-08-fenwick-at-chicago-st-ignatius
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-fen
+ wick-at-chicago-st-ignatius
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-aurora-central-at-chicago-st-ignatius@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago St. Ignatius 81\, Aurora Central 33
+DESCRIPTION:Aurora Central at Chicago St. Ignatius https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-11-aurora-central-at-chicago-st-i
+ gnatius
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-aur
+ ora-central-at-chicago-st-ignatius
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-13-chicago-st-ignatius-at-bolingbrook@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Final: Bolingbrook 76\, Chicago St. Ignatius 72
+DESCRIPTION:Chicago St. Ignatius vs. Bolingbrook https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-13-chicago-st-ignatius-at-bolingbro
+ ok
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-13-chi
+ cago-st-ignatius-at-bolingbrook
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chicago-marist-at-chicago-st-ignatius@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Chicago St. Ignatius 51\, Chicago Marist 41
+DESCRIPTION:Chicago Marist at Chicago St. Ignatius https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-18-chicago-marist-at-chicago-st-i
+ gnatius
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
+ cago-marist-at-chicago-st-ignatius
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

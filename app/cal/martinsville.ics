@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-georgetown-ridge-farm-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Martinsville 74\, Georgetown-Ridge Farm 53
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-martinsville-at-edwards-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Edwards County 62\, Martinsville 44
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-martinsville-at-north-clay@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: North Clay 67\, Martinsville 35
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-mulberry-grove-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Martinsville 65\, Mulberry Grove 54
@@ -76,7 +76,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-martinsville-at-oblong-palestine-hutsonville@sicrystalb
  all
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Oblong/Palestine/Hutsonville 54\, Martinsville 40
@@ -89,7 +89,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-decatur-unity-christian-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Martinsville 56\, Decatur Unity Christian 24
@@ -102,7 +102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-martinsville-at-red-hill@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Red Hill 69\, Martinsville 36
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-martinsville-at-south-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: South Central 71\, Martinsville 52
@@ -126,7 +126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-martinsville-at-casey-westfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Casey-Westfield 64\, Martinsville 28
@@ -139,13 +139,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-windsor-stewardson-strasburg-at-martinsville@sicrystalb
  all
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Windsor/Stewardson-Strasburg vs. Martinsville
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 96% to win\, by about 27
-  (projected Martinsville 43\, Windsor/Stewardson-Strasburg 70). Ratings th
- rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 95% to win\, by about 26
+  (projected Martinsville 43\, Windsor/Stewardson-Strasburg 69). Ratings th
+ rough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-20
  26-12-28-windsor-stewardson-strasburg-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-win
  dsor-stewardson-strasburg-at-martinsville
@@ -153,12 +153,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-martinsville-at-tri-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Martinsville at Tri-County
-DESCRIPTION:Forecast: Tri-County 94% to win\, by about 24 (projected Tri-Co
- unty 70\, Martinsville 46). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Tri-County 95% to win\, by about 25 (projected Tri-Co
+ unty 70\, Martinsville 44). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2026-12-28-martinsville-at-tri-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mar
  tinsville-at-tri-county
@@ -166,12 +166,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-heritage-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Heritage vs. Martinsville
-DESCRIPTION:Forecast: Heritage 71% to win\, by about 8 (projected Martinsvi
- lle 47\, Heritage 55). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Heritage 73% to win\, by about 8 (projected Martinsvi
+ lle 47\, Heritage 55). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2026-12-29-heritage-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-her
  itage-at-martinsville
@@ -180,13 +180,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-06-georgetown-notre-dame-de-la-salette-academy-at-martinsv
  ille@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Georgetown Notre Dame de La Salette Academy at Martinsville
-DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 88% to wi
- n\, by about 17 (projected Martinsville 45\, Georgetown Notre Dame de La S
- alette Academy 62). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 98% to wi
+ n\, by about 36 (projected Martinsville 33\, Georgetown Notre Dame de La S
+ alette Academy 69). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-06-georgetown-notre-dame-de-la-salette
  -academy-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-geo
@@ -195,12 +195,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-martinsville-at-neoga@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Martinsville at Neoga
-DESCRIPTION:Forecast: Neoga 92% to win\, by about 21 (projected Neoga 65\, 
- Martinsville 44). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Neoga 91% to win\, by about 20 (projected Neoga 64\, 
+ Martinsville 43). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-08-martinsville-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mar
  tinsville-at-neoga
@@ -208,12 +208,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-chbc-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:CHBC at Martinsville
-DESCRIPTION:Forecast: CHBC 89% to win\, by about 19 (projected Martinsville
-  46\, CHBC 65). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: CHBC 88% to win\, by about 17 (projected Martinsville
+  46\, CHBC 63). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-12-chbc-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-chb
  c-at-martinsville
@@ -222,7 +222,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-cowden-herrick-beecher-city-at-martinsville@sicrystalba
  ll
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Cowden-Herrick/Beecher City at Martinsville
@@ -234,12 +234,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-14-chrisman-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Chrisman at Martinsville
 DESCRIPTION:Forecast: Martinsville 64% to win\, by about 5 (projected Marti
- nsville 54\, Chrisman 49). Ratings through Dec. 22. https://aaronneallucas
+ nsville 52\, Chrisman 47). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-14-chrisman-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-chr
  isman-at-martinsville
@@ -247,12 +247,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-martinsville-at-st-elmo-brownstown@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Martinsville at St. Elmo/Brownstown
-DESCRIPTION:Forecast: St. Elmo/Brownstown 91% to win\, by about 20 (project
- ed St. Elmo/Brownstown 66\, Martinsville 46). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: St. Elmo/Brownstown 90% to win\, by about 20 (project
+ ed St. Elmo/Brownstown 66\, Martinsville 47). Ratings through Dec. 23. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-martinsvi
  lle-at-st-elmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-mar
@@ -261,12 +261,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-martinsville-at-marshall@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Martinsville at Marshall
-DESCRIPTION:Forecast: Marshall 55% to win\, by about 2 (projected Marshall 
- 51\, Martinsville 49). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Marshall 51% to win\, by about 0 (projected Marshall 
+ 50\, Martinsville 50). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-22-martinsville-at-marshall
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-mar
  tinsville-at-marshall
@@ -274,12 +274,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-23-dugger-in-union-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Dugger (IN.) Union vs. Martinsville
-DESCRIPTION:Forecast: Martinsville 94% to win\, by about 23 (projected Mart
- insville 69\, Dugger (IN.) Union 46). Ratings through Dec. 22. https://aar
+DESCRIPTION:Forecast: Martinsville 93% to win\, by about 23 (projected Mart
+ insville 69\, Dugger (IN.) Union 46). Ratings through Dec. 23. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-23-dugger-in-union-a
  t-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-dug
@@ -288,12 +288,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-sandoval-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Sandoval at Martinsville
-DESCRIPTION:Forecast: Martinsville 54% to win\, by about 2 (projected Marti
- nsville 57\, Sandoval 55). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Martinsville 53% to win\, by about 1 (projected Marti
+ nsville 56\, Sandoval 55). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-26-sandoval-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-san
  doval-at-martinsville
@@ -301,12 +301,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-urbana-u-high-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Urbana U-High at Martinsville
-DESCRIPTION:Forecast: Martinsville 62% to win\, by about 4 (projected Marti
- nsville 53\, Urbana U-High 48). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Martinsville 55% to win\, by about 2 (projected Marti
+ nsville 50\, Urbana U-High 49). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-30-urbana-u-high-at-martin
  sville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-urb
@@ -315,12 +315,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-grayville-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Grayville vs. Martinsville
 DESCRIPTION:Forecast: Martinsville 69% to win\, by about 7 (projected Marti
- nsville 57\, Grayville 50). Ratings through Dec. 22. https://aaronnealluca
+ nsville 58\, Grayville 51). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-02-grayville-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-gra
  yville-at-martinsville
@@ -328,12 +328,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-martinsville-at-ramsey@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Martinsville at Ramsey
 DESCRIPTION:Forecast: Martinsville 86% to win\, by about 16 (projected Rams
- ey 47\, Martinsville 62). Ratings through Dec. 22. https://aaronneallucas.
+ ey 47\, Martinsville 62). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-05-martinsville-at-ramsey
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mar
  tinsville-at-ramsey
@@ -341,12 +341,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-martinsville-at-dieterich@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Martinsville at Dieterich
-DESCRIPTION:Forecast: Dieterich 99% to win\, by about 40 (projected Dieteri
- ch 73\, Martinsville 33). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Dieterich 99% to win\, by about 39 (projected Dieteri
+ ch 72\, Martinsville 33). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-09-martinsville-at-dieterich
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-mar
  tinsville-at-dieterich
@@ -354,12 +354,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-martinsville-at-cisne@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Martinsville at Cisne
 DESCRIPTION:Forecast: Cisne 80% to win\, by about 12 (projected Cisne 61\, 
- Martinsville 49). Ratings through Dec. 22. https://aaronneallucas.github.i
+ Martinsville 49). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-12-martinsville-at-cisne
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
  tinsville-at-cisne
@@ -367,12 +367,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-15-patoka-odin-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Patoka/Odin at Martinsville
 DESCRIPTION:Forecast: Patoka/Odin 93% to win\, by about 23 (projected Marti
- nsville 41\, Patoka/Odin 64). Ratings through Dec. 22. https://aaronneallu
+ nsville 41\, Patoka/Odin 64). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-15-patoka-odin-at-martinsvil
  le
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-pat
@@ -381,12 +381,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-martinsville-at-cumberland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Martinsville at Cumberland
-DESCRIPTION:Forecast: Cumberland 96% to win\, by about 29 (projected Cumber
- land 66\, Martinsville 37). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Cumberland 96% to win\, by about 28 (projected Cumber
+ land 66\, Martinsville 37). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-16-martinsville-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-mar
  tinsville-at-cumberland
@@ -394,7 +394,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-martinsville-at-washington-in-catholic@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Martinsville at Washington (IN.) Catholic

@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Antioch basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-antioch-at-johnsburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Johnsburg 66\, Antioch 38
+DESCRIPTION:Antioch at Johnsburg https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-23-antioch-at-johnsburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-ant
+ ioch-at-johnsburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-antioch-at-libertyville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Libertyville 67\, Antioch 24
+DESCRIPTION:Antioch vs. Libertyville https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-24-antioch-at-libertyville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-ant
+ ioch-at-libertyville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-antioch-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Crystal Lake South 69\, Antioch 33
+DESCRIPTION:Antioch vs. Crystal Lake South https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-antioch-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ant
+ ioch-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-antioch-at-zion-benton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Zion-Benton 64\, Antioch 36
+DESCRIPTION:Antioch at Zion-Benton https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-03-antioch-at-zion-benton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-ant
+ ioch-at-zion-benton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-antioch-at-fox-lake-grant@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Fox Lake Grant 67\, Antioch 48
+DESCRIPTION:Antioch at Fox Lake Grant https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-05-antioch-at-fox-lake-grant
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ant
+ ioch-at-fox-lake-grant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-antioch-at-grayslake-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Grayslake North 76\, Antioch 56
+DESCRIPTION:Antioch at Grayslake North https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-09-antioch-at-grayslake-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-ant
+ ioch-at-grayslake-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-antioch-at-round-lake@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Round Lake 74\, Antioch 42
+DESCRIPTION:Antioch at Round Lake https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-12-antioch-at-round-lake
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-ant
+ ioch-at-round-lake
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-antioch-at-elk-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Elk Grove 71\, Antioch 55
+DESCRIPTION:Antioch at Elk Grove https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-14-antioch-at-elk-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-ant
+ ioch-at-elk-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-lake-forest-at-antioch@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Lake Forest 61\, Antioch 39
+DESCRIPTION:Lake Forest at Antioch https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-16-lake-forest-at-antioch
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-lak
+ e-forest-at-antioch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-antioch-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Burlington Central 75\, Antioch 40
+DESCRIPTION:Antioch vs. Burlington Central https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-19-antioch-at-burlington-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-ant
+ ioch-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-antioch-at-chicago-lake-view@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Chicago Lake View 59\, Antioch 30
+DESCRIPTION:Antioch vs. Chicago Lake View https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-21-antioch-at-chicago-lake-view
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-ant
+ ioch-at-chicago-lake-view
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-antioch-at-west-chicago@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: West Chicago 62\, Antioch 60
+DESCRIPTION:Antioch vs. West Chicago https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-22-antioch-at-west-chicago
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-ant
+ ioch-at-west-chicago
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-antioch-at-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Antioch 51\, Elgin 36
+DESCRIPTION:Antioch at Elgin https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-23-antioch-at-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-ant
+ ioch-at-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

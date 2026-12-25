@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-pope-county-at-crab-orchard@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Crab Orchard 63\, Pope County 49
@@ -38,10 +38,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-crab-orchard-at-hamilton-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Hamilton County 62\, Crab Orchard 35
+SUMMARY:Final: Hamilton County 63\, Crab Orchard 35
 DESCRIPTION:Crab Orchard at Hamilton County https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2026-11-27-crab-orchard-at-hamilton-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-cra
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-crab-orchard-at-goreville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Goreville 70\, Crab Orchard 37
@@ -62,10 +62,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-03-crab-orchard-at-anna-jonesboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:Final: Anna-Jonesboro 67\, Crab Orchard 46
+SUMMARY:Final: Anna-Jonesboro 66\, Crab Orchard 59
 DESCRIPTION:Crab Orchard vs. Anna-Jonesboro https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2026-12-03-crab-orchard-at-anna-jonesboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-cra
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-johnston-city-at-crab-orchard@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Crab Orchard 70\, Johnston City 64
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-gallatin-county-at-crab-orchard@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Crab Orchard 63\, Gallatin County 62
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-crab-orchard-at-galatia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Galatia 69\, Crab Orchard 67
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-cobden-at-crab-orchard@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Crab Orchard 66\, Cobden 27
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-crab-orchard-at-thompsonville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Thompsonville 62\, Crab Orchard 55
@@ -134,12 +134,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-crab-orchard-at-edwards-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Crab Orchard vs. Edwards County
-DESCRIPTION:Forecast: Edwards County 54% to win\, by about 1 (projected Edw
- ards County 59\, Crab Orchard 58). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Edwards County 52% to win\, by about 0 (projected Edw
+ ards County 59\, Crab Orchard 59). Ratings through Dec. 23. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2026-12-28-crab-orchard-at-edwa
  rds-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cra
@@ -148,12 +148,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-crab-orchard-at-waltonville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Crab Orchard at Waltonville
-DESCRIPTION:Forecast: Waltonville 96% to win\, by about 27 (projected Walto
- nville 67\, Crab Orchard 40). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Waltonville 95% to win\, by about 26 (projected Walto
+ nville 67\, Crab Orchard 41). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-01-05-crab-orchard-at-waltonvil
  le
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-cra
@@ -162,13 +162,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-crab-orchard-at-norris-city-omaha-enfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Crab Orchard at Norris City-Omaha-Enfield
 DESCRIPTION:Forecast: Norris City-Omaha-Enfield 90% to win\, by about 19 (p
- rojected Norris City-Omaha-Enfield 66\, Crab Orchard 47). Ratings through 
- Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-
+ rojected Norris City-Omaha-Enfield 67\, Crab Orchard 48). Ratings through 
+ Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-
  08-crab-orchard-at-norris-city-omaha-enfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-cra
  b-orchard-at-norris-city-omaha-enfield
@@ -176,12 +176,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-crab-orchard-at-carrier-mills-stonefort@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Crab Orchard at Carrier Mills-Stonefort
-DESCRIPTION:Forecast: Crab Orchard 99% to win\, by about 38 (projected Carr
- ier Mills-Stonefort 33\, Crab Orchard 71). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: Crab Orchard 99% to win\, by about 39 (projected Carr
+ ier Mills-Stonefort 33\, Crab Orchard 72). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-crab-orchard
  -at-carrier-mills-stonefort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cra
@@ -190,12 +190,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-crab-orchard-at-galatia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Crab Orchard at Galatia
-DESCRIPTION:Forecast: Crab Orchard 62% to win\, by about 4 (projected Galat
- ia 54\, Crab Orchard 58). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Crab Orchard 65% to win\, by about 5 (projected Galat
+ ia 54\, Crab Orchard 59). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-15-crab-orchard-at-galatia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cra
  b-orchard-at-galatia
@@ -203,12 +203,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-crab-orchard-at-thompsonville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Crab Orchard at Thompsonville
-DESCRIPTION:Forecast: Thompsonville 54% to win\, by about 1 (projected Thom
- psonville 55\, Crab Orchard 53). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Thompsonville 51% to win\, by about 0 (projected Thom
+ psonville 54\, Crab Orchard 54). Ratings through Dec. 23. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-02-crab-orchard-at-thomps
  onville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cra
@@ -217,12 +217,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-04-crab-orchard-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Crab Orchard at Pope County
-DESCRIPTION:Forecast: Crab Orchard 73% to win\, by about 9 (projected Pope 
- County 48\, Crab Orchard 57). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Crab Orchard 74% to win\, by about 9 (projected Pope 
+ County 48\, Crab Orchard 57). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-04-crab-orchard-at-pope-coun
  ty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-cra
@@ -231,12 +231,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-elverado-at-crab-orchard@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Elverado at Crab Orchard
-DESCRIPTION:Forecast: Crab Orchard 97% to win\, by about 30 (projected Crab
-  Orchard 70\, Elverado 41). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Crab Orchard 98% to win\, by about 32 (projected Crab
+  Orchard 71\, Elverado 39). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-05-elverado-at-crab-orchard
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-elv
  erado-at-crab-orchard
@@ -244,12 +244,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-carrier-mills-stonefort-at-crab-orchard@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Carrier Mills-Stonefort at Crab Orchard
-DESCRIPTION:Forecast: Crab Orchard 99% to win\, by about 40 (projected Crab
-  Orchard 72\, Carrier Mills-Stonefort 32). Ratings through Dec. 22. https:
+DESCRIPTION:Forecast: Crab Orchard 99% to win\, by about 41 (projected Crab
+  Orchard 73\, Carrier Mills-Stonefort 32). Ratings through Dec. 23. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-carrier-mill
  s-stonefort-at-crab-orchard
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-car
@@ -258,13 +258,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-norris-city-omaha-enfield-at-crab-orchard@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Norris City-Omaha-Enfield at Crab Orchard
-DESCRIPTION:Forecast: Norris City-Omaha-Enfield 87% to win\, by about 17 (p
- rojected Crab Orchard 48\, Norris City-Omaha-Enfield 65). Ratings through 
- Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 88% to win\, by about 17 (p
+ rojected Crab Orchard 49\, Norris City-Omaha-Enfield 66). Ratings through 
+ Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-
  12-norris-city-omaha-enfield-at-crab-orchard
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-nor
  ris-city-omaha-enfield-at-crab-orchard
@@ -272,12 +272,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-15-crab-orchard-at-eldorado@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Crab Orchard at Eldorado
-DESCRIPTION:Forecast: Crab Orchard 63% to win\, by about 5 (projected Eldor
- ado 54\, Crab Orchard 59). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Crab Orchard 67% to win\, by about 6 (projected Eldor
+ ado 54\, Crab Orchard 60). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-15-crab-orchard-at-eldorado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-15-cra
  b-orchard-at-eldorado
@@ -285,26 +285,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-gallatin-county-at-crab-orchard@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Gallatin County at Crab Orchard
-DESCRIPTION:Forecast: Gallatin County 77% to win\, by about 10 (projected C
- rab Orchard 51\, Gallatin County 61). Ratings through Dec. 22. https://aar
- onneallucas.github.io/sicrystalball/app/#game-2027-02-18-gallatin-county-a
- t-crab-orchard
+DESCRIPTION:Forecast: Gallatin County 73% to win\, by about 8 (projected Cr
+ ab Orchard 52\, Gallatin County 60). Ratings through Dec. 23. https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2027-02-18-gallatin-county-at
+ -crab-orchard
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-gal
  latin-county-at-crab-orchard
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-crab-orchard-at-hardin-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Crab Orchard at Hardin County
-DESCRIPTION:Forecast: Hardin County 80% to win\, by about 12 (projected Har
- din County 62\, Crab Orchard 50). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Hardin County 78% to win\, by about 11 (projected Har
+ din County 62\, Crab Orchard 50). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-19-crab-orchard-at-hardi
  n-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cra

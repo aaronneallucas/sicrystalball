@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Mt. Carmel basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-niles-west-at-chicago-mt-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Mt. Carmel 61\, Niles West 37
+DESCRIPTION:Niles West vs. Chicago Mt. Carmel https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-niles-west-at-chicago-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-nil
+ es-west-at-chicago-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-mt-carmel-at-lake-forest-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Lake Forest Academy 70\, Chicago Mt. Carmel 65 (OT)
+DESCRIPTION:Chicago Mt. Carmel vs. Lake Forest Academy https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-24-chicago-mt-carmel-at-lake-
+ forest-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-mt-carmel-at-lake-forest-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-mt-carmel-at-new-trier@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: New Trier 55\, Chicago Mt. Carmel 50
+DESCRIPTION:Chicago Mt. Carmel vs. New Trier https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-28-chicago-mt-carmel-at-new-trier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-mt-carmel-at-new-trier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-chicago-perspectives-leadership-at-chicago-mt-carmel@si
+ crystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Chicago Mt. Carmel 42\, Chicago Perspectives-Leadership 40
+DESCRIPTION:Chicago Perspectives-Leadership vs. Chicago Mt. Carmel https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chicago-perspe
+ ctives-leadership-at-chicago-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chi
+ cago-perspectives-leadership-at-chicago-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-niles-notre-dame-at-chicago-mt-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Mt. Carmel 68\, Niles Notre Dame 53
+DESCRIPTION:Niles Notre Dame at Chicago Mt. Carmel https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-08-niles-notre-dame-at-chicago-mt
+ -carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-nil
+ es-notre-dame-at-chicago-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-st-francis-de-sales-at-chicago-mt-carmel@sicrys
+ talball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Mt. Carmel 75\, Chicago St. Francis de Sales 44
+DESCRIPTION:Chicago St. Francis de Sales at Chicago Mt. Carmel https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-12-11-chicago-st-francis
+ -de-sales-at-chicago-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-st-francis-de-sales-at-chicago-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-13-homewood-flossmoor-at-chicago-mt-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Final: Chicago Mt. Carmel 64\, Homewood-Flossmoor 59
+DESCRIPTION:Homewood-Flossmoor vs. Chicago Mt. Carmel https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-13-homewood-flossmoor-at-chica
+ go-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-13-hom
+ ewood-flossmoor-at-chicago-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-oak-forest-at-chicago-mt-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Chicago Mt. Carmel 73\, Oak Forest 44
+DESCRIPTION:Oak Forest vs. Chicago Mt. Carmel https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-19-oak-forest-at-chicago-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-oak
+ -forest-at-chicago-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

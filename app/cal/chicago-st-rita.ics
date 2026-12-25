@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago St. Rita basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-evergreen-park-at-chicago-st-rita@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago St. Rita 67\, Evergreen Park 44
+DESCRIPTION:Evergreen Park vs. Chicago St. Rita https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-23-evergreen-park-at-chicago-st-rita
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-eve
+ rgreen-park-at-chicago-st-rita
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-st-rita-at-tinley-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Tinley Park 63\, Chicago St. Rita 62
+DESCRIPTION:Chicago St. Rita vs. Tinley Park https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-24-chicago-st-rita-at-tinley-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-st-rita-at-tinley-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-providence-st-mel-at-chicago-st-rita@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago St. Rita 75\, Chicago Providence-St. Mel 56
+DESCRIPTION:Chicago Providence-St. Mel at Chicago St. Rita https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-08-chicago-providence-st-
+ mel-at-chicago-st-rita
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-providence-st-mel-at-chicago-st-rita
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-st-rita-at-loyola@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Loyola 58\, Chicago St. Rita 47
+DESCRIPTION:Chicago St. Rita at Loyola https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-11-chicago-st-rita-at-loyola
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-st-rita-at-loyola
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-reavis-at-chicago-st-rita@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago St. Rita 89\, Reavis 58
+DESCRIPTION:Reavis at Chicago St. Rita https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-15-reavis-at-chicago-st-rita
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-rea
+ vis-at-chicago-st-rita
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-st-rita-at-st-viator@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: St. Viator 69\, Chicago St. Rita 51
+DESCRIPTION:Chicago St. Rita at St. Viator https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-17-chicago-st-rita-at-st-viator
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-st-rita-at-st-viator
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Walther Christian basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-walther-christian-at-elmwood-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Elmwood Park 57\, Walther Christian 46
+DESCRIPTION:Walther Christian at Elmwood Park https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-walther-christian-at-elmwood-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-wal
+ ther-christian-at-elmwood-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-walther-christian-at-skokie-ida-crown@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Skokie Ida Crown 70\, Walther Christian 34
+DESCRIPTION:Walther Christian vs. Skokie Ida Crown https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-11-24-walther-christian-at-skokie-id
+ a-crown
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wal
+ ther-christian-at-skokie-ida-crown
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-walther-christian-at-timothy-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Timothy Christian 71\, Walther Christian 40
+DESCRIPTION:Walther Christian at Timothy Christian https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-02-walther-christian-at-timothy-c
+ hristian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-wal
+ ther-christian-at-timothy-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-chesterton-at-walther-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Walther Christian 72\, Chesterton 48
+DESCRIPTION:Chesterton at Walther Christian https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-05-chesterton-at-walther-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-che
+ sterton-at-walther-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-walther-christian-at-unity-christian-christ-the-king-to
+ urnament@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Unity Christian (Christ the King tournament) 66\, Walther Ch
+ ristian 38
+DESCRIPTION:Walther Christian at Unity Christian (Christ the King tournamen
+ t) https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-wal
+ ther-christian-at-unity-christian-christ-the-king-tournament
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-wal
+ ther-christian-at-unity-christian-christ-the-king-tournament
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-walther-christian-at-ic-catholic@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: IC Catholic 54\, Walther Christian 42
+DESCRIPTION:Walther Christian at IC Catholic https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-12-walther-christian-at-ic-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wal
+ ther-christian-at-ic-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-walther-christian-at-rochelle-zell@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: Walther Christian 71\, Rochelle Zell 62
+DESCRIPTION:Walther Christian at Rochelle Zell https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-16-walther-christian-at-rochelle-zell
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-wal
+ ther-christian-at-rochelle-zell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-providence-st-mel-at-walther-christian@sicrysta
+ lball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Walther Christian 70\, Chicago Providence-St. Mel 59
+DESCRIPTION:Chicago Providence-St. Mel at Walther Christian https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-22-chicago-providence-st
+ -mel-at-walther-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-providence-st-mel-at-walther-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

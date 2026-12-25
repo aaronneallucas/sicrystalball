@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maine South basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-maine-south-at-hersey@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Hersey 63\, Maine South 49
+DESCRIPTION:Maine South vs. Hersey https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-maine-south-at-hersey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mai
+ ne-south-at-hersey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-york-at-maine-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Maine South 55\, York 53
+DESCRIPTION:York vs. Maine South https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-11-24-york-at-maine-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-yor
+ k-at-maine-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-maine-south-at-roselle-lake-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Roselle Lake Park 51\, Maine South 43
+DESCRIPTION:Maine South vs. Roselle Lake Park https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-27-maine-south-at-roselle-lake-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mai
+ ne-south-at-roselle-lake-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-maine-south-at-palatine@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Palatine 64\, Maine South 44
+DESCRIPTION:Maine South at Palatine https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-11-28-maine-south-at-palatine
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mai
+ ne-south-at-palatine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-maine-south-at-glenbrook-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Glenbrook South 59\, Maine South 41
+DESCRIPTION:Maine South at Glenbrook South https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-04-maine-south-at-glenbrook-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mai
+ ne-south-at-glenbrook-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-maine-south-at-new-trier@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: New Trier 66\, Maine South 53
+DESCRIPTION:Maine South at New Trier https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-11-maine-south-at-new-trier
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mai
+ ne-south-at-new-trier
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-maine-south-at-rolling-meadows@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Rolling Meadows 48\, Maine South 37
+DESCRIPTION:Maine South at Rolling Meadows https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-12-maine-south-at-rolling-meadows
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-mai
+ ne-south-at-rolling-meadows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-bulls-prep-at-maine-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Maine South 64\, Chicago Bulls Prep 31
+DESCRIPTION:Chicago Bulls Prep at Maine South https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-14-chicago-bulls-prep-at-maine-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-bulls-prep-at-maine-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-maine-south-at-evanston@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Evanston 63\, Maine South 29
+DESCRIPTION:Maine South at Evanston https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-18-maine-south-at-evanston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mai
+ ne-south-at-evanston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-st-charles-east-at-maine-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Maine South 58\, St. Charles East 36
+DESCRIPTION:St. Charles East vs. Maine South https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-22-st-charles-east-at-maine-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-st-
+ charles-east-at-maine-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-maine-south-at-neuqua-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Neuqua Valley 79\, Maine South 42
+DESCRIPTION:Maine South vs. Neuqua Valley https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-23-maine-south-at-neuqua-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-mai
+ ne-south-at-neuqua-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

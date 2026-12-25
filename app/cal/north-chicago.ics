@@ -1,0 +1,173 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:North Chicago basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-north-chicago-at-aurora-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Aurora Christian 66\, North Chicago 35
+DESCRIPTION:North Chicago vs. Aurora Christian https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-23-north-chicago-at-aurora-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-nor
+ th-chicago-at-aurora-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-north-chicago-at-marian-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Marian Central 80\, North Chicago 38
+DESCRIPTION:North Chicago vs. Marian Central https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-27-north-chicago-at-marian-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-nor
+ th-chicago-at-marian-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-north-chicago-at-river-valley-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: North Chicago 57\, River Valley Christian 44
+DESCRIPTION:North Chicago at River Valley Christian https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-28-north-chicago-at-river-valley
+ -christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-nor
+ th-chicago-at-river-valley-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-north-chicago-at-wheeling@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Wheeling 56\, North Chicago 53 (OT)
+DESCRIPTION:North Chicago at Wheeling https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-01-north-chicago-at-wheeling
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-nor
+ th-chicago-at-wheeling
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-wauconda-at-north-chicago@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: North Chicago 85\, Wauconda 64
+DESCRIPTION:Wauconda at North Chicago https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-05-wauconda-at-north-chicago
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-wau
+ conda-at-north-chicago
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-north-chicago-at-fox-lake-grant@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Fox Lake Grant 69\, North Chicago 41
+DESCRIPTION:North Chicago at Fox Lake Grant https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-09-north-chicago-at-fox-lake-grant
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-nor
+ th-chicago-at-fox-lake-grant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-north-chicago-at-grayslake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Grayslake Central 64\, North Chicago 31
+DESCRIPTION:North Chicago at Grayslake Central https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-12-north-chicago-at-grayslake-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-nor
+ th-chicago-at-grayslake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-16-north-shore-at-north-chicago@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Final: North Chicago 52\, North Shore 20
+DESCRIPTION:North Shore at North Chicago https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-16-north-shore-at-north-chicago
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-nor
+ th-shore-at-north-chicago
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-north-chicago-at-plainfield-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Plainfield Central 76\, North Chicago 63
+DESCRIPTION:North Chicago vs. Plainfield Central https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-19-north-chicago-at-plainfield-cent
+ ral
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-nor
+ th-chicago-at-plainfield-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-north-chicago-at-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: North Chicago 69\, Elgin 33
+DESCRIPTION:North Chicago at Elgin https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-21-north-chicago-at-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-nor
+ th-chicago-at-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-north-chicago-at-mchenry@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: McHenry 65\, North Chicago 48
+DESCRIPTION:North Chicago vs. McHenry https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-22-north-chicago-at-mchenry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-nor
+ th-chicago-at-mchenry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-north-chicago-at-chicago-lake-view@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Chicago Lake View 71\, North Chicago 64
+DESCRIPTION:North Chicago vs. Chicago Lake View https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-23-north-chicago-at-chicago-lake-view
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-nor
+ th-chicago-at-chicago-lake-view
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-mounds-meridian-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Cairo 76\, Mounds Meridian 41
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-eldorado-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Cairo 94\, Eldorado 30
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-cairo-at-vienna@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Cairo 72\, Vienna 56
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-massac-county-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Cairo 86\, Massac County 84 (OT)
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-cairo-at-herrin@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Herrin 79\, Cairo 69
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-cairo-at-sparta@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Sparta 88\, Cairo 59
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-sesser-valier-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Cairo 75\, Sesser-Valier 52
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-cairo-at-chester@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Chester 65\, Cairo 64
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-cobden-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Cairo 74\, Cobden 41
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-10-dongola-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Final: Cairo 88\, Dongola 44
@@ -146,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-cairo-at-anna-jonesboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Cairo 71\, Anna-Jonesboro 64
@@ -158,7 +158,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-17-mounds-meridian-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Final: Cairo 80\, Mounds Meridian 54
@@ -170,7 +170,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-fulton-county-ky-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Cairo 88\, Fulton County (KY.) 60
@@ -182,12 +182,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-elverado-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T113000
 DTEND;TZID=America/Chicago:20261228T123030
 SUMMARY:Elverado vs. Cairo
-DESCRIPTION:Forecast: Cairo >99% to win\, by about 54 (projected Cairo 87\,
-  Elverado 33). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Cairo >99% to win\, by about 55 (projected Cairo 87\,
+  Elverado 32). Ratings through Dec. 23. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2026-12-28-elverado-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-elv
  erado-at-cairo
@@ -195,12 +195,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-cairo-at-lovejoy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Cairo at Lovejoy
-DESCRIPTION:Forecast: Cairo 98% to win\, by about 32 (projected Lovejoy 44\
- , Cairo 76). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Cairo 97% to win\, by about 32 (projected Lovejoy 43\
+ , Cairo 75). Ratings through Dec. 23. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-01-08-cairo-at-lovejoy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-cai
  ro-at-lovejoy
@@ -208,12 +208,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-elverado-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Elverado at Cairo
-DESCRIPTION:Forecast: Cairo >99% to win\, by about 55 (projected Cairo 87\,
-  Elverado 32). Ratings through Dec. 22. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Cairo >99% to win\, by about 56 (projected Cairo 88\,
+  Elverado 32). Ratings through Dec. 23. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-09-elverado-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-elv
  erado-at-cairo
@@ -221,12 +221,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-25-caruthersville-mo-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Caruthersville (MO.) at Cairo
 DESCRIPTION:Forecast: Cairo 67% to win\, by about 6 (projected Cairo 63\, C
- aruthersville (MO.) 57). Ratings through Dec. 22. https://aaronneallucas.g
+ aruthersville (MO.) 57). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-25-caruthersville-mo-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-25-car
  uthersville-mo-at-cairo
@@ -234,12 +234,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-cairo-at-murphysboro@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Cairo at Murphysboro
-DESCRIPTION:Forecast: Murphysboro 65% to win\, by about 6 (projected Murphy
- sboro 63\, Cairo 58). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Murphysboro 66% to win\, by about 6 (projected Murphy
+ sboro 64\, Cairo 58). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-26-cairo-at-murphysboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cai
  ro-at-murphysboro
@@ -247,12 +247,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-cairo-at-massac-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Cairo at Massac County
 DESCRIPTION:Forecast: Cairo 58% to win\, by about 3 (projected Massac Count
- y 61\, Cairo 64). Ratings through Dec. 22. https://aaronneallucas.github.i
+ y 61\, Cairo 64). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-30-cairo-at-massac-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-cai
  ro-at-massac-county
@@ -260,7 +260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-10-cairo-at-hayti-mo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Cairo at Hayti (MO.)
@@ -272,12 +272,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-lovejoy-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Lovejoy at Cairo
-DESCRIPTION:Forecast: Cairo 98% to win\, by about 34 (projected Cairo 77\, 
- Lovejoy 43). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Cairo 98% to win\, by about 34 (projected Cairo 76\, 
+ Lovejoy 42). Ratings through Dec. 23. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-02-13-lovejoy-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-lov
  ejoy-at-cairo
@@ -285,12 +285,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-cairo-at-madison@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Cairo at Madison
-DESCRIPTION:Forecast: Cairo 87% to win\, by about 16 (projected Madison 52\
- , Cairo 68). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Cairo 86% to win\, by about 16 (projected Madison 52\
+ , Cairo 68). Ratings through Dec. 23. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-02-16-cairo-at-madison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cai
  ro-at-madison
@@ -298,13 +298,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-mt-vernon-at-cairo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Mt. Vernon at Cairo
-DESCRIPTION:Forecast: Mt. Vernon 82% to win\, by about 13 (projected Cairo 
- 56\, Mt. Vernon 69). Ratings through Dec. 22. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-02-19-mt-vernon-at-cairo
+DESCRIPTION:Forecast: Mt. Vernon 70% to win\, by about 8 (projected Cairo 5
+ 8\, Mt. Vernon 66). Ratings through Dec. 23. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2027-02-19-mt-vernon-at-cairo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-mt-
  vernon-at-cairo
 TRANSP:TRANSPARENT

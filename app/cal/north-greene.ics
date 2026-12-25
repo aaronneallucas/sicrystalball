@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-north-greene-at-carlinville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Carlinville 59\, North Greene 39
+SUMMARY:Final: Carlinville 59\, North Greene 36
 DESCRIPTION:North Greene at Carlinville https://aaronneallucas.github.io/si
  crystalball/app/#game-2026-11-24-north-greene-at-carlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-nor
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-north-greene-at-bunker-hill@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Bunker Hill 51\, North Greene 32
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-east-alton-wood-river-at-north-greene@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: North Greene 56\, East Alton-Wood River 43
@@ -63,10 +63,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-07-hardin-calhoun-at-north-greene@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Hardin Calhoun 62\, North Greene 27
+SUMMARY:Final: Hardin Calhoun 60\, North Greene 26
 DESCRIPTION:Hardin Calhoun at North Greene https://aaronneallucas.github.io
  /sicrystalball/app/#game-2026-12-07-hardin-calhoun-at-north-greene
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-har
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-greenfield-northwestern-at-north-greene@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Greenfield/Northwestern 72\, North Greene 33
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-10-carrollton-at-north-greene@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Final: Carrollton 60\, North Greene 35
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-barry-western-at-north-greene@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Barry Western 43\, North Greene 33
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-gillespie-at-north-greene@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: North Greene 50\, Gillespie 46
@@ -124,12 +124,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-01-north-greene-at-gillespie@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:North Greene at Gillespie
-DESCRIPTION:Forecast: North Greene 70% to win\, by about 7 (projected Gille
- spie 44\, North Greene 52). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: North Greene 66% to win\, by about 6 (projected Gille
+ spie 45\, North Greene 51). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-01-north-greene-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-01-nor
  th-greene-at-gillespie
@@ -138,13 +138,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-04-north-greene-at-glen-carbon-father-mcgivney@sicrystalba
  ll
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:North Greene at Glen Carbon Father McGivney
-DESCRIPTION:Forecast: Glen Carbon Father McGivney 81% to win\, by about 12 
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 83% to win\, by about 14 
  (projected Glen Carbon Father McGivney 58\, North Greene 45). Ratings thro
- ugh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027
+ ugh Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027
  -01-04-north-greene-at-glen-carbon-father-mcgivney
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-nor
  th-greene-at-glen-carbon-father-mcgivney
@@ -152,12 +152,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-27-north-greene-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:North Greene at Piasa Southwestern
-DESCRIPTION:Forecast: Piasa Southwestern 98% to win\, by about 35 (projecte
- d Piasa Southwestern 65\, North Greene 30). Ratings through Dec. 22. https
+DESCRIPTION:Forecast: Piasa Southwestern 98% to win\, by about 36 (projecte
+ d Piasa Southwestern 66\, North Greene 30). Ratings through Dec. 23. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-north-green
  e-at-piasa-southwestern
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-27-nor
@@ -166,12 +166,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-hardin-calhoun-at-north-greene@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Hardin Calhoun at North Greene
-DESCRIPTION:Forecast: Hardin Calhoun 99% to win\, by about 39 (projected No
- rth Greene 31\, Hardin Calhoun 70). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Hardin Calhoun 99% to win\, by about 40 (projected No
+ rth Greene 30\, Hardin Calhoun 70). Ratings through Dec. 23. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-05-hardin-calhoun-at-n
  orth-greene
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-har

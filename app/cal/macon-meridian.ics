@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-27-macon-meridian-at-south-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: South County 63\, Macon Meridian 32
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-macon-meridian-at-sullivan@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Sullivan 60\, Macon Meridian 43
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-macon-meridian-at-vandalia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Vandalia 55\, Macon Meridian 31
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-argenta-oreana-at-macon-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Macon Meridian 66\, Argenta-Oreana 46
@@ -75,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-tri-city-sangamon-valley-at-macon-meridian@sicrystalbal
  l
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Macon Meridian 48\, Tri-City/Sangamon Valley 45
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-macon-meridian-at-arthur-okaw-christian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Arthur Okaw Christian 68\, Macon Meridian 65
@@ -101,12 +101,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-macon-meridian-at-roxana@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Macon Meridian vs. Roxana
-DESCRIPTION:Forecast: Roxana 96% to win\, by about 27 (projected Roxana 68\
- , Macon Meridian 41). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Roxana 95% to win\, by about 26 (projected Roxana 68\
+ , Macon Meridian 41). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2026-12-26-macon-meridian-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mac
  on-meridian-at-roxana
@@ -114,12 +114,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-macon-meridian-at-vandalia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Macon Meridian at Vandalia
-DESCRIPTION:Forecast: Vandalia 96% to win\, by about 28 (projected Vandalia
-  69\, Macon Meridian 41). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Vandalia 96% to win\, by about 27 (projected Vandalia
+  69\, Macon Meridian 42). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2026-12-28-macon-meridian-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mac
  on-meridian-at-vandalia
@@ -127,12 +127,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-macon-meridian-at-cumberland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Macon Meridian vs. Cumberland
-DESCRIPTION:Forecast: Cumberland 90% to win\, by about 19 (projected Cumber
- land 61\, Macon Meridian 42). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Cumberland 89% to win\, by about 18 (projected Cumber
+ land 60\, Macon Meridian 42). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2026-12-29-macon-meridian-at-cumberl
  and
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-mac
@@ -141,12 +141,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-flora-at-macon-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Flora vs. Macon Meridian
-DESCRIPTION:Forecast: Flora 86% to win\, by about 16 (projected Macon Merid
- ian 46\, Flora 62). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Flora 85% to win\, by about 15 (projected Macon Merid
+ ian 47\, Flora 62). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2026-12-29-flora-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-flo
  ra-at-macon-meridian
@@ -155,13 +155,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-arthur-lovington-atwood-hammond-at-macon-meridian@sicry
  stalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Arthur-Lovington-Atwood-Hammond at Macon Meridian
-DESCRIPTION:Forecast: Macon Meridian 69% to win\, by about 7 (projected Mac
- on Meridian 54\, Arthur-Lovington-Atwood-Hammond 47). Ratings through Dec.
-  22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-a
+DESCRIPTION:Forecast: Macon Meridian 71% to win\, by about 8 (projected Mac
+ on Meridian 55\, Arthur-Lovington-Atwood-Hammond 47). Ratings through Dec.
+  23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-a
  rthur-lovington-atwood-hammond-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-art
  hur-lovington-atwood-hammond-at-macon-meridian
@@ -169,12 +169,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-06-maroa-forsyth-at-macon-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Maroa-Forsyth at Macon Meridian
-DESCRIPTION:Forecast: Maroa-Forsyth 76% to win\, by about 10 (projected Mac
- on Meridian 48\, Maroa-Forsyth 58). Ratings through Dec. 22. https://aaron
+DESCRIPTION:Forecast: Maroa-Forsyth 94% to win\, by about 24 (projected Mac
+ on Meridian 43\, Maroa-Forsyth 67). Ratings through Dec. 23. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-06-maroa-forsyth-at-ma
  con-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-mar
@@ -183,12 +183,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-macon-meridian-at-central-a-m@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Macon Meridian at Central A&M
-DESCRIPTION:Forecast: Central A&M 92% to win\, by about 21 (projected Centr
- al A&M 64\, Macon Meridian 43). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Central A&M 91% to win\, by about 20 (projected Centr
+ al A&M 64\, Macon Meridian 43). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-08-macon-meridian-at-centr
  al-a-m
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mac
@@ -197,12 +197,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-pana-at-macon-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Pana at Macon Meridian
-DESCRIPTION:Forecast: Pana 87% to win\, by about 16 (projected Macon Meridi
- an 45\, Pana 62). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Pana 85% to win\, by about 15 (projected Macon Meridi
+ an 46\, Pana 61). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-12-pana-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-pan
  a-at-macon-meridian
@@ -210,12 +210,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-decatur-st-teresa-at-macon-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Decatur St. Teresa at Macon Meridian
-DESCRIPTION:Forecast: Decatur St. Teresa 56% to win\, by about 2 (projected
-  Macon Meridian 52\, Decatur St. Teresa 54). Ratings through Dec. 22. http
+DESCRIPTION:Forecast: Decatur St. Teresa 52% to win\, by about 1 (projected
+  Macon Meridian 53\, Decatur St. Teresa 54). Ratings through Dec. 23. http
  s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-decatur-st
  -teresa-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-dec
@@ -224,12 +224,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-macon-meridian-at-clinton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Macon Meridian at Clinton
-DESCRIPTION:Forecast: Clinton 82% to win\, by about 13 (projected Clinton 5
- 9\, Macon Meridian 46). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Clinton 78% to win\, by about 11 (projected Clinton 5
+ 9\, Macon Meridian 48). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-19-macon-meridian-at-clinton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-mac
  on-meridian-at-clinton
@@ -237,12 +237,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-macon-meridian-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Macon Meridian at Warrensburg-Latham
-DESCRIPTION:Forecast: Warrensburg-Latham 99% to win\, by about 42 (projecte
- d Warrensburg-Latham 77\, Macon Meridian 34). Ratings through Dec. 22. htt
+DESCRIPTION:Forecast: Warrensburg-Latham 99% to win\, by about 36 (projecte
+ d Warrensburg-Latham 73\, Macon Meridian 37). Ratings through Dec. 23. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-macon-mer
  idian-at-warrensburg-latham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-mac
@@ -251,12 +251,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-shelbyville-at-macon-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Shelbyville at Macon Meridian
-DESCRIPTION:Forecast: Shelbyville 92% to win\, by about 21 (projected Macon
-  Meridian 45\, Shelbyville 67). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Shelbyville 91% to win\, by about 20 (projected Macon
+  Meridian 45\, Shelbyville 65). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-26-shelbyville-at-macon-me
  ridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-she
@@ -265,12 +265,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-macon-meridian-at-nokomis@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Macon Meridian at Nokomis
-DESCRIPTION:Forecast: Nokomis 80% to win\, by about 12 (projected Nokomis 5
- 8\, Macon Meridian 46). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Nokomis 77% to win\, by about 11 (projected Nokomis 5
+ 8\, Macon Meridian 47). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-29-macon-meridian-at-nokomis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-mac
  on-meridian-at-nokomis
@@ -278,12 +278,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-tuscola-at-macon-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Tuscola at Macon Meridian
-DESCRIPTION:Forecast: Tuscola 95% to win\, by about 25 (projected Macon Mer
- idian 42\, Tuscola 67). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Tuscola 94% to win\, by about 24 (projected Macon Mer
+ idian 42\, Tuscola 67). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-09-tuscola-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-tus
  cola-at-macon-meridian
@@ -291,13 +291,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-chbc-at-macon-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:CHBC at Macon Meridian
-DESCRIPTION:Forecast: CHBC 75% to win\, by about 10 (projected Macon Meridi
- an 51\, CHBC 60). Ratings through Dec. 22. https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2027-02-13-chbc-at-macon-meridian
+DESCRIPTION:Forecast: CHBC 71% to win\, by about 8 (projected Macon Meridia
+ n 51\, CHBC 59). Ratings through Dec. 23. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-02-13-chbc-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-chb
  c-at-macon-meridian
 TRANSP:TRANSPARENT
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-cowden-herrick-beecher-city-at-macon-meridian@sicrystal
  ball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Cowden-Herrick/Beecher City at Macon Meridian
@@ -318,13 +318,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-bloomington-central-catholic-at-macon-meridian@sicrysta
  lball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Bloomington Central Catholic at Macon Meridian
 DESCRIPTION:Forecast: Bloomington Central Catholic 96% to win\, by about 27
-  (projected Macon Meridian 44\, Bloomington Central Catholic 71). Ratings 
- through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-
+  (projected Macon Meridian 45\, Bloomington Central Catholic 72). Ratings 
+ through Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-
  2027-02-16-bloomington-central-catholic-at-macon-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-blo
  omington-central-catholic-at-macon-meridian

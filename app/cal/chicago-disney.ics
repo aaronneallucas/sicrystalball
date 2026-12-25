@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Disney basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-disney-at-chicago-bowen@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Bowen 71\, Chicago Disney 58
+DESCRIPTION:Chicago Disney vs. Chicago Bowen https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-23-chicago-disney-at-chicago-bowen
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-disney-at-chicago-bowen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-sullivan-at-chicago-disney@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Disney 71\, Chicago Sullivan 46
+DESCRIPTION:Chicago Sullivan at Chicago Disney https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-01-chicago-sullivan-at-chicago-disney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-sullivan-at-chicago-disney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-disney-at-chicago-mather@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Mather 74\, Chicago Disney 59
+DESCRIPTION:Chicago Disney at Chicago Mather https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-08-chicago-disney-at-chicago-mather
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-disney-at-chicago-mather
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-chicago-cmsa-at-chicago-disney@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Chicago Disney 68\, Chicago CMSA 36
+DESCRIPTION:Chicago CMSA at Chicago Disney https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-14-chicago-cmsa-at-chicago-disney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
+ cago-cmsa-at-chicago-disney
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-uplift-at-chicago-disney@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Disney 50\, Chicago Uplift 46
+DESCRIPTION:Chicago Uplift at Chicago Disney https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-17-chicago-uplift-at-chicago-disney
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-uplift-at-chicago-disney
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

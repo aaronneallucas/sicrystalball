@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Amundsen basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-unity-christian-christ-the-king-tournament-at-chicago-a
+ mundsen@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Amundsen 53\, Unity Christian (Christ the King tourn
+ ament) 50
+DESCRIPTION:Unity Christian (Christ the King tournament) vs. Chicago Amunds
+ en https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-uni
+ ty-christian-christ-the-king-tournament-at-chicago-amundsen
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-uni
+ ty-christian-christ-the-king-tournament-at-chicago-amundsen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-chicago-drw-prep-at-chicago-amundsen@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Amundsen 82\, Chicago DRW Prep 52
+DESCRIPTION:Chicago DRW Prep vs. Chicago Amundsen https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-24-chicago-drw-prep-at-chicago-amu
+ ndsen
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
+ cago-drw-prep-at-chicago-amundsen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-latin-at-chicago-amundsen@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Amundsen 62\, Chicago Latin 39
+DESCRIPTION:Chicago Latin at Chicago Amundsen https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-01-chicago-latin-at-chicago-amundsen
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-latin-at-chicago-amundsen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-chicago-amundsen-at-chicago-st-patrick@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Chicago St. Patrick 70\, Chicago Amundsen 29
+DESCRIPTION:Chicago Amundsen at Chicago St. Patrick https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-04-chicago-amundsen-at-chicago-s
+ t-patrick
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
+ cago-amundsen-at-chicago-st-patrick
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-amundsen-at-chicago-lycee@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Lycee 48\, Chicago Amundsen 41
+DESCRIPTION:Chicago Amundsen at Chicago Lycee https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-08-chicago-amundsen-at-chicago-lycee
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-amundsen-at-chicago-lycee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-amundsen-at-chicago-lincoln-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Lincoln Park 67\, Chicago Amundsen 17
+DESCRIPTION:Chicago Amundsen at Chicago Lincoln Park https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-10-chicago-amundsen-at-chicago-
+ lincoln-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-amundsen-at-chicago-lincoln-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-von-steuben-at-chicago-amundsen@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Chicago Amundsen 75\, Chicago Von Steuben 62
+DESCRIPTION:Chicago Von Steuben at Chicago Amundsen https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-12-12-chicago-von-steuben-at-chicag
+ o-amundsen
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-von-steuben-at-chicago-amundsen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-amundsen-at-chicago-young@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Young 74\, Chicago Amundsen 37
+DESCRIPTION:Chicago Amundsen at Chicago Young https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-15-chicago-amundsen-at-chicago-young
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-amundsen-at-chicago-young
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

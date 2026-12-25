@@ -25,8 +25,32 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-27-oakwood-at-tri-county@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Tri-County 61\, Oakwood 42
+DESCRIPTION:Oakwood at Tri-County https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-27-oakwood-at-tri-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-oak
+ wood-at-tri-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-villa-grove-at-tri-county@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Tri-County 73\, Villa Grove 45
+DESCRIPTION:Villa Grove at Tri-County https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-27-villa-grove-at-tri-county
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-vil
+ la-grove-at-tri-county
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-11-tri-county-at-arcola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Arcola 65\, Tri-County 63
@@ -38,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-paris-at-tri-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Tri-County 79\, Paris 76
@@ -50,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-tuscola-at-tri-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Tuscola 71\, Tri-County 59
@@ -62,12 +86,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-heritage-at-tri-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Heritage at Tri-County
-DESCRIPTION:Forecast: Tri-County 86% to win\, by about 16 (projected Tri-Co
- unty 64\, Heritage 48). Ratings through Dec. 22. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Tri-County 87% to win\, by about 17 (projected Tri-Co
+ unty 63\, Heritage 47). Ratings through Dec. 23. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2026-12-28-heritage-at-tri-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-her
  itage-at-tri-county
@@ -75,12 +99,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-martinsville-at-tri-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Martinsville at Tri-County
-DESCRIPTION:Forecast: Tri-County 94% to win\, by about 24 (projected Tri-Co
- unty 70\, Martinsville 46). Ratings through Dec. 22. https://aaronnealluca
+DESCRIPTION:Forecast: Tri-County 95% to win\, by about 25 (projected Tri-Co
+ unty 70\, Martinsville 44). Ratings through Dec. 23. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2026-12-28-martinsville-at-tri-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mar
  tinsville-at-tri-county
@@ -89,13 +113,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-windsor-stewardson-strasburg-at-tri-county@sicrystalbal
  l
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Windsor/Stewardson-Strasburg at Tri-County
-DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 58% to win\, by about 3 
- (projected Tri-County 60\, Windsor/Stewardson-Strasburg 63). Ratings throu
- gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-
+DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 52% to win\, by about 1 
+ (projected Tri-County 60\, Windsor/Stewardson-Strasburg 61). Ratings throu
+ gh Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-
  12-29-windsor-stewardson-strasburg-at-tri-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-win
  dsor-stewardson-strasburg-at-tri-county
@@ -103,12 +127,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-07-tri-county-at-cumberland@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Tri-County at Cumberland
-DESCRIPTION:Forecast: Cumberland 66% to win\, by about 6 (projected Cumberl
- and 59\, Tri-County 54). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Cumberland 61% to win\, by about 4 (projected Cumberl
+ and 58\, Tri-County 54). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-07-tri-county-at-cumberland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-tri
  -county-at-cumberland
@@ -116,12 +140,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-tri-county-at-okaw-valley@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Tri-County at Okaw Valley
-DESCRIPTION:Forecast: Tri-County 94% to win\, by about 24 (projected Okaw V
- alley 45\, Tri-County 69). Ratings through Dec. 22. https://aaronneallucas
+DESCRIPTION:Forecast: Tri-County 95% to win\, by about 26 (projected Okaw V
+ alley 43\, Tri-County 69). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-09-tri-county-at-okaw-valley
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-tri
  -county-at-okaw-valley
@@ -129,12 +153,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-neoga-at-tri-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Neoga at Tri-County
-DESCRIPTION:Forecast: Tri-County 62% to win\, by about 4 (projected Tri-Cou
- nty 61\, Neoga 57). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Tri-County 66% to win\, by about 6 (projected Tri-Cou
+ nty 60\, Neoga 55). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-02-18-neoga-at-tri-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-neo
  ga-at-tri-county

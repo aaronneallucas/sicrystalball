@@ -50,3 +50,13 @@ Shootout (Dec. 19), Marion Shootout (Dec. 22), Dongola Christmas Tournament.
   Applied: Tri-City 52, Mt. Pulaski 51 replaced our Mt. Pulaski 45, Tri-City 35. Dropped as copy errors: Heritage 74, Decatur Unity Christian 43 (Nov. 24)
   and LeRoy 74, Heritage 43 (Nov. 25), which repeated the real LeRoy 74, Decatur Unity Christian 43 (Nov. 23).
   Coverage check for Nov. 23: 24 of our 42 Section 618 games were also on the Sun-Times page; 18 were not, mostly far-southern games.
+  Exception: the Sun-Times had Springfield Lutheran 56, Petersburg PORTA 25 (Nov. 24) with the teams swapped; PORTA won 56-25 (confirmed by the user), so ours stands.
+  Dec. 24 batch (Nov. 30-Dec. 3): Sun-Times applied for Anna-Jonesboro 66-59 Crab Orchard, Cahokia 84-46 McKinley, CCA 63-34 Shawnee, CHBC 50-48 Neoga, Elverado 47-37 Shawnee.
+  Kept ours as likely Sun-Times errors: Red Bud 56, Steeleville 44 (page: Steeleville 44, Red Bud 13); Quincy Notre Dame 78, North Mac 50 (page: North Mac 55, QND 25).
+  Skipped as repeats of an earlier day: QCC 58, Coram Deo 55 (Nov. 30 = Nov. 23) and SJO 78, Charleston 39 (Dec. 2 = Nov. 30).
+  Dec. 4-23 batch (pasted as one document Dec. 24): headers that are conferences (White North, Upstate Eight West, Southwest Prairie, etc.) are
+  league games at unknown sites; only tournament/site headers become neutral blocks. Sun-Times applied: Paris 66-61 Sullivan, Althoff 79-41 McGivney,
+  New Berlin 55-54 Carlinville, Hardin Calhoun 60-26 North Greene. Kept ours where the page's scores look partial or swapped (much lower totals or a flipped
+  winner): Gillespie/Carrollton, Central A&M/Decatur Unity Christian, Martinsville/Mulberry Grove, Zeigler-Royalton/Elverado (Dec. 4); Centralia 74-43 Mattoon
+  (checked against other sources earlier), Gallatin County/Hamilton County (Dec. 5); Auburn/North Mac, Cairo/Cobden, Goreville/Zeigler-Royalton,
+  Harrisburg/Hardin County, Massac County/Johnston City, Mt. Zion/Richland County, Webber Township/Eldorado (Dec. 8).

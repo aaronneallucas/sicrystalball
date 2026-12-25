@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crystal Lake South basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-grayslake-central-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Crystal Lake South 57\, Grayslake Central 46
+DESCRIPTION:Grayslake Central vs. Crystal Lake South https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-11-23-grayslake-central-at-crystal
+ -lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-gra
+ yslake-central-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-antioch-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Crystal Lake South 69\, Antioch 33
+DESCRIPTION:Antioch vs. Crystal Lake South https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-antioch-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ant
+ ioch-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-zion-benton-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Crystal Lake South 62\, Zion-Benton 45
+DESCRIPTION:Zion-Benton vs. Crystal Lake South https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-27-zion-benton-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-zio
+ n-benton-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-cary-grove-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Crystal Lake South 62\, Cary-Grove 34
+DESCRIPTION:Cary-Grove at Crystal Lake South https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-02-cary-grove-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-car
+ y-grove-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-dundee-crown-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Crystal Lake South 57\, Dundee-Crown 21
+DESCRIPTION:Dundee-Crown at Crystal Lake South https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-04-dundee-crown-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-dun
+ dee-crown-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-huntley-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Crystal Lake South 64\, Huntley 61
+DESCRIPTION:Huntley at Crystal Lake South https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-09-huntley-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-hun
+ tley-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-crystal-lake-south-at-burlington-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Burlington Central 56\, Crystal Lake South 45
+DESCRIPTION:Crystal Lake South at Burlington Central https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-11-crystal-lake-south-at-burlin
+ gton-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-cry
+ stal-lake-south-at-burlington-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-rockford-guilford-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Crystal Lake South 59\, Rockford Guilford 47
+DESCRIPTION:Rockford Guilford vs. Crystal Lake South https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-12-rockford-guilford-at-crystal
+ -lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-roc
+ kford-guilford-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-schaumburg-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Crystal Lake South 61\, Schaumburg 53
+DESCRIPTION:Schaumburg at Crystal Lake South https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-14-schaumburg-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-sch
+ aumburg-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-elgin-larkin-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Crystal Lake South 87\, Elgin Larkin 29
+DESCRIPTION:Elgin Larkin vs. Crystal Lake South https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-19-elgin-larkin-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-elg
+ in-larkin-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-bartlett-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Crystal Lake South 71\, Bartlett 49
+DESCRIPTION:Bartlett vs. Crystal Lake South https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-21-bartlett-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-bar
+ tlett-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-fox-lake-grant-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Crystal Lake South 68\, Fox Lake Grant 38
+DESCRIPTION:Fox Lake Grant vs. Crystal Lake South https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-22-fox-lake-grant-at-crystal-lake-
+ south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-fox
+ -lake-grant-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-geneva-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Crystal Lake South 79\, Geneva 63
+DESCRIPTION:Geneva vs. Crystal Lake South https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-23-geneva-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-gen
+ eva-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

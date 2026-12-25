@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-chicago-julian-at-chicago-leo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Chicago Leo 63\, Chicago Julian 34
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-rantoul-at-chicago-leo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Chicago Leo 85\, Rantoul 23
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-mattoon-at-chicago-leo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Chicago Leo 62\, Mattoon 43
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-edwardsville-at-chicago-leo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Chicago Leo 49\, Edwardsville 47
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-chicago-leo-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Chicago Leo 69\, Effingham St. Anthony 53
@@ -83,6 +83,66 @@ DESCRIPTION:Chicago Leo at Effingham St. Anthony https://aaronneallucas.git
  ony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
  cago-leo-at-effingham-st-anthony
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-peoria-at-chicago-leo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Chicago Leo 60\, Peoria 59
+DESCRIPTION:Peoria vs. Chicago Leo https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-05-peoria-at-chicago-leo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-peo
+ ria-at-chicago-leo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-loyola-at-chicago-leo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago Leo 39\, Loyola 37
+DESCRIPTION:Loyola at Chicago Leo https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-08-loyola-at-chicago-leo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-loy
+ ola-at-chicago-leo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-niles-notre-dame-at-chicago-leo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Chicago Leo 51\, Niles Notre Dame 50
+DESCRIPTION:Niles Notre Dame at Chicago Leo https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-11-niles-notre-dame-at-chicago-leo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-nil
+ es-notre-dame-at-chicago-leo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-leo-at-york@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: York 47\, Chicago Leo 41
+DESCRIPTION:Chicago Leo vs. York https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-12-chicago-leo-at-york
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-leo-at-york
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-st-dominic-mo-at-chicago-leo@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Chicago Leo 56\, St. Dominic (MO.) 51
+DESCRIPTION:St. Dominic (MO.) vs. Chicago Leo https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-19-st-dominic-mo-at-chicago-leo
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-st-
+ dominic-mo-at-chicago-leo
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

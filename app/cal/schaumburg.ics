@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Schaumburg basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-schaumburg-at-plainfield-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Plainfield North 66\, Schaumburg 45
+DESCRIPTION:Schaumburg vs. Plainfield North https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-23-schaumburg-at-plainfield-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-sch
+ aumburg-at-plainfield-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-east-aurora-at-schaumburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Schaumburg 59\, East Aurora 30
+DESCRIPTION:East Aurora vs. Schaumburg https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-east-aurora-at-schaumburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-eas
+ t-aurora-at-schaumburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-schaumburg-at-wheaton-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Wheaton Academy 66\, Schaumburg 32
+DESCRIPTION:Schaumburg vs. Wheaton Academy https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-11-27-schaumburg-at-wheaton-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-sch
+ aumburg-at-wheaton-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-schaumburg-at-rolling-meadows@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Rolling Meadows 46\, Schaumburg 45
+DESCRIPTION:Schaumburg at Rolling Meadows https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-03-schaumburg-at-rolling-meadows
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-sch
+ aumburg-at-rolling-meadows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-elk-grove-at-schaumburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Schaumburg 69\, Elk Grove 61
+DESCRIPTION:Elk Grove at Schaumburg https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-08-elk-grove-at-schaumburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-elk
+ -grove-at-schaumburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-fremd-at-schaumburg@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Schaumburg 51\, Fremd 43
+DESCRIPTION:Fremd at Schaumburg https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-11-fremd-at-schaumburg
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-fre
+ md-at-schaumburg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-schaumburg-at-waubonsie-valley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Waubonsie Valley 66\, Schaumburg 48
+DESCRIPTION:Schaumburg at Waubonsie Valley https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-12-schaumburg-at-waubonsie-valley
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-sch
+ aumburg-at-waubonsie-valley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-schaumburg-at-crystal-lake-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Crystal Lake South 61\, Schaumburg 53
+DESCRIPTION:Schaumburg at Crystal Lake South https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-14-schaumburg-at-crystal-lake-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-sch
+ aumburg-at-crystal-lake-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-schaumburg-at-hoffman-estates@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Hoffman Estates 45\, Schaumburg 43
+DESCRIPTION:Schaumburg at Hoffman Estates https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-18-schaumburg-at-hoffman-estates
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-sch
+ aumburg-at-hoffman-estates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-schaumburg-at-lincoln-way-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Lincoln-Way Central 72\, Schaumburg 53
+DESCRIPTION:Schaumburg vs. Lincoln-Way Central https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-21-schaumburg-at-lincoln-way-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-sch
+ aumburg-at-lincoln-way-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-schaumburg-at-niles-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Niles North 70\, Schaumburg 50
+DESCRIPTION:Schaumburg vs. Niles North https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-22-schaumburg-at-niles-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-sch
+ aumburg-at-niles-north
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Providence-St. Mel basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-providence-st-mel-at-joliet-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Joliet West 76\, Chicago Providence-St. Mel 39
+DESCRIPTION:Chicago Providence-St. Mel vs. Joliet West https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-23-chicago-providence-st-mel-
+ at-joliet-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-providence-st-mel-at-joliet-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-chicago-providence-st-mel-at-thornwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Thornwood 72\, Chicago Providence-St. Mel 33
+DESCRIPTION:Chicago Providence-St. Mel vs. Thornwood https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-11-27-chicago-providence-st-mel-at
+ -thornwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
+ cago-providence-st-mel-at-thornwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-uplift-at-chicago-providence-st-mel@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Providence-St. Mel 58\, Chicago Uplift 36
+DESCRIPTION:Chicago Uplift vs. Chicago Providence-St. Mel https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-11-28-chicago-uplift-at-chica
+ go-providence-st-mel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-uplift-at-chicago-providence-st-mel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-tf-south-at-chicago-providence-st-mel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Providence-St. Mel 57\, TF South 51
+DESCRIPTION:TF South at Chicago Providence-St. Mel https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-01-tf-south-at-chicago-providence
+ -st-mel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-tf-
+ south-at-chicago-providence-st-mel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-providence-st-mel-at-chicago-st-rita@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago St. Rita 75\, Chicago Providence-St. Mel 56
+DESCRIPTION:Chicago Providence-St. Mel at Chicago St. Rita https://aaronnea
+ llucas.github.io/sicrystalball/app/#game-2026-12-08-chicago-providence-st-
+ mel-at-chicago-st-rita
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-providence-st-mel-at-chicago-st-rita
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-chicago-providence-st-mel-at-st-laurence@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: St. Laurence 74\, Chicago Providence-St. Mel 53
+DESCRIPTION:Chicago Providence-St. Mel at St. Laurence https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-11-chicago-providence-st-mel-
+ at-st-laurence
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
+ cago-providence-st-mel-at-st-laurence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-chicago-providence-st-mel-at-marian-catholic@sicrystalb
+ all
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Marian Catholic 72\, Chicago Providence-St. Mel 52
+DESCRIPTION:Chicago Providence-St. Mel at Marian Catholic https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-18-chicago-providence-st-m
+ el-at-marian-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
+ cago-providence-st-mel-at-marian-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-providence-st-mel-at-walther-christian@sicrysta
+ lball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Walther Christian 70\, Chicago Providence-St. Mel 59
+DESCRIPTION:Chicago Providence-St. Mel at Walther Christian https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-22-chicago-providence-st
+ -mel-at-walther-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-providence-st-mel-at-walther-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

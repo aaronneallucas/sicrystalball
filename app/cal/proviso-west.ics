@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Proviso West basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-proviso-west-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago Farragut 92\, Proviso West 74
+DESCRIPTION:Proviso West vs. Chicago Farragut https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-proviso-west-at-chicago-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pro
+ viso-west-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-proviso-west-at-streamwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Proviso West 63\, Streamwood 29
+DESCRIPTION:Proviso West at Streamwood https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-proviso-west-at-streamwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-pro
+ viso-west-at-streamwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-proviso-west-at-elk-grove@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Elk Grove 81\, Proviso West 61
+DESCRIPTION:Proviso West vs. Elk Grove https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-28-proviso-west-at-elk-grove
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-pro
+ viso-west-at-elk-grove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-proviso-west-at-chicago-marshall@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Marshall 78\, Proviso West 45
+DESCRIPTION:Proviso West at Chicago Marshall https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-01-proviso-west-at-chicago-marshall
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-pro
+ viso-west-at-chicago-marshall
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-proviso-west-at-glenbard-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Glenbard West 75\, Proviso West 66
+DESCRIPTION:Proviso West at Glenbard West https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-04-proviso-west-at-glenbard-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pro
+ viso-west-at-glenbard-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-proviso-west-at-addison-trail@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Addison Trail 67\, Proviso West 55
+DESCRIPTION:Proviso West at Addison Trail https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-07-proviso-west-at-addison-trail
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-pro
+ viso-west-at-addison-trail
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-proviso-west-at-york@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: York 63\, Proviso West 46
+DESCRIPTION:Proviso West at York https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-08-proviso-west-at-york
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-pro
+ viso-west-at-york
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-proviso-west-at-roselle-lake-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Roselle Lake Park 62\, Proviso West 47
+DESCRIPTION:Proviso West at Roselle Lake Park https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-15-proviso-west-at-roselle-lake-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-pro
+ viso-west-at-roselle-lake-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-proviso-west-at-downers-grove-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Downers Grove North 67\, Proviso West 55
+DESCRIPTION:Proviso West at Downers Grove North https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-18-proviso-west-at-downers-grove-nor
+ th
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pro
+ viso-west-at-downers-grove-north
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-hoopeston-area-at-lexington@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Lexington 58\, Hoopeston Area 53
@@ -37,13 +37,76 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-hoo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-11-24-hoopeston-area-at-olympia@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Olympia 78\, Hoopeston Area 69
+DESCRIPTION:Hoopeston Area at Olympia https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-11-24-hoopeston-area-at-olympia
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-hoo
+ peston-area-at-olympia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-tri-point-at-hoopeston-area@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Hoopeston Area 71\, Tri-Point 62
+DESCRIPTION:Tri-Point at Hoopeston Area https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-27-tri-point-at-hoopeston-area
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-tri
+ -point-at-hoopeston-area
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-hoopeston-area-at-westville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Westville 71\, Hoopeston Area 33
+DESCRIPTION:Hoopeston Area at Westville https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-01-hoopeston-area-at-westville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-hoo
+ peston-area-at-westville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-hoopeston-area-at-georgetown-notre-dame-de-la-salette-a
+ cademy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Georgetown Notre Dame de La Salette Academy 70\, Hoopeston A
+ rea 37
+DESCRIPTION:Hoopeston Area at Georgetown Notre Dame de La Salette Academy h
+ ttps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-hoopest
+ on-area-at-georgetown-notre-dame-de-la-salette-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-hoo
+ peston-area-at-georgetown-notre-dame-de-la-salette-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-clifton-central-at-hoopeston-area@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Hoopeston Area 56\, Clifton Central 54
+DESCRIPTION:Clifton Central at Hoopeston Area https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-05-clifton-central-at-hoopeston-area
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-cli
+ fton-central-at-hoopeston-area
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-02-16-hoopeston-area-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Hoopeston Area at Chrisman
-DESCRIPTION:Forecast: Hoopeston Area 94% to win\, by about 24 (projected Ch
- risman 41\, Hoopeston Area 64). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Hoopeston Area 90% to win\, by about 19 (projected Ch
+ risman 43\, Hoopeston Area 62). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-16-hoopeston-area-at-chris
  man
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hoo

@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hampshire basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-kaneland-at-hampshire@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Hampshire 62\, Kaneland 36
+DESCRIPTION:Kaneland vs. Hampshire https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-23-kaneland-at-hampshire
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-kan
+ eland-at-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-hampshire-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Hampshire 68\, Crystal Lake Central 56
+DESCRIPTION:Hampshire at Crystal Lake Central https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-27-hampshire-at-crystal-lake-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ham
+ pshire-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-jacobs-at-hampshire@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Hampshire 54\, Jacobs 43
+DESCRIPTION:Jacobs at Hampshire https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-02-jacobs-at-hampshire
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-jac
+ obs-at-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-prairie-ridge-at-hampshire@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Hampshire 56\, Prairie Ridge 37
+DESCRIPTION:Prairie Ridge at Hampshire https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-04-prairie-ridge-at-hampshire
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pra
+ irie-ridge-at-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-hampshire-at-hoffman-estates@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Hoffman Estates 54\, Hampshire 40
+DESCRIPTION:Hampshire at Hoffman Estates https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-05-hampshire-at-hoffman-estates
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ham
+ pshire-at-hoffman-estates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-mchenry-at-hampshire@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Hampshire 46\, McHenry 27
+DESCRIPTION:McHenry at Hampshire https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-09-mchenry-at-hampshire
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-mch
+ enry-at-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-crystal-lake-central-at-hampshire@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Hampshire 52\, Crystal Lake Central 51
+DESCRIPTION:Crystal Lake Central at Hampshire https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-11-crystal-lake-central-at-hampshire
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-cry
+ stal-lake-central-at-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-freeport-at-hampshire@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Hampshire 68\, Freeport 61
+DESCRIPTION:Freeport vs. Hampshire https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-12-freeport-at-hampshire
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-fre
+ eport-at-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-oak-forest-at-hampshire@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Hampshire 56\, Oak Forest 50
+DESCRIPTION:Oak Forest vs. Hampshire https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-21-oak-forest-at-hampshire
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-oak
+ -forest-at-hampshire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-hampshire-at-glenbrook-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Glenbrook North 66\, Hampshire 54
+DESCRIPTION:Hampshire vs. Glenbrook North https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-22-hampshire-at-glenbrook-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-ham
+ pshire-at-glenbrook-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-hampshire-at-deerfield@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Deerfield 60\, Hampshire 57
+DESCRIPTION:Hampshire vs. Deerfield https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-23-hampshire-at-deerfield
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-ham
+ pshire-at-deerfield
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

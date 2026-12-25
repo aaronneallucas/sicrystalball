@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-armstrong-at-prairie-central@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Prairie Central 63\, Armstrong 31
@@ -37,13 +37,61 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-arm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-11-27-iroquois-west-at-armstrong@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Armstrong 65\, Iroquois West 50
+DESCRIPTION:Iroquois West at Armstrong https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-27-iroquois-west-at-armstrong
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-iro
+ quois-west-at-armstrong
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-armstrong-at-mcnamara@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: McNamara 61\, Armstrong 54
+DESCRIPTION:Armstrong vs. McNamara https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-11-30-armstrong-at-mcnamara
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-arm
+ strong-at-mcnamara
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-armstrong-at-oakwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Oakwood 78\, Armstrong 77
+DESCRIPTION:Armstrong at Oakwood https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-05-armstrong-at-oakwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-arm
+ strong-at-oakwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-armstrong-at-manteno@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Manteno 53\, Armstrong 37
+DESCRIPTION:Armstrong at Manteno https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-21-armstrong-at-manteno
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-arm
+ strong-at-manteno
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-02-06-armstrong-at-arcola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Armstrong at Arcola
-DESCRIPTION:Forecast: Arcola 86% to win\, by about 16 (projected Arcola 60\
- , Armstrong 44). Ratings through Dec. 22. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Arcola 87% to win\, by about 16 (projected Arcola 61\
+ , Armstrong 45). Ratings through Dec. 23. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-06-armstrong-at-arcola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-arm
  strong-at-arcola
@@ -51,12 +99,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-armstrong-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Armstrong at Chrisman
-DESCRIPTION:Forecast: Armstrong 79% to win\, by about 12 (projected Chrisma
- n 45\, Armstrong 57). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Armstrong 80% to win\, by about 12 (projected Chrisma
+ n 45\, Armstrong 58). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-09-armstrong-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-arm
  strong-at-chrisman
@@ -64,12 +112,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-st-joseph-ogden-at-armstrong@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:St. Joseph-Ogden at Armstrong
 DESCRIPTION:Forecast: St. Joseph-Ogden 97% to win\, by about 30 (projected 
- Armstrong 39\, St. Joseph-Ogden 69). Ratings through Dec. 22. https://aaro
+ Armstrong 43\, St. Joseph-Ogden 73). Ratings through Dec. 23. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-02-18-st-joseph-ogden-at
  -armstrong
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-st-

@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Polo basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-12-02-polo-at-scales-mound@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Scales Mound 56\, Polo 35
+DESCRIPTION:Polo at Scales Mound https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-02-polo-at-scales-mound
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-pol
+ o-at-scales-mound
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-polo-at-oregon@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Oregon 41\, Polo 36
+DESCRIPTION:Polo at Oregon https://aaronneallucas.github.io/sicrystalball/a
+ pp/#game-2026-12-04-polo-at-oregon
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pol
+ o-at-oregon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-polo-at-orangeville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Orangeville 59\, Polo 42
+DESCRIPTION:Polo at Orangeville https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-05-polo-at-orangeville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-pol
+ o-at-orangeville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-polo-at-stockton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Stockton 100\, Polo 27
+DESCRIPTION:Polo at Stockton https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-08-polo-at-stockton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-pol
+ o-at-stockton
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -25,29 +25,65 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-barry-western-at-griggsville-perry@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Griggsville-Perry 64\, Barry Western 55
+DESCRIPTION:Barry Western at Griggsville-Perry https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-11-24-barry-western-at-griggsville-perry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-bar
+ ry-western-at-griggsville-perry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-carrollton-at-griggsville-perry@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Griggsville-Perry 63\, Carrollton 37
+DESCRIPTION:Carrollton at Griggsville-Perry https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-03-carrollton-at-griggsville-perry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-car
+ rollton-at-griggsville-perry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-elsberry-mo-at-griggsville-perry@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Griggsville-Perry 71\, Elsberry (MO.) 31
+DESCRIPTION:Elsberry (MO.) at Griggsville-Perry https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-08-elsberry-mo-at-griggsville-perry
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-els
+ berry-mo-at-griggsville-perry
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-04-north-mac-at-griggsville-perry@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:North Mac at Griggsville-Perry
-DESCRIPTION:Forecast: Griggsville-Perry 69% to win\, by about 7 (projected 
- Griggsville-Perry 60\, North Mac 53). Ratings through Dec. 22. https://aar
- onneallucas.github.io/sicrystalball/app/#game-2027-01-04-north-mac-at-grig
- gsville-perry
+DESCRIPTION:Forecast: Griggsville-Perry 90% to win\, by about 19 (projected
+  Griggsville-Perry 65\, North Mac 47). Ratings through Dec. 23. https://aa
+ ronneallucas.github.io/sicrystalball/app/#game-2027-01-04-north-mac-at-gri
+ ggsville-perry
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-nor
  th-mac-at-griggsville-perry
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-hardin-calhoun-at-griggsville-perry@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Hardin Calhoun at Griggsville-Perry
-DESCRIPTION:Forecast: Hardin Calhoun 80% to win\, by about 12 (projected Gr
- iggsville-Perry 48\, Hardin Calhoun 60). Ratings through Dec. 22. https://
- aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-hardin-calhoun
- -at-griggsville-perry
+DESCRIPTION:Forecast: Griggsville-Perry 50% to win\, by about 0 (projected 
+ Griggsville-Perry 53\, Hardin Calhoun 53). Ratings through Dec. 23. https:
+ //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-hardin-calho
+ un-at-griggsville-perry
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-har
  din-calhoun-at-griggsville-perry
 TRANSP:TRANSPARENT

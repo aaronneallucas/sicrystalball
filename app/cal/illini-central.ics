@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-illini-central-at-clinton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Clinton 66\, Illini Central 30
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-illini-central-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Edinburg/South Fork 54\, Illini Central 32
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-illini-central-at-litchfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Litchfield 69\, Illini Central 44
@@ -64,7 +64,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-illini-central-at-tri-city-sangamon-valley@sicrystalbal
  l
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Tri-City/Sangamon Valley 59\, Illini Central 51
@@ -76,8 +76,22 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ill
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-01-illini-central-at-bloomington-cornerstone-christian@sic
+ rystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Bloomington Cornerstone Christian 61\, Illini Central 43
+DESCRIPTION:Illini Central at Bloomington Cornerstone Christian https://aar
+ onneallucas.github.io/sicrystalball/app/#game-2026-12-01-illini-central-at
+ -bloomington-cornerstone-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-ill
+ ini-central-at-bloomington-cornerstone-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-05-illini-central-at-cerro-gordo-bement@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261205T143000
 DTEND;TZID=America/Chicago:20261205T153030
 SUMMARY:Final: Cerro Gordo/Bement 63\, Illini Central 29

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-12-01-st-louis-mo-mckinley-at-carbondale@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Carbondale 75\, St. Louis (MO.) McKinley 45
@@ -39,10 +39,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-03-st-louis-mo-mckinley-at-cahokia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:Final: Cahokia 84\, St. Louis (MO.) McKinley 39
+SUMMARY:Final: Cahokia 84\, St. Louis (MO.) McKinley 46
 DESCRIPTION:St. Louis (MO.) McKinley at Cahokia https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2026-12-03-st-louis-mo-mckinley-at-cahokia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-st-
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-st-louis-mo-mckinley-at-mounds-meridian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Mounds Meridian 65\, St. Louis (MO.) McKinley 61

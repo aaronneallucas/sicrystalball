@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Willowbrook basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-uic-prep-at-willowbrook@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Willowbrook 65\, Chicago UIC Prep 45
+DESCRIPTION:Chicago UIC Prep vs. Willowbrook https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-23-chicago-uic-prep-at-willowbrook
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-uic-prep-at-willowbrook
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-willowbrook-at-evanston@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Evanston 92\, Willowbrook 44
+DESCRIPTION:Willowbrook vs. Evanston https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-11-24-willowbrook-at-evanston
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wil
+ lowbrook-at-evanston
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-willowbrook-at-rolling-meadows@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Rolling Meadows 55\, Willowbrook 41
+DESCRIPTION:Willowbrook vs. Rolling Meadows https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-willowbrook-at-rolling-meadows
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-wil
+ lowbrook-at-rolling-meadows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-fremd-at-willowbrook@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Willowbrook 64\, Fremd 59
+DESCRIPTION:Fremd vs. Willowbrook https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-11-28-fremd-at-willowbrook
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-fre
+ md-at-willowbrook
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-willowbrook-at-downers-grove-south@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Downers Grove South 60\, Willowbrook 29
+DESCRIPTION:Willowbrook at Downers Grove South https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-04-willowbrook-at-downers-grove-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-wil
+ lowbrook-at-downers-grove-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-mchenry-at-willowbrook@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Willowbrook 60\, McHenry 58
+DESCRIPTION:McHenry at Willowbrook https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-05-mchenry-at-willowbrook
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-mch
+ enry-at-willowbrook
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-willowbrook-at-glenbard-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Glenbard West 61\, Willowbrook 38
+DESCRIPTION:Willowbrook at Glenbard West https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-09-willowbrook-at-glenbard-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-wil
+ lowbrook-at-glenbard-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-willowbrook-at-leyden@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Leyden 90\, Willowbrook 85
+DESCRIPTION:Willowbrook at Leyden https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-12-willowbrook-at-leyden
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-wil
+ lowbrook-at-leyden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-willowbrook-at-lincoln-way-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Lincoln-Way West 58\, Willowbrook 53
+DESCRIPTION:Willowbrook at Lincoln-Way West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-14-willowbrook-at-lincoln-way-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-wil
+ lowbrook-at-lincoln-way-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-proviso-east-at-willowbrook@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Willowbrook 84\, Proviso East 63
+DESCRIPTION:Proviso East at Willowbrook https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-18-proviso-east-at-willowbrook
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pro
+ viso-east-at-willowbrook
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

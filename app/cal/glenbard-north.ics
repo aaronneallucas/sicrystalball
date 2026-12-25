@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Glenbard North basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-glenbard-east-at-glenbard-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Glenbard North 64\, Glenbard East 34
+DESCRIPTION:Glenbard East vs. Glenbard North https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-11-23-glenbard-east-at-glenbard-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-gle
+ nbard-east-at-glenbard-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-glenbard-north-at-glenbard-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Glenbard North 54\, Glenbard West 44
+DESCRIPTION:Glenbard North at Glenbard West https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-24-glenbard-north-at-glenbard-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-gle
+ nbard-north-at-glenbard-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-batavia-at-glenbard-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Glenbard North 67\, Batavia 42
+DESCRIPTION:Batavia at Glenbard North https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-04-batavia-at-glenbard-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-bat
+ avia-at-glenbard-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-glenbard-north-at-west-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: West Aurora 66\, Glenbard North 42
+DESCRIPTION:Glenbard North vs. West Aurora https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-05-glenbard-north-at-west-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gle
+ nbard-north-at-west-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-09-st-charles-east-at-glenbard-north@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Final: Glenbard North 74\, St. Charles East 38
+DESCRIPTION:St. Charles East at Glenbard North https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-09-st-charles-east-at-glenbard-north
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-st-
+ charles-east-at-glenbard-north
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-glenbard-north-at-wheaton-warrenville-south@sicrystalba
+ ll
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Wheaton-Warrenville South 57\, Glenbard North 56
+DESCRIPTION:Glenbard North at Wheaton-Warrenville South https://aaronneallu
+ cas.github.io/sicrystalball/app/#game-2026-12-12-glenbard-north-at-wheaton
+ -warrenville-south
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-gle
+ nbard-north-at-wheaton-warrenville-south
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-glenbard-north-at-roselle-lake-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Roselle Lake Park 51\, Glenbard North 46 (OT)
+DESCRIPTION:Glenbard North at Roselle Lake Park https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-18-glenbard-north-at-roselle-lake-pa
+ rk
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-gle
+ nbard-north-at-roselle-lake-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-glenbard-north-at-bloom@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Bloom 69\, Glenbard North 59
+DESCRIPTION:Glenbard North vs. Bloom https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-19-glenbard-north-at-bloom
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-gle
+ nbard-north-at-bloom
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

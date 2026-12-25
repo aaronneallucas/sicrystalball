@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-12-04-athens-at-north-mac@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: North Mac 71\, Athens 65
@@ -38,12 +38,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-athens-at-bunker-hill@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Athens at Bunker Hill
-DESCRIPTION:Forecast: Bunker Hill 64% to win\, by about 5 (projected Bunker
-  Hill 55\, Athens 50). Ratings through Dec. 22. https://aaronneallucas.git
+DESCRIPTION:Forecast: Bunker Hill 65% to win\, by about 5 (projected Bunker
+  Hill 56\, Athens 51). Ratings through Dec. 23. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-06-athens-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-ath
  ens-at-bunker-hill

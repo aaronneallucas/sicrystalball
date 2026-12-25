@@ -1,0 +1,163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Homewood-Flossmoor basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-detroit-voyageur-mi-at-homewood-flossmoor@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Homewood-Flossmoor 79\, Detroit Voyageur (MI.) 69
+DESCRIPTION:Detroit Voyageur (MI.) vs. Homewood-Flossmoor https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-11-23-detroit-voyageur-mi-at-
+ homewood-flossmoor
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-det
+ roit-voyageur-mi-at-homewood-flossmoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-bolingbrook-at-homewood-flossmoor@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Homewood-Flossmoor 76\, Bolingbrook 64
+DESCRIPTION:Bolingbrook at Homewood-Flossmoor https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-28-bolingbrook-at-homewood-flossmoor
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-bol
+ ingbrook-at-homewood-flossmoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-andrew-at-homewood-flossmoor@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Homewood-Flossmoor 68\, Andrew 56
+DESCRIPTION:Andrew at Homewood-Flossmoor https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-12-04-andrew-at-homewood-flossmoor
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-and
+ rew-at-homewood-flossmoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-homewood-flossmoor-at-chicago-king@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Chicago King 61\, Homewood-Flossmoor 57
+DESCRIPTION:Homewood-Flossmoor vs. Chicago King https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-05-homewood-flossmoor-at-chicago-king
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-hom
+ ewood-flossmoor-at-chicago-king
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-sandburg-at-homewood-flossmoor@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Homewood-Flossmoor 59\, Sandburg 54
+DESCRIPTION:Sandburg at Homewood-Flossmoor https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-08-sandburg-at-homewood-flossmoor
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-san
+ dburg-at-homewood-flossmoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-decatur-macarthur-at-homewood-flossmoor@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Homewood-Flossmoor 66\, Decatur MacArthur 63 (OT)
+DESCRIPTION:Decatur MacArthur vs. Homewood-Flossmoor https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2026-12-11-decatur-macarthur-at-homewoo
+ d-flossmoor
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-dec
+ atur-macarthur-at-homewood-flossmoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-macarthur-at-homewood-flossmoor@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Homewood-Flossmoor 66\, MacArthur 63 (OT)
+DESCRIPTION:MacArthur vs. Homewood-Flossmoor https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-11-macarthur-at-homewood-flossmoor
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mac
+ arthur-at-homewood-flossmoor
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-13-homewood-flossmoor-at-chicago-mt-carmel@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Final: Chicago Mt. Carmel 64\, Homewood-Flossmoor 59
+DESCRIPTION:Homewood-Flossmoor vs. Chicago Mt. Carmel https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-13-homewood-flossmoor-at-chica
+ go-mt-carmel
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-13-hom
+ ewood-flossmoor-at-chicago-mt-carmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-homewood-flossmoor-at-lockport@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Lockport 72\, Homewood-Flossmoor 51
+DESCRIPTION:Homewood-Flossmoor at Lockport https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-15-homewood-flossmoor-at-lockport
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-hom
+ ewood-flossmoor-at-lockport
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-homewood-flossmoor-at-bradley-bourbonnais@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Homewood-Flossmoor 78\, Bradley-Bourbonnais 40
+DESCRIPTION:Homewood-Flossmoor at Bradley-Bourbonnais https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-18-homewood-flossmoor-at-bradl
+ ey-bourbonnais
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-hom
+ ewood-flossmoor-at-bradley-bourbonnais
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-thornwood-at-homewood-flossmoor@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Homewood-Flossmoor 80\, Thornwood 51
+DESCRIPTION:Thornwood vs. Homewood-Flossmoor https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-19-thornwood-at-homewood-flossmoor
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-tho
+ rnwood-at-homewood-flossmoor
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

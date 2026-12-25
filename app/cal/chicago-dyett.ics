@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Dyett basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-dyett-at-chicago-st-patrick@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Chicago St. Patrick 67\, Chicago Dyett 36
+DESCRIPTION:Chicago Dyett vs. Chicago St. Patrick https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-11-23-chicago-dyett-at-chicago-st-pat
+ rick
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-dyett-at-chicago-st-patrick
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-24-waukegan-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Chicago Dyett 55\, Waukegan 43
+DESCRIPTION:Waukegan vs. Chicago Dyett https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-11-24-waukegan-at-chicago-dyett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wau
+ kegan-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-chicago-dyett-at-ridgewood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Ridgewood 68\, Chicago Dyett 60
+DESCRIPTION:Chicago Dyett vs. Ridgewood https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-11-28-chicago-dyett-at-ridgewood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
+ cago-dyett-at-ridgewood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-chicago-hansberry-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Chicago Dyett 75\, Chicago Hansberry 33
+DESCRIPTION:Chicago Hansberry at Chicago Dyett https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-01-chicago-hansberry-at-chicago-dyett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
+ cago-hansberry-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-03-chicago-morgan-park-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Chicago Dyett 84\, Chicago Morgan Park 53
+DESCRIPTION:Chicago Morgan Park at Chicago Dyett https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-03-chicago-morgan-park-at-chicago-d
+ yett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
+ cago-morgan-park-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-chicago-dyett-at-thornwood@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Thornwood 81\, Chicago Dyett 49
+DESCRIPTION:Chicago Dyett at Thornwood https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-08-chicago-dyett-at-thornwood
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
+ cago-dyett-at-thornwood
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-dyett-at-chicago-phillips@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Chicago Phillips 77\, Chicago Dyett 67
+DESCRIPTION:Chicago Dyett at Chicago Phillips https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-10-chicago-dyett-at-chicago-phillips
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-dyett-at-chicago-phillips
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-chicago-lycee-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Chicago Dyett 82\, Chicago Lycee 60
+DESCRIPTION:Chicago Lycee at Chicago Dyett https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-12-chicago-lycee-at-chicago-dyett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
+ cago-lycee-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-hyde-park-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Chicago Dyett 66\, Chicago Hyde Park 64
+DESCRIPTION:Chicago Hyde Park at Chicago Dyett https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-15-chicago-hyde-park-at-chicago-dyett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-hyde-park-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-chicago-julian-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: Chicago Dyett 93\, Chicago Julian 64
+DESCRIPTION:Chicago Julian at Chicago Dyett https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-17-chicago-julian-at-chicago-dyett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
+ cago-julian-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-detroit-lincoln-king-mi-at-chicago-dyett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Chicago Dyett 70\, Detroit Lincoln-King (MI.) 36
+DESCRIPTION:Detroit Lincoln-King (MI.) vs. Chicago Dyett https://aaronneall
+ ucas.github.io/sicrystalball/app/#game-2026-12-19-detroit-lincoln-king-mi-
+ at-chicago-dyett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-det
+ roit-lincoln-king-mi-at-chicago-dyett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-dyett-at-chicago-farragut@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Chicago Dyett 77\, Chicago Farragut 67
+DESCRIPTION:Chicago Dyett at Chicago Farragut https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-22-chicago-dyett-at-chicago-farragut
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-dyett-at-chicago-farragut
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

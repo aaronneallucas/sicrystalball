@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elgin basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-24-elgin-at-crystal-lake-central@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: Crystal Lake Central 51\, Elgin 17
+DESCRIPTION:Elgin at Crystal Lake Central https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-11-24-elgin-at-crystal-lake-central
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-elg
+ in-at-crystal-lake-central
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-elgin-at-kaneland@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Kaneland 57\, Elgin 36
+DESCRIPTION:Elgin vs. Kaneland https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-11-27-elgin-at-kaneland
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-elg
+ in-at-kaneland
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-elgin-at-christian-life@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Christian Life 60\, Elgin 38
+DESCRIPTION:Elgin at Christian Life https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-01-elgin-at-christian-life
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-elg
+ in-at-christian-life
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-elgin-at-elgin-larkin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Elgin Larkin 56\, Elgin 41
+DESCRIPTION:Elgin at Elgin Larkin https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-04-elgin-at-elgin-larkin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-elg
+ in-at-elgin-larkin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-elgin-at-bartlett@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Bartlett 61\, Elgin 35
+DESCRIPTION:Elgin at Bartlett https://aaronneallucas.github.io/sicrystalbal
+ l/app/#game-2026-12-08-elgin-at-bartlett
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-elg
+ in-at-bartlett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-elgin-at-elmwood-park@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Elmwood Park 51\, Elgin 39
+DESCRIPTION:Elgin at Elmwood Park https://aaronneallucas.github.io/sicrysta
+ lball/app/#game-2026-12-10-elgin-at-elmwood-park
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-elg
+ in-at-elmwood-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-streamwood-at-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Elgin 55\, Streamwood 52
+DESCRIPTION:Streamwood at Elgin https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-15-streamwood-at-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-str
+ eamwood-at-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-17-elgin-at-east-aurora@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Final: East Aurora 74\, Elgin 41
+DESCRIPTION:Elgin at East Aurora https://aaronneallucas.github.io/sicrystal
+ ball/app/#game-2026-12-17-elgin-at-east-aurora
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-elg
+ in-at-east-aurora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-hersey-at-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Hersey 72\, Elgin 24
+DESCRIPTION:Hersey at Elgin https://aaronneallucas.github.io/sicrystalball/
+ app/#game-2026-12-19-hersey-at-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-her
+ sey-at-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-north-chicago-at-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: North Chicago 69\, Elgin 33
+DESCRIPTION:North Chicago at Elgin https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-21-north-chicago-at-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-nor
+ th-chicago-at-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-addison-trail-at-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Addison Trail 57\, Elgin 34
+DESCRIPTION:Addison Trail at Elgin https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-22-addison-trail-at-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-add
+ ison-trail-at-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-antioch-at-elgin@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Antioch 51\, Elgin 36
+DESCRIPTION:Antioch at Elgin https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-23-antioch-at-elgin
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-ant
+ ioch-at-elgin
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

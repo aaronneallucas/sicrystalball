@@ -25,8 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-03-chrisman-at-georgetown-notre-dame-de-la-salette-academy
+ @sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Final: Georgetown Notre Dame de La Salette Academy 55\, Chrisman 15
+DESCRIPTION:Chrisman at Georgetown Notre Dame de La Salette Academy https:/
+ /aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chrisman-at-g
+ eorgetown-notre-dame-de-la-salette-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chr
+ isman-at-georgetown-notre-dame-de-la-salette-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-12-chrisman-at-newton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261212T150000
 DTEND;TZID=America/Chicago:20261212T160030
 SUMMARY:Final: Newton 61\, Chrisman 23
@@ -38,12 +52,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-chrisman-at-arcola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Chrisman vs. Arcola
-DESCRIPTION:Forecast: Arcola 96% to win\, by about 28 (projected Arcola 64\
- , Chrisman 37). Ratings through Dec. 22. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Arcola 96% to win\, by about 28 (projected Arcola 63\
+ , Chrisman 34). Ratings through Dec. 23. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2026-12-28-chrisman-at-arcola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chr
  isman-at-arcola
@@ -51,12 +65,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-westville-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Westville vs. Chrisman
-DESCRIPTION:Forecast: Westville 94% to win\, by about 24 (projected Chrisma
- n 40\, Westville 64). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Westville 99% to win\, by about 45 (projected Chrisma
+ n 28\, Westville 73). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2026-12-28-westville-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wes
  tville-at-chrisman
@@ -64,12 +78,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-cerro-gordo-bement-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Cerro Gordo/Bement vs. Chrisman
 DESCRIPTION:Forecast: Cerro Gordo/Bement 95% to win\, by about 25 (projecte
- d Chrisman 36\, Cerro Gordo/Bement 61). Ratings through Dec. 22. https://a
+ d Chrisman 34\, Cerro Gordo/Bement 59). Ratings through Dec. 23. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2026-12-29-cerro-gordo-bem
  ent-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-cer
@@ -78,33 +92,33 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-chrisman-at-watseka@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Chrisman at Watseka
-DESCRIPTION:Forecast: Watseka 94% to win\, by about 24 (projected Watseka 6
- 4\, Chrisman 40). Ratings through Dec. 22. https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2027-01-05-chrisman-at-watseka
+DESCRIPTION:Forecast: Watseka 70% to win\, by about 7 (projected Watseka 54
+ \, Chrisman 47). Ratings through Dec. 23. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-05-chrisman-at-watseka
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-chr
  isman-at-watseka
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-oakwood-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Oakwood at Chrisman
-DESCRIPTION:Forecast: Oakwood 81% to win\, by about 13 (projected Chrisman 
- 46\, Oakwood 59). Ratings through Dec. 22. https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2027-01-08-oakwood-at-chrisman
+DESCRIPTION:Forecast: Oakwood 74% to win\, by about 9 (projected Chrisman 4
+ 9\, Oakwood 58). Ratings through Dec. 23. https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2027-01-08-oakwood-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-oak
  wood-at-chrisman
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-indiana-first-baptist-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Indiana First Baptist at Chrisman
@@ -116,12 +130,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-14-chrisman-at-martinsville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Chrisman at Martinsville
 DESCRIPTION:Forecast: Martinsville 64% to win\, by about 5 (projected Marti
- nsville 54\, Chrisman 49). Ratings through Dec. 22. https://aaronneallucas
+ nsville 52\, Chrisman 47). Ratings through Dec. 23. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-14-chrisman-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-chr
  isman-at-martinsville
@@ -129,12 +143,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-chrisman-at-milford@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Chrisman at Milford
-DESCRIPTION:Forecast: Milford 85% to win\, by about 15 (projected Milford 6
- 0\, Chrisman 45). Ratings through Dec. 22. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Milford 87% to win\, by about 16 (projected Milford 5
+ 7\, Chrisman 41). Ratings through Dec. 23. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-16-chrisman-at-milford
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-chr
  isman-at-milford
@@ -142,24 +156,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-cissna-park-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Cissna Park at Chrisman
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2027-01-22-cissna-park-at-chrisman
+DESCRIPTION:Forecast: Cissna Park 78% to win\, by about 11 (projected Chris
+ man 43\, Cissna Park 54). Ratings through Dec. 23. https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2027-01-22-cissna-park-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cis
  sna-park-at-chrisman
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-chrisman-at-danville-schlarman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Chrisman at Danville Schlarman
-DESCRIPTION:Forecast: Danville Schlarman 54% to win\, by about 1 (projected
-  Danville Schlarman 52\, Chrisman 51). Ratings through Dec. 22. https://aa
+DESCRIPTION:Forecast: Danville Schlarman 61% to win\, by about 4 (projected
+  Danville Schlarman 51\, Chrisman 47). Ratings through Dec. 23. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-01-26-chrisman-at-danv
  ille-schlarman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-chr
@@ -168,12 +183,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-georgetown-ridge-farm-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Georgetown-Ridge Farm at Chrisman
-DESCRIPTION:Forecast: Chrisman 60% to win\, by about 3 (projected Chrisman 
- 54\, Georgetown-Ridge Farm 51). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Chrisman 54% to win\, by about 1 (projected Chrisman 
+ 52\, Georgetown-Ridge Farm 50). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-29-georgetown-ridge-farm-a
  t-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-geo
@@ -182,12 +197,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-chrisman-at-paris@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Chrisman at Paris
-DESCRIPTION:Forecast: Paris 98% to win\, by about 32 (projected Paris 69\, 
- Chrisman 37). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: Paris 98% to win\, by about 33 (projected Paris 68\, 
+ Chrisman 35). Ratings through Dec. 23. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-30-chrisman-at-paris
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-chr
  isman-at-paris
@@ -196,13 +211,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-chrisman-at-bismarck-henning-rossville-alvin@sicrystalb
  all
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Chrisman at Bismarck-Henning-Rossville-Alvin
-DESCRIPTION:Forecast: Bismarck-Henning-Rossville-Alvin 93% to win\, by abou
- t 23 (projected Bismarck-Henning-Rossville-Alvin 63\, Chrisman 41). Rating
- s through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#gam
+DESCRIPTION:Forecast: Bismarck-Henning-Rossville-Alvin 95% to win\, by abou
+ t 26 (projected Bismarck-Henning-Rossville-Alvin 61\, Chrisman 35). Rating
+ s through Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#gam
  e-2027-02-02-chrisman-at-bismarck-henning-rossville-alvin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-chr
  isman-at-bismarck-henning-rossville-alvin
@@ -210,25 +225,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-chrisman-at-westville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Chrisman at Westville
-DESCRIPTION:Forecast: Westville 95% to win\, by about 25 (projected Westvil
- le 65\, Chrisman 40). Ratings through Dec. 22. https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2027-02-05-chrisman-at-westville
+DESCRIPTION:Forecast: Westville >99% to win\, by about 46 (projected Westvi
+ lle 73\, Chrisman 27). Ratings through Dec. 23. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-05-chrisman-at-westville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-chr
  isman-at-westville
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-armstrong-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Armstrong at Chrisman
-DESCRIPTION:Forecast: Armstrong 79% to win\, by about 12 (projected Chrisma
- n 45\, Armstrong 57). Ratings through Dec. 22. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Armstrong 80% to win\, by about 12 (projected Chrisma
+ n 45\, Armstrong 58). Ratings through Dec. 23. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-09-armstrong-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-arm
  strong-at-chrisman
@@ -236,12 +251,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-hoopeston-area-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Hoopeston Area at Chrisman
-DESCRIPTION:Forecast: Hoopeston Area 94% to win\, by about 24 (projected Ch
- risman 41\, Hoopeston Area 64). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Hoopeston Area 90% to win\, by about 19 (projected Ch
+ risman 43\, Hoopeston Area 62). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-16-hoopeston-area-at-chris
  man
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-hoo
@@ -250,13 +265,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-oblong-palestine-hutsonville-at-chrisman@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Oblong/Palestine/Hutsonville vs. Chrisman
-DESCRIPTION:Forecast: Oblong/Palestine/Hutsonville 67% to win\, by about 6 
- (projected Chrisman 50\, Oblong/Palestine/Hutsonville 56). Ratings through
-  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02
+DESCRIPTION:Forecast: Oblong/Palestine/Hutsonville 66% to win\, by about 6 
+ (projected Chrisman 49\, Oblong/Palestine/Hutsonville 54). Ratings through
+  Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02
  -18-oblong-palestine-hutsonville-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-obl
  ong-palestine-hutsonville-at-chrisman

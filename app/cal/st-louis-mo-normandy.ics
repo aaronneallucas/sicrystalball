@@ -25,8 +25,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-11-24-st-louis-mo-normandy-at-east-st-louis@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Final: East St. Louis 83\, St. Louis (MO.) Normandy 29
+DESCRIPTION:St. Louis (MO.) Normandy at East St. Louis https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-11-24-st-louis-mo-normandy-at-ea
+ st-st-louis
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-st-
+ louis-mo-normandy-at-east-st-louis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-01-st-louis-mo-normandy-at-cahokia@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Cahokia 91\, St. Louis (MO.) Normandy 41
@@ -38,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-st-louis-mo-normandy-at-madison@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Madison 66\, St. Louis (MO.) Normandy 40
@@ -50,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-lovejoy-at-st-louis-mo-normandy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: St. Louis (MO.) Normandy 73\, Lovejoy 47
@@ -62,12 +75,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-madison-at-st-louis-mo-normandy@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Madison at St. Louis (MO.) Normandy
-DESCRIPTION:Forecast: Madison 80% to win\, by about 12 (projected St. Louis
-  (MO.) Normandy 50\, Madison 62). Ratings through Dec. 22. https://aaronne
+DESCRIPTION:Forecast: Madison 87% to win\, by about 17 (projected St. Louis
+  (MO.) Normandy 47\, Madison 64). Ratings through Dec. 23. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-02-madison-at-st-louis-m
  o-normandy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mad

@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Normal Community basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-normal-u-high-at-normal-community@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Normal Community 70\, Normal U-High 35
+DESCRIPTION:Normal U-High at Normal Community https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-11-23-normal-u-high-at-normal-community
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-nor
+ mal-u-high-at-normal-community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-normal-west-at-normal-community@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Normal Community 67\, Normal West 42
+DESCRIPTION:Normal West at Normal Community https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-11-27-normal-west-at-normal-community
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-nor
+ mal-west-at-normal-community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-30-normal-community-at-bloomington-central-catholic@sicrys
+ talball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Final: Bloomington Central Catholic 69\, Normal Community 65
+DESCRIPTION:Normal Community at Bloomington Central Catholic https://aaronn
+ eallucas.github.io/sicrystalball/app/#game-2026-11-30-normal-community-at-
+ bloomington-central-catholic
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-nor
+ mal-community-at-bloomington-central-catholic
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-peoria-notre-dame-at-normal-community@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Normal Community 91\, Peoria Notre Dame 55
+DESCRIPTION:Peoria Notre Dame at Normal Community https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-04-peoria-notre-dame-at-normal-com
+ munity
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-peo
+ ria-notre-dame-at-normal-community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-oswego-east-at-normal-community@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Normal Community 60\, Oswego East 50
+DESCRIPTION:Oswego East vs. Normal Community https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-05-oswego-east-at-normal-community
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-osw
+ ego-east-at-normal-community
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-normal-community-at-rich@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Rich 65\, Normal Community 62
+DESCRIPTION:Normal Community at Rich https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-19-normal-community-at-rich
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-nor
+ mal-community-at-rich
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

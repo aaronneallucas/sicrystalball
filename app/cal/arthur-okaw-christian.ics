@@ -25,8 +25,36 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:game-2026-12-01-lincolnwood-morrisonville-at-arthur-okaw-christian@sicr
+ ystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Arthur Okaw Christian 66\, Lincolnwood/Morrisonville 47
+DESCRIPTION:Lincolnwood/Morrisonville at Arthur Okaw Christian https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-12-01-lincolnwood-morris
+ onville-at-arthur-okaw-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-lin
+ colnwood-morrisonville-at-arthur-okaw-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-hope-christian-academy-at-arthur-okaw-christian@sicryst
+ alball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Arthur Okaw Christian 65\, Hope Christian Academy 34
+DESCRIPTION:Hope Christian Academy at Arthur Okaw Christian https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2026-12-05-hope-christian-academ
+ y-at-arthur-okaw-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-hop
+ e-christian-academy-at-arthur-okaw-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-11-okaw-valley-at-arthur-okaw-christian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Arthur Okaw Christian 59\, Okaw Valley 41
@@ -39,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-arthur-okaw-christian-at-arcola@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Arcola 52\, Arthur Okaw Christian 42
@@ -51,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-macon-meridian-at-arthur-okaw-christian@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Arthur Okaw Christian 68\, Macon Meridian 65

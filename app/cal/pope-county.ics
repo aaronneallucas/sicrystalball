@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-mayfield-ky-northside-baptist-at-pope-county@sicrystalb
  all
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Pope County 70\, Mayfield (KY.) Northside Baptist 19
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-pope-county-at-crab-orchard@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Crab Orchard 63\, Pope County 49
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-pope-county-at-thompsonville@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Thompsonville 59\, Pope County 42
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-03-pope-county-at-hardin-ky-new-covenant@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Final: Hardin (KY.) New Covenant 48\, Pope County 38
@@ -78,7 +78,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-carterville-agape-christian-at-pope-county@sicrystalbal
  l
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Pope County 59\, Carterville Agape Christian 31
@@ -90,8 +90,22 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-car
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-07-pope-county-at-community-christian-paducah-ky@sicrystal
+ ball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Community Christian (Paducah) (KY.) 47\, Pope County 37
+DESCRIPTION:Pope County at Community Christian (Paducah) (KY.) https://aaro
+ nneallucas.github.io/sicrystalball/app/#game-2026-12-07-pope-county-at-com
+ munity-christian-paducah-ky
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-pop
+ e-county-at-community-christian-paducah-ky
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2026-12-07-pope-county-at-paducah-ky-cca@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Final: Paducah (KY.) CCA 47\, Pope County 37
@@ -103,7 +117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-galatia-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Pope County 48\, Galatia 41
@@ -115,7 +129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-joppa-maple-grove-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Pope County 74\, Joppa-Maple Grove 29
@@ -127,7 +141,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-pope-county-at-hardin-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Hardin County 73\, Pope County 48
@@ -139,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-pope-county-at-carrier-mills-stonefort@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Pope County 50\, Carrier Mills-Stonefort 23
@@ -152,7 +166,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-pope-county-at-zeigler-royalton@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Zeigler-Royalton 45\, Pope County 40
@@ -164,26 +178,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-pope-county-at-ullin-century@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;TZID=America/Chicago:20261228T100000
 DTEND;TZID=America/Chicago:20261228T110030
 SUMMARY:Pope County vs. Ullin Century
-DESCRIPTION:Forecast: Ullin Century 75% to win\, by about 10 (projected Ull
- in Century 55\, Pope County 45). Ratings through Dec. 22. https://aaronnea
- llucas.github.io/sicrystalball/app/#game-2026-12-28-pope-county-at-ullin-c
- entury
+DESCRIPTION:Forecast: Ullin Century 72% to win\, by about 8 (projected Ulli
+ n Century 54\, Pope County 46). Ratings through Dec. 23. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2026-12-28-pope-county-at-ullin-ce
+ ntury
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pop
  e-county-at-ullin-century
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-galatia-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Galatia at Pope County
-DESCRIPTION:Forecast: Galatia 60% to win\, by about 3 (projected Pope Count
- y 50\, Galatia 53). Ratings through Dec. 22. https://aaronneallucas.github
+DESCRIPTION:Forecast: Galatia 58% to win\, by about 3 (projected Pope Count
+ y 50\, Galatia 53). Ratings through Dec. 23. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-05-galatia-at-pope-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gal
  atia-at-pope-county
@@ -191,12 +205,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-07-gallatin-county-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Gallatin County at Pope County
-DESCRIPTION:Forecast: Gallatin County 91% to win\, by about 20 (projected P
- ope County 41\, Gallatin County 61). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: Gallatin County 89% to win\, by about 18 (projected P
+ ope County 42\, Gallatin County 60). Ratings through Dec. 23. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-01-07-gallatin-county-at
  -pope-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-gal
@@ -205,13 +219,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-norris-city-omaha-enfield-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Norris City-Omaha-Enfield at Pope County
-DESCRIPTION:Forecast: Norris City-Omaha-Enfield 95% to win\, by about 26 (p
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 96% to win\, by about 27 (p
  rojected Pope County 39\, Norris City-Omaha-Enfield 66). Ratings through D
- ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-1
+ ec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-1
  2-norris-city-omaha-enfield-at-pope-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-nor
  ris-city-omaha-enfield-at-pope-county
@@ -220,12 +234,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-14-mayfield-ky-northside-baptist-at-pope-county@sicrystalb
  all
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Mayfield (KY.) Northside Baptist at Pope County
 DESCRIPTION:Forecast: Pope County 99% to win\, by about 40 (projected Pope 
- County 71\, Mayfield (KY.) Northside Baptist 31). Ratings through Dec. 22.
+ County 71\, Mayfield (KY.) Northside Baptist 31). Ratings through Dec. 23.
   https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-mayfi
  eld-ky-northside-baptist-at-pope-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-may
@@ -234,12 +248,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-hardin-county-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Hardin County at Pope County
-DESCRIPTION:Forecast: Hardin County 90% to win\, by about 20 (projected Pop
- e County 41\, Hardin County 61). Ratings through Dec. 22. https://aaronnea
+DESCRIPTION:Forecast: Hardin County 90% to win\, by about 19 (projected Pop
+ e County 41\, Hardin County 61). Ratings through Dec. 23. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-15-hardin-county-at-pope-
  county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-har
@@ -248,12 +262,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-carrier-mills-stonefort-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Carrier Mills-Stonefort at Pope County
-DESCRIPTION:Forecast: Pope County 97% to win\, by about 30 (projected Pope 
- County 63\, Carrier Mills-Stonefort 33). Ratings through Dec. 22. https://
+DESCRIPTION:Forecast: Pope County 97% to win\, by about 31 (projected Pope 
+ County 63\, Carrier Mills-Stonefort 32). Ratings through Dec. 23. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-carrier-mills-
  stonefort-at-pope-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-car
@@ -262,13 +276,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-pope-county-at-norris-city-omaha-enfield@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Pope County at Norris City-Omaha-Enfield
-DESCRIPTION:Forecast: Norris City-Omaha-Enfield 96% to win\, by about 28 (p
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 96% to win\, by about 29 (p
  rojected Norris City-Omaha-Enfield 67\, Pope County 38). Ratings through D
- ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-2
+ ec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-2
  2-pope-county-at-norris-city-omaha-enfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-pop
  e-county-at-norris-city-omaha-enfield
@@ -276,12 +290,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-03-thompsonville-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Thompsonville at Pope County
-DESCRIPTION:Forecast: Thompsonville 74% to win\, by about 9 (projected Pope
-  County 45\, Thompsonville 54). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Thompsonville 72% to win\, by about 8 (projected Pope
+  County 45\, Thompsonville 53). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-03-thompsonville-at-pope-c
  ounty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-tho
@@ -290,12 +304,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-04-crab-orchard-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Crab Orchard at Pope County
-DESCRIPTION:Forecast: Crab Orchard 73% to win\, by about 9 (projected Pope 
- County 48\, Crab Orchard 57). Ratings through Dec. 22. https://aaronneallu
+DESCRIPTION:Forecast: Crab Orchard 74% to win\, by about 9 (projected Pope 
+ County 48\, Crab Orchard 57). Ratings through Dec. 23. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-04-crab-orchard-at-pope-coun
  ty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-cra
@@ -304,12 +318,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-shawnee-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Shawnee at Pope County
-DESCRIPTION:Forecast: Pope County 87% to win\, by about 17 (projected Pope 
- County 59\, Shawnee 42). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Pope County 89% to win\, by about 18 (projected Pope 
+ County 59\, Shawnee 41). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-09-shawnee-at-pope-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-sha
  wnee-at-pope-county
@@ -317,12 +331,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-11-ullin-century-at-pope-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Ullin Century at Pope County
-DESCRIPTION:Forecast: Ullin Century 73% to win\, by about 9 (projected Pope
-  County 46\, Ullin Century 54). Ratings through Dec. 22. https://aaronneal
+DESCRIPTION:Forecast: Ullin Century 70% to win\, by about 7 (projected Pope
+  County 46\, Ullin Century 54). Ratings through Dec. 23. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-11-ullin-century-at-pope-c
  ounty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-ull
@@ -331,12 +345,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-pope-county-at-gallatin-county@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Pope County at Gallatin County
-DESCRIPTION:Forecast: Gallatin County 93% to win\, by about 22 (projected G
- allatin County 62\, Pope County 40). Ratings through Dec. 22. https://aaro
+DESCRIPTION:Forecast: Gallatin County 91% to win\, by about 20 (projected G
+ allatin County 61\, Pope County 41). Ratings through Dec. 23. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-02-12-pope-county-at-gal
  latin-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-pop
@@ -345,12 +359,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-pope-county-at-shawnee@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Pope County at Shawnee
-DESCRIPTION:Forecast: Pope County 85% to win\, by about 15 (projected Shawn
- ee 43\, Pope County 58). Ratings through Dec. 22. https://aaronneallucas.g
+DESCRIPTION:Forecast: Pope County 86% to win\, by about 16 (projected Shawn
+ ee 42\, Pope County 58). Ratings through Dec. 23. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-16-pope-county-at-shawnee
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-pop
  e-county-at-shawnee
@@ -358,12 +372,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-17-pope-county-at-fulton-city-ky@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Pope County at Fulton City (KY.)
-DESCRIPTION:Forecast: Pope County 87% to win\, by about 16 (projected Fulto
- n City (KY.) 43\, Pope County 59). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: Pope County 88% to win\, by about 17 (projected Fulto
+ n City (KY.) 43\, Pope County 60). Ratings through Dec. 23. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-17-pope-county-at-fulto
  n-city-ky
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-pop
@@ -372,14 +386,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-pope-county-at-joppa-maple-grove@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Pope County at Joppa-Maple Grove
-DESCRIPTION:Forecast: Pope County 99% to win\, by about 46 (projected Joppa
- -Maple Grove 29\, Pope County 75). Ratings through Dec. 22. https://aaronn
- eallucas.github.io/sicrystalball/app/#game-2027-02-18-pope-county-at-joppa
- -maple-grove
+DESCRIPTION:Forecast: Pope County >99% to win\, by about 46 (projected Jopp
+ a-Maple Grove 28\, Pope County 75). Ratings through Dec. 23. https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2027-02-18-pope-county-at-jopp
+ a-maple-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-pop
  e-county-at-joppa-maple-grove
 TRANSP:TRANSPARENT

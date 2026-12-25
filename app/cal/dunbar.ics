@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-dunbar-at-lincoln@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Lincoln 66\, Dunbar 19
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-dunbar-at-east-peoria@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: East Peoria 75\, Dunbar 48
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-dunbar-at-champaign-centennial@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Champaign Centennial 69\, Dunbar 51
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-mt-zion-at-dunbar@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Dunbar 62\, Mt. Zion 59
@@ -70,6 +70,79 @@ DESCRIPTION:Mt. Zion vs. Dunbar https://aaronneallucas.github.io/sicrystalb
  all/app/#game-2026-11-28-mt-zion-at-dunbar
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mt-
  zion-at-dunbar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-05-chicago-collins-at-dunbar@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Dunbar 78\, Chicago Collins 37
+DESCRIPTION:Chicago Collins at Dunbar https://aaronneallucas.github.io/sicr
+ ystalball/app/#game-2026-12-05-chicago-collins-at-dunbar
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chi
+ cago-collins-at-dunbar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-10-chicago-julian-at-dunbar@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Final: Dunbar 72\, Chicago Julian 58
+DESCRIPTION:Chicago Julian at Dunbar https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-10-chicago-julian-at-dunbar
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
+ cago-julian-at-dunbar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-chicago-brooks-at-dunbar@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Dunbar 62\, Chicago Brooks 54
+DESCRIPTION:Chicago Brooks at Dunbar https://aaronneallucas.github.io/sicry
+ stalball/app/#game-2026-12-15-chicago-brooks-at-dunbar
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
+ cago-brooks-at-dunbar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-19-milwaukee-fuller-wi-at-dunbar@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final: Dunbar 63\, Milwaukee Fuller (WI.) 58
+DESCRIPTION:Milwaukee Fuller (WI.) vs. Dunbar https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-19-milwaukee-fuller-wi-at-dunbar
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-mil
+ waukee-fuller-wi-at-dunbar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-chicago-excel-south-shore-at-dunbar@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Dunbar 115\, Chicago Excel-South Shore 11
+DESCRIPTION:Chicago Excel-South Shore at Dunbar https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-22-chicago-excel-south-shore-at-dunb
+ ar
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
+ cago-excel-south-shore-at-dunbar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-chicago-lindblom-at-dunbar@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Dunbar 61\, Chicago Lindblom 57
+DESCRIPTION:Chicago Lindblom vs. Dunbar https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-23-chicago-lindblom-at-dunbar
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
+ cago-lindblom-at-dunbar
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

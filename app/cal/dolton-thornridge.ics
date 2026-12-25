@@ -1,0 +1,179 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dolton Thornridge basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-chicago-schurz-at-dolton-thornridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Dolton Thornridge 78\, Chicago Schurz 66
+DESCRIPTION:Chicago Schurz vs. Dolton Thornridge https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-11-23-chicago-schurz-at-dolton-thornri
+ dge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
+ cago-schurz-at-dolton-thornridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-27-dolton-thornridge-at-oak-lawn-richards@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Final: Oak Lawn Richards 69\, Dolton Thornridge 52
+DESCRIPTION:Dolton Thornridge vs. Oak Lawn Richards https://aaronneallucas.
+ github.io/sicrystalball/app/#game-2026-11-27-dolton-thornridge-at-oak-lawn
+ -richards
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-dol
+ ton-thornridge-at-oak-lawn-richards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-11-28-dolton-thornridge-at-chicago-jones@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Final: Chicago Jones 67\, Dolton Thornridge 51
+DESCRIPTION:Dolton Thornridge vs. Chicago Jones https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-11-28-dolton-thornridge-at-chicago-jones
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-dol
+ ton-thornridge-at-chicago-jones
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-02-dolton-thornridge-at-lockport@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Final: Lockport 62\, Dolton Thornridge 29
+DESCRIPTION:Dolton Thornridge at Lockport https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-02-dolton-thornridge-at-lockport
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-dol
+ ton-thornridge-at-lockport
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-dolton-thornridge-at-chicago-manley@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Chicago Manley 82\, Dolton Thornridge 80
+DESCRIPTION:Dolton Thornridge at Chicago Manley https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2026-12-07-dolton-thornridge-at-chicago-manl
+ ey
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-dol
+ ton-thornridge-at-chicago-manley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-dolton-thornridge-at-chicago-st-francis-de-sales@sicrys
+ talball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Chicago St. Francis de Sales 82\, Dolton Thornridge 57
+DESCRIPTION:Dolton Thornridge at Chicago St. Francis de Sales https://aaron
+ neallucas.github.io/sicrystalball/app/#game-2026-12-08-dolton-thornridge-a
+ t-chicago-st-francis-de-sales
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-dol
+ ton-thornridge-at-chicago-st-francis-de-sales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-11-crete-monee-at-dolton-thornridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Final: Dolton Thornridge 69\, Crete-Monee 66
+DESCRIPTION:Crete-Monee at Dolton Thornridge https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2026-12-11-crete-monee-at-dolton-thornridge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-cre
+ te-monee-at-dolton-thornridge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-14-dolton-thornridge-at-bosco-institute-in@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Final: Bosco Institute (IN.) 85\, Dolton Thornridge 48
+DESCRIPTION:Dolton Thornridge at Bosco Institute (IN.) https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-14-dolton-thornridge-at-bosco
+ -institute-in
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-dol
+ ton-thornridge-at-bosco-institute-in
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-dolton-thornridge-at-thornton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Thornton 58\, Dolton Thornridge 27
+DESCRIPTION:Dolton Thornridge at Thornton https://aaronneallucas.github.io/
+ sicrystalball/app/#game-2026-12-18-dolton-thornridge-at-thornton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-dol
+ ton-thornridge-at-thornton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-21-dolton-thornridge-at-freeport@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Final: Freeport 62\, Dolton Thornridge 41
+DESCRIPTION:Dolton Thornridge vs. Freeport https://aaronneallucas.github.io
+ /sicrystalball/app/#game-2026-12-21-dolton-thornridge-at-freeport
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-dol
+ ton-thornridge-at-freeport
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-22-dolton-thornridge-at-chicago-hope-academy@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Final: Chicago Hope Academy 62\, Dolton Thornridge 56
+DESCRIPTION:Dolton Thornridge vs. Chicago Hope Academy https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2026-12-22-dolton-thornridge-at-chica
+ go-hope-academy
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-dol
+ ton-thornridge-at-chicago-hope-academy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-23-chicago-schurz-at-dolton-thornridge@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Final: Dolton Thornridge 49\, Chicago Schurz 46
+DESCRIPTION:Chicago Schurz vs. Dolton Thornridge https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-23-chicago-schurz-at-dolton-thornri
+ dge
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
+ cago-schurz-at-dolton-thornridge
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-rantoul-at-chicago-leo@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Chicago Leo 85\, Rantoul 23
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-rantoul-at-mattoon@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Mattoon 68\, Rantoul 55
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-rantoul-at-effingham@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Effingham 62\, Rantoul 56
@@ -61,13 +61,61 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ran
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:game-2026-12-05-rantoul-at-normal-west@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Final: Normal West 56\, Rantoul 48
+DESCRIPTION:Rantoul at Normal West https://aaronneallucas.github.io/sicryst
+ alball/app/#game-2026-12-05-rantoul-at-normal-west
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ran
+ toul-at-normal-west
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-08-rantoul-at-danville@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Final: Danville 67\, Rantoul 64
+DESCRIPTION:Rantoul at Danville https://aaronneallucas.github.io/sicrystalb
+ all/app/#game-2026-12-08-rantoul-at-danville
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ran
+ toul-at-danville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-12-minooka-at-rantoul@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final: Rantoul 68\, Minooka 66
+DESCRIPTION:Minooka at Rantoul https://aaronneallucas.github.io/sicrystalba
+ ll/app/#game-2026-12-12-minooka-at-rantoul
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-min
+ ooka-at-rantoul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-18-lasalle-peru-at-rantoul@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Final: Rantoul 82\, LaSalle-Peru 66
+DESCRIPTION:LaSalle-Peru at Rantoul https://aaronneallucas.github.io/sicrys
+ talball/app/#game-2026-12-18-lasalle-peru-at-rantoul
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-las
+ alle-peru-at-rantoul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:game-2027-01-19-tolono-unity-at-rantoul@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Tolono Unity at Rantoul
-DESCRIPTION:Forecast: Tolono Unity 69% to win\, by about 7 (projected Ranto
- ul 52\, Tolono Unity 59). Ratings through Dec. 22. https://aaronneallucas.
+DESCRIPTION:Forecast: Tolono Unity 59% to win\, by about 3 (projected Ranto
+ ul 56\, Tolono Unity 59). Ratings through Dec. 23. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-19-tolono-unity-at-rantoul
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-tol
  ono-unity-at-rantoul
@@ -75,12 +123,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-28-rantoul-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261222T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Rantoul at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 91% to win\, by about 20 (projected 
- St. Joseph-Ogden 66\, Rantoul 47). Ratings through Dec. 22. https://aaronn
+DESCRIPTION:Forecast: St. Joseph-Ogden 90% to win\, by about 19 (projected 
+ St. Joseph-Ogden 70\, Rantoul 50). Ratings through Dec. 23. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-28-rantoul-at-st-joseph
  -ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-ran

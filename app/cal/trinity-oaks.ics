@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aaron's Crystal Ball//Schedules//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trinity Oaks basketball (Crystal Ball)
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:game-2026-11-23-trinity-oaks-at-quentin-road@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Final: Quentin Road 62\, Trinity Oaks 45
+DESCRIPTION:Trinity Oaks at Quentin Road https://aaronneallucas.github.io/s
+ icrystalball/app/#game-2026-11-23-trinity-oaks-at-quentin-road
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-tri
+ nity-oaks-at-quentin-road
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-01-mooseheart-at-trinity-oaks@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Final: Trinity Oaks 51\, Mooseheart 43
+DESCRIPTION:Mooseheart at Trinity Oaks https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-01-mooseheart-at-trinity-oaks
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-moo
+ seheart-at-trinity-oaks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-04-trinity-oaks-at-westlake-christian@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Final: Westlake Christian 73\, Trinity Oaks 46
+DESCRIPTION:Trinity Oaks at Westlake Christian https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2026-12-04-trinity-oaks-at-westlake-christian
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-tri
+ nity-oaks-at-westlake-christian
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-07-trinity-oaks-at-chesterton@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Final: Chesterton 55\, Trinity Oaks 42
+DESCRIPTION:Trinity Oaks at Chesterton https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-07-trinity-oaks-at-chesterton
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-tri
+ nity-oaks-at-chesterton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:game-2026-12-15-trinity-oaks-at-mooseheart@sicrystalball
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Final: Mooseheart 66\, Trinity Oaks 52
+DESCRIPTION:Trinity Oaks at Mooseheart https://aaronneallucas.github.io/sic
+ rystalball/app/#game-2026-12-15-trinity-oaks-at-mooseheart
+URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-tri
+ nity-oaks-at-mooseheart
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
