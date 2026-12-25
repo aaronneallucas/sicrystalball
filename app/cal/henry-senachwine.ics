@@ -25,32 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-04-putnam-county-at-henry-senachwine@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Henry-Senachwine 13\, Putnam County 10
-DESCRIPTION:Putnam County at Henry-Senachwine https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-04-putnam-county-at-henry-senachwine
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-put
- nam-county-at-henry-senachwine
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-lamoille-at-henry-senachwine@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Henry-Senachwine 48\, LaMoille 27
-DESCRIPTION:LaMoille at Henry-Senachwine https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-07-lamoille-at-henry-senachwine
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-lam
- oille-at-henry-senachwine
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-henry-senachwine-at-midland@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Henry-Senachwine vs. Midland

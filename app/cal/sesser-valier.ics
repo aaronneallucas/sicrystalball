@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-25-sesser-valier-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Hamilton County 55\, Sesser-Valier 42
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-sesser-valier-at-herrin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Herrin 92\, Sesser-Valier 49
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-sesser-valier-at-sparta@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Sparta 75\, Sesser-Valier 46
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-sesser-valier-at-cairo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Cairo 75\, Sesser-Valier 52
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-sesser-valier-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Carmi-White County 52\, Sesser-Valier 46
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-zeigler-royalton-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Sesser-Valier 68\, Zeigler-Royalton 42
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-carmi-white-county-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Sesser-Valier 58\, Carmi-White County 38
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-johnston-city-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Sesser-Valier 75\, Johnston City 49
@@ -124,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-christopher-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Sesser-Valier 52\, Christopher 26
@@ -136,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-cobden-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Sesser-Valier 61\, Cobden 48
@@ -148,7 +148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-woodlawn-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Woodlawn at Sesser-Valier
@@ -161,7 +161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-02-sesser-valier-at-webber-township@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Sesser-Valier at Webber Township
@@ -175,12 +175,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-vienna-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Vienna vs. Sesser-Valier
-DESCRIPTION:Forecast: Vienna 67% to win\, by about 6 (projected Sesser-Vali
- er 50\, Vienna 56). Ratings through Dec. 23. https://aaronneallucas.github
+DESCRIPTION:Forecast: Vienna 65% to win\, by about 5 (projected Sesser-Vali
+ er 51\, Vienna 56). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-05-vienna-at-sesser-valier
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-vie
  nna-at-sesser-valier
@@ -188,12 +188,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-sesser-valier-at-trico@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Sesser-Valier at Trico
 DESCRIPTION:Forecast: Trico 82% to win\, by about 13 (projected Trico 59\, 
- Sesser-Valier 46). Ratings through Dec. 23. https://aaronneallucas.github.
+ Sesser-Valier 46). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-09-sesser-valier-at-trico
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-ses
  ser-valier-at-trico
@@ -201,12 +201,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-sesser-valier-at-goreville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Sesser-Valier at Goreville
 DESCRIPTION:Forecast: Goreville 97% to win\, by about 32 (projected Gorevil
- le 69\, Sesser-Valier 38). Ratings through Dec. 23. https://aaronneallucas
+ le 69\, Sesser-Valier 38). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-12-sesser-valier-at-goreville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-ses
  ser-valier-at-goreville
@@ -214,7 +214,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-zeigler-royalton-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Zeigler-Royalton at Sesser-Valier
@@ -228,12 +228,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-trico-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Trico at Sesser-Valier
 DESCRIPTION:Forecast: Trico 78% to win\, by about 11 (projected Sesser-Vali
- er 47\, Trico 58). Ratings through Dec. 23. https://aaronneallucas.github.
+ er 47\, Trico 58). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-29-trico-at-sesser-valier
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-tri
  co-at-sesser-valier
@@ -241,12 +241,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-sesser-valier-at-vienna@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Sesser-Valier at Vienna
-DESCRIPTION:Forecast: Vienna 69% to win\, by about 7 (projected Vienna 57\,
-  Sesser-Valier 50). Ratings through Dec. 23. https://aaronneallucas.github
+DESCRIPTION:Forecast: Vienna 67% to win\, by about 6 (projected Vienna 57\,
+  Sesser-Valier 50). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-30-sesser-valier-at-vienna
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-ses
  ser-valier-at-vienna
@@ -254,7 +254,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-sesser-valier-at-woodlawn@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Sesser-Valier at Woodlawn
@@ -267,7 +267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-west-frankfort-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:West Frankfort at Sesser-Valier
@@ -281,7 +281,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-waltonville-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Waltonville at Sesser-Valier
@@ -295,12 +295,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-11-goreville-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Goreville at Sesser-Valier
 DESCRIPTION:Forecast: Goreville 97% to win\, by about 30 (projected Sesser-
- Valier 39\, Goreville 68). Ratings through Dec. 23. https://aaronneallucas
+ Valier 39\, Goreville 68). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-11-goreville-at-sesser-valier
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-gor
  eville-at-sesser-valier
@@ -308,7 +308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-carterville-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Carterville at Sesser-Valier
@@ -322,7 +322,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-sesser-valier-at-christopher@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Sesser-Valier at Christopher
@@ -336,7 +336,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-johnston-city-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Johnston City at Sesser-Valier

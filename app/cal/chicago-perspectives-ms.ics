@@ -25,23 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-chicago-perspectives-ms-at-legacy-national-tx@sicrystal
- ball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Legacy-National (TX.) 78\, Chicago Perspectives-MS 59
-DESCRIPTION:Chicago Perspectives-MS vs. Legacy-National (TX.) https://aaron
- neallucas.github.io/sicrystalball/app/#game-2026-11-24-chicago-perspective
- s-ms-at-legacy-national-tx
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
- cago-perspectives-ms-at-legacy-national-tx
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-chicago-perspectives-ms-at-normal-community@sicrystalba
  ll
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Chicago Perspectives-MS vs. Normal Community

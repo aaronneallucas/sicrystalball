@@ -25,86 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-chicago-air-force-at-chicago-phoenix@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Chicago Phoenix 79\, Chicago Air Force 31
-DESCRIPTION:Chicago Air Force vs. Chicago Phoenix https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-11-23-chicago-air-force-at-chicago-ph
- oenix
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
- cago-air-force-at-chicago-phoenix
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-chicago-phoenix-at-chicago-longwood@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Chicago Longwood 56\, Chicago Phoenix 41
-DESCRIPTION:Chicago Phoenix vs. Chicago Longwood https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-11-24-chicago-phoenix-at-chicago-longw
- ood
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
- cago-phoenix-at-chicago-longwood
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-chicago-tech-at-chicago-phoenix@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Chicago Phoenix 51\, Chicago Tech 33
-DESCRIPTION:Chicago Tech at Chicago Phoenix https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-12-01-chicago-tech-at-chicago-phoenix
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
- cago-tech-at-chicago-phoenix
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-02-chicago-phoenix-at-chicago-st-francis-de-sales@sicrysta
- lball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Final: Chicago St. Francis de Sales 67\, Chicago Phoenix 57
-DESCRIPTION:Chicago Phoenix at Chicago St. Francis de Sales https://aaronne
- allucas.github.io/sicrystalball/app/#game-2026-12-02-chicago-phoenix-at-ch
- icago-st-francis-de-sales
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-chi
- cago-phoenix-at-chicago-st-francis-de-sales
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-chicago-intrinsic-belmont-at-chicago-phoenix@sicrystalb
- all
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Chicago Phoenix 71\, Chicago Intrinsic-Belmont 19
-DESCRIPTION:Chicago Intrinsic-Belmont at Chicago Phoenix https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2026-12-07-chicago-intrinsic-belmon
- t-at-chicago-phoenix
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-chi
- cago-intrinsic-belmont-at-chicago-phoenix
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-17-chicago-juarez-at-chicago-phoenix@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Final: Chicago Phoenix 67\, Chicago Juarez 46
-DESCRIPTION:Chicago Juarez at Chicago Phoenix https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-17-chicago-juarez-at-chicago-phoenix
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
- cago-juarez-at-chicago-phoenix
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-chicago-phoenix-at-chicago-tech@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Chicago Phoenix vs. Chicago Tech
@@ -118,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-chicago-phoenix-at-chicago-manley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Chicago Phoenix at Chicago Manley
@@ -132,7 +54,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-30-chicago-phoenix-at-chicago-englewood@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Chicago Phoenix vs. Chicago Englewood

@@ -25,104 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-earlville-at-serena@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Serena 67\, Earlville 46
-DESCRIPTION:Earlville at Serena https://aaronneallucas.github.io/sicrystalb
- all/app/#game-2026-11-23-earlville-at-serena
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-ear
- lville-at-serena
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-ottawa-marquette-at-serena@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Ottawa Marquette 57\, Serena 32
-DESCRIPTION:Ottawa Marquette at Serena https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-11-27-ottawa-marquette-at-serena
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-ott
- awa-marquette-at-serena
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-somonauk-at-serena@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Serena 69\, Somonauk 55
-DESCRIPTION:Somonauk at Serena https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-11-28-somonauk-at-serena
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-som
- onauk-at-serena
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-02-serena-at-st-bede@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Final: St. Bede 65\, Serena 33
-DESCRIPTION:Serena at St. Bede https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-12-02-serena-at-st-bede
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-ser
- ena-at-st-bede
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-serena-at-hinckley-big-rock@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Hinckley-Big Rock 61\, Serena 43
-DESCRIPTION:Serena at Hinckley-Big Rock https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-04-serena-at-hinckley-big-rock
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ser
- ena-at-hinckley-big-rock
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-serena-at-seneca@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Seneca 64\, Serena 41
-DESCRIPTION:Serena at Seneca https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-08-serena-at-seneca
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ser
- ena-at-seneca
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-11-serena-at-imsa@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: IMSA 58\, Serena 45
-DESCRIPTION:Serena at IMSA https://aaronneallucas.github.io/sicrystalball/a
- pp/#game-2026-12-11-serena-at-imsa
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-ser
- ena-at-imsa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-lamoille-at-serena@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Serena 66\, LaMoille 41
-DESCRIPTION:LaMoille at Serena https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-12-15-lamoille-at-serena
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-lam
- oille-at-serena
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-serena-at-hall@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Serena vs. Hall
@@ -135,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-30-dwight-at-serena@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Dwight vs. Serena

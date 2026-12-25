@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-mayfield-ky-northside-baptist-at-pope-county@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Pope County 70\, Mayfield (KY.) Northside Baptist 19
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-07-joppa-maple-grove-at-mayfield-ky-northside-baptist@sicr
  ystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Final: Mayfield (KY.) Northside Baptist 65\, Joppa-Maple Grove 57
@@ -54,12 +54,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-07-egyptian-at-mayfield-ky-northside-baptist@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Egyptian at Mayfield (KY.) Northside Baptist
-DESCRIPTION:Forecast: Egyptian 77% to win\, by about 10 (projected Mayfield
-  (KY.) Northside Baptist 48\, Egyptian 58). Ratings through Dec. 23. https
+DESCRIPTION:Forecast: Egyptian 77% to win\, by about 11 (projected Mayfield
+  (KY.) Northside Baptist 48\, Egyptian 58). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-egyptian-at
  -mayfield-ky-northside-baptist
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-egy
@@ -68,12 +68,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-mayfield-ky-northside-baptist-at-egyptian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Mayfield (KY.) Northside Baptist at Egyptian
-DESCRIPTION:Forecast: Egyptian 81% to win\, by about 12 (projected Egyptian
-  59\, Mayfield (KY.) Northside Baptist 47). Ratings through Dec. 23. https
+DESCRIPTION:Forecast: Egyptian 81% to win\, by about 13 (projected Egyptian
+  59\, Mayfield (KY.) Northside Baptist 47). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mayfield-ky
  -northside-baptist-at-egyptian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-may
@@ -83,12 +83,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-14-mayfield-ky-northside-baptist-at-pope-county@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Mayfield (KY.) Northside Baptist at Pope County
 DESCRIPTION:Forecast: Pope County 99% to win\, by about 40 (projected Pope 
- County 71\, Mayfield (KY.) Northside Baptist 31). Ratings through Dec. 23.
+ County 71\, Mayfield (KY.) Northside Baptist 31). Ratings through Dec. 22.
   https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-mayfi
  eld-ky-northside-baptist-at-pope-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-may
@@ -98,13 +98,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-08-joppa-maple-grove-at-mayfield-ky-northside-baptist@sicr
  ystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Joppa-Maple Grove at Mayfield (KY.) Northside Baptist
 DESCRIPTION:Forecast: Mayfield (KY.) Northside Baptist 74% to win\, by abou
  t 9 (projected Mayfield (KY.) Northside Baptist 59\, Joppa-Maple Grove 50)
- . Ratings through Dec. 23. https://aaronneallucas.github.io/sicrystalball/
+ . Ratings through Dec. 22. https://aaronneallucas.github.io/sicrystalball/
  app/#game-2027-02-08-joppa-maple-grove-at-mayfield-ky-northside-baptist
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-jop
  pa-maple-grove-at-mayfield-ky-northside-baptist

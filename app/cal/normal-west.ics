@@ -25,32 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-27-normal-west-at-normal-community@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Normal Community 67\, Normal West 42
-DESCRIPTION:Normal West at Normal Community https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-11-27-normal-west-at-normal-community
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-nor
- mal-west-at-normal-community
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-rantoul-at-normal-west@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Normal West 56\, Rantoul 48
-DESCRIPTION:Rantoul at Normal West https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-12-05-rantoul-at-normal-west
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ran
- toul-at-normal-west
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-normal-west-at-st-laurence@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Normal West vs. St. Laurence

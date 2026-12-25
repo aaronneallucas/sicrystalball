@@ -25,33 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-04-rockford-lutheran-at-northridge@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Northridge 73\, Rockford Lutheran 52
-DESCRIPTION:Rockford Lutheran at Northridge https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-12-04-rockford-lutheran-at-northridge
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-roc
- kford-lutheran-at-northridge
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-11-rockford-lutheran-at-chicago-hope-academy@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: Chicago Hope Academy 64\, Rockford Lutheran 38
-DESCRIPTION:Rockford Lutheran at Chicago Hope Academy https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2026-12-11-rockford-lutheran-at-chicag
- o-hope-academy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-roc
- kford-lutheran-at-chicago-hope-academy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-rockford-lutheran-at-tri-valley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Rockford Lutheran vs. Tri-Valley

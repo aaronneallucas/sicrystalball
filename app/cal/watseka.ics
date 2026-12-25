@@ -25,38 +25,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-01-oakwood-at-watseka@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Watseka 61\, Oakwood 52
-DESCRIPTION:Oakwood at Watseka https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-12-01-oakwood-at-watseka
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-oak
- wood-at-watseka
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-watseka-at-paxton-buckley-loda@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Paxton-Buckley-Loda 67\, Watseka 39
-DESCRIPTION:Watseka at Paxton-Buckley-Loda https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-08-watseka-at-paxton-buckley-loda
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-wat
- seka-at-paxton-buckley-loda
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-05-chrisman-at-watseka@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Chrisman at Watseka
-DESCRIPTION:Forecast: Watseka 70% to win\, by about 7 (projected Watseka 54
- \, Chrisman 47). Ratings through Dec. 23. https://aaronneallucas.github.io
- /sicrystalball/app/#game-2027-01-05-chrisman-at-watseka
+DESCRIPTION:Forecast: Watseka 94% to win\, by about 24 (projected Watseka 6
+ 4\, Chrisman 40). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-05-chrisman-at-watseka
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-chr
  isman-at-watseka
 TRANSP:TRANSPARENT

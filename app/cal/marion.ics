@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-27-marion-at-jacksonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Marion 67\, Jacksonville 52
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-chatham-glenwood-at-marion@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Marion 54\, Chatham Glenwood 37
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-marion-at-dunlap@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Dunlap 60\, Marion 28
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-marion-at-mt-vernon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Mt. Vernon 72\, Marion 59
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-belleville-east-at-marion@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261205T180000
 DTEND;TZID=America/Chicago:20261205T190030
 SUMMARY:Final: Marion 65\, Belleville East 56
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-marion-at-cahokia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Cahokia 45\, Marion 41
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-marion-at-metamora@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Metamora 50\, Marion 43
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-carbondale-at-marion@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Marion 71\, Carbondale 37
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-harrisburg-at-marion@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Marion 77\, Harrisburg 52
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-calloway-county-ky-at-marion@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261222T170000
 DTEND;TZID=America/Chicago:20261222T180030
 SUMMARY:Final: Marion 63\, Calloway County (KY.) 35
@@ -146,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-marion-at-collierville-tn@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Marion vs. Collierville (TN.)
@@ -158,12 +158,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-marion-at-highland@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Marion at Highland
-DESCRIPTION:Forecast: Marion 81% to win\, by about 12 (projected Highland 5
- 0\, Marion 62). Ratings through Dec. 23. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Marion 83% to win\, by about 14 (projected Highland 4
+ 9\, Marion 63). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-08-marion-at-highland
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mar
  ion-at-highland
@@ -171,12 +171,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-marion-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Marion at Mounds Meridian
-DESCRIPTION:Forecast: Marion 96% to win\, by about 27 (projected Mounds Mer
- idian 42\, Marion 70). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: Marion 97% to win\, by about 29 (projected Mounds Mer
+ idian 41\, Marion 70). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-12-marion-at-mounds-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mar
  ion-at-mounds-meridian
@@ -184,25 +184,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-marion-at-mt-vernon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Marion at Mt. Vernon
-DESCRIPTION:Forecast: Mt. Vernon 73% to win\, by about 9 (projected Mt. Ver
- non 60\, Marion 52). Ratings through Dec. 23. https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2027-01-15-marion-at-mt-vernon
+DESCRIPTION:Forecast: Mt. Vernon 79% to win\, by about 12 (projected Mt. Ve
+ rnon 62\, Marion 51). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-15-marion-at-mt-vernon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mar
  ion-at-mt-vernon
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-cahokia-at-marion@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Cahokia at Marion
-DESCRIPTION:Forecast: Marion 58% to win\, by about 3 (projected Marion 57\,
-  Cahokia 54). Ratings through Dec. 23. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: Marion 57% to win\, by about 2 (projected Marion 56\,
+  Cahokia 54). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-29-cahokia-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-cah
  okia-at-marion
@@ -210,12 +210,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-marion-at-carbondale@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Marion at Carbondale
-DESCRIPTION:Forecast: Marion 67% to win\, by about 6 (projected Carbondale 
- 51\, Marion 57). Ratings through Dec. 23. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Marion 72% to win\, by about 8 (projected Carbondale 
+ 50\, Marion 58). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-marion-at-carbondale
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mar
  ion-at-carbondale
@@ -223,26 +223,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-marion-at-breese-mater-dei@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Marion at Breese Mater Dei
-DESCRIPTION:Forecast: Breese Mater Dei 59% to win\, by about 3 (projected B
- reese Mater Dei 56\, Marion 53). Ratings through Dec. 23. https://aaronnea
- llucas.github.io/sicrystalball/app/#game-2027-02-12-marion-at-breese-mater
- -dei
+DESCRIPTION:Forecast: Marion 56% to win\, by about 2 (projected Breese Mate
+ r Dei 54\, Marion 56). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2027-02-12-marion-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
  ion-at-breese-mater-dei
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-herrin-at-marion@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Herrin at Marion
-DESCRIPTION:Forecast: Herrin 56% to win\, by about 2 (projected Marion 55\,
-  Herrin 57). Ratings through Dec. 23. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Herrin 50% to win\, by about 0 (projected Marion 56\,
+  Herrin 56). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-02-16-herrin-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-her
  rin-at-marion
@@ -250,12 +249,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-highland-at-marion@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Highland at Marion
-DESCRIPTION:Forecast: Marion 84% to win\, by about 14 (projected Marion 63\
- , Highland 49). Ratings through Dec. 23. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Marion 86% to win\, by about 16 (projected Marion 64\
+ , Highland 48). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-19-highland-at-marion
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-hig
  hland-at-marion

@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-12-28-lutheran-north-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T150000
 DTEND;TZID=America/Chicago:20261228T160030
 SUMMARY:Lutheran North vs. Tolono Unity
-DESCRIPTION:Forecast: Lutheran North 59% to win\, by about 3 (projected Tol
- ono Unity 53\, Lutheran North 56). Ratings through Dec. 23. https://aaronn
+DESCRIPTION:Forecast: Lutheran North 52% to win\, by about 1 (projected Tol
+ ono Unity 54\, Lutheran North 55). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2026-12-28-lutheran-north-at-to
  lono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-lut

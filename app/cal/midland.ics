@@ -25,44 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-27-farmer-city-blue-ridge-at-midland@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Midland 68\, Farmer City Blue Ridge 36
-DESCRIPTION:Farmer City Blue Ridge at Midland https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-11-27-farmer-city-blue-ridge-at-midland
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-far
- mer-city-blue-ridge-at-midland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-lowpoint-washburn-at-midland@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Midland 76\, Lowpoint-Washburn 32
-DESCRIPTION:Lowpoint-Washburn at Midland https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-11-27-lowpoint-washburn-at-midland
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-low
- point-washburn-at-midland
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-midland-at-dwight@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: Dwight 71\, Midland 60
-DESCRIPTION:Midland at Dwight https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-18-midland-at-dwight
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mid
- land-at-dwight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-henry-senachwine-at-midland@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Henry-Senachwine vs. Midland

@@ -25,20 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-chicago-lindblom-at-thornton@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Thornton 52\, Chicago Lindblom 47
-DESCRIPTION:Chicago Lindblom vs. Thornton https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-11-23-chicago-lindblom-at-thornton
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
- cago-lindblom-at-thornton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-11-27-chicago-lindblom-at-belleville-east@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Belleville East 77\, Chicago Lindblom 43
@@ -50,130 +38,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-11-28-chicago-lindblom-at-aurora-marmion@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Aurora Marmion 81\, Chicago Lindblom 51
-DESCRIPTION:Chicago Lindblom vs. Aurora Marmion https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-11-28-chicago-lindblom-at-aurora-marmion
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
- cago-lindblom-at-aurora-marmion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-chicago-lindblom-at-quincy@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Quincy 66\, Chicago Lindblom 53
-DESCRIPTION:Chicago Lindblom at Quincy https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-11-28-chicago-lindblom-at-quincy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
- cago-lindblom-at-quincy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-03-chicago-lindblom-at-chicago-farragut@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Final: Chicago Farragut 85\, Chicago Lindblom 78
-DESCRIPTION:Chicago Lindblom at Chicago Farragut https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-03-chicago-lindblom-at-chicago-farr
- agut
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
- cago-lindblom-at-chicago-farragut
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-chicago-lindblom-at-chicago-crane@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Chicago Crane 80\, Chicago Lindblom 61
-DESCRIPTION:Chicago Lindblom at Chicago Crane https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-08-chicago-lindblom-at-chicago-crane
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
- cago-lindblom-at-chicago-crane
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-10-chicago-lindblom-at-chicago-bogan@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Final: Chicago Bogan 66\, Chicago Lindblom 65
-DESCRIPTION:Chicago Lindblom at Chicago Bogan https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-10-chicago-lindblom-at-chicago-bogan
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
- cago-lindblom-at-chicago-bogan
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-12-chicago-lindblom-at-bloom@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: Bloom 55\, Chicago Lindblom 49
-DESCRIPTION:Chicago Lindblom vs. Bloom https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-12-chicago-lindblom-at-bloom
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
- cago-lindblom-at-bloom
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-chicago-lindblom-at-chicago-fenger@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Chicago Fenger 68\, Chicago Lindblom 63
-DESCRIPTION:Chicago Lindblom at Chicago Fenger https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-12-15-chicago-lindblom-at-chicago-fenger
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
- cago-lindblom-at-chicago-fenger
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-16-chicago-collins-at-chicago-lindblom@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Final: Chicago Lindblom 65\, Chicago Collins 48
-DESCRIPTION:Chicago Collins at Chicago Lindblom https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-16-chicago-collins-at-chicago-lindbl
- om
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-16-chi
- cago-collins-at-chicago-lindblom
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-17-oak-lawn-at-chicago-lindblom@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Final: Chicago Lindblom 63\, Oak Lawn 52
-DESCRIPTION:Oak Lawn at Chicago Lindblom https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-17-oak-lawn-at-chicago-lindblom
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-oak
- -lawn-at-chicago-lindblom
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-23-chicago-lindblom-at-dunbar@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Final: Dunbar 61\, Chicago Lindblom 57
-DESCRIPTION:Chicago Lindblom vs. Dunbar https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-23-chicago-lindblom-at-dunbar
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
- cago-lindblom-at-dunbar
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-tf-north-at-chicago-lindblom@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:TF North vs. Chicago Lindblom

@@ -25,56 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-27-north-boone-at-sterling-newman@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Sterling Newman 62\, North Boone 43
-DESCRIPTION:North Boone at Sterling Newman https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-11-27-north-boone-at-sterling-newman
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-nor
- th-boone-at-sterling-newman
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-north-boone-at-sycamore@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Sycamore 68\, North Boone 50
-DESCRIPTION:North Boone at Sycamore https://aaronneallucas.github.io/sicrys
- talball/app/#game-2026-12-01-north-boone-at-sycamore
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-nor
- th-boone-at-sycamore
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-09-harvard-at-north-boone@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Final: North Boone 56\, Harvard 38
-DESCRIPTION:Harvard at North Boone https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-12-09-harvard-at-north-boone
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-har
- vard-at-north-boone
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-10-woodstock-north-at-north-boone@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Final: North Boone 49\, Woodstock North 48
-DESCRIPTION:Woodstock North at North Boone https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-10-woodstock-north-at-north-boone
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-woo
- dstock-north-at-north-boone
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-depue-at-north-boone@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:DePue at North Boone
@@ -87,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-zion-benton-at-north-boone@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Zion-Benton at North Boone

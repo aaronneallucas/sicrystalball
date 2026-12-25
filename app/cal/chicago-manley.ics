@@ -25,72 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-chicago-dusable-at-chicago-manley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Chicago Manley 77\, Chicago DuSable 60
-DESCRIPTION:Chicago DuSable vs. Chicago Manley https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-11-24-chicago-dusable-at-chicago-manley
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
- cago-dusable-at-chicago-manley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-chicago-manley-at-chicago-morgan-park@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Chicago Morgan Park 74\, Chicago Manley 54
-DESCRIPTION:Chicago Manley vs. Chicago Morgan Park https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-11-27-chicago-manley-at-chicago-morg
- an-park
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-chi
- cago-manley-at-chicago-morgan-park
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-dolton-thornridge-at-chicago-manley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Chicago Manley 82\, Dolton Thornridge 80
-DESCRIPTION:Dolton Thornridge at Chicago Manley https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-07-dolton-thornridge-at-chicago-manl
- ey
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-dol
- ton-thornridge-at-chicago-manley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-10-chicago-manley-at-chicago-taft@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Final: Chicago Taft 70\, Chicago Manley 58
-DESCRIPTION:Chicago Manley at Chicago Taft https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-10-chicago-manley-at-chicago-taft
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
- cago-manley-at-chicago-taft
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-chicago-northside-at-chicago-manley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Chicago Manley 75\, Chicago Northside 52
-DESCRIPTION:Chicago Northside at Chicago Manley https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-15-chicago-northside-at-chicago-manl
- ey
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
- cago-northside-at-chicago-manley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-chicago-horizon-mckinley-at-chicago-manley@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Chicago Horizon-McKinley at Chicago Manley
@@ -104,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-chicago-phoenix-at-chicago-manley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Chicago Phoenix at Chicago Manley
@@ -118,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-30-chicago-tech-at-chicago-manley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Chicago Tech at Chicago Manley

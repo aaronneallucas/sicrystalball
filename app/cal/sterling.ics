@@ -25,56 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-plainfield-south-at-sterling@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Plainfield South 56\, Sterling 48
-DESCRIPTION:Plainfield South at Sterling https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-11-23-plainfield-south-at-sterling
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pla
- infield-south-at-sterling
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-rochelle-at-sterling@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Rochelle 80\, Sterling 77
-DESCRIPTION:Rochelle at Sterling https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-11-27-rochelle-at-sterling
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-roc
- helle-at-sterling
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-sterling-at-dekalb@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: DeKalb 76\, Sterling 55
-DESCRIPTION:Sterling at DeKalb https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-12-01-sterling-at-dekalb
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-ste
- rling-at-dekalb
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-sterling-at-moline@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Moline 66\, Sterling 42
-DESCRIPTION:Sterling at Moline https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-12-08-sterling-at-moline
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ste
- rling-at-moline
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-sterling-at-glenbard-south@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Sterling vs. Glenbard South
@@ -88,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-sterling-at-taylorville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Sterling at Taylorville
@@ -101,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-sterling-at-chicago-comer@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Sterling vs. Chicago Comer

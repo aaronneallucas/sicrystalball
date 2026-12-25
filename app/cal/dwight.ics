@@ -25,104 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-grant-park-at-dwight@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Dwight 80\, Grant Park 22
-DESCRIPTION:Grant Park vs. Dwight https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-11-23-grant-park-at-dwight
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-gra
- nt-park-at-dwight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-gardner-south-wilmington-at-dwight@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Dwight 74\, Gardner-South Wilmington 67
-DESCRIPTION:Gardner-South Wilmington vs. Dwight https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-11-24-gardner-south-wilmington-at-dwight
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-gar
- dner-south-wilmington-at-dwight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-dwight-at-ridgeview@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Ridgeview 63\, Dwight 50
-DESCRIPTION:Dwight vs. Ridgeview https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-11-28-dwight-at-ridgeview
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-dwi
- ght-at-ridgeview
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-dwight-at-prairie-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Prairie Central 79\, Dwight 68
-DESCRIPTION:Dwight at Prairie Central https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-01-dwight-at-prairie-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-dwi
- ght-at-prairie-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-09-newark-at-dwight@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Final: Dwight 63\, Newark 50
-DESCRIPTION:Newark at Dwight https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-09-newark-at-dwight
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-new
- ark-at-dwight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-11-putnam-county-at-dwight@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: Dwight 60\, Putnam County 57
-DESCRIPTION:Putnam County at Dwight https://aaronneallucas.github.io/sicrys
- talball/app/#game-2026-12-11-putnam-county-at-dwight
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-put
- nam-county-at-dwight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-14-fieldcrest-at-dwight@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Final: Dwight 57\, Fieldcrest 53
-DESCRIPTION:Fieldcrest at Dwight https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-12-14-fieldcrest-at-dwight
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-fie
- ldcrest-at-dwight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-midland-at-dwight@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: Dwight 71\, Midland 60
-DESCRIPTION:Midland at Dwight https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-18-midland-at-dwight
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-mid
- land-at-dwight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-flanagan-cornell-at-dwight@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Flanagan-Cornell vs. Dwight
@@ -135,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-30-dwight-at-serena@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Dwight vs. Serena

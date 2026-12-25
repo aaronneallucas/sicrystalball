@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-tri-city-sangamon-valley-at-mt-pulaski@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Tri-City/Sangamon Valley 52\, Mt. Pulaski 51
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-tri-city-sangamon-valley-at-auburn@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Auburn 58\, Tri-City/Sangamon Valley 25
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-tri-city-sangamon-valley-at-delavan@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Delavan 64\, Tri-City/Sangamon Valley 38
@@ -65,7 +65,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-illini-central-at-tri-city-sangamon-valley@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Tri-City/Sangamon Valley 59\, Illini Central 51
@@ -77,22 +77,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ill
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-01-tri-city-sangamon-valley-at-cerro-gordo-bement@sicrysta
- lball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Cerro Gordo/Bement 50\, Tri-City/Sangamon Valley 34
-DESCRIPTION:Tri-City/Sangamon Valley at Cerro Gordo/Bement https://aaronnea
- llucas.github.io/sicrystalball/app/#game-2026-12-01-tri-city-sangamon-vall
- ey-at-cerro-gordo-bement
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-tri
- -city-sangamon-valley-at-cerro-gordo-bement
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-04-tri-city-sangamon-valley-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Bunker Hill 47\, Tri-City/Sangamon Valley 36
@@ -105,7 +91,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-tri-city-sangamon-valley-at-central-a-m@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Central A&M 73\, Tri-City/Sangamon Valley 30
@@ -119,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-tri-city-sangamon-valley-at-macon-meridian@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Macon Meridian 48\, Tri-City/Sangamon Valley 45
@@ -132,12 +118,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-nokomis-at-tri-city-sangamon-valley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Nokomis at Tri-City/Sangamon Valley
-DESCRIPTION:Forecast: Nokomis 86% to win\, by about 16 (projected Tri-City/
- Sangamon Valley 43\, Nokomis 58). Ratings through Dec. 23. https://aaronne
+DESCRIPTION:Forecast: Nokomis 87% to win\, by about 16 (projected Tri-City/
+ Sangamon Valley 43\, Nokomis 59). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-16-nokomis-at-tri-city-s
  angamon-valley
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-nok

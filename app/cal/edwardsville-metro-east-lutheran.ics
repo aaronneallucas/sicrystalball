@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-edwardsville-metro-east-lutheran-at-woodlawn@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Woodlawn 71\, Edwardsville Metro-East Lutheran 67
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-03-edwardsville-metro-east-lutheran-at-granite-city@sicrys
  talball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Final: Granite City 89\, Edwardsville Metro-East Lutheran 29
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-edwardsville-metro-east-lutheran-at-centralia-corl@sicr
  ystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Centralia CORL 55\, Edwardsville Metro-East Lutheran 34
@@ -69,7 +69,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-10-edwardsville-metro-east-lutheran-at-glen-carbon-father-
  mcgivney@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Final: Glen Carbon Father McGivney 89\, Edwardsville Metro-East Lut
@@ -84,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-edwardsville-metro-east-lutheran-at-maryville-christian
  @sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Maryville Christian 75\, Edwardsville Metro-East Lutheran 32
@@ -98,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-edwardsville-metro-east-lutheran-at-alton-marquette@sic
  rystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Alton Marquette 76\, Edwardsville Metro-East Lutheran 32
@@ -112,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-nashville-at-edwardsville-metro-east-lutheran@sicrystal
  ball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Nashville vs. Edwardsville Metro-East Lutheran
@@ -127,7 +127,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-edwardsville-metro-east-lutheran-at-st-charles-mo-west@
  sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Edwardsville Metro-East Lutheran vs. St. Charles (MO.) West
@@ -141,12 +141,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-jerseyville-at-edwardsville-metro-east-lutheran@sicryst
  alball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Jerseyville at Edwardsville Metro-East Lutheran
 DESCRIPTION:Forecast: Jerseyville 85% to win\, by about 15 (projected Edwar
- dsville Metro-East Lutheran 47\, Jerseyville 63). Ratings through Dec. 23.
+ dsville Metro-East Lutheran 47\, Jerseyville 63). Ratings through Dec. 22.
   https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-jerse
  yville-at-edwardsville-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-jer
@@ -156,7 +156,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-edwardsville-metro-east-lutheran-at-roxana@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Edwardsville Metro-East Lutheran at Roxana
@@ -171,7 +171,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-11-sparta-at-edwardsville-metro-east-lutheran@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Sparta at Edwardsville Metro-East Lutheran
@@ -186,13 +186,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-belleville-althoff-at-edwardsville-metro-east-lutheran@
  sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Belleville Althoff at Edwardsville Metro-East Lutheran
 DESCRIPTION:Forecast: Belleville Althoff 99% to win\, by about 42 (projecte
  d Edwardsville Metro-East Lutheran 36\, Belleville Althoff 78). Ratings th
- rough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+ rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
  27-01-12-belleville-althoff-at-edwardsville-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-bel
  leville-althoff-at-edwardsville-metro-east-lutheran
@@ -201,13 +201,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-centralia-corl-at-edwardsville-metro-east-lutheran@sicr
  ystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Centralia CORL at Edwardsville Metro-East Lutheran
 DESCRIPTION:Forecast: Centralia CORL 72% to win\, by about 8 (projected Edw
  ardsville Metro-East Lutheran 49\, Centralia CORL 57). Ratings through Dec
- . 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-
+ . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-
  centralia-corl-at-edwardsville-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-cen
  tralia-corl-at-edwardsville-metro-east-lutheran
@@ -216,7 +216,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-23-staunton-at-edwardsville-metro-east-lutheran@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Staunton at Edwardsville Metro-East Lutheran
@@ -231,13 +231,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-edwardsville-metro-east-lutheran-at-collinsville@sicrys
  talball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Edwardsville Metro-East Lutheran at Collinsville
 DESCRIPTION:Forecast: Collinsville 97% to win\, by about 30 (projected Coll
  insville 72\, Edwardsville Metro-East Lutheran 42). Ratings through Dec. 2
- 3. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
+ 2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
  ardsville-metro-east-lutheran-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
  ardsville-metro-east-lutheran-at-collinsville
@@ -245,7 +245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-alton-at-edwardsville-metro-east-lutheran@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Alton at Edwardsville Metro-East Lutheran
@@ -260,13 +260,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-edwardsville-metro-east-lutheran-at-glen-carbon-father-
  mcgivney@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Edwardsville Metro-East Lutheran at Glen Carbon Father McGivney
-DESCRIPTION:Forecast: Glen Carbon Father McGivney 84% to win\, by about 15 
+DESCRIPTION:Forecast: Glen Carbon Father McGivney 85% to win\, by about 15 
  (projected Glen Carbon Father McGivney 64\, Edwardsville Metro-East Luther
- an 49). Ratings through Dec. 23. https://aaronneallucas.github.io/sicrysta
+ an 49). Ratings through Dec. 22. https://aaronneallucas.github.io/sicrysta
  lball/app/#game-2027-02-02-edwardsville-metro-east-lutheran-at-glen-carbon
  -father-mcgivney
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-edw
@@ -276,7 +276,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-03-piasa-southwestern-at-edwardsville-metro-east-lutheran@
  sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Piasa Southwestern at Edwardsville Metro-East Lutheran
@@ -291,7 +291,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-edwardsville-metro-east-lutheran-at-maryville-christian
  @sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Edwardsville Metro-East Lutheran at Maryville Christian
@@ -306,7 +306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-edwardsville-metro-east-lutheran-at-alton-marquette@sic
  rystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Edwardsville Metro-East Lutheran at Alton Marquette
@@ -321,7 +321,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-11-edwardsville-metro-east-lutheran-at-breese-mater-dei@si
  crystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Edwardsville Metro-East Lutheran at Breese Mater Dei
@@ -336,13 +336,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-edwardsville-metro-east-lutheran-at-belleville-althoff@
  sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Edwardsville Metro-East Lutheran at Belleville Althoff
 DESCRIPTION:Forecast: Belleville Althoff 99% to win\, by about 44 (projecte
  d Belleville Althoff 79\, Edwardsville Metro-East Lutheran 35). Ratings th
- rough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+ rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
  27-02-12-edwardsville-metro-east-lutheran-at-belleville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-edw
  ardsville-metro-east-lutheran-at-belleville-althoff
@@ -351,7 +351,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-edwardsville-metro-east-lutheran-at-breese-mater-dei@si
  crystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Edwardsville Metro-East Lutheran at Breese Mater Dei
@@ -366,7 +366,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-edwardsville-metro-east-lutheran-at-madison@sicrystalba
  ll
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Edwardsville Metro-East Lutheran at Madison

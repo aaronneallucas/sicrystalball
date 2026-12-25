@@ -25,45 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-roanoke-benson-at-deer-creek-mackinaw@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Deer Creek-Mackinaw 59\, Roanoke-Benson 43
-DESCRIPTION:Roanoke-Benson at Deer Creek-Mackinaw https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-11-23-roanoke-benson-at-deer-creek-ma
- ckinaw
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-roa
- noke-benson-at-deer-creek-mackinaw
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-roanoke-benson-at-lexington@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Lexington 56\, Roanoke-Benson 40
-DESCRIPTION:Roanoke-Benson at Lexington https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-05-roanoke-benson-at-lexington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-roa
- noke-benson-at-lexington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-roanoke-benson-at-heyworth@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Heyworth 60\, Roanoke-Benson 42
-DESCRIPTION:Roanoke-Benson at Heyworth https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-07-roanoke-benson-at-heyworth
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-roa
- noke-benson-at-heyworth
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-roanoke-benson-at-williamsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Roanoke-Benson at Williamsville

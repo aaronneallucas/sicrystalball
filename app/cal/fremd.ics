@@ -25,140 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-fremd-at-fenton@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Fremd 55\, Fenton 41
-DESCRIPTION:Fremd at Fenton https://aaronneallucas.github.io/sicrystalball/
- app/#game-2026-11-23-fremd-at-fenton
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-fre
- md-at-fenton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-fremd-at-wheaton-warrenville-south@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Wheaton-Warrenville South 64\, Fremd 45
-DESCRIPTION:Fremd vs. Wheaton-Warrenville South https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-11-27-fremd-at-wheaton-warrenville-south
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-fre
- md-at-wheaton-warrenville-south
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-fremd-at-willowbrook@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Willowbrook 64\, Fremd 59
-DESCRIPTION:Fremd vs. Willowbrook https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-11-28-fremd-at-willowbrook
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-fre
- md-at-willowbrook
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-03-fremd-at-hersey@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Final: Hersey 64\, Fremd 50
-DESCRIPTION:Fremd at Hersey https://aaronneallucas.github.io/sicrystalball/
- app/#game-2026-12-03-fremd-at-hersey
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-fre
- md-at-hersey
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-barrington-at-fremd@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Fremd 58\, Barrington 48
-DESCRIPTION:Barrington at Fremd https://aaronneallucas.github.io/sicrystalb
- all/app/#game-2026-12-08-barrington-at-fremd
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-bar
- rington-at-fremd
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-11-fremd-at-schaumburg@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: Schaumburg 51\, Fremd 43
-DESCRIPTION:Fremd at Schaumburg https://aaronneallucas.github.io/sicrystalb
- all/app/#game-2026-12-11-fremd-at-schaumburg
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-fre
- md-at-schaumburg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-12-fremd-at-wheaton-academy@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: Wheaton Academy 63\, Fremd 44
-DESCRIPTION:Fremd at Wheaton Academy https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-12-fremd-at-wheaton-academy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-fre
- md-at-wheaton-academy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-fremd-at-palatine@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: Palatine 41\, Fremd 37
-DESCRIPTION:Fremd at Palatine https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-18-fremd-at-palatine
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-fre
- md-at-palatine
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-21-fremd-at-downers-grove-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Final: Downers Grove North 53\, Fremd 44
-DESCRIPTION:Fremd vs. Downers Grove North https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-21-fremd-at-downers-grove-north
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-fre
- md-at-downers-grove-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-22-maine-west-at-fremd@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Final: Fremd 61\, Maine West 52
-DESCRIPTION:Maine West vs. Fremd https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-12-22-maine-west-at-fremd
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-mai
- ne-west-at-fremd
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-23-fremd-at-st-viator@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Final: St. Viator 61\, Fremd 32
-DESCRIPTION:Fremd vs. St. Viator https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-12-23-fremd-at-st-viator
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-fre
- md-at-st-viator
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-oak-forest-at-fremd@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Oak Forest vs. Fremd
@@ -171,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-30-marian-central-at-fremd@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Marian Central at Fremd

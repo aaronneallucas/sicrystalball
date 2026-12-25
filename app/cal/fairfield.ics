@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-27-fairfield-at-lawrenceville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Fairfield 63\, Lawrenceville 36
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-fairfield-at-salem@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Salem 53\, Fairfield 48
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-flora-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Fairfield 62\, Flora 29
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-mt-carmel-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Fairfield 62\, Mt. Carmel 45
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-waltonville-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Fairfield 62\, Waltonville 42
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-flora-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Fairfield 54\, Flora 38
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-eldorado-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Fairfield 69\, Eldorado 23
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-hamilton-county-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Fairfield 61\, Hamilton County 50
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-casey-westfield-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Fairfield 60\, Casey-Westfield 54
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-fairfield-at-robinson@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Fairfield 68\, Robinson 53
@@ -146,12 +146,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-gallatin-county-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Gallatin County vs. Fairfield
-DESCRIPTION:Forecast: Fairfield 93% to win\, by about 22 (projected Fairfie
- ld 64\, Gallatin County 42). Ratings through Dec. 23. https://aaronnealluc
+DESCRIPTION:Forecast: Fairfield 92% to win\, by about 22 (projected Fairfie
+ ld 64\, Gallatin County 43). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2026-12-26-gallatin-county-at-fairfie
  ld
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gal
@@ -160,12 +160,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-04-fairfield-at-north-clay@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Fairfield at North Clay
-DESCRIPTION:Forecast: Fairfield 88% to win\, by about 17 (projected North C
- lay 47\, Fairfield 64). Ratings through Dec. 23. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Fairfield 88% to win\, by about 18 (projected North C
+ lay 47\, Fairfield 64). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-04-fairfield-at-north-clay
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-fai
  rfield-at-north-clay
@@ -173,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-edwards-county-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Edwards County at Fairfield
@@ -186,7 +186,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-fairfield-at-lawrenceville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Fairfield at Lawrenceville
@@ -199,12 +199,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-benton-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Benton at Fairfield
-DESCRIPTION:Forecast: Fairfield 80% to win\, by about 12 (projected Fairfie
- ld 59\, Benton 47). Ratings through Dec. 23. https://aaronneallucas.github
+DESCRIPTION:Forecast: Fairfield 81% to win\, by about 12 (projected Fairfie
+ ld 59\, Benton 47). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-09-benton-at-fairfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-ben
  ton-at-fairfield
@@ -212,7 +212,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-richland-county-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Richland County at Fairfield
@@ -226,7 +226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-carmi-white-county-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Carmi-White County at Fairfield
@@ -240,12 +240,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-fairfield-at-pinckneyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Fairfield at Pinckneyville
-DESCRIPTION:Forecast: Fairfield 72% to win\, by about 8 (projected Pinckney
- ville 50\, Fairfield 58). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Fairfield 73% to win\, by about 9 (projected Pinckney
+ ville 49\, Fairfield 58). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-30-fairfield-at-pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-fai
  rfield-at-pinckneyville
@@ -253,7 +253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-fairfield-at-wayne-city@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Fairfield at Wayne City
@@ -266,7 +266,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-eldorado-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Eldorado at Fairfield
@@ -279,12 +279,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-hamilton-county-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Hamilton County at Fairfield
 DESCRIPTION:Forecast: Fairfield 95% to win\, by about 26 (projected Fairfie
- ld 64\, Hamilton County 38). Ratings through Dec. 23. https://aaronnealluc
+ ld 64\, Hamilton County 38). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-09-hamilton-county-at-fairfie
  ld
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ham
@@ -293,7 +293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-fairfield-at-edwards-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Fairfield at Edwards County
@@ -306,7 +306,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-flora-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Flora at Fairfield
@@ -319,7 +319,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-fairfield-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Fairfield at Carmi-White County

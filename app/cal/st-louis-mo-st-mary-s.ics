@@ -26,14 +26,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2027-02-03-st-louis-mo-st-mary-s-at-breese-mater-dei@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:St. Louis (MO.) St. Mary's at Breese Mater Dei
-DESCRIPTION:Forecast: Breese Mater Dei 59% to win\, by about 3 (projected B
- reese Mater Dei 57\, St. Louis (MO.) St. Mary's 54). Ratings through Dec. 
- 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st
- -louis-mo-st-mary-s-at-breese-mater-dei
+DESCRIPTION:Forecast: St. Louis (MO.) St. Mary's 51% to win\, by about 0 (p
+ rojected Breese Mater Dei 55\, St. Louis (MO.) St. Mary's 56). Ratings thr
+ ough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-202
+ 7-02-03-st-louis-mo-st-mary-s-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-03-st-
  louis-mo-st-mary-s-at-breese-mater-dei
 TRANSP:TRANSPARENT

@@ -25,117 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-beecher-at-manteno@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Manteno 59\, Beecher 56
-DESCRIPTION:Beecher vs. Manteno https://aaronneallucas.github.io/sicrystalb
- all/app/#game-2026-11-23-beecher-at-manteno
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-bee
- cher-at-manteno
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-beecher-at-peotone@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Peotone 67\, Beecher 56
-DESCRIPTION:Beecher vs. Peotone https://aaronneallucas.github.io/sicrystalb
- all/app/#game-2026-11-24-beecher-at-peotone
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-bee
- cher-at-peotone
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-beecher-at-ic-catholic@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: IC Catholic 58\, Beecher 48
-DESCRIPTION:Beecher vs. IC Catholic https://aaronneallucas.github.io/sicrys
- talball/app/#game-2026-11-27-beecher-at-ic-catholic
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bee
- cher-at-ic-catholic
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-morris-at-beecher@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Beecher 67\, Morris 58
-DESCRIPTION:Morris vs. Beecher https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-11-28-morris-at-beecher
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mor
- ris-at-beecher
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-grant-park-at-beecher@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Beecher 62\, Grant Park 14
-DESCRIPTION:Grant Park at Beecher https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-01-grant-park-at-beecher
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gra
- nt-park-at-beecher
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-beecher-at-gardner-south-wilmington@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Gardner-South Wilmington 61\, Beecher 48
-DESCRIPTION:Beecher at Gardner-South Wilmington https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-04-beecher-at-gardner-south-wilmingt
- on
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-bee
- cher-at-gardner-south-wilmington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-beecher-at-dakota@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Dakota 66\, Beecher 50
-DESCRIPTION:Beecher at Dakota https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-05-beecher-at-dakota
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-bee
- cher-at-dakota
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-tri-point-at-beecher@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Beecher 53\, Tri-Point 40
-DESCRIPTION:Tri-Point at Beecher https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-12-08-tri-point-at-beecher
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-tri
- -point-at-beecher
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-illinois-lutheran-at-beecher@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Beecher 71\, Illinois Lutheran 27
-DESCRIPTION:Illinois Lutheran at Beecher https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-15-illinois-lutheran-at-beecher
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-ill
- inois-lutheran-at-beecher
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-beecher-at-orion@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Beecher vs. Orion
@@ -148,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-fulton-at-beecher@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Fulton vs. Beecher

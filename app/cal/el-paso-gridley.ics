@@ -25,58 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-01-el-paso-gridley-at-peoria-notre-dame@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Peoria Notre Dame 54\, El Paso-Gridley 38
-DESCRIPTION:El Paso-Gridley at Peoria Notre Dame https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-01-el-paso-gridley-at-peoria-notre-
- dame
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-el-
- paso-gridley-at-peoria-notre-dame
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-el-paso-gridley-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Pontiac 59\, El Paso-Gridley 40
-DESCRIPTION:El Paso-Gridley at Pontiac https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-04-el-paso-gridley-at-pontiac
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-el-
- paso-gridley-at-pontiac
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-peoria-christian-at-el-paso-gridley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: El Paso-Gridley 64\, Peoria Christian 51
-DESCRIPTION:Peoria Christian at El Paso-Gridley https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-07-peoria-christian-at-el-paso-gridl
- ey
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-peo
- ria-christian-at-el-paso-gridley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-12-coal-city-at-el-paso-gridley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: El Paso-Gridley 66\, Coal City 38
-DESCRIPTION:Coal City at El Paso-Gridley https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-12-coal-city-at-el-paso-gridley
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-coa
- l-city-at-el-paso-gridley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-el-paso-gridley-at-mcnamara@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:El Paso-Gridley vs. McNamara

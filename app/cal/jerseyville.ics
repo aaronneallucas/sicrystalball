@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-jerseyville-at-belleville-althoff@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Belleville Althoff 67\, Jerseyville 39
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-jerseyville-at-staunton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Staunton 69\, Jerseyville 30
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-jerseyville-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Madison 60\, Jerseyville 54
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-glen-carbon-father-mcgivney-at-jerseyville@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Jerseyville 63\, Glen Carbon Father McGivney 59
@@ -76,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-jerseyville-at-waterloo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Waterloo 58\, Jerseyville 42
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-jerseyville-at-breese-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Breese Central 57\, Jerseyville 17
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-jerseyville-at-taylorville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Taylorville 66\, Jerseyville 39
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-jerseyville-at-centralia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Centralia 73\, Jerseyville 33
@@ -124,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-16-jerseyville-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Final: Litchfield 56\, Jerseyville 42
@@ -136,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-columbia-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Jerseyville 66\, Columbia 60
@@ -148,7 +148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-jerseyville-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Civic Memorial 56\, Jerseyville 42
@@ -160,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-jerseyville-at-murphysboro@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T120000
 DTEND;TZID=America/Chicago:20261228T130030
 SUMMARY:Jerseyville vs. Murphysboro
@@ -174,12 +174,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-jerseyville-at-edwardsville-metro-east-lutheran@sicryst
  alball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Jerseyville at Edwardsville Metro-East Lutheran
 DESCRIPTION:Forecast: Jerseyville 85% to win\, by about 15 (projected Edwar
- dsville Metro-East Lutheran 47\, Jerseyville 63). Ratings through Dec. 23.
+ dsville Metro-East Lutheran 47\, Jerseyville 63). Ratings through Dec. 22.
   https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-jerse
  yville-at-edwardsville-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-jer
@@ -188,12 +188,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-freeburg-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Freeburg at Jerseyville
-DESCRIPTION:Forecast: Freeburg 87% to win\, by about 16 (projected Jerseyvi
- lle 42\, Freeburg 59). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: Freeburg 87% to win\, by about 17 (projected Jerseyvi
+ lle 42\, Freeburg 59). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-08-freeburg-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-fre
  eburg-at-jerseyville
@@ -201,12 +201,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-11-piasa-southwestern-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Piasa Southwestern at Jerseyville
 DESCRIPTION:Forecast: Piasa Southwestern 90% to win\, by about 19 (projecte
- d Jerseyville 40\, Piasa Southwestern 60). Ratings through Dec. 23. https:
+ d Jerseyville 40\, Piasa Southwestern 60). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-piasa-southw
  estern-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-pia
@@ -215,7 +215,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-waterloo-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Waterloo at Jerseyville
@@ -228,12 +228,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-18-cahokia-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Cahokia at Jerseyville
-DESCRIPTION:Forecast: Cahokia 91% to win\, by about 20 (projected Jerseyvil
- le 45\, Cahokia 65). Ratings through Dec. 23. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Cahokia 93% to win\, by about 22 (projected Jerseyvil
+ le 43\, Cahokia 66). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-18-cahokia-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-18-cah
  okia-at-jerseyville
@@ -241,12 +241,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-20-o-fallon-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:O'Fallon at Jerseyville
-DESCRIPTION:Forecast: O'Fallon 95% to win\, by about 25 (projected Jerseyvi
- lle 44\, O'Fallon 69). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: O'Fallon 95% to win\, by about 26 (projected Jerseyvi
+ lle 44\, O'Fallon 69). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-20-o-fallon-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-20-o-f
  allon-at-jerseyville
@@ -254,12 +254,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-jacksonville-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Jacksonville at Jerseyville
-DESCRIPTION:Forecast: Jacksonville 79% to win\, by about 12 (projected Jers
- eyville 48\, Jacksonville 60). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Jacksonville 83% to win\, by about 14 (projected Jers
+ eyville 46\, Jacksonville 60). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-22-jacksonville-at-jerseyvi
  lle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-jac
@@ -268,7 +268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-jerseyville-at-breese-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Jerseyville at Breese Central
@@ -282,12 +282,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-pittsfield-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Pittsfield at Jerseyville
-DESCRIPTION:Forecast: Pittsfield 64% to win\, by about 5 (projected Jerseyv
- ille 51\, Pittsfield 56). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Pittsfield 59% to win\, by about 3 (projected Jerseyv
+ ille 50\, Pittsfield 54). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-30-pittsfield-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-pit
  tsfield-at-jerseyville
@@ -295,7 +295,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-centralia-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Centralia at Jerseyville
@@ -308,12 +308,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-jerseyville-at-columbia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Jerseyville at Columbia
-DESCRIPTION:Forecast: Columbia 81% to win\, by about 13 (projected Columbia
-  62\, Jerseyville 49). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: Columbia 83% to win\, by about 14 (projected Columbia
+  62\, Jerseyville 49). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-05-jerseyville-at-columbia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-jer
  seyville-at-columbia
@@ -321,7 +321,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-carrollton-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Carrollton at Jerseyville
@@ -334,12 +334,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-civic-memorial-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Civic Memorial at Jerseyville
 DESCRIPTION:Forecast: Civic Memorial 82% to win\, by about 13 (projected Je
- rseyville 46\, Civic Memorial 59). Ratings through Dec. 23. https://aaronn
+ rseyville 45\, Civic Memorial 59). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-12-civic-memorial-at-je
  rseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-civ
@@ -349,12 +349,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-jerseyville-at-glen-carbon-father-mcgivney@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Jerseyville at Glen Carbon Father McGivney
-DESCRIPTION:Forecast: Jerseyville 54% to win\, by about 1 (projected Glen C
- arbon Father McGivney 53\, Jerseyville 55). Ratings through Dec. 23. https
+DESCRIPTION:Forecast: Jerseyville 54% to win\, by about 2 (projected Glen C
+ arbon Father McGivney 53\, Jerseyville 55). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-jerseyville
  -at-glen-carbon-father-mcgivney
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-jer
@@ -363,12 +363,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-jerseyville-at-jacksonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Jerseyville at Jacksonville
-DESCRIPTION:Forecast: Jacksonville 83% to win\, by about 14 (projected Jack
- sonville 61\, Jerseyville 47). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Jacksonville 86% to win\, by about 16 (projected Jack
+ sonville 61\, Jerseyville 45). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-16-jerseyville-at-jacksonvi
  lle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-jer
@@ -377,12 +377,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-jerseyville-at-freeburg@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Jerseyville at Freeburg
-DESCRIPTION:Forecast: Freeburg 89% to win\, by about 18 (projected Freeburg
-  60\, Jerseyville 41). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: Freeburg 90% to win\, by about 19 (projected Freeburg
+  60\, Jerseyville 41). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-19-jerseyville-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-jer
  seyville-at-freeburg

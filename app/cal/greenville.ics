@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-nokomis-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Greenville 51\, Nokomis 38
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-greenville-at-carlyle@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Carlyle 66\, Greenville 54
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-greenville-at-woodlawn@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Woodlawn 63\, Greenville 54
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-hillsboro-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Greenville 56\, Hillsboro 41
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-greenville-at-okawville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Okawville 52\, Greenville 43
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-carlinville-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Greenville 70\, Carlinville 26
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-greenville-at-wesclin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Wesclin 82\, Greenville 45
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-salem-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Salem 71\, Greenville 60
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-hillsboro-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Greenville 75\, Hillsboro 50
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-highland-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261219T163000
 DTEND;TZID=America/Chicago:20261219T173030
 SUMMARY:Final: Highland 73\, Greenville 66
@@ -146,12 +146,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-greenville-at-altamont@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Greenville vs. Altamont
 DESCRIPTION:Forecast: Altamont 72% to win\, by about 8 (projected Altamont 
- 59\, Greenville 51). Ratings through Dec. 23. https://aaronneallucas.githu
+ 59\, Greenville 51). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2026-12-26-greenville-at-altamont
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-gre
  enville-at-altamont
@@ -159,12 +159,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-shelbyville-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Shelbyville vs. Greenville
-DESCRIPTION:Forecast: Shelbyville 58% to win\, by about 3 (projected Greenv
- ille 56\, Shelbyville 59). Ratings through Dec. 23. https://aaronneallucas
+DESCRIPTION:Forecast: Shelbyville 57% to win\, by about 2 (projected Greenv
+ ille 57\, Shelbyville 59). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2026-12-28-shelbyville-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-she
  lbyville-at-greenville
@@ -172,12 +172,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-greenville-at-nokomis@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Greenville vs. Nokomis
-DESCRIPTION:Forecast: Greenville 73% to win\, by about 9 (projected Nokomis
-  50\, Greenville 59). Ratings through Dec. 23. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Greenville 73% to win\, by about 8 (projected Nokomis
+  50\, Greenville 58). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2026-12-28-greenville-at-nokomis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-gre
  enville-at-nokomis
@@ -185,12 +185,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-pana-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Pana vs. Greenville
-DESCRIPTION:Forecast: Greenville 56% to win\, by about 2 (projected Greenvi
- lle 57\, Pana 54). Ratings through Dec. 23. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Greenville 55% to win\, by about 2 (projected Greenvi
+ lle 56\, Pana 55). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2026-12-29-pana-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-pan
  a-at-greenville
@@ -198,12 +198,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-lovejoy-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Lovejoy at Greenville
-DESCRIPTION:Forecast: Greenville 94% to win\, by about 24 (projected Greenv
- ille 67\, Lovejoy 42). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: Greenville 95% to win\, by about 25 (projected Greenv
+ ille 68\, Lovejoy 42). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-05-lovejoy-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-lov
  ejoy-at-greenville
@@ -211,12 +211,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-pana-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Pana at Greenville
-DESCRIPTION:Forecast: Greenville 59% to win\, by about 3 (projected Greenvi
- lle 57\, Pana 54). Ratings through Dec. 23. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Greenville 58% to win\, by about 3 (projected Greenvi
+ lle 57\, Pana 54). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-08-pana-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-pan
  a-at-greenville
@@ -224,12 +224,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-greenville-at-nashville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Greenville at Nashville
 DESCRIPTION:Forecast: Nashville 95% to win\, by about 26 (projected Nashvil
- le 70\, Greenville 44). Ratings through Dec. 23. https://aaronneallucas.gi
+ le 70\, Greenville 44). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-12-greenville-at-nashville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-gre
  enville-at-nashville
@@ -237,12 +237,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-greenville-at-carlyle@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Greenville at Carlyle
-DESCRIPTION:Forecast: Greenville 51% to win\, by about 0 (projected Carlyle
-  56\, Greenville 57). Ratings through Dec. 23. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Greenville 52% to win\, by about 1 (projected Carlyle
+  56\, Greenville 57). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-26-greenville-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-gre
  enville-at-carlyle
@@ -250,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-greenville-at-gillespie@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Greenville at Gillespie
@@ -263,12 +263,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-vandalia-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Vandalia at Greenville
 DESCRIPTION:Forecast: Vandalia 68% to win\, by about 7 (projected Greenvill
- e 54\, Vandalia 60). Ratings through Dec. 23. https://aaronneallucas.githu
+ e 54\, Vandalia 60). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-02-vandalia-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-van
  dalia-at-greenville
@@ -276,7 +276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-greenville-at-staunton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Greenville at Staunton
@@ -289,12 +289,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-litchfield-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Litchfield at Greenville
-DESCRIPTION:Forecast: Greenville 79% to win\, by about 12 (projected Greenv
- ille 61\, Litchfield 49). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Greenville 79% to win\, by about 11 (projected Greenv
+ ille 61\, Litchfield 49). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-12-litchfield-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-lit
  chfield-at-greenville
@@ -302,12 +302,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-greenville-at-north-mac@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Greenville at North Mac
-DESCRIPTION:Forecast: Greenville 63% to win\, by about 5 (projected North M
- ac 55\, Greenville 60). Ratings through Dec. 23. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Greenville 59% to win\, by about 3 (projected North M
+ ac 56\, Greenville 59). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-16-greenville-at-north-mac
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-gre
  enville-at-north-mac
@@ -315,12 +315,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-piasa-southwestern-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Piasa Southwestern at Greenville
-DESCRIPTION:Forecast: Piasa Southwestern 68% to win\, by about 6 (projected
-  Greenville 49\, Piasa Southwestern 55). Ratings through Dec. 23. https://
+DESCRIPTION:Forecast: Piasa Southwestern 68% to win\, by about 7 (projected
+  Greenville 49\, Piasa Southwestern 55). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-piasa-southwes
  tern-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-pia

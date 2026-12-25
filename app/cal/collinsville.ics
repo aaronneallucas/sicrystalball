@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-st-louis-mo-rittenour-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Collinsville 53\, St. Louis (MO.) Rittenour 36
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-collinsville-at-jennings-mo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Jennings (MO.) 69\, Collinsville 64
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-collinsville-at-st-louis-mo-miller-career-academy@sicry
  stalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: St. Louis (MO.) Miller Career Academy 74\, Collinsville 47
@@ -65,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-st-louis-mo-sumner-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Collinsville 78\, St. Louis (MO.) Sumner 35
@@ -78,7 +78,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-rochester-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Collinsville 61\, Rochester 55
@@ -90,7 +90,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-collinsville-at-belleville-west@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Belleville West 60\, Collinsville 28
@@ -102,7 +102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-collinsville-at-mascoutah@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Mascoutah 57\, Collinsville 44
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-collinsville-at-east-st-louis@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: East St. Louis 94\, Collinsville 66
@@ -126,7 +126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-teutopolis-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261212T140000
 DTEND;TZID=America/Chicago:20261212T150030
 SUMMARY:Final: Collinsville 55\, Teutopolis 52 (OT)
@@ -138,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-granite-city-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Granite City 64\, Collinsville 45
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-carbondale-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Carbondale at Collinsville
@@ -163,12 +163,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-collinsville-at-o-fallon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Collinsville at O'Fallon
-DESCRIPTION:Forecast: O'Fallon 84% to win\, by about 14 (projected O'Fallon
-  66\, Collinsville 51). Ratings through Dec. 23. https://aaronneallucas.gi
+DESCRIPTION:Forecast: O'Fallon 85% to win\, by about 15 (projected O'Fallon
+  66\, Collinsville 51). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-08-collinsville-at-o-fallon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-col
  linsville-at-o-fallon
@@ -176,12 +176,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-alton-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Alton at Collinsville
-DESCRIPTION:Forecast: Alton 56% to win\, by about 2 (projected Collinsville
-  60\, Alton 62). Ratings through Dec. 23. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Alton 58% to win\, by about 3 (projected Collinsville
+  59\, Alton 62). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-12-alton-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-alt
  on-at-collinsville
@@ -189,12 +189,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-belleville-east-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Belleville East at Collinsville
-DESCRIPTION:Forecast: Belleville East 62% to win\, by about 4 (projected Co
- llinsville 55\, Belleville East 59). Ratings through Dec. 23. https://aaro
+DESCRIPTION:Forecast: Belleville East 56% to win\, by about 2 (projected Co
+ llinsville 56\, Belleville East 58). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-01-15-belleville-east-at
  -collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-bel
@@ -203,12 +203,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-collinsville-at-centralia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Collinsville at Centralia
-DESCRIPTION:Forecast: Centralia 98% to win\, by about 32 (projected Central
- ia 71\, Collinsville 39). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Centralia 98% to win\, by about 33 (projected Central
+ ia 71\, Collinsville 38). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-16-collinsville-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-col
  linsville-at-centralia
@@ -217,13 +217,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-edwardsville-metro-east-lutheran-at-collinsville@sicrys
  talball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Edwardsville Metro-East Lutheran at Collinsville
 DESCRIPTION:Forecast: Collinsville 97% to win\, by about 30 (projected Coll
  insville 72\, Edwardsville Metro-East Lutheran 42). Ratings through Dec. 2
- 3. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
+ 2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
  ardsville-metro-east-lutheran-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-edw
  ardsville-metro-east-lutheran-at-collinsville
@@ -231,12 +231,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-collinsville-at-triad@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Collinsville at Triad
 DESCRIPTION:Forecast: Triad 69% to win\, by about 7 (projected Triad 57\, C
- ollinsville 50). Ratings through Dec. 23. https://aaronneallucas.github.io
+ ollinsville 50). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-01-29-collinsville-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-col
  linsville-at-triad
@@ -244,12 +244,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-belleville-althoff-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Belleville Althoff at Collinsville
 DESCRIPTION:Forecast: Belleville Althoff 83% to win\, by about 14 (projecte
- d Collinsville 50\, Belleville Althoff 63). Ratings through Dec. 23. https
+ d Collinsville 49\, Belleville Althoff 63). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-belleville-
  althoff-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-bel
@@ -258,12 +258,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-mascoutah-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Mascoutah at Collinsville
-DESCRIPTION:Forecast: Mascoutah 81% to win\, by about 12 (projected Collins
- ville 53\, Mascoutah 65). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Mascoutah 82% to win\, by about 13 (projected Collins
+ ville 52\, Mascoutah 65). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-05-mascoutah-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mas
  coutah-at-collinsville
@@ -271,12 +271,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-collinsville-at-granite-city@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Collinsville at Granite City
 DESCRIPTION:Forecast: Granite City 86% to win\, by about 16 (projected Gran
- ite City 66\, Collinsville 51). Ratings through Dec. 23. https://aaronneal
+ ite City 66\, Collinsville 50). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-09-collinsville-at-granite
  -city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-col
@@ -285,12 +285,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-collinsville-at-alton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Collinsville at Alton
-DESCRIPTION:Forecast: Alton 62% to win\, by about 4 (projected Alton 63\, C
- ollinsville 59). Ratings through Dec. 23. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Alton 64% to win\, by about 5 (projected Alton 63\, C
+ ollinsville 58). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-12-collinsville-at-alton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-col
  linsville-at-alton
@@ -298,12 +298,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-triad-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Triad at Collinsville
-DESCRIPTION:Forecast: Triad 63% to win\, by about 5 (projected Collinsville
-  51\, Triad 56). Ratings through Dec. 23. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Triad 64% to win\, by about 5 (projected Collinsville
+  51\, Triad 56). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-16-triad-at-collinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-tri
  ad-at-collinsville
@@ -311,12 +311,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-collinsville-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Collinsville at Edwardsville
-DESCRIPTION:Forecast: Edwardsville 96% to win\, by about 28 (projected Edwa
- rdsville 68\, Collinsville 40). Ratings through Dec. 23. https://aaronneal
+DESCRIPTION:Forecast: Edwardsville 97% to win\, by about 29 (projected Edwa
+ rdsville 68\, Collinsville 39). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-19-collinsville-at-edwards
  ville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-col

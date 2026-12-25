@@ -25,81 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-rockford-christian-at-sterling-newman@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Sterling Newman 92\, Rockford Christian 40
-DESCRIPTION:Rockford Christian at Sterling Newman https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-11-24-rockford-christian-at-sterling-
- newman
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-roc
- kford-christian-at-sterling-newman
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-north-boone-at-sterling-newman@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Sterling Newman 62\, North Boone 43
-DESCRIPTION:North Boone at Sterling Newman https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-11-27-north-boone-at-sterling-newman
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-nor
- th-boone-at-sterling-newman
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-sterling-newman-at-marengo@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Marengo 63\, Sterling Newman 61
-DESCRIPTION:Sterling Newman vs. Marengo https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-11-28-sterling-newman-at-marengo
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ste
- rling-newman-at-marengo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-02-bureau-valley-at-sterling-newman@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Final: Sterling Newman 63\, Bureau Valley 52
-DESCRIPTION:Bureau Valley at Sterling Newman https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-12-02-bureau-valley-at-sterling-newman
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-bur
- eau-valley-at-sterling-newman
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-sterling-newman-at-mendota@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Mendota 64\, Sterling Newman 60
-DESCRIPTION:Sterling Newman at Mendota https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-04-sterling-newman-at-mendota
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ste
- rling-newman-at-mendota
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-eastland-at-sterling-newman@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Sterling Newman 64\, Eastland 53
-DESCRIPTION:Eastland at Sterling Newman https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-08-eastland-at-sterling-newman
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-eas
- tland-at-sterling-newman
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-knoxville-at-sterling-newman@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Knoxville vs. Sterling Newman
@@ -113,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-sterling-newman-at-forreston@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Sterling Newman vs. Forreston

@@ -25,69 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-springfield-southeast-at-peoria@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Peoria 61\, Springfield Southeast 51
-DESCRIPTION:Springfield Southeast at Peoria https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-11-24-springfield-southeast-at-peoria
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-spr
- ingfield-southeast-at-peoria
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-champaign-school-unclear-at-peoria@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Peoria 69\, Champaign (school unclear) 62
-DESCRIPTION:Champaign (school unclear) at Peoria https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-11-27-champaign-school-unclear-at-peor
- ia
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-cha
- mpaign-school-unclear-at-peoria
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-bloomington-at-peoria@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Peoria 68\, Bloomington 63
-DESCRIPTION:Bloomington at Peoria https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-04-bloomington-at-peoria
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-blo
- omington-at-peoria
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-peoria-at-chicago-leo@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Chicago Leo 60\, Peoria 59
-DESCRIPTION:Peoria vs. Chicago Leo https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-12-05-peoria-at-chicago-leo
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-peo
- ria-at-chicago-leo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-morton-at-peoria@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Peoria 54\, Morton 46
-DESCRIPTION:Morton at Peoria https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-08-morton-at-peoria
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-mor
- ton-at-peoria
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-12-east-st-louis-at-peoria@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Peoria 75\, East St. Louis 70
@@ -99,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-harlem-at-peoria@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Harlem vs. Peoria

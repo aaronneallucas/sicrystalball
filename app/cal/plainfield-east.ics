@@ -25,145 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-plainfield-east-at-st-charles-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: St. Charles North 66\, Plainfield East 59
-DESCRIPTION:Plainfield East vs. St. Charles North https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-11-23-plainfield-east-at-st-charles-n
- orth
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pla
- infield-east-at-st-charles-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-plainfield-east-at-wheaton-academy@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Wheaton Academy 67\, Plainfield East 56
-DESCRIPTION:Plainfield East vs. Wheaton Academy https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-11-24-plainfield-east-at-wheaton-academy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-pla
- infield-east-at-wheaton-academy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-east-aurora-at-plainfield-east@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Plainfield East 69\, East Aurora 55
-DESCRIPTION:East Aurora vs. Plainfield East https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-11-27-east-aurora-at-plainfield-east
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-eas
- t-aurora-at-plainfield-east
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-plainfield-east-at-plainfield-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Plainfield North 56\, Plainfield East 55
-DESCRIPTION:Plainfield East at Plainfield North https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-01-plainfield-east-at-plainfield-nor
- th
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-pla
- infield-east-at-plainfield-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-plainfield-east-at-romeoville@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Romeoville 77\, Plainfield East 61
-DESCRIPTION:Plainfield East at Romeoville https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-04-plainfield-east-at-romeoville
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pla
- infield-east-at-romeoville
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-joliet-west-at-plainfield-east@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Plainfield East 62\, Joliet West 46
-DESCRIPTION:Joliet West at Plainfield East https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-08-joliet-west-at-plainfield-east
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-jol
- iet-west-at-plainfield-east
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-10-plainfield-south-at-plainfield-east@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Final: Plainfield East 76\, Plainfield South 56
-DESCRIPTION:Plainfield South at Plainfield East https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-10-plainfield-south-at-plainfield-ea
- st
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-pla
- infield-south-at-plainfield-east
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-11-plainfield-east-at-chicago-curie@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: Chicago Curie 82\, Plainfield East 54
-DESCRIPTION:Plainfield East vs. Chicago Curie https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-11-plainfield-east-at-chicago-curie
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-pla
- infield-east-at-chicago-curie
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-plainfield-east-at-plainfield-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: Plainfield Central 56\, Plainfield East 46
-DESCRIPTION:Plainfield East at Plainfield Central https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-12-18-plainfield-east-at-plainfield-c
- entral
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-pla
- infield-east-at-plainfield-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-21-chicago-lane-at-plainfield-east@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Final: Plainfield East 65\, Chicago Lane 57
-DESCRIPTION:Chicago Lane vs. Plainfield East https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-12-21-chicago-lane-at-plainfield-east
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-chi
- cago-lane-at-plainfield-east
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-23-plainfield-east-at-waubonsie-valley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Final: Waubonsie Valley 56\, Plainfield East 40
-DESCRIPTION:Plainfield East vs. Waubonsie Valley https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-23-plainfield-east-at-waubonsie-val
- ley
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-pla
- infield-east-at-waubonsie-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-maine-south-at-plainfield-east@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Maine South vs. Plainfield East
@@ -177,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-plainfield-east-at-lincoln-way-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Plainfield East vs. Lincoln-Way Central

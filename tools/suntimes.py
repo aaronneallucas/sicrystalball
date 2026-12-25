@@ -1,5 +1,6 @@
 """Turn a pasted Chicago Sun-Times scores page into a score file.
-usage: python3 tools/suntimes.py PASTE DATE(YYYY-MM-DD) scores/pMMDDYYYY_suntimes.txt  (run build_data.py first)
+usage: python3 tools/suntimes.py PASTE DATE(YYYY-MM-DD) archive/suntimes/scores/pMMDDYYYY_suntimes.txt  (run build_data.py first)
+Sun-Times scores are archived, not used on the site, until we have complete statewide data (decided Dec. 24, 2026).
 Prints games already in our data (skipped), conflicts (Sun-Times wins: fix the old line), skipped lines and new names."""
 import json, re, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -68,7 +69,7 @@ def near(a, b):
 SC = re.compile(r"^(.+?) (\d+), (.+?) (\d+)((?:, ?\(?\d?OT\)?|, ?title)*)$")
 import glob
 EARLIER = {}
-for f in glob.glob(ROOT + '/scores/p*_suntimes.txt'):
+for f in glob.glob(ROOT + '/archive/suntimes/scores/p*_suntimes.txt'):
     if f.endswith(OUT.split('/')[-1]): continue
     for l in open(f): EARLIER.setdefault(l.strip().replace(" (OT)", ""), f.split('/')[-1][1:9])
 lines = open(PASTE).read().splitlines()
@@ -122,8 +123,8 @@ for raw in lines[start:]:
 flush(); out += loose
 open(OUT, "w").write("\n".join(out) + "\n")
 import os
-os.makedirs(ROOT + '/conf/suntimes_leagues', exist_ok=True)
-json.dump(LEAGUE_GAMES, open(f'{ROOT}/conf/suntimes_leagues/{DATE}.json', 'w'))
+os.makedirs(ROOT + '/archive/suntimes/leagues/by_date', exist_ok=True)
+json.dump(LEAGUE_GAMES, open(f'{ROOT}/archive/suntimes/leagues/by_date/{DATE}.json', 'w'))
 print(f"{sum(1 for l in out if SC.match(l.replace(' (OT)', '')))} new games written")
 print("already in our data:", len(dup))
 for c in conf: print(f"CONFLICT  Sun-Times {c[0]} {c[1]}, {c[2]} {c[3]}  | ours {c[4]}-{c[5]} on {c[6]}")

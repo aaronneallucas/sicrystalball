@@ -25,83 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-01-clifton-central-at-gardner-south-wilmington@sicrystalba
- ll
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Gardner-South Wilmington 50\, Clifton Central 46
-DESCRIPTION:Clifton Central at Gardner-South Wilmington https://aaronneallu
- cas.github.io/sicrystalball/app/#game-2026-12-01-clifton-central-at-gardne
- r-south-wilmington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cli
- fton-central-at-gardner-south-wilmington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-illinois-lutheran-at-clifton-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Clifton Central 66\, Illinois Lutheran 22
-DESCRIPTION:Illinois Lutheran at Clifton Central https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-04-illinois-lutheran-at-clifton-cen
- tral
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ill
- inois-lutheran-at-clifton-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-clifton-central-at-hoopeston-area@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Hoopeston Area 56\, Clifton Central 54
-DESCRIPTION:Clifton Central at Hoopeston Area https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-05-clifton-central-at-hoopeston-area
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-cli
- fton-central-at-hoopeston-area
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-momence-at-clifton-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Clifton Central 71\, Momence 35
-DESCRIPTION:Momence at Clifton Central https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-15-momence-at-clifton-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-mom
- ence-at-clifton-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-19-herscher-at-clifton-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Final: Clifton Central 72\, Herscher 44
-DESCRIPTION:Herscher vs. Clifton Central https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-19-herscher-at-clifton-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-her
- scher-at-clifton-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-22-bishop-mcnamara-at-clifton-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Final: Clifton Central 73\, Bishop McNamara 70
-DESCRIPTION:Bishop McNamara vs. Clifton Central https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-22-bishop-mcnamara-at-clifton-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-bis
- hop-mcnamara-at-clifton-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-clifton-central-at-manteno@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Clifton Central vs. Manteno
@@ -115,12 +40,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-13-clifton-central-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Clifton Central at St. Joseph-Ogden
-DESCRIPTION:Forecast: St. Joseph-Ogden 84% to win\, by about 14 (projected 
- St. Joseph-Ogden 64\, Clifton Central 50). Ratings through Dec. 23. https:
+DESCRIPTION:Forecast: St. Joseph-Ogden 97% to win\, by about 32 (projected 
+ St. Joseph-Ogden 71\, Clifton Central 40). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-clifton-cent
  ral-at-st-joseph-ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-cli

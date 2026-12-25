@@ -25,44 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-morrison-at-oregon@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Oregon 70\, Morrison 30
-DESCRIPTION:Morrison at Oregon https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-11-23-morrison-at-oregon
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-mor
- rison-at-oregon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-morrison-at-south-beloit@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: South Beloit 85\, Morrison 54
-DESCRIPTION:Morrison at South Beloit https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-11-27-morrison-at-south-beloit
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mor
- rison-at-south-beloit
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-morrison-at-indian-creek@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Indian Creek 74\, Morrison 38
-DESCRIPTION:Morrison vs. Indian Creek https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-11-28-morrison-at-indian-creek
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mor
- rison-at-indian-creek
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-morrison-at-kewanee@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Morrison vs. Kewanee
@@ -75,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-galena-at-morrison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Galena vs. Morrison

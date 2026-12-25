@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2027-01-29-vincennes-in-rivet-at-red-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Vincennes (IN.) Rivet at Red Hill
-DESCRIPTION:Forecast: Red Hill 81% to win\, by about 13 (projected Red Hill
-  62\, Vincennes (IN.) Rivet 49). Ratings through Dec. 23. https://aaronnea
+DESCRIPTION:Forecast: Red Hill 78% to win\, by about 11 (projected Red Hill
+  60\, Vincennes (IN.) Rivet 49). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-29-vincennes-in-rivet-at-
  red-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-vin

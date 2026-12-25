@@ -25,69 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-stark-county-at-peoria-heights@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Peoria Heights 87\, Stark County 40
-DESCRIPTION:Stark County at Peoria Heights https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-11-24-stark-county-at-peoria-heights
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-sta
- rk-county-at-peoria-heights
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-brimfield-at-peoria-heights@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Peoria Heights 64\, Brimfield 58
-DESCRIPTION:Brimfield at Peoria Heights https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-11-27-brimfield-at-peoria-heights
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bri
- mfield-at-peoria-heights
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-astoria-south-fulton-at-peoria-heights@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Peoria Heights 93\, Astoria (South Fulton) 62
-DESCRIPTION:Astoria (South Fulton) at Peoria Heights https://aaronneallucas
- .github.io/sicrystalball/app/#game-2026-12-01-astoria-south-fulton-at-peor
- ia-heights
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-ast
- oria-south-fulton-at-peoria-heights
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-princeville-at-peoria-heights@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Peoria Heights 81\, Princeville 41
-DESCRIPTION:Princeville at Peoria Heights https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-04-princeville-at-peoria-heights
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pri
- nceville-at-peoria-heights
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-peoria-heights-at-east-dubuque@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: East Dubuque 76\, Peoria Heights 71
-DESCRIPTION:Peoria Heights at East Dubuque https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-05-peoria-heights-at-east-dubuque
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-peo
- ria-heights-at-east-dubuque
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-bushnell-prairie-city-at-peoria-heights@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Bushnell-Prairie City vs. Peoria Heights

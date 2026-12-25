@@ -25,32 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-pittsfield-at-camp-point-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Camp Point Central 65\, Pittsfield 57
-DESCRIPTION:Pittsfield at Camp Point Central https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-11-23-pittsfield-at-camp-point-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pit
- tsfield-at-camp-point-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-southeastern-at-pittsfield@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Pittsfield 58\, Southeastern 53
-DESCRIPTION:Southeastern at Pittsfield https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-04-southeastern-at-pittsfield
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-sou
- theastern-at-pittsfield
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-12-pittsfield-at-pinckneyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261212T153000
 DTEND;TZID=America/Chicago:20261212T163030
 SUMMARY:Final: Pinckneyville 53\, Pittsfield 38
@@ -62,12 +38,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-pittsfield-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Pittsfield at Jerseyville
-DESCRIPTION:Forecast: Pittsfield 64% to win\, by about 5 (projected Jerseyv
- ille 51\, Pittsfield 56). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Pittsfield 59% to win\, by about 3 (projected Jerseyv
+ ille 50\, Pittsfield 54). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-30-pittsfield-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-pit
  tsfield-at-jerseyville
@@ -75,12 +51,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-pittsfield-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Pittsfield at Hardin Calhoun
-DESCRIPTION:Forecast: Hardin Calhoun 92% to win\, by about 21 (projected Ha
- rdin Calhoun 64\, Pittsfield 43). Ratings through Dec. 23. https://aaronne
+DESCRIPTION:Forecast: Hardin Calhoun 94% to win\, by about 23 (projected Ha
+ rdin Calhoun 64\, Pittsfield 40). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-16-pittsfield-at-hardin-
  calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-pit

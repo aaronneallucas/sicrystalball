@@ -25,75 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-chicago-north-grand-at-chicago-north-lawndale@sicrystal
- ball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Chicago North Lawndale 57\, Chicago North Grand 48
-DESCRIPTION:Chicago North Grand vs. Chicago North Lawndale https://aaronnea
- llucas.github.io/sicrystalball/app/#game-2026-11-23-chicago-north-grand-at
- -chicago-north-lawndale
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
- cago-north-grand-at-chicago-north-lawndale
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-chicago-mather-at-chicago-north-lawndale@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Chicago North Lawndale 70\, Chicago Mather 36
-DESCRIPTION:Chicago Mather vs. Chicago North Lawndale https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2026-11-24-chicago-mather-at-chicago-n
- orth-lawndale
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
- cago-mather-at-chicago-north-lawndale
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-chicago-mansueto-at-chicago-north-lawndale@sicrystalbal
- l
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Chicago North Lawndale 72\, Chicago Mansueto 40
-DESCRIPTION:Chicago Mansueto at Chicago North Lawndale https://aaronnealluc
- as.github.io/sicrystalball/app/#game-2026-12-07-chicago-mansueto-at-chicag
- o-north-lawndale
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-chi
- cago-mansueto-at-chicago-north-lawndale
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-10-chicago-north-lawndale-at-chicago-crane@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Final: Chicago Crane 85\, Chicago North Lawndale 55
-DESCRIPTION:Chicago North Lawndale at Chicago Crane https://aaronneallucas.
- github.io/sicrystalball/app/#game-2026-12-10-chicago-north-lawndale-at-chi
- cago-crane
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
- cago-north-lawndale-at-chicago-crane
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-chicago-north-lawndale-at-chicago-curie@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Chicago Curie 78\, Chicago North Lawndale 43
-DESCRIPTION:Chicago North Lawndale at Chicago Curie https://aaronneallucas.
- github.io/sicrystalball/app/#game-2026-12-15-chicago-north-lawndale-at-chi
- cago-curie
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
- cago-north-lawndale-at-chicago-curie
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-pecatonica-at-chicago-north-lawndale@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Pecatonica vs. Chicago North Lawndale

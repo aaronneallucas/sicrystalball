@@ -25,56 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-pearl-city-at-galena@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Galena 53\, Pearl City 49
-DESCRIPTION:Pearl City at Galena https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-11-23-pearl-city-at-galena
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pea
- rl-city-at-galena
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-cuba-city-wi-at-galena@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Galena 62\, Cuba City (WI.) 48
-DESCRIPTION:Cuba City (WI.) at Galena https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-01-cuba-city-wi-at-galena
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-cub
- a-city-wi-at-galena
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-03-galena-at-platteville-wi@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Final: Platteville (WI.) 70\, Galena 50
-DESCRIPTION:Galena at Platteville (WI.) https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-03-galena-at-platteville-wi
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-gal
- ena-at-platteville-wi
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-fulton-at-galena@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Galena 54\, Fulton 29
-DESCRIPTION:Fulton at Galena https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-08-fulton-at-galena
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ful
- ton-at-galena
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-galena-at-morrison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Galena vs. Morrison
@@ -87,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-kewanee-at-galena@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Kewanee vs. Galena

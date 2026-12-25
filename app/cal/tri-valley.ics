@@ -25,32 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-04-prairie-central-at-tri-valley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Tri-Valley 63\, Prairie Central 32
-DESCRIPTION:Prairie Central at Tri-Valley https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-04-prairie-central-at-tri-valley
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pra
- irie-central-at-tri-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-tri-valley-at-bloomington@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Bloomington 58\, Tri-Valley 55
-DESCRIPTION:Tri-Valley at Bloomington https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-07-tri-valley-at-bloomington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-tri
- -valley-at-bloomington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-rockford-lutheran-at-tri-valley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Rockford Lutheran vs. Tri-Valley
@@ -64,13 +40,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-tri-valley-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Tri-Valley at Tolono Unity
-DESCRIPTION:Forecast: Tri-Valley 89% to win\, by about 18 (projected Tolono
-  Unity 45\, Tri-Valley 63). Ratings through Dec. 23. https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2027-01-05-tri-valley-at-tolono-unity
+DESCRIPTION:Forecast: Tolono Unity 54% to win\, by about 2 (projected Tolon
+ o Unity 55\, Tri-Valley 53). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-05-tri-valley-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-tri
  -valley-at-tolono-unity
 TRANSP:TRANSPARENT

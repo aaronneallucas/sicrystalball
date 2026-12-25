@@ -25,68 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-princeton-at-ottawa@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Ottawa 80\, Princeton 59
-DESCRIPTION:Princeton at Ottawa https://aaronneallucas.github.io/sicrystalb
- all/app/#game-2026-11-23-princeton-at-ottawa
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pri
- nceton-at-ottawa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-streator-at-princeton@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Princeton 57\, Streator 50
-DESCRIPTION:Streator vs. Princeton https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-11-24-streator-at-princeton
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-str
- eator-at-princeton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-princeton-at-oak-forest@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Oak Forest 79\, Princeton 56
-DESCRIPTION:Princeton vs. Oak Forest https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-11-27-princeton-at-oak-forest
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-pri
- nceton-at-oak-forest
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-princeton-at-lasalle-peru@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: LaSalle-Peru 66\, Princeton 40
-DESCRIPTION:Princeton vs. LaSalle-Peru https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-11-28-princeton-at-lasalle-peru
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-pri
- nceton-at-lasalle-peru
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-princeton-at-seneca@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Seneca 73\, Princeton 54
-DESCRIPTION:Princeton at Seneca https://aaronneallucas.github.io/sicrystalb
- all/app/#game-2026-12-01-princeton-at-seneca
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-pri
- nceton-at-seneca
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-princeton-at-lexington@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Princeton vs. Lexington

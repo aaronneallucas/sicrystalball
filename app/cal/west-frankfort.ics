@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-30-west-frankfort-at-wayne-city@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Wayne City 70\, West Frankfort 69
@@ -39,7 +39,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-west-frankfort-at-norris-city-omaha-enfield@sicrystalba
  ll
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Norris City-Omaha-Enfield 86\, West Frankfort 58
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-west-frankfort-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: West Frankfort 45\, Hamilton County 39
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-west-frankfort-at-edwards-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Edwards County 80\, West Frankfort 75 (OT)
@@ -76,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-gallatin-county-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: West Frankfort 55\, Gallatin County 43
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-christopher-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: West Frankfort 50\, Christopher 16
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-pinckneyville-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: West Frankfort 59\, Pinckneyville 56
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-harrisburg-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: West Frankfort 56\, Harrisburg 47
@@ -124,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-west-frankfort-at-goreville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Goreville 64\, West Frankfort 39
@@ -136,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-west-frankfort-at-nashville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Nashville 64\, West Frankfort 43
@@ -149,13 +149,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-west-frankfort-at-norris-city-omaha-enfield@sicrystalba
  ll
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:West Frankfort vs. Norris City-Omaha-Enfield
-DESCRIPTION:Forecast: Norris City-Omaha-Enfield 68% to win\, by about 7 (pr
- ojected Norris City-Omaha-Enfield 60\, West Frankfort 53). Ratings through
-  Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield 64% to win\, by about 5 (pr
+ ojected Norris City-Omaha-Enfield 59\, West Frankfort 53). Ratings through
+  Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12
  -26-west-frankfort-at-norris-city-omaha-enfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-wes
  t-frankfort-at-norris-city-omaha-enfield
@@ -163,12 +163,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-west-frankfort-at-du-quoin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:West Frankfort at Du Quoin
 DESCRIPTION:Forecast: Du Quoin 74% to win\, by about 9 (projected Du Quoin 
- 63\, West Frankfort 54). Ratings through Dec. 23. https://aaronneallucas.g
+ 63\, West Frankfort 54). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-05-west-frankfort-at-du-quoin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-wes
  t-frankfort-at-du-quoin
@@ -176,12 +176,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-benton-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Benton at West Frankfort
 DESCRIPTION:Forecast: Benton 72% to win\, by about 8 (projected West Frankf
- ort 51\, Benton 59). Ratings through Dec. 23. https://aaronneallucas.githu
+ ort 51\, Benton 59). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-08-benton-at-west-frankfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ben
  ton-at-west-frankfort
@@ -189,12 +189,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-11-murphysboro-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Murphysboro at West Frankfort
 DESCRIPTION:Forecast: Murphysboro 87% to win\, by about 16 (projected West 
- Frankfort 47\, Murphysboro 64). Ratings through Dec. 23. https://aaronneal
+ Frankfort 47\, Murphysboro 64). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-11-murphysboro-at-west-fra
  nkfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-mur
@@ -203,7 +203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-west-frankfort-at-eldorado@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:West Frankfort at Eldorado
@@ -217,12 +217,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-west-frankfort-at-anna-jonesboro@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:West Frankfort at Anna-Jonesboro
 DESCRIPTION:Forecast: Anna-Jonesboro 58% to win\, by about 3 (projected Ann
- a-Jonesboro 57\, West Frankfort 54). Ratings through Dec. 23. https://aaro
+ a-Jonesboro 57\, West Frankfort 54). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-01-15-west-frankfort-at-
  anna-jonesboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wes
@@ -231,12 +231,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-23-herrin-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Herrin at West Frankfort
 DESCRIPTION:Forecast: Herrin 86% to win\, by about 16 (projected West Frank
- fort 49\, Herrin 65). Ratings through Dec. 23. https://aaronneallucas.gith
+ fort 49\, Herrin 65). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-23-herrin-at-west-frankfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-her
  rin-at-west-frankfort
@@ -244,12 +244,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-25-west-frankfort-at-chester@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:West Frankfort at Chester
 DESCRIPTION:Forecast: Chester 72% to win\, by about 8 (projected Chester 60
- \, West Frankfort 52). Ratings through Dec. 23. https://aaronneallucas.git
+ \, West Frankfort 52). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-25-west-frankfort-at-chester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-25-wes
  t-frankfort-at-chester
@@ -257,12 +257,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-west-frankfort-at-pinckneyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:West Frankfort at Pinckneyville
 DESCRIPTION:Forecast: Pinckneyville 80% to win\, by about 12 (projected Pin
- ckneyville 62\, West Frankfort 50). Ratings through Dec. 23. https://aaron
+ ckneyville 61\, West Frankfort 50). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-29-west-frankfort-at-p
  inckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-wes
@@ -271,12 +271,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-massac-county-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Massac County at West Frankfort
 DESCRIPTION:Forecast: Massac County 71% to win\, by about 8 (projected West
-  Frankfort 53\, Massac County 61). Ratings through Dec. 23. https://aaronn
+  Frankfort 53\, Massac County 61). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-02-massac-county-at-wes
  t-frankfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mas
@@ -285,12 +285,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-nashville-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Nashville at West Frankfort
 DESCRIPTION:Forecast: Nashville 96% to win\, by about 28 (projected West Fr
- ankfort 43\, Nashville 70). Ratings through Dec. 23. https://aaronnealluca
+ ankfort 42\, Nashville 70). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-05-nashville-at-west-frankfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-nas
  hville-at-west-frankfort
@@ -298,7 +298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-west-frankfort-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:West Frankfort at Sesser-Valier
@@ -312,12 +312,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-du-quoin-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Du Quoin at West Frankfort
 DESCRIPTION:Forecast: Du Quoin 69% to win\, by about 7 (projected West Fran
- kfort 55\, Du Quoin 62). Ratings through Dec. 23. https://aaronneallucas.g
+ kfort 55\, Du Quoin 62). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-09-du-quoin-at-west-frankfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-du-
  quoin-at-west-frankfort
@@ -325,12 +325,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-west-frankfort-at-benton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:West Frankfort at Benton
 DESCRIPTION:Forecast: Benton 77% to win\, by about 10 (projected Benton 60\
- , West Frankfort 50). Ratings through Dec. 23. https://aaronneallucas.gith
+ , West Frankfort 50). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-12-west-frankfort-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-wes
  t-frankfort-at-benton
@@ -338,7 +338,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-west-frankfort-at-vienna@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:West Frankfort at Vienna
@@ -351,12 +351,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-anna-jonesboro-at-west-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Anna-Jonesboro at West Frankfort
-DESCRIPTION:Forecast: Anna-Jonesboro 52% to win\, by about 1 (projected Wes
- t Frankfort 55\, Anna-Jonesboro 56). Ratings through Dec. 23. https://aaro
+DESCRIPTION:Forecast: Anna-Jonesboro 53% to win\, by about 1 (projected Wes
+ t Frankfort 55\, Anna-Jonesboro 56). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-02-19-anna-jonesboro-at-
  west-frankfort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ann

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-27-chatham-glenwood-at-dunlap@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Dunlap 65\, Chatham Glenwood 38
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-marion-at-dunlap@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Dunlap 60\, Marion 28
@@ -49,32 +49,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-mar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-02-dunlap-at-metamora@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Final: Metamora 43\, Dunlap 36
-DESCRIPTION:Dunlap at Metamora https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-12-02-dunlap-at-metamora
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-dun
- lap-at-metamora
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-dunlap-at-rock-island@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Rock Island 64\, Dunlap 55
-DESCRIPTION:Dunlap at Rock Island https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-05-dunlap-at-rock-island
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-dun
- lap-at-rock-island
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-dunlap-at-chicago-prosser@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Dunlap vs. Chicago Prosser

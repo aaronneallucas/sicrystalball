@@ -1,6 +1,6 @@
 """Read a pasted hsbball.com schedule page (Jack Gleason's statewide schedule) into upcoming games.
 usage: python3 tools/hsbball.py schedules_other/hsbball_<date>.txt
-Writes schedules_other/hsbball_games.txt ("date | host | A vs. B", the shootouts.txt format) and
+Archived, not used on the site for now (Dec. 24, 2026). Writes archive/hsbball/hsbball_games.txt ("date | host | A vs. B", the shootouts.txt format) and
 sims/hsbball_tournaments.json (tournament pages). Games without both teams named (later rounds) are left out."""
 import json, re, sys, os, ast, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -87,9 +87,9 @@ for (ev, div), gs in ev_games.items():
                   "simulate": rr, **({"kind": "rr"} if rr else {}),
                   "games": [{"date": dt, "a": a, "b": b, "host": host, "id": f"G{k + 1}", "round": "Pool play" if rr else "First round"}
                             for k, (dt, _, _, host, a, b) in enumerate(gs)]})
-open(ROOT + '/schedules_other/hsbball_games.txt', 'w').write("\n".join(out) + "\n")
-open(ROOT + '/schedules_other/hsbball_shootouts.txt', 'w').write("\n".join(so_lines) + "\n")
-json.dump(tours, open(ROOT + '/sims/hsbball_tournaments.json', 'w'), indent=1)
+open(ROOT + '/archive/hsbball/hsbball_games.txt', 'w').write("\n".join(out) + "\n")
+open(ROOT + '/archive/hsbball/hsbball_shootouts.txt', 'w').write("\n".join(so_lines) + "\n")
+json.dump(tours, open(ROOT + '/archive/hsbball/hsbball_tournaments.json', 'w'), indent=1)
 newn = sorted({t for g in games for t in g[4:] if t not in known})
 print(len(games), "named games;", len(tours), "tournaments;", len(so_lines), "shootout games")
 print("new names:", ", ".join(newn))

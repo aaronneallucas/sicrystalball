@@ -25,84 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-armstrong-at-prairie-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Prairie Central 63\, Armstrong 31
-DESCRIPTION:Armstrong at Prairie Central https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-11-23-armstrong-at-prairie-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-arm
- strong-at-prairie-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-gibson-city-melvin-sibley-at-prairie-central@sicrystalb
- all
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Prairie Central 75\, Gibson City-Melvin-Sibley 40
-DESCRIPTION:Gibson City-Melvin-Sibley at Prairie Central https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2026-11-27-gibson-city-melvin-sible
- y-at-prairie-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-gib
- son-city-melvin-sibley-at-prairie-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-dwight-at-prairie-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Prairie Central 79\, Dwight 68
-DESCRIPTION:Dwight at Prairie Central https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-01-dwight-at-prairie-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-dwi
- ght-at-prairie-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-prairie-central-at-tri-valley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Tri-Valley 63\, Prairie Central 32
-DESCRIPTION:Prairie Central at Tri-Valley https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-04-prairie-central-at-tri-valley
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pra
- irie-central-at-tri-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-prairie-central-at-bismarck-henning-rossville-alvin@sic
- rystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Bismarck-Henning-Rossville-Alvin 38\, Prairie Central 36
-DESCRIPTION:Prairie Central at Bismarck-Henning-Rossville-Alvin https://aar
- onneallucas.github.io/sicrystalball/app/#game-2026-12-05-prairie-central-a
- t-bismarck-henning-rossville-alvin
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-pra
- irie-central-at-bismarck-henning-rossville-alvin
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-21-prairie-central-at-reed-custer@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Final: Reed-Custer 58\, Prairie Central 48
-DESCRIPTION:Prairie Central at Reed-Custer https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-21-prairie-central-at-reed-custer
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-pra
- irie-central-at-reed-custer
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-delavan-at-prairie-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Delavan vs. Prairie Central
@@ -116,12 +40,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-st-joseph-ogden-at-prairie-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:St. Joseph-Ogden at Prairie Central
-DESCRIPTION:Forecast: St. Joseph-Ogden 80% to win\, by about 12 (projected 
- Prairie Central 50\, St. Joseph-Ogden 62). Ratings through Dec. 23. https:
+DESCRIPTION:Forecast: St. Joseph-Ogden 89% to win\, by about 18 (projected 
+ Prairie Central 46\, St. Joseph-Ogden 64). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-st-joseph-og
  den-at-prairie-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-st-
@@ -130,14 +54,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-prairie-central-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Prairie Central at Tolono Unity
-DESCRIPTION:Forecast: Prairie Central 51% to win\, by about 0 (projected To
- lono Unity 54\, Prairie Central 54). Ratings through Dec. 23. https://aaro
- nneallucas.github.io/sicrystalball/app/#game-2027-01-22-prairie-central-at
- -tolono-unity
+DESCRIPTION:Forecast: Tolono Unity 67% to win\, by about 6 (projected Tolon
+ o Unity 57\, Prairie Central 51). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-22-prairie-central-at-to
+ lono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-pra
  irie-central-at-tolono-unity
 TRANSP:TRANSPARENT

@@ -25,86 +25,14 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-geneseo-at-dixon@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Dixon 56\, Geneseo 35
-DESCRIPTION:Geneseo at Dixon https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-11-23-geneseo-at-dixon
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-gen
- eseo-at-dixon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-dixon-at-burlington-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Burlington Central 66\, Dixon 29
-DESCRIPTION:Dixon vs. Burlington Central https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-11-24-dixon-at-burlington-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-dix
- on-at-burlington-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-kewanee-at-dixon@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Dixon 57\, Kewanee 45
-DESCRIPTION:Kewanee at Dixon https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-01-kewanee-at-dixon
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-kew
- anee-at-dixon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-dixon-at-plainfield-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Plainfield Central 50\, Dixon 46
-DESCRIPTION:Dixon at Plainfield Central https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-05-dixon-at-plainfield-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-dix
- on-at-plainfield-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-dixon-at-rochelle@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Rochelle 69\, Dixon 38
-DESCRIPTION:Dixon at Rochelle https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-07-dixon-at-rochelle
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-dix
- on-at-rochelle
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-17-dixon-at-ottawa@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Final: Ottawa 53\, Dixon 46
-DESCRIPTION:Dixon at Ottawa https://aaronneallucas.github.io/sicrystalball/
- app/#game-2026-12-17-dixon-at-ottawa
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-dix
- on-at-ottawa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-pleasant-plains-at-dixon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T163000
 DTEND;TZID=America/Chicago:20261228T173030
 SUMMARY:Pleasant Plains vs. Dixon
-DESCRIPTION:Forecast: Pleasant Plains 79% to win\, by about 11 (projected D
- ixon 47\, Pleasant Plains 58). Ratings through Dec. 23. https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2026-12-28-pleasant-plains-at-dixon
+DESCRIPTION:Forecast: Dixon 55% to win\, by about 2 (projected Dixon 55\, P
+ leasant Plains 53). Ratings through Dec. 22. https://aaronneallucas.github
+ .io/sicrystalball/app/#game-2026-12-28-pleasant-plains-at-dixon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ple
  asant-plains-at-dixon
 TRANSP:TRANSPARENT

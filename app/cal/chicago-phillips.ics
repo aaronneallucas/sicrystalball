@@ -25,153 +25,37 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-chicago-phillips-at-depaul-prep@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: DePaul Prep 73\, Chicago Phillips 51
-DESCRIPTION:Chicago Phillips at DePaul Prep https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-11-23-chicago-phillips-at-depaul-prep
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
- cago-phillips-at-depaul-prep
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-chicago-lane-at-chicago-phillips@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Chicago Phillips 69\, Chicago Lane 52
-DESCRIPTION:Chicago Lane vs. Chicago Phillips https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-11-24-chicago-lane-at-chicago-phillips
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
- cago-lane-at-chicago-phillips
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-03-chicago-phillips-at-chicago-king@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Final: Chicago King 66\, Chicago Phillips 58 (OT)
-DESCRIPTION:Chicago Phillips at Chicago King https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-12-03-chicago-phillips-at-chicago-king
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
- cago-phillips-at-chicago-king
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-waukegan-at-chicago-phillips@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Chicago Phillips 93\, Waukegan 36
-DESCRIPTION:Waukegan at Chicago Phillips https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-05-waukegan-at-chicago-phillips
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-wau
- kegan-at-chicago-phillips
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-10-chicago-dyett-at-chicago-phillips@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Final: Chicago Phillips 77\, Chicago Dyett 67
-DESCRIPTION:Chicago Dyett at Chicago Phillips https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-10-chicago-dyett-at-chicago-phillips
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
- cago-dyett-at-chicago-phillips
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-12-chicago-phillips-at-benet@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: Benet 73\, Chicago Phillips 50
-DESCRIPTION:Chicago Phillips vs. Benet https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-12-chicago-phillips-at-benet
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-chi
- cago-phillips-at-benet
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-chicago-phillips-at-perspectives-msa@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Perspectives MSA 81\, Chicago Phillips 78
-DESCRIPTION:Chicago Phillips at Perspectives MSA https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-15-chicago-phillips-at-perspectives
- -msa
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
- cago-phillips-at-perspectives-msa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-19-champaign-centennial-at-chicago-phillips@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Final: Chicago Phillips 90\, Champaign Centennial 40
-DESCRIPTION:Champaign Centennial at Chicago Phillips https://aaronneallucas
- .github.io/sicrystalball/app/#game-2026-12-19-champaign-centennial-at-chic
- ago-phillips
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-cha
- mpaign-centennial-at-chicago-phillips
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-23-chicago-payton-at-chicago-phillips@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Final: Chicago Phillips 73\, Chicago Payton 60
-DESCRIPTION:Chicago Payton vs. Chicago Phillips https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-23-chicago-payton-at-chicago-phillips
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-chi
- cago-payton-at-chicago-phillips
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-red-hill-at-chicago-phillips@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Red Hill vs. Chicago Phillips
-DESCRIPTION:Forecast: Chicago Phillips 94% to win\, by about 24 (projected 
- Chicago Phillips 72\, Red Hill 48). Ratings through Dec. 23. https://aaron
- neallucas.github.io/sicrystalball/app/#game-2026-12-26-red-hill-at-chicago
- -phillips
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-26-red-hill-at-chicago-phillips
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-red
  -hill-at-chicago-phillips
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-ramsey-at-chicago-phillips@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Ramsey vs. Chicago Phillips
-DESCRIPTION:Forecast: Chicago Phillips >99% to win\, by about 61 (projected
-  Chicago Phillips 90\, Ramsey 29). Ratings through Dec. 23. https://aaronn
- eallucas.github.io/sicrystalball/app/#game-2026-12-28-ramsey-at-chicago-ph
- illips
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-ramsey-at-chicago-phillips
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ram
  sey-at-chicago-phillips
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-chicago-phillips-at-robinson@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Chicago Phillips vs. Robinson
-DESCRIPTION:Forecast: Chicago Phillips 86% to win\, by about 16 (projected 
- Robinson 54\, Chicago Phillips 69). Ratings through Dec. 23. https://aaron
- neallucas.github.io/sicrystalball/app/#game-2026-12-28-chicago-phillips-at
- -robinson
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2026-12-28-chicago-phillips-at-robinson
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
  cago-phillips-at-robinson
 TRANSP:TRANSPARENT

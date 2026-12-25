@@ -25,56 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-01-galva-at-sherrard@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Sherrard 41\, Galva 34
-DESCRIPTION:Galva at Sherrard https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-01-galva-at-sherrard
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gal
- va-at-sherrard
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-north-fulton-at-galva@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Galva 49\, North Fulton 46
-DESCRIPTION:North Fulton at Galva https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-04-north-fulton-at-galva
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-nor
- th-fulton-at-galva
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-rock-falls-at-galva@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Galva 65\, Rock Falls 52
-DESCRIPTION:Rock Falls at Galva https://aaronneallucas.github.io/sicrystalb
- all/app/#game-2026-12-07-rock-falls-at-galva
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-roc
- k-falls-at-galva
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-19-galva-at-joliet-catholic@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Final: Joliet Catholic 61\, Galva 52
-DESCRIPTION:Galva vs. Joliet Catholic https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-19-galva-at-joliet-catholic
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-gal
- va-at-joliet-catholic
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-lowpoint-washburn-at-galva@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Lowpoint-Washburn vs. Galva

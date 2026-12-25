@@ -25,20 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-01-tolono-unity-at-st-teresa@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: St. Teresa 64\, Tolono Unity 54
-DESCRIPTION:Tolono Unity at St. Teresa https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-01-tolono-unity-at-st-teresa
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-tol
- ono-unity-at-st-teresa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-04-tolono-unity-at-rochester@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Rochester 77\, Tolono Unity 53
@@ -50,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-tolono-unity-at-teutopolis@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Teutopolis 67\, Tolono Unity 49
@@ -62,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-marshall-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Tolono Unity 60\, Marshall 40
@@ -74,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-tolono-unity-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Warrensburg-Latham 60\, Tolono Unity 46
@@ -86,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-charleston-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Tolono Unity 68\, Charleston 34
@@ -98,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-pleasant-plains-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Tolono Unity 59\, Pleasant Plains 47
@@ -110,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-tolono-unity-at-effingham@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Effingham 57\, Tolono Unity 40
@@ -122,12 +110,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-lutheran-north-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T150000
 DTEND;TZID=America/Chicago:20261228T160030
 SUMMARY:Lutheran North vs. Tolono Unity
-DESCRIPTION:Forecast: Lutheran North 59% to win\, by about 3 (projected Tol
- ono Unity 53\, Lutheran North 56). Ratings through Dec. 23. https://aaronn
+DESCRIPTION:Forecast: Lutheran North 52% to win\, by about 1 (projected Tol
+ ono Unity 54\, Lutheran North 55). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2026-12-28-lutheran-north-at-to
  lono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-lut
@@ -136,12 +124,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-02-east-peoria-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:East Peoria at Tolono Unity
-DESCRIPTION:Forecast: East Peoria 94% to win\, by about 23 (projected Tolon
- o Unity 44\, East Peoria 67). Ratings through Dec. 23. https://aaronneallu
+DESCRIPTION:Forecast: East Peoria 91% to win\, by about 20 (projected Tolon
+ o Unity 44\, East Peoria 64). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-01-02-east-peoria-at-tolono-uni
  ty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-eas
@@ -150,67 +138,67 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-02-paris-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Paris at Tolono Unity
-DESCRIPTION:Forecast: Paris 53% to win\, by about 1 (projected Tolono Unity
-  55\, Paris 56). Ratings through Dec. 23. https://aaronneallucas.github.io
- /sicrystalball/app/#game-2027-01-02-paris-at-tolono-unity
+DESCRIPTION:Forecast: Tolono Unity 57% to win\, by about 2 (projected Tolon
+ o Unity 56\, Paris 54). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-01-02-paris-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-par
  is-at-tolono-unity
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-tri-valley-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Tri-Valley at Tolono Unity
-DESCRIPTION:Forecast: Tri-Valley 89% to win\, by about 18 (projected Tolono
-  Unity 45\, Tri-Valley 63). Ratings through Dec. 23. https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2027-01-05-tri-valley-at-tolono-unity
+DESCRIPTION:Forecast: Tolono Unity 54% to win\, by about 2 (projected Tolon
+ o Unity 55\, Tri-Valley 53). Ratings through Dec. 22. https://aaronnealluc
+ as.github.io/sicrystalball/app/#game-2027-01-05-tri-valley-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-tri
  -valley-at-tolono-unity
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-tolono-unity-at-maroa-forsyth@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Tolono Unity at Maroa-Forsyth
-DESCRIPTION:Forecast: Maroa-Forsyth 75% to win\, by about 10 (projected Mar
- oa-Forsyth 61\, Tolono Unity 52). Ratings through Dec. 23. https://aaronne
- allucas.github.io/sicrystalball/app/#game-2027-01-08-tolono-unity-at-maroa
- -forsyth
+DESCRIPTION:Forecast: Tolono Unity 71% to win\, by about 8 (projected Maroa
+ -Forsyth 50\, Tolono Unity 58). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-08-tolono-unity-at-maroa-f
+ orsyth
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-tol
  ono-unity-at-maroa-forsyth
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-tolono-unity-at-tuscola@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Tolono Unity at Tuscola
-DESCRIPTION:Forecast: Tuscola 76% to win\, by about 10 (projected Tuscola 6
- 1\, Tolono Unity 51). Ratings through Dec. 23. https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2027-01-12-tolono-unity-at-tuscola
+DESCRIPTION:Forecast: Tuscola 69% to win\, by about 7 (projected Tuscola 59
+ \, Tolono Unity 52). Ratings through Dec. 22. https://aaronneallucas.githu
+ b.io/sicrystalball/app/#game-2027-01-12-tolono-unity-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-tol
  ono-unity-at-tuscola
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-14-champaign-st-thomas-more-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Champaign St. Thomas More at Tolono Unity
-DESCRIPTION:Forecast: Champaign St. Thomas More 62% to win\, by about 4 (pr
- ojected Tolono Unity 56\, Champaign St. Thomas More 60). Ratings through D
- ec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-1
- 4-champaign-st-thomas-more-at-tolono-unity
+DESCRIPTION:Forecast: Champaign St. Thomas More 75% to win\, by about 10 (p
+ rojected Tolono Unity 50\, Champaign St. Thomas More 60). Ratings through 
+ Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-
+ 14-champaign-st-thomas-more-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-14-cha
  mpaign-st-thomas-more-at-tolono-unity
 TRANSP:TRANSPARENT
@@ -218,13 +206,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-tolono-unity-at-bloomington-central-catholic@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Tolono Unity at Bloomington Central Catholic
-DESCRIPTION:Forecast: Bloomington Central Catholic 81% to win\, by about 13
-  (projected Bloomington Central Catholic 66\, Tolono Unity 53). Ratings th
- rough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+DESCRIPTION:Forecast: Bloomington Central Catholic 93% to win\, by about 22
+  (projected Bloomington Central Catholic 70\, Tolono Unity 48). Ratings th
+ rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
  27-01-16-tolono-unity-at-bloomington-central-catholic
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-tol
  ono-unity-at-bloomington-central-catholic
@@ -232,12 +220,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-tolono-unity-at-rantoul@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Tolono Unity at Rantoul
-DESCRIPTION:Forecast: Tolono Unity 59% to win\, by about 3 (projected Ranto
- ul 56\, Tolono Unity 59). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Tolono Unity 68% to win\, by about 7 (projected Ranto
+ ul 52\, Tolono Unity 59). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-19-tolono-unity-at-rantoul
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-tol
  ono-unity-at-rantoul
@@ -245,27 +233,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-prairie-central-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Prairie Central at Tolono Unity
-DESCRIPTION:Forecast: Prairie Central 51% to win\, by about 0 (projected To
- lono Unity 54\, Prairie Central 54). Ratings through Dec. 23. https://aaro
- nneallucas.github.io/sicrystalball/app/#game-2027-01-22-prairie-central-at
- -tolono-unity
+DESCRIPTION:Forecast: Tolono Unity 67% to win\, by about 6 (projected Tolon
+ o Unity 57\, Prairie Central 51). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-22-prairie-central-at-to
+ lono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-pra
  irie-central-at-tolono-unity
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-23-mt-zion-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Mt. Zion at Tolono Unity
-DESCRIPTION:Forecast: Mt. Zion 54% to win\, by about 2 (projected Tolono Un
- ity 56\, Mt. Zion 57). Ratings through Dec. 23. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2027-01-23-mt-zion-at-tolono-unity
+DESCRIPTION:Forecast: Tolono Unity 60% to win\, by about 4 (projected Tolon
+ o Unity 58\, Mt. Zion 54). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-01-23-mt-zion-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-23-mt-
  zion-at-tolono-unity
 TRANSP:TRANSPARENT
@@ -273,13 +261,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-bloomington-central-catholic-at-tolono-unity@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Bloomington Central Catholic at Tolono Unity
-DESCRIPTION:Forecast: Bloomington Central Catholic 78% to win\, by about 11
-  (projected Tolono Unity 54\, Bloomington Central Catholic 65). Ratings th
- rough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-20
+DESCRIPTION:Forecast: Bloomington Central Catholic 91% to win\, by about 20
+  (projected Tolono Unity 49\, Bloomington Central Catholic 69). Ratings th
+ rough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-20
  27-01-26-bloomington-central-catholic-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-blo
  omington-central-catholic-at-tolono-unity
@@ -287,12 +275,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-28-tolono-unity-at-monticello@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Tolono Unity at Monticello
-DESCRIPTION:Forecast: Monticello 73% to win\, by about 8 (projected Montice
- llo 58\, Tolono Unity 49). Ratings through Dec. 23. https://aaronneallucas
+DESCRIPTION:Forecast: Monticello 55% to win\, by about 2 (projected Montice
+ llo 55\, Tolono Unity 53). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-28-tolono-unity-at-monticello
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-tol
  ono-unity-at-monticello
@@ -300,25 +288,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-tolono-unity-at-westville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Tolono Unity at Westville
-DESCRIPTION:Forecast: Westville 87% to win\, by about 16 (projected Westvil
- le 63\, Tolono Unity 46). Ratings through Dec. 23. https://aaronneallucas.
- github.io/sicrystalball/app/#game-2027-01-30-tolono-unity-at-westville
+DESCRIPTION:Forecast: Tolono Unity 70% to win\, by about 7 (projected Westv
+ ille 51\, Tolono Unity 58). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2027-01-30-tolono-unity-at-westville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-tol
  ono-unity-at-westville
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-paxton-buckley-loda-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Paxton-Buckley-Loda at Tolono Unity
-DESCRIPTION:Forecast: Tolono Unity 90% to win\, by about 19 (projected Tolo
- no Unity 61\, Paxton-Buckley-Loda 43). Ratings through Dec. 23. https://aa
+DESCRIPTION:Forecast: Tolono Unity 93% to win\, by about 23 (projected Tolo
+ no Unity 64\, Paxton-Buckley-Loda 41). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-02-paxton-buckley-l
  oda-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-pax
@@ -327,12 +315,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-tolono-unity-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Tolono Unity at St. Joseph-Ogden
 DESCRIPTION:Forecast: St. Joseph-Ogden 85% to win\, by about 15 (projected 
- St. Joseph-Ogden 65\, Tolono Unity 50). Ratings through Dec. 23. https://a
+ St. Joseph-Ogden 63\, Tolono Unity 48). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-02-05-tolono-unity-at
  -st-joseph-ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-tol
@@ -341,26 +329,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-illinois-valley-central-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Illinois Valley Central at Tolono Unity
-DESCRIPTION:Forecast: Tolono Unity 70% to win\, by about 7 (projected Tolon
- o Unity 58\, Illinois Valley Central 50). Ratings through Dec. 23. https:/
- /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-illinois-vall
- ey-central-at-tolono-unity
+DESCRIPTION:Forecast: Illinois Valley Central 76% to win\, by about 10 (pro
+ jected Tolono Unity 49\, Illinois Valley Central 59). Ratings through Dec.
+  22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-i
+ llinois-valley-central-at-tolono-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ill
  inois-valley-central-at-tolono-unity
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-tolono-unity-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Tolono Unity at Pontiac
-DESCRIPTION:Forecast: Pontiac 90% to win\, by about 19 (projected Pontiac 6
- 6\, Tolono Unity 47). Ratings through Dec. 23. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Pontiac 85% to win\, by about 15 (projected Pontiac 6
+ 2\, Tolono Unity 47). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-12-tolono-unity-at-pontiac
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-tol
  ono-unity-at-pontiac
@@ -368,26 +356,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-normal-u-high-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Normal U-High at Tolono Unity
-DESCRIPTION:Forecast: Tolono Unity 62% to win\, by about 4 (projected Tolon
- o Unity 57\, Normal U-High 53). Ratings through Dec. 23. https://aaronneal
- lucas.github.io/sicrystalball/app/#game-2027-02-16-normal-u-high-at-tolono
- -unity
+DESCRIPTION:Forecast: Normal U-High 75% to win\, by about 10 (projected Tol
+ ono Unity 50\, Normal U-High 59). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-16-normal-u-high-at-tolo
+ no-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-nor
  mal-u-high-at-tolono-unity
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-tolono-unity-at-oakwood@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Tolono Unity at Oakwood
-DESCRIPTION:Forecast: Tolono Unity 90% to win\, by about 19 (projected Oakw
- ood 49\, Tolono Unity 67). Ratings through Dec. 23. https://aaronneallucas
+DESCRIPTION:Forecast: Tolono Unity 89% to win\, by about 18 (projected Oakw
+ ood 45\, Tolono Unity 63). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-19-tolono-unity-at-oakwood
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-tol
  ono-unity-at-oakwood

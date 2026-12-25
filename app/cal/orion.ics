@@ -25,32 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-27-united-at-orion@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Orion 88\, United 60
-DESCRIPTION:United at Orion https://aaronneallucas.github.io/sicrystalball/
- app/#game-2026-11-27-united-at-orion
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-uni
- ted-at-orion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-sherrard-at-orion@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Orion 70\, Sherrard 61
-DESCRIPTION:Sherrard at Orion https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-04-sherrard-at-orion
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-she
- rrard-at-orion
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-beecher-at-orion@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Beecher vs. Orion
@@ -63,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-orion-at-fulton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Orion vs. Fulton

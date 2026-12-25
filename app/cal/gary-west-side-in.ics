@@ -25,21 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-05-gary-west-side-in-at-chicago-farragut@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Chicago Farragut 66\, Gary West Side (IN.) 57
-DESCRIPTION:Gary West Side (IN.) vs. Chicago Farragut https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2026-12-05-gary-west-side-in-at-chicag
- o-farragut
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-gar
- y-west-side-in-at-chicago-farragut
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-gary-west-side-in-at-chicago-young@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Gary West Side (IN.) vs. Chicago Young

@@ -25,44 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-27-elmwood-at-fulton@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Fulton 36\, Elmwood 29
-DESCRIPTION:Elmwood at Fulton https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-11-27-elmwood-at-fulton
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-elm
- wood-at-fulton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-pearl-city-at-fulton@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Fulton 44\, Pearl City 35
-DESCRIPTION:Pearl City at Fulton https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-12-04-pearl-city-at-fulton
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pea
- rl-city-at-fulton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-fulton-at-galena@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Galena 54\, Fulton 29
-DESCRIPTION:Fulton at Galena https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-08-fulton-at-galena
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ful
- ton-at-galena
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-fulton-at-beecher@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Fulton vs. Beecher
@@ -75,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-orion-at-fulton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Orion vs. Fulton

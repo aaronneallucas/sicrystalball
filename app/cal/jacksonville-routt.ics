@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-springfield-lutheran-at-jacksonville-routt@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Jacksonville Routt 50\, Springfield Lutheran 41
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-triopia-at-jacksonville-routt@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Jacksonville Routt 43\, Triopia 39
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-petersburg-porta-at-jacksonville-routt@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Jacksonville Routt 50\, Petersburg PORTA 48
@@ -65,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-jacksonville-routt-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Piasa Southwestern 35\, Jacksonville Routt 34
@@ -78,7 +78,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-litchfield-at-jacksonville-routt@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Jacksonville Routt 61\, Litchfield 36
@@ -89,25 +89,13 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-lit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-08-jacksonville-routt-at-triopia@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Triopia 51\, Jacksonville Routt 45
-DESCRIPTION:Jacksonville Routt at Triopia https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-08-jacksonville-routt-at-triopia
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-jac
- ksonville-routt-at-triopia
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-22-jacksonville-routt-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Jacksonville Routt at Hardin Calhoun
-DESCRIPTION:Forecast: Hardin Calhoun 68% to win\, by about 7 (projected Har
- din Calhoun 53\, Jacksonville Routt 47). Ratings through Dec. 23. https://
+DESCRIPTION:Forecast: Hardin Calhoun 70% to win\, by about 7 (projected Har
+ din Calhoun 53\, Jacksonville Routt 46). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-jacksonville-r
  outt-at-hardin-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-jac

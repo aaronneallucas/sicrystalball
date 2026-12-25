@@ -25,56 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-27-monmouth-roseville-at-galesburg@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Galesburg 69\, Monmouth-Roseville 49
-DESCRIPTION:Monmouth-Roseville at Galesburg https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-11-27-monmouth-roseville-at-galesburg
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mon
- mouth-roseville-at-galesburg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-galesburg-at-pekin@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Pekin 68\, Galesburg 52
-DESCRIPTION:Galesburg at Pekin https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-12-01-galesburg-at-pekin
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-gal
- esburg-at-pekin
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-rock-island-alleman-at-galesburg@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Galesburg 64\, Rock Island Alleman 55
-DESCRIPTION:Rock Island Alleman at Galesburg https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-12-04-rock-island-alleman-at-galesburg
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-roc
- k-island-alleman-at-galesburg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-galesburg-at-rock-island@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Rock Island 68\, Galesburg 65
-DESCRIPTION:Galesburg at Rock Island https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-08-galesburg-at-rock-island
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-gal
- esburg-at-rock-island
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-belvidere-north-at-galesburg@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Belvidere North vs. Galesburg

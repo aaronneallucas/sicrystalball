@@ -18,14 +18,13 @@ M = {
  # added Dec. 24 from the score files; membership from Wikipedia (2026-27); remaining league games from MaxPreps (schedules_other/maxpreps_swc_s7.txt)
  "Southwestern": {"": ["Alton","Belleville East","Belleville West","Collinsville","East St. Louis","Edwardsville","Granite City","Mascoutah","O'Fallon","Triad"]},
  "South Seven": {"": ["Cahokia","Carbondale","Highland","Marion","Mt. Vernon"]},
- # Chicago-area leagues inferred from the Sun-Times league headings (conf/build_suntimes_membership.py); standings only for now
- **{L: ds for L, ds in __import__("json").load(open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "suntimes_membership.json"))).items()},
  "Independents": {"": ["Arcola","Breese Mater Dei","Bunker Hill","Cairo","Central A&M","Hardin Calhoun","Macon Meridian","Nokomis","Oblong/Palestine/Hutsonville","Okaw Valley","Roxana","St. Joseph-Ogden","Teutopolis","Tolono Unity","Tuscola","Waterloo Gibault"]},
 }
 
 # leagues with results but no remaining schedule: shown in Standings, left out of title simulations and the title backtest
 import json as _j, os as _o
-SUNTIMES_LEAGUES = set(_j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "suntimes_membership.json"))))
+# Chicago-area leagues inferred from the Sun-Times are archived (archive/suntimes/leagues) until we have complete statewide data
+SUNTIMES_LEAGUES = set()
 STANDINGS_ONLY = set(SUNTIMES_LEAGUES)
 # leagues whose membership changed for 2026-27: past seasons would be scored with the wrong members, so the title backtest skips them
 NO_BACKTEST = {"Southwestern", "South Seven"} | SUNTIMES_LEAGUES

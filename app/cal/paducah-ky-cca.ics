@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-12-03-shawnee-at-paducah-ky-cca@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Final: Paducah (KY.) CCA 63\, Shawnee 34
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-07-pope-county-at-paducah-ky-cca@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Final: Paducah (KY.) CCA 47\, Pope County 37
@@ -51,13 +51,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-04-carterville-agape-christian-at-paducah-ky-cca@sicrystal
  ball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Carterville Agape Christian at Paducah (KY.) CCA
 DESCRIPTION:Forecast: Paducah (KY.) CCA 97% to win\, by about 29 (projected
   Paducah (KY.) CCA 65\, Carterville Agape Christian 35). Ratings through D
- ec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-0
+ ec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-0
  4-carterville-agape-christian-at-paducah-ky-cca
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-04-car
  terville-agape-christian-at-paducah-ky-cca
@@ -65,12 +65,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-paducah-ky-cca-at-dongola@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Paducah (KY.) CCA at Dongola
 DESCRIPTION:Forecast: Paducah (KY.) CCA 82% to win\, by about 13 (projected
-  Dongola 46\, Paducah (KY.) CCA 59). Ratings through Dec. 23. https://aaro
+  Dongola 46\, Paducah (KY.) CCA 59). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2027-01-05-paducah-ky-cca-at-
  dongola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-pad
@@ -79,12 +79,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-joppa-maple-grove-at-paducah-ky-cca@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Joppa-Maple Grove at Paducah (KY.) CCA
 DESCRIPTION:Forecast: Paducah (KY.) CCA >99% to win\, by about 58 (projecte
- d Paducah (KY.) CCA 82\, Joppa-Maple Grove 24). Ratings through Dec. 23. h
+ d Paducah (KY.) CCA 82\, Joppa-Maple Grove 24). Ratings through Dec. 22. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-joppa-m
  aple-grove-at-paducah-ky-cca
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-jop
@@ -93,12 +93,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-paducah-ky-cca-at-joppa-maple-grove@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Paducah (KY.) CCA at Joppa-Maple Grove
 DESCRIPTION:Forecast: Paducah (KY.) CCA >99% to win\, by about 56 (projecte
- d Joppa-Maple Grove 25\, Paducah (KY.) CCA 81). Ratings through Dec. 23. h
+ d Joppa-Maple Grove 25\, Paducah (KY.) CCA 81). Ratings through Dec. 22. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-paducah
  -ky-cca-at-joppa-maple-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-pad

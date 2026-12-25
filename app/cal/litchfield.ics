@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-litchfield-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Edinburg/South Fork 52\, Litchfield 51
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-clinton-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Litchfield 59\, Clinton 44
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-illini-central-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Litchfield 69\, Illini Central 44
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-litchfield-at-auburn@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Auburn 59\, Litchfield 43
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-litchfield-at-jacksonville-routt@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Jacksonville Routt 61\, Litchfield 36
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-litchfield-at-south-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: South County 59\, Litchfield 53
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-gillespie-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Litchfield 68\, Gillespie 57
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-lincolnwood-morrisonville-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261212T153000
 DTEND;TZID=America/Chicago:20261212T163030
 SUMMARY:Final: Litchfield 45\, Lincolnwood/Morrisonville 36
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-16-jerseyville-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Final: Litchfield 56\, Jerseyville 42
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-litchfield-at-staunton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Staunton 89\, Litchfield 30
@@ -147,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-litchfield-at-nokomis@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Nokomis 66\, Litchfield 61
@@ -159,25 +159,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-hillsboro-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Hillsboro vs. Litchfield
-DESCRIPTION:Forecast: Hillsboro 52% to win\, by about 0 (projected Litchfie
- ld 55\, Hillsboro 55). Ratings through Dec. 23. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-28-hillsboro-at-litchfield
+DESCRIPTION:Forecast: Litchfield 51% to win\, by about 0 (projected Litchfi
+ eld 55\, Hillsboro 55). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2026-12-28-hillsboro-at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-hil
  lsboro-at-litchfield
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-springfield-lutheran-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Springfield Lutheran at Litchfield
-DESCRIPTION:Forecast: Litchfield 53% to win\, by about 1 (projected Litchfi
- eld 53\, Springfield Lutheran 52). Ratings through Dec. 23. https://aaronn
+DESCRIPTION:Forecast: Litchfield 62% to win\, by about 4 (projected Litchfi
+ eld 55\, Springfield Lutheran 50). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-05-springfield-lutheran
  -at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-spr
@@ -186,12 +186,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-north-mac-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:North Mac at Litchfield
-DESCRIPTION:Forecast: North Mac 61% to win\, by about 4 (projected Litchfie
- ld 54\, North Mac 58). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: North Mac 65% to win\, by about 5 (projected Litchfie
+ ld 53\, North Mac 58). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-08-north-mac-at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-nor
  th-mac-at-litchfield
@@ -199,12 +199,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-litchfield-at-triad@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Litchfield at Triad
-DESCRIPTION:Forecast: Triad 88% to win\, by about 18 (projected Triad 61\, 
- Litchfield 44). Ratings through Dec. 23. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Triad 88% to win\, by about 17 (projected Triad 61\, 
+ Litchfield 44). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-12-litchfield-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-lit
  chfield-at-triad
@@ -212,26 +212,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-litchfield-at-springfield-calvary@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Litchfield at Springfield Calvary
-DESCRIPTION:Forecast: Litchfield 85% to win\, by about 15 (projected Spring
- field Calvary 46\, Litchfield 61). Ratings through Dec. 23. https://aaronn
- eallucas.github.io/sicrystalball/app/#game-2027-01-26-litchfield-at-spring
- field-calvary
+DESCRIPTION:Forecast: Litchfield 72% to win\, by about 8 (projected Springf
+ ield Calvary 48\, Litchfield 56). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-01-26-litchfield-at-springf
+ ield-calvary
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-lit
  chfield-at-springfield-calvary
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-litchfield-at-carlinville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Litchfield at Carlinville
-DESCRIPTION:Forecast: Litchfield 75% to win\, by about 9 (projected Carlinv
- ille 48\, Litchfield 57). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Litchfield 74% to win\, by about 9 (projected Carlinv
+ ille 48\, Litchfield 57). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-29-litchfield-at-carlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-lit
  chfield-at-carlinville
@@ -239,12 +239,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-01-litchfield-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Litchfield at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 82% to win\, by about 13 (projected Ci
- vic Memorial 59\, Litchfield 46). Ratings through Dec. 23. https://aaronne
+DESCRIPTION:Forecast: Civic Memorial 81% to win\, by about 13 (projected Ci
+ vic Memorial 59\, Litchfield 46). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-01-litchfield-at-civic-m
  emorial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-lit
@@ -253,12 +253,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-pana-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Pana at Litchfield
-DESCRIPTION:Forecast: Pana 70% to win\, by about 8 (projected Litchfield 51
- \, Pana 58). Ratings through Dec. 23. https://aaronneallucas.github.io/sic
+DESCRIPTION:Forecast: Pana 71% to win\, by about 8 (projected Litchfield 50
+ \, Pana 58). Ratings through Dec. 22. https://aaronneallucas.github.io/sic
  rystalball/app/#game-2027-02-05-pana-at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-pan
  a-at-litchfield
@@ -266,12 +266,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-red-bud-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270206T120000
 DTEND;TZID=America/Chicago:20270206T130030
 SUMMARY:Red Bud vs. Litchfield
-DESCRIPTION:Forecast: Litchfield 55% to win\, by about 2 (projected Litchfi
- eld 53\, Red Bud 51). Ratings through Dec. 23. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Litchfield 56% to win\, by about 2 (projected Litchfi
+ eld 53\, Red Bud 51). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-06-red-bud-at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-red
  -bud-at-litchfield
@@ -279,12 +279,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-litchfield-at-vandalia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Litchfield at Vandalia
 DESCRIPTION:Forecast: Vandalia 90% to win\, by about 19 (projected Vandalia
-  66\, Litchfield 46). Ratings through Dec. 23. https://aaronneallucas.gith
+  65\, Litchfield 46). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-09-litchfield-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-lit
  chfield-at-vandalia
@@ -292,12 +292,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-litchfield-at-greenville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Litchfield at Greenville
-DESCRIPTION:Forecast: Greenville 79% to win\, by about 12 (projected Greenv
- ille 61\, Litchfield 49). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Greenville 79% to win\, by about 11 (projected Greenv
+ ille 61\, Litchfield 49). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-12-litchfield-at-greenville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-lit
  chfield-at-greenville
@@ -305,12 +305,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-piasa-southwestern-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Piasa Southwestern at Litchfield
 DESCRIPTION:Forecast: Piasa Southwestern 88% to win\, by about 17 (projecte
- d Litchfield 42\, Piasa Southwestern 59). Ratings through Dec. 23. https:/
+ d Litchfield 42\, Piasa Southwestern 59). Ratings through Dec. 22. https:/
  /aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-piasa-southwe
  stern-at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-pia
@@ -319,12 +319,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-litchfield-at-hillsboro@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Litchfield at Hillsboro
-DESCRIPTION:Forecast: Hillsboro 54% to win\, by about 2 (projected Hillsbor
- o 56\, Litchfield 54). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: Hillsboro 52% to win\, by about 1 (projected Hillsbor
+ o 55\, Litchfield 55). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-18-litchfield-at-hillsboro
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-lit
  chfield-at-hillsboro

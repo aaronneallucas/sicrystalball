@@ -25,34 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-bushnell-prairie-city-at-abingdon-avon@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Abingdon-Avon 52\, Bushnell-Prairie City 35
-DESCRIPTION:Bushnell-Prairie City at Abingdon-Avon https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-11-23-bushnell-prairie-city-at-abing
- don-avon
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-bus
- hnell-prairie-city-at-abingdon-avon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-bushnell-prairie-city-at-illini-bluffs@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Illini Bluffs 72\, Bushnell-Prairie City 40
-DESCRIPTION:Bushnell-Prairie City at Illini Bluffs https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-11-27-bushnell-prairie-city-at-illin
- i-bluffs
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bus
- hnell-prairie-city-at-illini-bluffs
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-bushnell-prairie-city-at-peoria-heights@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Bushnell-Prairie City vs. Peoria Heights

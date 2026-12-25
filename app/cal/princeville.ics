@@ -25,56 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-princeville-at-tremont@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Tremont 71\, Princeville 23
-DESCRIPTION:Princeville at Tremont https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-11-23-princeville-at-tremont
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-pri
- nceville-at-tremont
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-princeville-at-midwest-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Midwest Central 60\, Princeville 41
-DESCRIPTION:Princeville at Midwest Central https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-11-24-princeville-at-midwest-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-pri
- nceville-at-midwest-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-princeville-at-putnam-county@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Putnam County 53\, Princeville 46
-DESCRIPTION:Princeville at Putnam County https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-01-princeville-at-putnam-county
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-pri
- nceville-at-putnam-county
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-princeville-at-peoria-heights@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Peoria Heights 81\, Princeville 41
-DESCRIPTION:Princeville at Peoria Heights https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-04-princeville-at-peoria-heights
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-pri
- nceville-at-peoria-heights
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-st-bede-at-princeville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:St. Bede at Princeville

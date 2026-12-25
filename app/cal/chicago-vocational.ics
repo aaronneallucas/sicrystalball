@@ -25,45 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-chicago-vocational-at-kankakee@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Kankakee 79\, Chicago Vocational 43
-DESCRIPTION:Chicago Vocational vs. Kankakee https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-11-24-chicago-vocational-at-kankakee
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
- cago-vocational-at-kankakee
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-30-chicago-vocational-at-thornwood@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Final: Thornwood 100\, Chicago Vocational 39
-DESCRIPTION:Chicago Vocational at Thornwood https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-11-30-chicago-vocational-at-thornwood
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-chi
- cago-vocational-at-thornwood
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-17-chicago-garcia-at-chicago-vocational@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Final: Chicago Vocational 92\, Chicago Garcia 21
-DESCRIPTION:Chicago Garcia at Chicago Vocational https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-17-chicago-garcia-at-chicago-vocati
- onal
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
- cago-garcia-at-chicago-vocational
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-chicago-vocational-at-proviso-west@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Chicago Vocational at Proviso West

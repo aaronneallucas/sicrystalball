@@ -25,20 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-04-clinton-at-maroa-forsyth@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Maroa-Forsyth 76\, Clinton 52
-DESCRIPTION:Clinton at Maroa-Forsyth https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-04-clinton-at-maroa-forsyth
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-cli
- nton-at-maroa-forsyth
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-oakwood-at-maroa-forsyth@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Oakwood vs. Maroa-Forsyth
@@ -51,12 +39,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-paxton-buckley-loda-at-maroa-forsyth@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Paxton-Buckley-Loda vs. Maroa-Forsyth
-DESCRIPTION:Forecast: Maroa-Forsyth 95% to win\, by about 26 (projected Mar
- oa-Forsyth 67\, Paxton-Buckley-Loda 40). Ratings through Dec. 23. https://
+DESCRIPTION:Forecast: Maroa-Forsyth 82% to win\, by about 13 (projected Mar
+ oa-Forsyth 59\, Paxton-Buckley-Loda 46). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-paxton-buckley
  -loda-at-maroa-forsyth
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pax
@@ -65,25 +53,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-maroa-forsyth-at-tuscola@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Maroa-Forsyth vs. Tuscola
-DESCRIPTION:Forecast: Tuscola 51% to win\, by about 0 (projected Tuscola 57
- \, Maroa-Forsyth 57). Ratings through Dec. 23. https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-28-maroa-forsyth-at-tuscola
+DESCRIPTION:Forecast: Tuscola 84% to win\, by about 15 (projected Tuscola 6
+ 3\, Maroa-Forsyth 48). Ratings through Dec. 22. https://aaronneallucas.git
+ hub.io/sicrystalball/app/#game-2026-12-28-maroa-forsyth-at-tuscola
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mar
  oa-forsyth-at-tuscola
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-06-maroa-forsyth-at-macon-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Maroa-Forsyth at Macon Meridian
-DESCRIPTION:Forecast: Maroa-Forsyth 94% to win\, by about 24 (projected Mac
- on Meridian 43\, Maroa-Forsyth 67). Ratings through Dec. 23. https://aaron
+DESCRIPTION:Forecast: Maroa-Forsyth 76% to win\, by about 10 (projected Mac
+ on Meridian 48\, Maroa-Forsyth 58). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-01-06-maroa-forsyth-at-ma
  con-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-mar
@@ -92,14 +80,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-tolono-unity-at-maroa-forsyth@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Tolono Unity at Maroa-Forsyth
-DESCRIPTION:Forecast: Maroa-Forsyth 75% to win\, by about 10 (projected Mar
- oa-Forsyth 61\, Tolono Unity 52). Ratings through Dec. 23. https://aaronne
- allucas.github.io/sicrystalball/app/#game-2027-01-08-tolono-unity-at-maroa
- -forsyth
+DESCRIPTION:Forecast: Tolono Unity 71% to win\, by about 8 (projected Maroa
+ -Forsyth 50\, Tolono Unity 58). Ratings through Dec. 22. https://aaronneal
+ lucas.github.io/sicrystalball/app/#game-2027-01-08-tolono-unity-at-maroa-f
+ orsyth
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-tol
  ono-unity-at-maroa-forsyth
 TRANSP:TRANSPARENT

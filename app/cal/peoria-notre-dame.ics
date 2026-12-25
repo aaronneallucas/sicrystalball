@@ -25,46 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-27-peoria-notre-dame-at-moline@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Moline 66\, Peoria Notre Dame 54
-DESCRIPTION:Peoria Notre Dame at Moline https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-11-27-peoria-notre-dame-at-moline
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-peo
- ria-notre-dame-at-moline
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-el-paso-gridley-at-peoria-notre-dame@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Peoria Notre Dame 54\, El Paso-Gridley 38
-DESCRIPTION:El Paso-Gridley at Peoria Notre Dame https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-01-el-paso-gridley-at-peoria-notre-
- dame
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-el-
- paso-gridley-at-peoria-notre-dame
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-peoria-notre-dame-at-normal-community@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Normal Community 91\, Peoria Notre Dame 55
-DESCRIPTION:Peoria Notre Dame at Normal Community https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-12-04-peoria-notre-dame-at-normal-com
- munity
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-peo
- ria-notre-dame-at-normal-community
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-peoria-notre-dame-at-annawan@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Peoria Notre Dame vs. Annawan

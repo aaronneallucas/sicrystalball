@@ -25,21 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-14-fieldcrest-at-dwight@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Final: Dwight 57\, Fieldcrest 53
-DESCRIPTION:Fieldcrest at Dwight https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-12-14-fieldcrest-at-dwight
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-fie
- ldcrest-at-dwight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-fieldcrest-at-bloomington-central-catholic@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Fieldcrest vs. Bloomington Central Catholic

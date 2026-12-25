@@ -25,68 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-west-carroll-at-amboy@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Amboy 51\, West Carroll 35
-DESCRIPTION:West Carroll at Amboy https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-11-23-west-carroll-at-amboy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-wes
- t-carroll-at-amboy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-amboy-at-oregon@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Oregon 78\, Amboy 42
-DESCRIPTION:Amboy at Oregon https://aaronneallucas.github.io/sicrystalball/
- app/#game-2026-12-01-amboy-at-oregon
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-amb
- oy-at-oregon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-amboy-at-faith-christian@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Faith Christian 49\, Amboy 36
-DESCRIPTION:Amboy at Faith Christian https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-04-amboy-at-faith-christian
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-amb
- oy-at-faith-christian
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-amboy-at-somonauk@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Somonauk 56\, Amboy 38
-DESCRIPTION:Amboy at Somonauk https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-08-amboy-at-somonauk
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-amb
- oy-at-somonauk
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-12-hinckley-big-rock-at-amboy@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: Amboy 62\, Hinckley-Big Rock 53
-DESCRIPTION:Hinckley-Big Rock at Amboy https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-12-hinckley-big-rock-at-amboy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-hin
- ckley-big-rock-at-amboy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-amboy-at-lamoille@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Amboy at LaMoille

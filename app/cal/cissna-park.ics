@@ -25,86 +25,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-cissna-park-at-herscher@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Herscher 61\, Cissna Park 58
-DESCRIPTION:Cissna Park at Herscher https://aaronneallucas.github.io/sicrys
- talball/app/#game-2026-11-24-cissna-park-at-herscher
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-cis
- sna-park-at-herscher
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-cissna-park-at-reed-custer@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Reed-Custer 59\, Cissna Park 47
-DESCRIPTION:Cissna Park vs. Reed-Custer https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-11-27-cissna-park-at-reed-custer
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-cis
- sna-park-at-reed-custer
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-30-paxton-buckley-loda-at-cissna-park@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Final: Cissna Park 51\, Paxton-Buckley-Loda 48
-DESCRIPTION:Paxton-Buckley-Loda at Cissna Park https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-11-30-paxton-buckley-loda-at-cissna-park
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-pax
- ton-buckley-loda-at-cissna-park
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-cissna-park-at-mcnamara@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: McNamara 59\, Cissna Park 29
-DESCRIPTION:Cissna Park vs. McNamara https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-04-cissna-park-at-mcnamara
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-cis
- sna-park-at-mcnamara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-17-cissna-park-at-bishop-mcnamara@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Final: Bishop McNamara 62\, Cissna Park 37
-DESCRIPTION:Cissna Park vs. Bishop McNamara https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-12-17-cissna-park-at-bishop-mcnamara
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-cis
- sna-park-at-bishop-mcnamara
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-st-anne-at-cissna-park@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: Cissna Park 40\, St. Anne 39
-DESCRIPTION:St. Anne vs. Cissna Park https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-18-st-anne-at-cissna-park
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-st-
- anne-at-cissna-park
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-22-cissna-park-at-chrisman@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Cissna Park at Chrisman
-DESCRIPTION:Forecast: Cissna Park 78% to win\, by about 11 (projected Chris
- man 43\, Cissna Park 54). Ratings through Dec. 23. https://aaronneallucas.
- github.io/sicrystalball/app/#game-2027-01-22-cissna-park-at-chrisman
+DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
+ /app/#game-2027-01-22-cissna-park-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-cis
  sna-park-at-chrisman
 TRANSP:TRANSPARENT

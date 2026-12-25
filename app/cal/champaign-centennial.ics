@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-champaign-centennial-at-east-peoria@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: East Peoria 59\, Champaign Centennial 28
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-champaign-centennial-at-lincoln@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Lincoln 52\, Champaign Centennial 38
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-dunbar-at-champaign-centennial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Champaign Centennial 69\, Dunbar 51
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-danville-at-champaign-centennial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Champaign Centennial 67\, Danville 63
@@ -74,21 +74,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-dan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-05-champaign-centennial-at-mahomet-seymour@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Mahomet-Seymour 74\, Champaign Centennial 67
-DESCRIPTION:Champaign Centennial at Mahomet-Seymour https://aaronneallucas.
- github.io/sicrystalball/app/#game-2026-12-05-champaign-centennial-at-mahom
- et-seymour
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-cha
- mpaign-centennial-at-mahomet-seymour
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-12-alton-at-champaign-centennial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Champaign Centennial 74\, Alton 69
@@ -99,28 +86,15 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-alt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-19-champaign-centennial-at-chicago-phillips@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Final: Chicago Phillips 90\, Champaign Centennial 40
-DESCRIPTION:Champaign Centennial at Chicago Phillips https://aaronneallucas
- .github.io/sicrystalball/app/#game-2026-12-19-champaign-centennial-at-chic
- ago-phillips
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-cha
- mpaign-centennial-at-chicago-phillips
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-champaign-centennial-at-effingham@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T193000
 DTEND;TZID=America/Chicago:20261228T203030
 SUMMARY:Champaign Centennial at Effingham
-DESCRIPTION:Forecast: Effingham 59% to win\, by about 3 (projected Effingha
- m 58\, Champaign Centennial 55). Ratings through Dec. 23. https://aaronnea
- llucas.github.io/sicrystalball/app/#game-2026-12-28-champaign-centennial-a
- t-effingham
+DESCRIPTION:Forecast: Champaign Centennial 51% to win\, by about 0 (project
+ ed Effingham 55\, Champaign Centennial 55). Ratings through Dec. 22. https
+ ://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-champaign-c
+ entennial-at-effingham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cha
  mpaign-centennial-at-effingham
 TRANSP:TRANSPARENT

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-edwardsville-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Edwardsville 59\, Effingham St. Anthony 47
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-effingham-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Edwardsville 56\, Effingham 28
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-edwardsville-at-chicago-leo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Chicago Leo 49\, Edwardsville 47
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-mattoon-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Edwardsville 56\, Mattoon 42
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-granite-city-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Edwardsville 66\, Granite City 62
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-belleville-west-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Edwardsville 57\, Belleville West 48
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-alton-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Edwardsville 76\, Alton 52
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-belleville-east-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Edwardsville 53\, Belleville East 37
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-teutopolis-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261219T180000
 DTEND;TZID=America/Chicago:20261219T190030
 SUMMARY:Final: Edwardsville 52\, Teutopolis 23
@@ -135,12 +135,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-edwardsville-at-triad@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Edwardsville at Triad
-DESCRIPTION:Forecast: Edwardsville 91% to win\, by about 20 (projected Tria
- d 41\, Edwardsville 61). Ratings through Dec. 23. https://aaronneallucas.g
+DESCRIPTION:Forecast: Edwardsville 92% to win\, by about 21 (projected Tria
+ d 41\, Edwardsville 62). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-08-edwardsville-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-edw
  ardsville-at-triad
@@ -148,12 +148,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-edwardsville-at-o-fallon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Edwardsville at O'Fallon
-DESCRIPTION:Forecast: Edwardsville 81% to win\, by about 12 (projected O'Fa
- llon 50\, Edwardsville 62). Ratings through Dec. 23. https://aaronnealluca
+DESCRIPTION:Forecast: Edwardsville 82% to win\, by about 13 (projected O'Fa
+ llon 49\, Edwardsville 62). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-12-edwardsville-at-o-fallon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-edw
  ardsville-at-o-fallon
@@ -161,12 +161,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-mascoutah-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Mascoutah at Edwardsville
-DESCRIPTION:Forecast: Edwardsville 84% to win\, by about 14 (projected Edwa
- rdsville 63\, Mascoutah 49). Ratings through Dec. 23. https://aaronnealluc
+DESCRIPTION:Forecast: Edwardsville 85% to win\, by about 15 (projected Edwa
+ rdsville 64\, Mascoutah 49). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-15-mascoutah-at-edwardsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-mas
  coutah-at-edwardsville
@@ -174,12 +174,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-edwardsville-at-freeburg@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Edwardsville at Freeburg
-DESCRIPTION:Forecast: Edwardsville 92% to win\, by about 21 (projected Free
- burg 39\, Edwardsville 60). Ratings through Dec. 23. https://aaronnealluca
+DESCRIPTION:Forecast: Edwardsville 93% to win\, by about 22 (projected Free
+ burg 39\, Edwardsville 61). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-16-edwardsville-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-edw
  ardsville-at-freeburg
@@ -187,12 +187,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-east-st-louis-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:East St. Louis at Edwardsville
-DESCRIPTION:Forecast: Edwardsville 86% to win\, by about 16 (projected Edwa
- rdsville 67\, East St. Louis 52). Ratings through Dec. 23. https://aaronne
+DESCRIPTION:Forecast: Edwardsville 91% to win\, by about 20 (projected Edwa
+ rdsville 70\, East St. Louis 50). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-29-east-st-louis-at-edwa
  rdsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-eas
@@ -201,12 +201,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-edwardsville-at-belleville-west@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Edwardsville at Belleville West
-DESCRIPTION:Forecast: Edwardsville 65% to win\, by about 5 (projected Belle
- ville West 53\, Edwardsville 59). Ratings through Dec. 23. https://aaronne
+DESCRIPTION:Forecast: Edwardsville 66% to win\, by about 6 (projected Belle
+ ville West 53\, Edwardsville 59). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-05-edwardsville-at-belle
  ville-west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-edw
@@ -215,12 +215,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-belleville-east-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Belleville East at Edwardsville
-DESCRIPTION:Forecast: Edwardsville 93% to win\, by about 22 (projected Edwa
- rdsville 66\, Belleville East 44). Ratings through Dec. 23. https://aaronn
+DESCRIPTION:Forecast: Edwardsville 95% to win\, by about 26 (projected Edwa
+ rdsville 68\, Belleville East 42). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-09-belleville-east-at-e
  dwardsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-bel
@@ -229,12 +229,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-o-fallon-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:O'Fallon at Edwardsville
-DESCRIPTION:Forecast: Edwardsville 84% to win\, by about 14 (projected Edwa
- rdsville 63\, O'Fallon 49). Ratings through Dec. 23. https://aaronnealluca
+DESCRIPTION:Forecast: Edwardsville 85% to win\, by about 15 (projected Edwa
+ rdsville 63\, O'Fallon 48). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-12-o-fallon-at-edwardsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-o-f
  allon-at-edwardsville
@@ -242,12 +242,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-edwardsville-at-east-st-louis@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Edwardsville at East St. Louis
-DESCRIPTION:Forecast: Edwardsville 83% to win\, by about 14 (projected East
-  St. Louis 53\, Edwardsville 66). Ratings through Dec. 23. https://aaronne
+DESCRIPTION:Forecast: Edwardsville 89% to win\, by about 18 (projected East
+  St. Louis 51\, Edwardsville 69). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-16-edwardsville-at-east-
  st-louis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-edw
@@ -256,12 +256,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-collinsville-at-edwardsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Collinsville at Edwardsville
-DESCRIPTION:Forecast: Edwardsville 96% to win\, by about 28 (projected Edwa
- rdsville 68\, Collinsville 40). Ratings through Dec. 23. https://aaronneal
+DESCRIPTION:Forecast: Edwardsville 97% to win\, by about 29 (projected Edwa
+ rdsville 68\, Collinsville 39). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-19-collinsville-at-edwards
  ville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-col

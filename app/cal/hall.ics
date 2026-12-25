@@ -25,68 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-newark-at-hall@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Hall 64\, Newark 48
-DESCRIPTION:Newark vs. Hall https://aaronneallucas.github.io/sicrystalball/
- app/#game-2026-11-24-newark-at-hall
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-new
- ark-at-hall
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-seneca-at-hall@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Hall 75\, Seneca 55
-DESCRIPTION:Seneca vs. Hall https://aaronneallucas.github.io/sicrystalball/
- app/#game-2026-11-27-seneca-at-hall
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-sen
- eca-at-hall
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-hall-at-ottawa-marquette@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Ottawa Marquette 59\, Hall 57
-DESCRIPTION:Hall vs. Ottawa Marquette https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-11-28-hall-at-ottawa-marquette
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-hal
- l-at-ottawa-marquette
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-lasalle-peru-at-hall@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Hall 39\, LaSalle-Peru 36
-DESCRIPTION:LaSalle-Peru at Hall https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-12-01-lasalle-peru-at-hall
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-las
- alle-peru-at-hall
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-hall-at-erie-prophetstown@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Erie-Prophetstown 55\, Hall 45
-DESCRIPTION:Hall at Erie-Prophetstown https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-04-hall-at-erie-prophetstown
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-hal
- l-at-erie-prophetstown
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-serena-at-hall@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Serena vs. Hall

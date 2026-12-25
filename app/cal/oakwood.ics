@@ -25,57 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-27-oakwood-at-tri-county@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Tri-County 61\, Oakwood 42
-DESCRIPTION:Oakwood at Tri-County https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-11-27-oakwood-at-tri-county
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-oak
- wood-at-tri-county
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-oakwood-at-watseka@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Watseka 61\, Oakwood 52
-DESCRIPTION:Oakwood at Watseka https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-12-01-oakwood-at-watseka
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-oak
- wood-at-watseka
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-armstrong-at-oakwood@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Oakwood 78\, Armstrong 77
-DESCRIPTION:Armstrong at Oakwood https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-12-05-armstrong-at-oakwood
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-arm
- strong-at-oakwood
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-oakwood-at-champaign-st-thomas-more@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Champaign St. Thomas More 81\, Oakwood 63
-DESCRIPTION:Oakwood at Champaign St. Thomas More https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-07-oakwood-at-champaign-st-thomas-m
- ore
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-oak
- wood-at-champaign-st-thomas-more
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-oakwood-at-maroa-forsyth@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Oakwood vs. Maroa-Forsyth
@@ -88,12 +39,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-tuscola-at-oakwood@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Tuscola vs. Oakwood
-DESCRIPTION:Forecast: Tuscola 96% to win\, by about 29 (projected Oakwood 4
- 5\, Tuscola 73). Ratings through Dec. 23. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Tuscola 95% to win\, by about 25 (projected Oakwood 4
+ 3\, Tuscola 68). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2026-12-28-tuscola-at-oakwood
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-tus
  cola-at-oakwood
@@ -101,39 +52,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-oakwood-at-paxton-buckley-loda@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Oakwood vs. Paxton-Buckley-Loda
-DESCRIPTION:Forecast: Paxton-Buckley-Loda 56% to win\, by about 2 (projecte
- d Paxton-Buckley-Loda 56\, Oakwood 54). Ratings through Dec. 23. https://a
- aronneallucas.github.io/sicrystalball/app/#game-2026-12-28-oakwood-at-paxt
- on-buckley-loda
+DESCRIPTION:Forecast: Oakwood 59% to win\, by about 3 (projected Paxton-Buc
+ kley-Loda 51\, Oakwood 54). Ratings through Dec. 22. https://aaronnealluca
+ s.github.io/sicrystalball/app/#game-2026-12-28-oakwood-at-paxton-buckley-l
+ oda
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-oak
  wood-at-paxton-buckley-loda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-oakwood-at-chrisman@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Oakwood at Chrisman
-DESCRIPTION:Forecast: Oakwood 74% to win\, by about 9 (projected Chrisman 4
- 9\, Oakwood 58). Ratings through Dec. 23. https://aaronneallucas.github.io
- /sicrystalball/app/#game-2027-01-08-oakwood-at-chrisman
+DESCRIPTION:Forecast: Oakwood 81% to win\, by about 12 (projected Chrisman 
+ 46\, Oakwood 59). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-08-oakwood-at-chrisman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-oak
  wood-at-chrisman
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-tolono-unity-at-oakwood@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Tolono Unity at Oakwood
-DESCRIPTION:Forecast: Tolono Unity 90% to win\, by about 19 (projected Oakw
- ood 49\, Tolono Unity 67). Ratings through Dec. 23. https://aaronneallucas
+DESCRIPTION:Forecast: Tolono Unity 89% to win\, by about 18 (projected Oakw
+ ood 45\, Tolono Unity 63). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-19-tolono-unity-at-oakwood
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-tol
  ono-unity-at-oakwood

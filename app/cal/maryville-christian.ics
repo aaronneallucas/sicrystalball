@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-st-louis-mo-steam-at-maryville-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Maryville Christian 61\, St. Louis (MO.) STEAM 33
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-lebanon-at-maryville-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Maryville Christian 77\, Lebanon 36
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-east-alton-wood-river-at-maryville-christian@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Maryville Christian 59\, East Alton-Wood River 38
@@ -65,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-maryville-christian-at-alton-marquette@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Alton Marquette 66\, Maryville Christian 42
@@ -78,7 +78,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-centralia-corl-at-maryville-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Maryville Christian 63\, Centralia CORL 31
@@ -92,7 +92,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-edwardsville-metro-east-lutheran-at-maryville-christian
  @sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Maryville Christian 75\, Edwardsville Metro-East Lutheran 32
@@ -105,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-maryville-christian-at-belleville-althoff@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Belleville Althoff 42\, Maryville Christian 39
@@ -118,7 +118,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-maryville-christian-at-piasa-southwestern@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Piasa Southwestern 47\, Maryville Christian 44
@@ -132,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-marissa-coulterville-at-maryville-christian@sicrystalba
  ll
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Maryville Christian 64\, Marissa/Coulterville 44
@@ -145,12 +145,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-maryville-christian-at-salem@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T190000
 DTEND;TZID=America/Chicago:20261228T200030
 SUMMARY:Maryville Christian vs. Salem
 DESCRIPTION:Forecast: Salem 78% to win\, by about 11 (projected Salem 59\, 
- Maryville Christian 48). Ratings through Dec. 23. https://aaronneallucas.g
+ Maryville Christian 48). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-28-maryville-christian-at-salem
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mar
  yville-christian-at-salem
@@ -158,12 +158,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-carlinville-at-maryville-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Carlinville at Maryville Christian
-DESCRIPTION:Forecast: Maryville Christian 96% to win\, by about 27 (project
- ed Maryville Christian 64\, Carlinville 38). Ratings through Dec. 23. http
+DESCRIPTION:Forecast: Maryville Christian 95% to win\, by about 26 (project
+ ed Maryville Christian 64\, Carlinville 38). Ratings through Dec. 22. http
  s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-carlinvill
  e-at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-car
@@ -173,13 +173,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-07-glen-carbon-father-mcgivney-at-maryville-christian@sicr
  ystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Glen Carbon Father McGivney at Maryville Christian
-DESCRIPTION:Forecast: Maryville Christian 91% to win\, by about 21 (project
+DESCRIPTION:Forecast: Maryville Christian 92% to win\, by about 21 (project
  ed Maryville Christian 63\, Glen Carbon Father McGivney 43). Ratings throu
- gh Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
+ gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
  01-07-glen-carbon-father-mcgivney-at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-gle
  n-carbon-father-mcgivney-at-maryville-christian
@@ -188,7 +188,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-maryville-christian-at-lincolnwood-morrisonville@sicrys
  talball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Maryville Christian at Lincolnwood/Morrisonville
@@ -202,12 +202,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-alton-marquette-at-maryville-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Alton Marquette at Maryville Christian
-DESCRIPTION:Forecast: Alton Marquette 76% to win\, by about 10 (projected M
- aryville Christian 47\, Alton Marquette 57). Ratings through Dec. 23. http
+DESCRIPTION:Forecast: Alton Marquette 75% to win\, by about 10 (projected M
+ aryville Christian 47\, Alton Marquette 57). Ratings through Dec. 22. http
  s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-alton-marq
  uette-at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-alt
@@ -216,7 +216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-piasa-southwestern-at-maryville-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Piasa Southwestern at Maryville Christian
@@ -230,7 +230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-maryville-christian-at-mulberry-grove@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Maryville Christian at Mulberry Grove
@@ -244,7 +244,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-21-maryville-christian-at-patoka-odin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Maryville Christian at Patoka/Odin
@@ -258,7 +258,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-25-maryville-christian-at-sandoval@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Maryville Christian at Sandoval
@@ -272,7 +272,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-28-maryville-christian-at-valmeyer@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Maryville Christian at Valmeyer
@@ -286,7 +286,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-maryville-christian-at-centralia-corl@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Maryville Christian at Centralia CORL
@@ -300,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-04-maryville-christian-at-dupo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Maryville Christian at Dupo
@@ -315,7 +315,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-edwardsville-metro-east-lutheran-at-maryville-christian
  @sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Edwardsville Metro-East Lutheran at Maryville Christian
@@ -329,12 +329,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-maryville-christian-at-belleville-althoff@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Maryville Christian vs. Belleville Althoff
-DESCRIPTION:Forecast: Belleville Althoff 76% to win\, by about 10 (projecte
- d Belleville Althoff 58\, Maryville Christian 48). Ratings through Dec. 23
+DESCRIPTION:Forecast: Belleville Althoff 75% to win\, by about 10 (projecte
+ d Belleville Althoff 58\, Maryville Christian 48). Ratings through Dec. 22
  . https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-mary
  ville-christian-at-belleville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-mar
@@ -344,13 +344,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-maryville-christian-at-glen-carbon-father-mcgivney@sicr
  ystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Maryville Christian at Glen Carbon Father McGivney
 DESCRIPTION:Forecast: Maryville Christian 90% to win\, by about 19 (project
  ed Glen Carbon Father McGivney 44\, Maryville Christian 62). Ratings throu
- gh Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
+ gh Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-
  02-12-maryville-christian-at-glen-carbon-father-mcgivney
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mar
  yville-christian-at-glen-carbon-father-mcgivney
@@ -358,12 +358,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-maryville-christian-at-roxana@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Maryville Christian at Roxana
-DESCRIPTION:Forecast: Roxana 63% to win\, by about 5 (projected Roxana 56\,
-  Maryville Christian 51). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Roxana 62% to win\, by about 4 (projected Roxana 55\,
+  Maryville Christian 51). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-16-maryville-christian-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-mar
  yville-christian-at-roxana
@@ -371,12 +371,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-bunker-hill-at-maryville-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Bunker Hill at Maryville Christian
-DESCRIPTION:Forecast: Maryville Christian 74% to win\, by about 9 (projecte
- d Maryville Christian 53\, Bunker Hill 44). Ratings through Dec. 23. https
+DESCRIPTION:Forecast: Maryville Christian 72% to win\, by about 8 (projecte
+ d Maryville Christian 53\, Bunker Hill 45). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-bunker-hill
  -at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-bun
@@ -385,7 +385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-valmeyer-at-maryville-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Valmeyer at Maryville Christian

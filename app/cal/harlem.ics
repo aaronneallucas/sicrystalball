@@ -25,56 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-harlem-at-sycamore@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Sycamore 76\, Harlem 60
-DESCRIPTION:Harlem at Sycamore https://aaronneallucas.github.io/sicrystalba
- ll/app/#game-2026-11-24-harlem-at-sycamore
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-har
- lem-at-sycamore
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-dundee-crown-at-harlem@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Harlem 66\, Dundee-Crown 53
-DESCRIPTION:Dundee-Crown vs. Harlem https://aaronneallucas.github.io/sicrys
- talball/app/#game-2026-11-27-dundee-crown-at-harlem
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-dun
- dee-crown-at-harlem
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-30-pecatonica-at-harlem@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Final: Harlem 71\, Pecatonica 64
-DESCRIPTION:Pecatonica at Harlem https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-11-30-pecatonica-at-harlem
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-pec
- atonica-at-harlem
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-12-harlem-at-joliet-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: Joliet Central 65\, Harlem 45
-DESCRIPTION:Harlem at Joliet Central https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-12-harlem-at-joliet-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-har
- lem-at-joliet-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-harlem-at-peoria@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Harlem vs. Peoria

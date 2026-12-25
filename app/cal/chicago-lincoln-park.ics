@@ -25,73 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-metea-valley-at-chicago-lincoln-park@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Chicago Lincoln Park 74\, Metea Valley 49
-DESCRIPTION:Metea Valley vs. Chicago Lincoln Park https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-11-23-metea-valley-at-chicago-lincoln
- -park
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-met
- ea-valley-at-chicago-lincoln-park
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-chicago-lincoln-park-at-wheaton-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Wheaton North 58\, Chicago Lincoln Park 54
-DESCRIPTION:Chicago Lincoln Park vs. Wheaton North https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-11-24-chicago-lincoln-park-at-wheato
- n-north
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
- cago-lincoln-park-at-wheaton-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-chicago-lincoln-park-at-waubonsie-valley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Waubonsie Valley 57\, Chicago Lincoln Park 49
-DESCRIPTION:Chicago Lincoln Park vs. Waubonsie Valley https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2026-11-28-chicago-lincoln-park-at-wau
- bonsie-valley
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
- cago-lincoln-park-at-waubonsie-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-chicago-hyde-park-at-chicago-lincoln-park@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Chicago Lincoln Park 60\, Chicago Hyde Park 58 (OT)
-DESCRIPTION:Chicago Hyde Park vs. Chicago Lincoln Park https://aaronnealluc
- as.github.io/sicrystalball/app/#game-2026-12-05-chicago-hyde-park-at-chica
- go-lincoln-park
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-chi
- cago-hyde-park-at-chicago-lincoln-park
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-10-chicago-amundsen-at-chicago-lincoln-park@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Final: Chicago Lincoln Park 67\, Chicago Amundsen 17
-DESCRIPTION:Chicago Amundsen at Chicago Lincoln Park https://aaronneallucas
- .github.io/sicrystalball/app/#game-2026-12-10-chicago-amundsen-at-chicago-
- lincoln-park
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
- cago-amundsen-at-chicago-lincoln-park
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-11-chicago-lincoln-park-at-carbondale@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Chicago Lincoln Park 60\, Carbondale 47
@@ -102,60 +37,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-12-exalt-academy-ark-at-chicago-lincoln-park@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: Chicago Lincoln Park 89\, Exalt Academy (Ark.) 21
-DESCRIPTION:Exalt Academy (Ark.) vs. Chicago Lincoln Park https://aaronneal
- lucas.github.io/sicrystalball/app/#game-2026-12-12-exalt-academy-ark-at-ch
- icago-lincoln-park
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-exa
- lt-academy-ark-at-chicago-lincoln-park
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-chicago-payton-at-chicago-lincoln-park@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Chicago Lincoln Park 70\, Chicago Payton 59
-DESCRIPTION:Chicago Payton at Chicago Lincoln Park https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-12-15-chicago-payton-at-chicago-linc
- oln-park
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
- cago-payton-at-chicago-lincoln-park
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-chicago-lincoln-park-at-mesa-ariz@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: Mesa (Ariz.) 71\, Chicago Lincoln Park 33
-DESCRIPTION:Chicago Lincoln Park at Mesa (Ariz.) https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-18-chicago-lincoln-park-at-mesa-ariz
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chi
- cago-lincoln-park-at-mesa-ariz
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-19-chicago-lincoln-park-at-san-tan-charter-ariz@sicrystalb
- all
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Final: San Tan Charter (Ariz.) 77\, Chicago Lincoln Park 62
-DESCRIPTION:Chicago Lincoln Park at San Tan Charter (Ariz.) https://aaronne
- allucas.github.io/sicrystalball/app/#game-2026-12-19-chicago-lincoln-park-
- at-san-tan-charter-ariz
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-chi
- cago-lincoln-park-at-san-tan-charter-ariz
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-thornton-at-chicago-lincoln-park@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Thornton vs. Chicago Lincoln Park

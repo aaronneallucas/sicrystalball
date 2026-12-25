@@ -25,133 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-east-aurora-at-st-charles-east@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: St. Charles East 70\, East Aurora 67 (OT)
-DESCRIPTION:East Aurora vs. St. Charles East https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-11-23-east-aurora-at-st-charles-east
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-eas
- t-aurora-at-st-charles-east
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-st-charles-east-at-plainfield-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Plainfield North 56\, St. Charles East 31
-DESCRIPTION:St. Charles East vs. Plainfield North https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-11-24-st-charles-east-at-plainfield-n
- orth
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-st-
- charles-east-at-plainfield-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-st-charles-east-at-st-charles-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: St. Charles North 63\, St. Charles East 47
-DESCRIPTION:St. Charles East vs. St. Charles North https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-11-27-st-charles-east-at-st-charles-
- north
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-st-
- charles-east-at-st-charles-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-02-streamwood-at-st-charles-east@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Final: St. Charles East 61\, Streamwood 27
-DESCRIPTION:Streamwood at St. Charles East https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-02-streamwood-at-st-charles-east
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-str
- eamwood-at-st-charles-east
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-st-charles-east-at-wheaton-warrenville-south@sicrystalb
- all
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Wheaton-Warrenville South 65\, St. Charles East 54
-DESCRIPTION:St. Charles East at Wheaton-Warrenville South https://aaronneal
- lucas.github.io/sicrystalball/app/#game-2026-12-04-st-charles-east-at-whea
- ton-warrenville-south
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-st-
- charles-east-at-wheaton-warrenville-south
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-09-st-charles-east-at-glenbard-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Final: Glenbard North 74\, St. Charles East 38
-DESCRIPTION:St. Charles East at Glenbard North https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-12-09-st-charles-east-at-glenbard-north
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-st-
- charles-east-at-glenbard-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-12-st-charles-east-at-wheaton-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: Wheaton North 63\, St. Charles East 27
-DESCRIPTION:St. Charles East at Wheaton North https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-12-st-charles-east-at-wheaton-north
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-st-
- charles-east-at-wheaton-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-st-charles-north-at-st-charles-east@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: St. Charles East 50\, St. Charles North 42
-DESCRIPTION:St. Charles North at St. Charles East https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-12-18-st-charles-north-at-st-charles-
- east
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-st-
- charles-north-at-st-charles-east
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-21-st-charles-east-at-neuqua-valley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Final: Neuqua Valley 94\, St. Charles East 44
-DESCRIPTION:St. Charles East vs. Neuqua Valley https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-12-21-st-charles-east-at-neuqua-valley
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-st-
- charles-east-at-neuqua-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-22-st-charles-east-at-maine-south@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Final: Maine South 58\, St. Charles East 36
-DESCRIPTION:St. Charles East vs. Maine South https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-12-22-st-charles-east-at-maine-south
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-st-
- charles-east-at-maine-south
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-st-charles-east-at-oswego-east@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:St. Charles East vs. Oswego East
@@ -165,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-st-charles-east-at-chicago-lane@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:St. Charles East vs. Chicago Lane

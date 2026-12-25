@@ -25,32 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-03-forreston-at-winnebago@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Final: Winnebago 65\, Forreston 45
-DESCRIPTION:Forreston at Winnebago https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-12-03-forreston-at-winnebago
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-for
- reston-at-winnebago
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-winnebago-at-east-dubuque@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: East Dubuque 63\, Winnebago 58
-DESCRIPTION:Winnebago at East Dubuque https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-07-winnebago-at-east-dubuque
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-win
- nebago-at-east-dubuque
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-chicago-south-shore-at-winnebago@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Chicago South Shore vs. Winnebago

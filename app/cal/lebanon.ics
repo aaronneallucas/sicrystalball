@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-lebanon-at-st-elmo-brownstown@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: St. Elmo/Brownstown 69\, Lebanon 53
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-mt-olive-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Lebanon 65\, Mt. Olive 46
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-lebanon-at-mulberry-grove@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Lebanon 56\, Mulberry Grove 41
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-lebanon-at-sandoval@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Sandoval 63\, Lebanon 47
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-lebanon-at-maryville-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Maryville Christian 77\, Lebanon 36
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-lebanon-at-new-athens@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: New Athens 68\, Lebanon 39
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-lebanon-at-steeleville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Steeleville 62\, Lebanon 60
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-dupo-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Lebanon 69\, Dupo 52
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-lebanon-at-red-bud@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Red Bud 59\, Lebanon 40
@@ -134,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-o-fallon-first-baptist-academy-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Lebanon 54\, O'Fallon First Baptist Academy 46
@@ -147,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-marissa-coulterville-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Lebanon 54\, Marissa/Coulterville 51
@@ -159,12 +159,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-mulberry-grove-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Mulberry Grove at Lebanon
 DESCRIPTION:Forecast: Lebanon 88% to win\, by about 17 (projected Lebanon 6
- 3\, Mulberry Grove 46). Ratings through Dec. 23. https://aaronneallucas.gi
+ 3\, Mulberry Grove 45). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-05-mulberry-grove-at-lebanon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mul
  berry-grove-at-lebanon
@@ -172,12 +172,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-valmeyer-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Valmeyer at Lebanon
-DESCRIPTION:Forecast: Valmeyer 61% to win\, by about 4 (projected Lebanon 5
- 3\, Valmeyer 57). Ratings through Dec. 23. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Valmeyer 62% to win\, by about 4 (projected Lebanon 5
+ 3\, Valmeyer 57). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-08-valmeyer-at-lebanon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-val
  meyer-at-lebanon
@@ -185,12 +185,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-lebanon-at-gillespie@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Lebanon at Gillespie
 DESCRIPTION:Forecast: Lebanon 65% to win\, by about 5 (projected Gillespie 
- 49\, Lebanon 54). Ratings through Dec. 23. https://aaronneallucas.github.i
+ 49\, Lebanon 54). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-09-lebanon-at-gillespie
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-leb
  anon-at-gillespie
@@ -198,7 +198,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-mt-olive-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Mt. Olive at Lebanon
@@ -211,7 +211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-ramsey-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Ramsey at Lebanon
@@ -224,7 +224,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-20-east-alton-wood-river-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:East Alton-Wood River at Lebanon
@@ -238,7 +238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-lebanon-at-steeleville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Lebanon at Steeleville
@@ -251,7 +251,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-lebanon-at-dupo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Lebanon at Dupo
@@ -264,7 +264,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-lebanon-at-okawville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Lebanon at Okawville
@@ -277,12 +277,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-lebanon-at-marissa-coulterville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Lebanon at Marissa/Coulterville
 DESCRIPTION:Forecast: Marissa/Coulterville 75% to win\, by about 10 (projec
- ted Marissa/Coulterville 59\, Lebanon 49). Ratings through Dec. 23. https:
+ ted Marissa/Coulterville 59\, Lebanon 49). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-lebanon-at-m
  arissa-coulterville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-leb
@@ -291,12 +291,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-08-bunker-hill-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Bunker Hill at Lebanon
 DESCRIPTION:Forecast: Bunker Hill 94% to win\, by about 24 (projected Leban
- on 39\, Bunker Hill 63). Ratings through Dec. 23. https://aaronneallucas.g
+ on 39\, Bunker Hill 63). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-08-bunker-hill-at-lebanon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-bun
  ker-hill-at-lebanon
@@ -304,12 +304,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-lebanon-at-o-fallon-first-baptist-academy@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Lebanon at O'Fallon First Baptist Academy
-DESCRIPTION:Forecast: Lebanon 62% to win\, by about 4 (projected O'Fallon F
- irst Baptist Academy 48\, Lebanon 52). Ratings through Dec. 23. https://aa
+DESCRIPTION:Forecast: Lebanon 61% to win\, by about 4 (projected O'Fallon F
+ irst Baptist Academy 48\, Lebanon 52). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-09-lebanon-at-o-fal
  lon-first-baptist-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-leb
@@ -318,7 +318,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-new-athens-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:New Athens at Lebanon
@@ -331,12 +331,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-lebanon-at-valmeyer@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Lebanon at Valmeyer
 DESCRIPTION:Forecast: Valmeyer 67% to win\, by about 6 (projected Valmeyer 
- 58\, Lebanon 52). Ratings through Dec. 23. https://aaronneallucas.github.i
+ 58\, Lebanon 52). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-02-16-lebanon-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-leb
  anon-at-valmeyer

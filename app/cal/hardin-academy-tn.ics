@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-12-28-st-louis-mo-miller-career-academy-at-hardin-academy-tn@
  sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:St. Louis (MO.) Miller Career Academy vs. Hardin Academy (TN.)

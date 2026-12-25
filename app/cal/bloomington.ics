@@ -25,58 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-bloomington-central-catholic-at-bloomington@sicrystalba
- ll
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Bloomington 77\, Bloomington Central Catholic 42
-DESCRIPTION:Bloomington Central Catholic at Bloomington https://aaronneallu
- cas.github.io/sicrystalball/app/#game-2026-11-23-bloomington-central-catho
- lic-at-bloomington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-blo
- omington-central-catholic-at-bloomington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-eureka-at-bloomington@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Bloomington 67\, Eureka 63
-DESCRIPTION:Eureka at Bloomington https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-04-eureka-at-bloomington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-eur
- eka-at-bloomington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-bloomington-at-peoria@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Peoria 68\, Bloomington 63
-DESCRIPTION:Bloomington at Peoria https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-04-bloomington-at-peoria
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-blo
- omington-at-peoria
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-tri-valley-at-bloomington@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Bloomington 58\, Tri-Valley 55
-DESCRIPTION:Tri-Valley at Bloomington https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-07-tri-valley-at-bloomington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-tri
- -valley-at-bloomington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-bloomington-at-bloom@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Bloomington vs. Bloom

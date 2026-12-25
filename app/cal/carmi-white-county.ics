@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-carmi-white-county-at-hardin-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Hardin County 54\, Carmi-White County 40
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-carmi-white-county-at-du-quoin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Du Quoin 77\, Carmi-White County 44
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-carmi-white-county-at-chester@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Chester 61\, Carmi-White County 29
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-carmi-white-county-at-murphysboro@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Murphysboro 83\, Carmi-White County 28
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-sesser-valier-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Carmi-White County 52\, Sesser-Valier 46
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-carmi-white-county-at-norris-city-omaha-enfield@sicryst
  alball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Norris City-Omaha-Enfield 52\, Carmi-White County 45
@@ -102,7 +102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-carmi-white-county-at-flora@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Flora 62\, Carmi-White County 46
@@ -114,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-carmi-white-county-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Sesser-Valier 58\, Carmi-White County 38
@@ -127,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-carmi-white-county-at-wayne-city@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Wayne City 52\, Carmi-White County 38
@@ -139,7 +139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-carmi-white-county-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Hamilton County 48\, Carmi-White County 35
@@ -152,7 +152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-carmi-white-county-at-herrin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Carmi-White County vs. Herrin
@@ -165,12 +165,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-gallatin-county-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Gallatin County at Carmi-White County
-DESCRIPTION:Forecast: Gallatin County 85% to win\, by about 15 (projected C
- armi-White County 45\, Gallatin County 60). Ratings through Dec. 23. https
+DESCRIPTION:Forecast: Gallatin County 87% to win\, by about 16 (projected C
+ armi-White County 44\, Gallatin County 60). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gallatin-co
  unty-at-carmi-white-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-gal
@@ -179,7 +179,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-eldorado-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Eldorado at Carmi-White County
@@ -193,12 +193,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-edwards-county-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Edwards County at Carmi-White County
-DESCRIPTION:Forecast: Edwards County 68% to win\, by about 6 (projected Car
- mi-White County 52\, Edwards County 58). Ratings through Dec. 23. https://
+DESCRIPTION:Forecast: Edwards County 67% to win\, by about 6 (projected Car
+ mi-White County 52\, Edwards County 58). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-edwards-county
  -at-carmi-white-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-edw
@@ -207,7 +207,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-carmi-white-county-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Carmi-White County at Fairfield
@@ -221,7 +221,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-27-cisne-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Cisne at Carmi-White County
@@ -234,12 +234,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-carmi-white-county-at-grayville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Carmi-White County at Grayville
 DESCRIPTION:Forecast: Carmi-White County 81% to win\, by about 12 (projecte
- d Grayville 47\, Carmi-White County 59). Ratings through Dec. 23. https://
+ d Grayville 46\, Carmi-White County 59). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-carmi-white-co
  unty-at-grayville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-car
@@ -248,12 +248,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-carmi-white-county-at-edwards-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Carmi-White County at Edwards County
 DESCRIPTION:Forecast: Edwards County 72% to win\, by about 8 (projected Edw
- ards County 59\, Carmi-White County 51). Ratings through Dec. 23. https://
+ ards County 59\, Carmi-White County 51). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-carmi-white-co
  unty-at-edwards-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-car
@@ -262,12 +262,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-carmi-white-county-at-flora@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Carmi-White County at Flora
-DESCRIPTION:Forecast: Flora 90% to win\, by about 19 (projected Flora 63\, 
- Carmi-White County 43). Ratings through Dec. 23. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Flora 90% to win\, by about 20 (projected Flora 63\, 
+ Carmi-White County 43). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-05-carmi-white-county-at-flora
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-car
  mi-white-county-at-flora
@@ -276,13 +276,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-evansville-in-day-school-at-carmi-white-county@sicrysta
  lball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Evansville (IN.) Day School at Carmi-White County
 DESCRIPTION:Forecast: Evansville (IN.) Day School 90% to win\, by about 19 
  (projected Carmi-White County 43\, Evansville (IN.) Day School 62). Rating
- s through Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#gam
+ s through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#gam
  e-2027-02-06-evansville-in-day-school-at-carmi-white-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-eva
  nsville-in-day-school-at-carmi-white-county
@@ -290,7 +290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-carmi-white-county-at-eldorado@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Carmi-White County at Eldorado
@@ -304,12 +304,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-hamilton-county-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Hamilton County at Carmi-White County
 DESCRIPTION:Forecast: Hamilton County 82% to win\, by about 13 (projected C
- armi-White County 44\, Hamilton County 57). Ratings through Dec. 23. https
+ armi-White County 44\, Hamilton County 57). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-hamilton-co
  unty-at-carmi-white-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-ham
@@ -318,12 +318,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-lawrenceville-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Lawrenceville at Carmi-White County
-DESCRIPTION:Forecast: Lawrenceville 64% to win\, by about 5 (projected Carm
- i-White County 49\, Lawrenceville 54). Ratings through Dec. 23. https://aa
+DESCRIPTION:Forecast: Lawrenceville 67% to win\, by about 6 (projected Carm
+ i-White County 48\, Lawrenceville 54). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-16-lawrenceville-at
  -carmi-white-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-law
@@ -332,7 +332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-fairfield-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Fairfield at Carmi-White County

@@ -26,44 +26,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-03-chrisman-at-georgetown-notre-dame-de-la-salette-academy
- @sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Final: Georgetown Notre Dame de La Salette Academy 55\, Chrisman 15
-DESCRIPTION:Chrisman at Georgetown Notre Dame de La Salette Academy https:/
- /aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chrisman-at-g
- eorgetown-notre-dame-de-la-salette-academy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chr
- isman-at-georgetown-notre-dame-de-la-salette-academy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-hoopeston-area-at-georgetown-notre-dame-de-la-salette-a
- cademy@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Georgetown Notre Dame de La Salette Academy 70\, Hoopeston A
- rea 37
-DESCRIPTION:Hoopeston Area at Georgetown Notre Dame de La Salette Academy h
- ttps://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-hoopest
- on-area-at-georgetown-notre-dame-de-la-salette-academy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-hoo
- peston-area-at-georgetown-notre-dame-de-la-salette-academy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-06-georgetown-notre-dame-de-la-salette-academy-at-martinsv
  ille@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Georgetown Notre Dame de La Salette Academy at Martinsville
-DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 98% to wi
- n\, by about 36 (projected Martinsville 33\, Georgetown Notre Dame de La S
- alette Academy 69). Ratings through Dec. 23. https://aaronneallucas.github
+DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 88% to wi
+ n\, by about 17 (projected Martinsville 45\, Georgetown Notre Dame de La S
+ alette Academy 62). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-06-georgetown-notre-dame-de-la-salette
  -academy-at-martinsville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-geo
@@ -73,13 +44,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-10-georgetown-notre-dame-de-la-salette-academy-at-marshall
  @sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Georgetown Notre Dame de La Salette Academy at Marshall
-DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 99% to wi
- n\, by about 36 (projected Marshall 30\, Georgetown Notre Dame de La Salet
- te Academy 66). Ratings through Dec. 23. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 87% to wi
+ n\, by about 16 (projected Marshall 43\, Georgetown Notre Dame de La Salet
+ te Academy 59). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-10-georgetown-notre-dame-de-la-salette-aca
  demy-at-marshall
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-10-geo
@@ -89,14 +60,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-11-georgetown-notre-dame-de-la-salette-academy-at-oblong-p
  alestine-hutsonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Georgetown Notre Dame de La Salette Academy at Oblong/Palestine/Hut
  sonville
-DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 98% to wi
- n\, by about 34 (projected Oblong/Palestine/Hutsonville 36\, Georgetown No
- tre Dame de La Salette Academy 70). Ratings through Dec. 23. https://aaron
+DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 84% to wi
+ n\, by about 14 (projected Oblong/Palestine/Hutsonville 48\, Georgetown No
+ tre Dame de La Salette Academy 63). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-11-georgetown-notre-da
  me-de-la-salette-academy-at-oblong-palestine-hutsonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-geo
@@ -106,15 +77,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-paris-at-georgetown-notre-dame-de-la-salette-academy@si
  crystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Paris at Georgetown Notre Dame de La Salette Academy
-DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 76% to wi
- n\, by about 10 (projected Georgetown Notre Dame de La Salette Academy 58\
- , Paris 48). Ratings through Dec. 23. https://aaronneallucas.github.io/sic
- rystalball/app/#game-2027-02-13-paris-at-georgetown-notre-dame-de-la-salet
- te-academy
+DESCRIPTION:Forecast: Paris 72% to win\, by about 8 (projected Georgetown N
+ otre Dame de La Salette Academy 51\, Paris 60). Ratings through Dec. 22. h
+ ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-paris-a
+ t-georgetown-notre-dame-de-la-salette-academy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-par
  is-at-georgetown-notre-dame-de-la-salette-academy
 TRANSP:TRANSPARENT
@@ -122,15 +92,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-17-georgetown-notre-dame-de-la-salette-academy-at-robinson
  @sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Georgetown Notre Dame de La Salette Academy at Robinson
-DESCRIPTION:Forecast: Georgetown Notre Dame de La Salette Academy 69% to wi
- n\, by about 7 (projected Robinson 51\, Georgetown Notre Dame de La Salett
- e Academy 58). Ratings through Dec. 23. https://aaronneallucas.github.io/s
- icrystalball/app/#game-2027-02-17-georgetown-notre-dame-de-la-salette-acad
- emy-at-robinson
+DESCRIPTION:Forecast: Robinson 81% to win\, by about 13 (projected Robinson
+  63\, Georgetown Notre Dame de La Salette Academy 50). Ratings through Dec
+ . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-
+ georgetown-notre-dame-de-la-salette-academy-at-robinson
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-17-geo
  rgetown-notre-dame-de-la-salette-academy-at-robinson
 TRANSP:TRANSPARENT

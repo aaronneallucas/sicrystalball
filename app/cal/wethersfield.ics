@@ -25,33 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-wethersfield-at-putnam-county@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Putnam County 43\, Wethersfield 40
-DESCRIPTION:Wethersfield at Putnam County https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-11-23-wethersfield-at-putnam-county
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-wet
- hersfield-at-putnam-county
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-wethersfield-at-taylor-ridge-rockridge@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Taylor Ridge-Rockridge 60\, Wethersfield 39
-DESCRIPTION:Wethersfield at Taylor Ridge-Rockridge https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-11-27-wethersfield-at-taylor-ridge-r
- ockridge
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-wet
- hersfield-at-taylor-ridge-rockridge
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-putnam-county-at-wethersfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Putnam County vs. Wethersfield

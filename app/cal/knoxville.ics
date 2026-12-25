@@ -25,56 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-knoxville-at-midwest-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Midwest Central 72\, Knoxville 39
-DESCRIPTION:Knoxville at Midwest Central https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-11-23-knoxville-at-midwest-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-kno
- xville-at-midwest-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-knoxville-at-tremont@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Tremont 82\, Knoxville 39
-DESCRIPTION:Knoxville at Tremont https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-11-24-knoxville-at-tremont
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-kno
- xville-at-tremont
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-knoxville-at-mercer-county@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Mercer County 73\, Knoxville 44
-DESCRIPTION:Knoxville at Mercer County https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-01-knoxville-at-mercer-county
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-kno
- xville-at-mercer-county
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-knoxville-at-north-fulton@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: North Fulton 56\, Knoxville 42
-DESCRIPTION:Knoxville at North Fulton https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-05-knoxville-at-north-fulton
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-kno
- xville-at-north-fulton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-knoxville-at-sterling-newman@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Knoxville vs. Sterling Newman
@@ -88,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-forreston-at-knoxville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Forreston vs. Knoxville

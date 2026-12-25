@@ -25,83 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-lamoille-at-ashton-franklin-center@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Ashton-Franklin Center 60\, LaMoille 26
-DESCRIPTION:LaMoille at Ashton-Franklin Center https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-11-23-lamoille-at-ashton-franklin-center
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-lam
- oille-at-ashton-franklin-center
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-hiawatha-at-ashton-franklin-center@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Ashton-Franklin Center 67\, Hiawatha 63
-DESCRIPTION:Hiawatha at Ashton-Franklin Center https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-11-24-hiawatha-at-ashton-franklin-center
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-hia
- watha-at-ashton-franklin-center
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-ashton-franklin-center-at-rockford-christian@sicrystalb
- all
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Rockford Christian 66\, Ashton-Franklin Center 50
-DESCRIPTION:Ashton-Franklin Center at Rockford Christian https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2026-12-01-ashton-franklin-center-a
- t-rockford-christian
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-ash
- ton-franklin-center-at-rockford-christian
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-02-ashton-franklin-center-at-stockton@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Final: Stockton 60\, Ashton-Franklin Center 23
-DESCRIPTION:Ashton-Franklin Center at Stockton https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-12-02-ashton-franklin-center-at-stockton
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-ash
- ton-franklin-center-at-stockton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-river-ridge-at-ashton-franklin-center@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Ashton-Franklin Center 61\, River Ridge 32
-DESCRIPTION:River Ridge at Ashton-Franklin Center https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-12-05-river-ridge-at-ashton-franklin-
- center
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-riv
- er-ridge-at-ashton-franklin-center
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-ashton-franklin-center-at-hiawatha@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Hiawatha 58\, Ashton-Franklin Center 55
-DESCRIPTION:Ashton-Franklin Center at Hiawatha https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-12-07-ashton-franklin-center-at-hiawatha
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-ash
- ton-franklin-center-at-hiawatha
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-29-ashton-franklin-center-at-alden-hebron@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Ashton-Franklin Center vs. Alden-Hebron

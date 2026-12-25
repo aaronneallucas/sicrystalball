@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-springfield-lutheran-at-jacksonville-routt@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Jacksonville Routt 50\, Springfield Lutheran 41
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-springfield-lutheran-at-petersburg-porta@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Petersburg PORTA 56\, Springfield Lutheran 25
@@ -53,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-springfield-lutheran-at-triopia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Triopia 63\, Springfield Lutheran 43
@@ -66,7 +66,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-lincolnwood-morrisonville-at-springfield-lutheran@sicry
  stalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Springfield Lutheran 61\, Lincolnwood/Morrisonville 53
@@ -78,34 +78,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-lin
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-05-springfield-lutheran-at-auburn@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Auburn 46\, Springfield Lutheran 39
-DESCRIPTION:Springfield Lutheran at Auburn https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-05-springfield-lutheran-at-auburn
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-spr
- ingfield-lutheran-at-auburn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-illinois-school-for-the-deaf-at-springfield-lutheran@si
- crystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Springfield Lutheran 71\, Illinois School for the Deaf 42
-DESCRIPTION:Illinois School for the Deaf at Springfield Lutheran https://aa
- ronneallucas.github.io/sicrystalball/app/#game-2026-12-08-illinois-school-
- for-the-deaf-at-springfield-lutheran
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-ill
- inois-school-for-the-deaf-at-springfield-lutheran
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-11-springfield-lutheran-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Bunker Hill 59\, Springfield Lutheran 46
@@ -118,12 +92,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-springfield-lutheran-at-litchfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Springfield Lutheran at Litchfield
-DESCRIPTION:Forecast: Litchfield 53% to win\, by about 1 (projected Litchfi
- eld 53\, Springfield Lutheran 52). Ratings through Dec. 23. https://aaronn
+DESCRIPTION:Forecast: Litchfield 62% to win\, by about 4 (projected Litchfi
+ eld 55\, Springfield Lutheran 50). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-05-springfield-lutheran
  -at-litchfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-spr
@@ -132,14 +106,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-springfield-lutheran-at-carlinville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Springfield Lutheran at Carlinville
-DESCRIPTION:Forecast: Springfield Lutheran 75% to win\, by about 10 (projec
- ted Carlinville 46\, Springfield Lutheran 56). Ratings through Dec. 23. ht
- tps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-springfi
- eld-lutheran-at-carlinville
+DESCRIPTION:Forecast: Springfield Lutheran 66% to win\, by about 6 (project
+ ed Carlinville 48\, Springfield Lutheran 54). Ratings through Dec. 22. htt
+ ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-springfie
+ ld-lutheran-at-carlinville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-spr
  ingfield-lutheran-at-carlinville
 TRANSP:TRANSPARENT

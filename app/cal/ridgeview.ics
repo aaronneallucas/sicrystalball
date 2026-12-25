@@ -25,89 +25,40 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-flanagan-cornell-at-ridgeview@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Ridgeview 63\, Flanagan-Cornell 56
-DESCRIPTION:Flanagan-Cornell vs. Ridgeview https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-11-23-flanagan-cornell-at-ridgeview
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-fla
- nagan-cornell-at-ridgeview
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-streator-woodland-at-ridgeview@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Ridgeview 48\, Streator Woodland 39
-DESCRIPTION:Streator Woodland vs. Ridgeview https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-11-24-streator-woodland-at-ridgeview
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-str
- eator-woodland-at-ridgeview
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-dwight-at-ridgeview@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Ridgeview 63\, Dwight 50
-DESCRIPTION:Dwight vs. Ridgeview https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-11-28-dwight-at-ridgeview
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-dwi
- ght-at-ridgeview
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-22-ridgeview-at-gardner-south-wilmington@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Final: Gardner-South Wilmington 66\, Ridgeview 59
-DESCRIPTION:Ridgeview at Gardner-South Wilmington https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-12-22-ridgeview-at-gardner-south-wilm
- ington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-rid
- geview-at-gardner-south-wilmington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-ridgeview-at-neoga@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Ridgeview vs. Neoga
-DESCRIPTION:Forecast: Ridgeview 68% to win\, by about 6 (projected Neoga 51
- \, Ridgeview 58). Ratings through Dec. 23. https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-12-26-ridgeview-at-neoga
+DESCRIPTION:Forecast: Neoga 60% to win\, by about 4 (projected Neoga 56\, R
+ idgeview 52). Ratings through Dec. 22. https://aaronneallucas.github.io/si
+ crystalball/app/#game-2026-12-26-ridgeview-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-rid
  geview-at-neoga
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-clinton-at-ridgeview@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Clinton vs. Ridgeview
-DESCRIPTION:Forecast: Ridgeview 68% to win\, by about 6 (projected Ridgevie
- w 58\, Clinton 51). Ratings through Dec. 23. https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-26-clinton-at-ridgeview
+DESCRIPTION:Forecast: Clinton 64% to win\, by about 5 (projected Ridgeview 
+ 51\, Clinton 56). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2026-12-26-clinton-at-ridgeview
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-cli
  nton-at-ridgeview
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-ridgeview-at-monticello@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Ridgeview at Monticello
-DESCRIPTION:Forecast: Monticello 72% to win\, by about 8 (projected Montice
- llo 58\, Ridgeview 50). Ratings through Dec. 23. https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-12-28-ridgeview-at-monticello
+DESCRIPTION:Forecast: Monticello 84% to win\, by about 14 (projected Montic
+ ello 62\, Ridgeview 47). Ratings through Dec. 22. https://aaronneallucas.g
+ ithub.io/sicrystalball/app/#game-2026-12-28-ridgeview-at-monticello
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-rid
  geview-at-monticello
 TRANSP:TRANSPARENT

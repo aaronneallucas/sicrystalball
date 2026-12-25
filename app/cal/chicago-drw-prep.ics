@@ -25,73 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-chicago-drw-prep-at-chicago-christ-the-king@sicrystalba
- ll
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Chicago Christ the King 104\, Chicago DRW Prep 29
-DESCRIPTION:Chicago DRW Prep at Chicago Christ the King https://aaronneallu
- cas.github.io/sicrystalball/app/#game-2026-11-23-chicago-drw-prep-at-chica
- go-christ-the-king
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
- cago-drw-prep-at-chicago-christ-the-king
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-chicago-drw-prep-at-chicago-amundsen@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Chicago Amundsen 82\, Chicago DRW Prep 52
-DESCRIPTION:Chicago DRW Prep vs. Chicago Amundsen https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-11-24-chicago-drw-prep-at-chicago-amu
- ndsen
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
- cago-drw-prep-at-chicago-amundsen
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-02-chicago-drw-prep-at-chicago-clark@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Final: Chicago Clark 86\, Chicago DRW Prep 30
-DESCRIPTION:Chicago DRW Prep at Chicago Clark https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-02-chicago-drw-prep-at-chicago-clark
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-chi
- cago-drw-prep-at-chicago-clark
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-chicago-noble-street-at-chicago-drw-prep@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Chicago DRW Prep 68\, Chicago Noble Street 54
-DESCRIPTION:Chicago Noble Street at Chicago DRW Prep https://aaronneallucas
- .github.io/sicrystalball/app/#game-2026-12-08-chicago-noble-street-at-chic
- ago-drw-prep
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-chi
- cago-noble-street-at-chicago-drw-prep
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-chicago-drw-prep-at-chicago-mansueto@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Chicago Mansueto 54\, Chicago DRW Prep 51
-DESCRIPTION:Chicago DRW Prep at Chicago Mansueto https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-15-chicago-drw-prep-at-chicago-mans
- ueto
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
- cago-drw-prep-at-chicago-mansueto
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-chicago-englewood-at-chicago-drw-prep@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Chicago Englewood vs. Chicago DRW Prep
@@ -103,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-chicago-drw-prep-at-chicago-tech@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Chicago DRW Prep vs. Chicago Tech
@@ -118,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-30-chicago-horizon-mckinley-at-chicago-drw-prep@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Chicago Horizon-McKinley vs. Chicago DRW Prep

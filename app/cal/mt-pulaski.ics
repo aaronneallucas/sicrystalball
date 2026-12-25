@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-tri-city-sangamon-valley-at-mt-pulaski@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Tri-City/Sangamon Valley 52\, Mt. Pulaski 51
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-delavan-at-mt-pulaski@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Delavan 48\, Mt. Pulaski 44
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-auburn-at-mt-pulaski@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Auburn 54\, Mt. Pulaski 49
@@ -62,20 +62,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-aub
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-01-mt-pulaski-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Warrensburg-Latham 63\, Mt. Pulaski 36
-DESCRIPTION:Mt. Pulaski at Warrensburg-Latham https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-01-mt-pulaski-at-warrensburg-latham
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mt-
- pulaski-at-warrensburg-latham
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-mt-pulaski-at-petersburg-porta@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Mt. Pulaski vs. Petersburg PORTA
@@ -89,12 +77,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-central-a-m-at-mt-pulaski@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Central A&M at Mt. Pulaski
-DESCRIPTION:Forecast: Central A&M 81% to win\, by about 13 (projected Mt. P
- ulaski 47\, Central A&M 59). Ratings through Dec. 23. https://aaronnealluc
+DESCRIPTION:Forecast: Central A&M 82% to win\, by about 13 (projected Mt. P
+ ulaski 46\, Central A&M 60). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-01-26-central-a-m-at-mt-pulaski
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-cen
  tral-a-m-at-mt-pulaski

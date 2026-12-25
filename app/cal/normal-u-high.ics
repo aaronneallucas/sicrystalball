@@ -25,32 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-normal-u-high-at-normal-community@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Normal Community 70\, Normal U-High 35
-DESCRIPTION:Normal U-High at Normal Community https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-11-23-normal-u-high-at-normal-community
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-nor
- mal-u-high-at-normal-community
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-normal-u-high-at-rochester@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Rochester 65\, Normal U-High 43
-DESCRIPTION:Normal U-High at Rochester https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-05-normal-u-high-at-rochester
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-nor
- mal-u-high-at-rochester
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-18-normal-u-high-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: St. Joseph-Ogden 60\, Normal U-High 53
@@ -62,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-normal-u-high-at-lincoln-way-east@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Normal U-High vs. Lincoln-Way East
@@ -76,14 +52,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-normal-u-high-at-tolono-unity@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Normal U-High at Tolono Unity
-DESCRIPTION:Forecast: Tolono Unity 62% to win\, by about 4 (projected Tolon
- o Unity 57\, Normal U-High 53). Ratings through Dec. 23. https://aaronneal
- lucas.github.io/sicrystalball/app/#game-2027-02-16-normal-u-high-at-tolono
- -unity
+DESCRIPTION:Forecast: Normal U-High 75% to win\, by about 10 (projected Tol
+ ono Unity 50\, Normal U-High 59). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-16-normal-u-high-at-tolo
+ no-unity
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-nor
  mal-u-high-at-tolono-unity
 TRANSP:TRANSPARENT

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-mounds-meridian-at-cairo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Cairo 76\, Mounds Meridian 41
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-mounds-meridian-at-vienna@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Vienna 61\, Mounds Meridian 44
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-mounds-meridian-at-massac-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Massac County 73\, Mounds Meridian 43
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-eldorado-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Mounds Meridian 57\, Eldorado 44
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-mounds-meridian-at-webber-township@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Webber Township 83\, Mounds Meridian 75
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-st-louis-mo-mckinley-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Mounds Meridian 65\, St. Louis (MO.) McKinley 61
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-10-egyptian-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Final: Mounds Meridian 77\, Egyptian 41
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-mounds-meridian-at-goreville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Goreville 69\, Mounds Meridian 35
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-17-mounds-meridian-at-cairo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Final: Cairo 80\, Mounds Meridian 54
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-shawnee-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Mounds Meridian 63\, Shawnee 37
@@ -147,12 +147,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-mounds-meridian-at-pinckneyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T173000
 DTEND;TZID=America/Chicago:20261228T183030
 SUMMARY:Mounds Meridian at Pinckneyville
-DESCRIPTION:Forecast: Pinckneyville 96% to win\, by about 27 (projected Pin
- ckneyville 70\, Mounds Meridian 44). Ratings through Dec. 23. https://aaro
+DESCRIPTION:Forecast: Pinckneyville 95% to win\, by about 26 (projected Pin
+ ckneyville 70\, Mounds Meridian 44). Ratings through Dec. 22. https://aaro
  nneallucas.github.io/sicrystalball/app/#game-2026-12-28-mounds-meridian-at
  -pinckneyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mou
@@ -161,12 +161,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-02-carbondale-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Carbondale at Mounds Meridian
 DESCRIPTION:Forecast: Carbondale 91% to win\, by about 20 (projected Mounds
-  Meridian 46\, Carbondale 66). Ratings through Dec. 23. https://aaronneall
+  Meridian 46\, Carbondale 66). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-02-carbondale-at-mounds-mer
  idian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-02-car
@@ -175,12 +175,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-mounds-meridian-at-elverado@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Mounds Meridian at Elverado
 DESCRIPTION:Forecast: Mounds Meridian 96% to win\, by about 27 (projected E
- lverado 42\, Mounds Meridian 69). Ratings through Dec. 23. https://aaronne
+ lverado 42\, Mounds Meridian 69). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-05-mounds-meridian-at-el
  verado
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mou
@@ -189,12 +189,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-mounds-meridian-at-lovejoy@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Mounds Meridian at Lovejoy
-DESCRIPTION:Forecast: Mounds Meridian 62% to win\, by about 4 (projected Lo
- vejoy 53\, Mounds Meridian 58). Ratings through Dec. 23. https://aaronneal
+DESCRIPTION:Forecast: Mounds Meridian 64% to win\, by about 5 (projected Lo
+ vejoy 53\, Mounds Meridian 58). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-09-mounds-meridian-at-love
  joy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-mou
@@ -203,12 +203,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-marion-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Marion at Mounds Meridian
-DESCRIPTION:Forecast: Marion 96% to win\, by about 27 (projected Mounds Mer
- idian 42\, Marion 70). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: Marion 97% to win\, by about 29 (projected Mounds Mer
+ idian 41\, Marion 70). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-12-marion-at-mounds-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-mar
  ion-at-mounds-meridian
@@ -216,7 +216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-joppa-maple-grove-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Joppa-Maple Grove at Mounds Meridian
@@ -231,7 +231,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-mounds-meridian-at-carterville-agape-christian@sicrysta
  lball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Mounds Meridian at Carterville Agape Christian
@@ -245,12 +245,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-dongola-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Dongola at Mounds Meridian
 DESCRIPTION:Forecast: Mounds Meridian 80% to win\, by about 12 (projected M
- ounds Meridian 63\, Dongola 51). Ratings through Dec. 23. https://aaronnea
+ ounds Meridian 63\, Dongola 51). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-26-dongola-at-mounds-meri
  dian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-don
@@ -259,7 +259,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-mounds-meridian-at-cobden@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Mounds Meridian at Cobden
@@ -272,13 +272,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-04-mounds-meridian-at-paducah-ky-tilghman@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Mounds Meridian at Paducah (KY.) Tilghman
 DESCRIPTION:Forecast: Paducah (KY.) Tilghman 97% to win\, by about 30 (proj
- ected Paducah (KY.) Tilghman 72\, Mounds Meridian 42). Ratings through Dec
- . 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-
+ ected Paducah (KY.) Tilghman 71\, Mounds Meridian 41). Ratings through Dec
+ . 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-
  mounds-meridian-at-paducah-ky-tilghman
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-mou
  nds-meridian-at-paducah-ky-tilghman
@@ -286,12 +286,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-mounds-meridian-at-ullin-century@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Mounds Meridian at Ullin Century
 DESCRIPTION:Forecast: Ullin Century 58% to win\, by about 3 (projected Ulli
- n Century 57\, Mounds Meridian 54). Ratings through Dec. 23. https://aaron
+ n Century 56\, Mounds Meridian 54). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-05-mounds-meridian-at-
  ullin-century
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mou
@@ -300,13 +300,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-madison-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Madison at Mounds Meridian
-DESCRIPTION:Forecast: Madison 75% to win\, by about 10 (projected Mounds Me
- ridian 51\, Madison 61). Ratings through Dec. 23. https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2027-02-13-madison-at-mounds-meridian
+DESCRIPTION:Forecast: Madison 74% to win\, by about 9 (projected Mounds Mer
+ idian 52\, Madison 61). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-02-13-madison-at-mounds-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mad
  ison-at-mounds-meridian
 TRANSP:TRANSPARENT

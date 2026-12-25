@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-27-macon-meridian-at-south-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: South County 63\, Macon Meridian 32
@@ -37,20 +37,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mac
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-04-south-county-at-new-berlin@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: New Berlin 63\, South County 52
-DESCRIPTION:South County at New Berlin https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-04-south-county-at-new-berlin
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-sou
- th-county-at-new-berlin
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-09-litchfield-at-south-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: South County 59\, Litchfield 53
@@ -62,12 +50,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-south-county-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:South County vs. Bunker Hill
-DESCRIPTION:Forecast: South County 54% to win\, by about 2 (projected Bunke
- r Hill 50\, South County 51). Ratings through Dec. 23. https://aaronneallu
+DESCRIPTION:Forecast: South County 65% to win\, by about 5 (projected Bunke
+ r Hill 47\, South County 53). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-02-south-county-at-bunker-hi
  ll
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-sou
@@ -76,12 +64,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-south-county-at-north-mac@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:South County at North Mac
-DESCRIPTION:Forecast: South County 58% to win\, by about 3 (projected North
-  Mac 55\, South County 57). Ratings through Dec. 23. https://aaronnealluca
+DESCRIPTION:Forecast: South County 65% to win\, by about 5 (projected North
+  Mac 53\, South County 58). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-06-south-county-at-north-mac
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-sou
  th-county-at-north-mac
@@ -89,13 +77,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-nokomis-at-south-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Nokomis at South County
-DESCRIPTION:Forecast: South County 71% to win\, by about 8 (projected South
-  County 57\, Nokomis 49). Ratings through Dec. 23. https://aaronneallucas.
- github.io/sicrystalball/app/#game-2027-02-12-nokomis-at-south-county
+DESCRIPTION:Forecast: South County 80% to win\, by about 12 (projected Sout
+ h County 58\, Nokomis 47). Ratings through Dec. 22. https://aaronneallucas
+ .github.io/sicrystalball/app/#game-2027-02-12-nokomis-at-south-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-nok
  omis-at-south-county
 TRANSP:TRANSPARENT

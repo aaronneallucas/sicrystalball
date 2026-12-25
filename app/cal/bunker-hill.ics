@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-o-fallon-first-baptist-academy-at-bunker-hill@sicrystal
  ball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Bunker Hill 65\, O'Fallon First Baptist Academy 29
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-north-greene-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Bunker Hill 51\, North Greene 32
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-greenfield-northwestern-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Bunker Hill 62\, Greenfield/Northwestern 58
@@ -65,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-tri-city-sangamon-valley-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Bunker Hill 47\, Tri-City/Sangamon Valley 36
@@ -78,7 +78,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-valmeyer-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Bunker Hill 64\, Valmeyer 34
@@ -90,7 +90,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-springfield-lutheran-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Bunker Hill 59\, Springfield Lutheran 46
@@ -103,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-14-bunker-hill-at-edinburg-south-fork@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Final: Edinburg/South Fork 46\, Bunker Hill 42
@@ -115,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-bunker-hill-at-springfield-calvary@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Bunker Hill 61\, Springfield Calvary 30
@@ -127,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-heyworth-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Bunker Hill 40\, Heyworth 38
@@ -139,7 +139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-lincolnwood-morrisonville-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Bunker Hill 38\, Lincolnwood/Morrisonville 34 (OT)
@@ -152,12 +152,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-east-alton-wood-river-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:East Alton-Wood River vs. Bunker Hill
 DESCRIPTION:Forecast: Bunker Hill 94% to win\, by about 24 (projected Bunke
- r Hill 61\, East Alton-Wood River 36). Ratings through Dec. 23. https://aa
+ r Hill 60\, East Alton-Wood River 37). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2026-12-28-east-alton-wood-
  river-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-eas
@@ -166,12 +166,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-piasa-southwestern-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Piasa Southwestern at Bunker Hill
-DESCRIPTION:Forecast: Piasa Southwestern 76% to win\, by about 10 (projecte
- d Bunker Hill 42\, Piasa Southwestern 52). Ratings through Dec. 23. https:
+DESCRIPTION:Forecast: Piasa Southwestern 75% to win\, by about 10 (projecte
+ d Bunker Hill 42\, Piasa Southwestern 52). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-piasa-southw
  estern-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-pia
@@ -180,12 +180,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-07-bunker-hill-at-mt-olive@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Bunker Hill at Mt. Olive
-DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 40 (projected Mt. O
- live 28\, Bunker Hill 69). Ratings through Dec. 23. https://aaronneallucas
+DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 41 (projected Mt. O
+ live 28\, Bunker Hill 69). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-07-bunker-hill-at-mt-olive
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-07-bun
  ker-hill-at-mt-olive
@@ -193,12 +193,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-pawnee-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Pawnee at Bunker Hill
 DESCRIPTION:Forecast: Bunker Hill 50% to win\, by about 0 (projected Bunker
-  Hill 50\, Pawnee 50). Ratings through Dec. 23. https://aaronneallucas.git
+  Hill 50\, Pawnee 50). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-01-08-pawnee-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-paw
  nee-at-bunker-hill
@@ -206,12 +206,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-11-gillespie-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Gillespie at Bunker Hill
 DESCRIPTION:Forecast: Bunker Hill 98% to win\, by about 32 (projected Bunke
- r Hill 64\, Gillespie 32). Ratings through Dec. 23. https://aaronneallucas
+ r Hill 64\, Gillespie 31). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-11-gillespie-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-gil
  lespie-at-bunker-hill
@@ -219,12 +219,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-ramsey-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Ramsey at Bunker Hill
-DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 42 (projected Bunke
- r Hill 72\, Ramsey 31). Ratings through Dec. 23. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 43 (projected Bunke
+ r Hill 73\, Ramsey 30). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-01-26-ramsey-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-ram
  sey-at-bunker-hill
@@ -232,12 +232,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-28-bunker-hill-at-mulberry-grove@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Bunker Hill at Mulberry Grove
-DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 40 (projected Mulbe
- rry Grove 30\, Bunker Hill 70). Ratings through Dec. 23. https://aaronneal
+DESCRIPTION:Forecast: Bunker Hill 99% to win\, by about 41 (projected Mulbe
+ rry Grove 30\, Bunker Hill 70). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-28-bunker-hill-at-mulberry
  -grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-28-bun
@@ -246,7 +246,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-01-carlinville-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Carlinville at Bunker Hill
@@ -259,12 +259,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-south-county-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:South County vs. Bunker Hill
-DESCRIPTION:Forecast: South County 54% to win\, by about 2 (projected Bunke
- r Hill 50\, South County 51). Ratings through Dec. 23. https://aaronneallu
+DESCRIPTION:Forecast: South County 65% to win\, by about 5 (projected Bunke
+ r Hill 47\, South County 53). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-02-south-county-at-bunker-hi
  ll
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-sou
@@ -273,12 +273,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-athens-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Athens at Bunker Hill
-DESCRIPTION:Forecast: Bunker Hill 65% to win\, by about 5 (projected Bunker
-  Hill 56\, Athens 51). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: Bunker Hill 64% to win\, by about 5 (projected Bunker
+  Hill 55\, Athens 51). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-06-athens-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-ath
  ens-at-bunker-hill
@@ -286,12 +286,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-08-bunker-hill-at-lebanon@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Bunker Hill at Lebanon
 DESCRIPTION:Forecast: Bunker Hill 94% to win\, by about 24 (projected Leban
- on 39\, Bunker Hill 63). Ratings through Dec. 23. https://aaronneallucas.g
+ on 39\, Bunker Hill 63). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-08-bunker-hill-at-lebanon
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-08-bun
  ker-hill-at-lebanon
@@ -299,12 +299,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-11-nokomis-at-bunker-hill@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Nokomis at Bunker Hill
-DESCRIPTION:Forecast: Bunker Hill 67% to win\, by about 6 (projected Bunker
-  Hill 53\, Nokomis 46). Ratings through Dec. 23. https://aaronneallucas.gi
+DESCRIPTION:Forecast: Bunker Hill 68% to win\, by about 6 (projected Bunker
+  Hill 53\, Nokomis 46). Ratings through Dec. 22. https://aaronneallucas.gi
  thub.io/sicrystalball/app/#game-2027-02-11-nokomis-at-bunker-hill
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-11-nok
  omis-at-bunker-hill
@@ -312,12 +312,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-bunker-hill-at-carrollton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Bunker Hill at Carrollton
-DESCRIPTION:Forecast: Carrollton 61% to win\, by about 4 (projected Carroll
- ton 51\, Bunker Hill 47). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Carrollton 67% to win\, by about 6 (projected Carroll
+ ton 52\, Bunker Hill 46). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-02-16-bunker-hill-at-carrollton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-bun
  ker-hill-at-carrollton
@@ -325,12 +325,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-18-bunker-hill-at-maryville-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Bunker Hill at Maryville Christian
-DESCRIPTION:Forecast: Maryville Christian 74% to win\, by about 9 (projecte
- d Maryville Christian 53\, Bunker Hill 44). Ratings through Dec. 23. https
+DESCRIPTION:Forecast: Maryville Christian 72% to win\, by about 8 (projecte
+ d Maryville Christian 53\, Bunker Hill 45). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-bunker-hill
  -at-maryville-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-18-bun

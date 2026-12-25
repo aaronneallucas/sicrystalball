@@ -25,44 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-01-erie-prophetstown-at-byron@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Byron 69\, Erie-Prophetstown 67
-DESCRIPTION:Erie-Prophetstown at Byron https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-01-erie-prophetstown-at-byron
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-eri
- e-prophetstown-at-byron
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-indian-creek-at-byron@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Byron 72\, Indian Creek 47
-DESCRIPTION:Indian Creek at Byron https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-05-indian-creek-at-byron
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-ind
- ian-creek-at-byron
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-19-joliet-catholic-at-byron@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Final: Byron 55\, Joliet Catholic 44
-DESCRIPTION:Joliet Catholic vs. Byron https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-19-joliet-catholic-at-byron
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-jol
- iet-catholic-at-byron
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-eastland-at-byron@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Eastland vs. Byron

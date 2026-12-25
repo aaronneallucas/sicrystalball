@@ -25,68 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-erie-prophetstown-at-bureau-valley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Bureau Valley 42\, Erie-Prophetstown 41
-DESCRIPTION:Erie-Prophetstown at Bureau Valley https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-11-23-erie-prophetstown-at-bureau-valley
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-eri
- e-prophetstown-at-bureau-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-erie-prophetstown-at-riverdale@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Riverdale 80\, Erie-Prophetstown 66
-DESCRIPTION:Erie-Prophetstown at Riverdale https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-11-27-erie-prophetstown-at-riverdale
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-eri
- e-prophetstown-at-riverdale
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-erie-prophetstown-at-byron@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Byron 69\, Erie-Prophetstown 67
-DESCRIPTION:Erie-Prophetstown at Byron https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-01-erie-prophetstown-at-byron
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-eri
- e-prophetstown-at-byron
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-hall-at-erie-prophetstown@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Erie-Prophetstown 55\, Hall 45
-DESCRIPTION:Hall at Erie-Prophetstown https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-04-hall-at-erie-prophetstown
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-hal
- l-at-erie-prophetstown
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-west-carroll-at-erie-prophetstown@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Erie-Prophetstown 62\, West Carroll 22
-DESCRIPTION:West Carroll at Erie-Prophetstown https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-08-west-carroll-at-erie-prophetstown
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-wes
- t-carroll-at-erie-prophetstown
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-united-at-erie-prophetstown@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:United at Erie-Prophetstown
@@ -100,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-riverdale-at-erie-prophetstown@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Riverdale at Erie-Prophetstown

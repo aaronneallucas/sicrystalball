@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-25-sesser-valier-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Hamilton County 55\, Sesser-Valier 42
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-crab-orchard-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Hamilton County 63\, Crab Orchard 35
@@ -51,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-norris-city-omaha-enfield-at-hamilton-county@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Norris City-Omaha-Enfield 70\, Hamilton County 46
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-02-edwards-county-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Final: Hamilton County 56\, Edwards County 48
@@ -75,20 +75,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-edw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-04-hamilton-county-at-frankfort@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Frankfort 45\, Hamilton County 39
-DESCRIPTION:Hamilton County at Frankfort https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-04-hamilton-county-at-frankfort
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-ham
- ilton-county-at-frankfort
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-04-west-frankfort-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: West Frankfort 45\, Hamilton County 39
@@ -100,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-gallatin-county-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Gallatin County 44\, Hamilton County 24
@@ -112,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-wayne-city-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Hamilton County 49\, Wayne City 48
@@ -124,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-massac-county-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final: Massac County 67\, Hamilton County 48
@@ -136,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-hamilton-county-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Fairfield 61\, Hamilton County 50
@@ -148,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-carmi-white-county-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Hamilton County 48\, Carmi-White County 35
@@ -161,7 +149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-hamilton-county-at-eldorado@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Hamilton County 67\, Eldorado 55
@@ -173,12 +161,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-hamilton-county-at-benton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Hamilton County vs. Benton
 DESCRIPTION:Forecast: Benton 82% to win\, by about 13 (projected Benton 59\
- , Hamilton County 45). Ratings through Dec. 23. https://aaronneallucas.git
+ , Hamilton County 46). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2026-12-26-hamilton-county-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ham
  ilton-county-at-benton
@@ -186,12 +174,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-cisne-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Cisne at Hamilton County
-DESCRIPTION:Forecast: Hamilton County 77% to win\, by about 10 (projected H
- amilton County 59\, Cisne 49). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Hamilton County 77% to win\, by about 11 (projected H
+ amilton County 59\, Cisne 49). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-09-cisne-at-hamilton-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-cis
  ne-at-hamilton-county
@@ -199,12 +187,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-hamilton-county-at-flora@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Hamilton County at Flora
-DESCRIPTION:Forecast: Flora 65% to win\, by about 5 (projected Flora 55\, H
- amilton County 50). Ratings through Dec. 23. https://aaronneallucas.github
+DESCRIPTION:Forecast: Flora 65% to win\, by about 5 (projected Flora 56\, H
+ amilton County 50). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-15-hamilton-county-at-flora
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-ham
  ilton-county-at-flora
@@ -212,12 +200,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-hamilton-county-at-harrisburg@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Hamilton County at Harrisburg
 DESCRIPTION:Forecast: Harrisburg 56% to win\, by about 2 (projected Harrisb
- urg 54\, Hamilton County 52). Ratings through Dec. 23. https://aaronneallu
+ urg 54\, Hamilton County 52). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-01-26-hamilton-county-at-harris
  burg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-ham
@@ -226,12 +214,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-eldorado-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Eldorado at Hamilton County
 DESCRIPTION:Forecast: Hamilton County 85% to win\, by about 15 (projected H
- amilton County 61\, Eldorado 46). Ratings through Dec. 23. https://aaronne
+ amilton County 61\, Eldorado 46). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-01-29-eldorado-at-hamilton-
  county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-eld
@@ -240,12 +228,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-30-flora-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Flora at Hamilton County
-DESCRIPTION:Forecast: Flora 60% to win\, by about 3 (projected Hamilton Cou
- nty 51\, Flora 54). Ratings through Dec. 23. https://aaronneallucas.github
+DESCRIPTION:Forecast: Flora 59% to win\, by about 3 (projected Hamilton Cou
+ nty 51\, Flora 55). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-30-flora-at-hamilton-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-flo
  ra-at-hamilton-county
@@ -253,12 +241,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-mt-carmel-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Mt. Carmel vs. Hamilton County
-DESCRIPTION:Forecast: Mt. Carmel 83% to win\, by about 14 (projected Hamilt
- on County 45\, Mt. Carmel 59). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Mt. Carmel 84% to win\, by about 14 (projected Hamilt
+ on County 45\, Mt. Carmel 59). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-02-mt-carmel-at-hamilton-co
  unty
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mt-
@@ -267,12 +255,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-hamilton-county-at-edwards-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Hamilton County vs. Edwards County
-DESCRIPTION:Forecast: Hamilton County 68% to win\, by about 6 (projected Ed
- wards County 52\, Hamilton County 58). Ratings through Dec. 23. https://aa
+DESCRIPTION:Forecast: Hamilton County 69% to win\, by about 7 (projected Ed
+ wards County 52\, Hamilton County 59). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-05-hamilton-county-
  at-edwards-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-ham
@@ -281,12 +269,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-hamilton-county-at-gallatin-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Hamilton County at Gallatin County
-DESCRIPTION:Forecast: Gallatin County 60% to win\, by about 3 (projected Ga
- llatin County 54\, Hamilton County 50). Ratings through Dec. 23. https://a
+DESCRIPTION:Forecast: Gallatin County 61% to win\, by about 4 (projected Ga
+ llatin County 55\, Hamilton County 51). Ratings through Dec. 22. https://a
  aronneallucas.github.io/sicrystalball/app/#game-2027-02-06-hamilton-county
  -at-gallatin-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-ham
@@ -295,12 +283,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-hamilton-county-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Hamilton County at Fairfield
 DESCRIPTION:Forecast: Fairfield 95% to win\, by about 26 (projected Fairfie
- ld 64\, Hamilton County 38). Ratings through Dec. 23. https://aaronnealluc
+ ld 64\, Hamilton County 38). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-09-hamilton-county-at-fairfie
  ld
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ham
@@ -309,12 +297,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-hamilton-county-at-carmi-white-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Hamilton County at Carmi-White County
 DESCRIPTION:Forecast: Hamilton County 82% to win\, by about 13 (projected C
- armi-White County 44\, Hamilton County 57). Ratings through Dec. 23. https
+ armi-White County 44\, Hamilton County 57). Ratings through Dec. 22. https
  ://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-hamilton-co
  unty-at-carmi-white-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-ham
@@ -323,12 +311,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-johnston-city-at-hamilton-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Johnston City at Hamilton County
 DESCRIPTION:Forecast: Hamilton County 96% to win\, by about 28 (projected H
- amilton County 67\, Johnston City 40). Ratings through Dec. 23. https://aa
+ amilton County 68\, Johnston City 40). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-02-13-johnston-city-at
  -hamilton-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-joh
@@ -337,12 +325,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-hamilton-county-at-benton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Hamilton County at Benton
 DESCRIPTION:Forecast: Benton 84% to win\, by about 14 (projected Benton 59\
- , Hamilton County 45). Ratings through Dec. 23. https://aaronneallucas.git
+ , Hamilton County 45). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-16-hamilton-county-at-benton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-ham
  ilton-county-at-benton
@@ -350,12 +338,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-hamilton-county-at-du-quoin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Hamilton County at Du Quoin
 DESCRIPTION:Forecast: Du Quoin 82% to win\, by about 13 (projected Du Quoin
-  63\, Hamilton County 49). Ratings through Dec. 23. https://aaronneallucas
+  63\, Hamilton County 50). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-19-hamilton-county-at-du-quoin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-ham
  ilton-county-at-du-quoin

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-sandoval-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: South Central 71\, Sandoval 44
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-cisne-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: South Central 64\, Cisne 54
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-ramsey-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: South Central 76\, Ramsey 23
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-south-central-at-st-elmo-brownstown@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: St. Elmo/Brownstown 63\, South Central 40
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-ramsey-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: South Central 64\, Ramsey 47
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-south-central-at-patoka-odin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Patoka/Odin 57\, South Central 23
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-south-central-at-altamont@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Altamont 55\, South Central 31
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-martinsville-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: South Central 71\, Martinsville 52
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-sandoval-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: South Central 70\, Sandoval 58
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-cisne-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Cisne vs. South Central
@@ -148,12 +148,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-centralia-corl-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Centralia CORL at South Central
-DESCRIPTION:Forecast: South Central 63% to win\, by about 4 (projected Sout
- h Central 54\, Centralia CORL 49). Ratings through Dec. 23. https://aaronn
+DESCRIPTION:Forecast: South Central 62% to win\, by about 4 (projected Sout
+ h Central 53\, Centralia CORL 49). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-05-centralia-corl-at-so
  uth-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-cen
@@ -162,7 +162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-south-central-at-cisne@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:South Central at Cisne
@@ -175,12 +175,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-wayne-city-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Wayne City at South Central
 DESCRIPTION:Forecast: Wayne City 72% to win\, by about 8 (projected South C
- entral 50\, Wayne City 59). Ratings through Dec. 23. https://aaronnealluca
+ entral 50\, Wayne City 58). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-09-wayne-city-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-way
  ne-city-at-south-central
@@ -189,13 +189,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-south-central-at-windsor-stewardson-strasburg@sicrystal
  ball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:South Central at Windsor/Stewardson-Strasburg
 DESCRIPTION:Forecast: Windsor/Stewardson-Strasburg 86% to win\, by about 16
-  (projected Windsor/Stewardson-Strasburg 65\, South Central 49). Ratings t
- hrough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2
+  (projected Windsor/Stewardson-Strasburg 64\, South Central 49). Ratings t
+ hrough Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2
  027-01-12-south-central-at-windsor-stewardson-strasburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-sou
  th-central-at-windsor-stewardson-strasburg
@@ -203,7 +203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-dieterich-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Dieterich at South Central
@@ -216,7 +216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-16-marshall-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20270116T143000
 DTEND;TZID=America/Chicago:20270116T153030
 SUMMARY:Marshall vs. South Central
@@ -229,12 +229,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-neoga-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Neoga at South Central
 DESCRIPTION:Forecast: Neoga 69% to win\, by about 7 (projected South Centra
- l 50\, Neoga 57). Ratings through Dec. 23. https://aaronneallucas.github.i
+ l 50\, Neoga 57). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-19-neoga-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-neo
  ga-at-south-central
@@ -242,7 +242,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-chbc-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:CHBC at South Central
@@ -256,7 +256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-cowden-herrick-beecher-city-at-south-central@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Cowden-Herrick/Beecher City at South Central
@@ -268,7 +268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-cumberland-at-south-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Cumberland at South Central
@@ -281,12 +281,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-south-central-at-st-elmo-brownstown@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:South Central at St. Elmo/Brownstown
-DESCRIPTION:Forecast: St. Elmo/Brownstown 72% to win\, by about 8 (projecte
- d St. Elmo/Brownstown 61\, South Central 53). Ratings through Dec. 23. htt
+DESCRIPTION:Forecast: St. Elmo/Brownstown 73% to win\, by about 8 (projecte
+ d St. Elmo/Brownstown 61\, South Central 52). Ratings through Dec. 22. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-south-cen
  tral-at-st-elmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-sou
@@ -295,7 +295,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-south-central-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:South Central at Effingham St. Anthony
@@ -309,12 +309,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-south-central-at-mulberry-grove@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:South Central at Mulberry Grove
 DESCRIPTION:Forecast: South Central 96% to win\, by about 27 (projected Mul
- berry Grove 40\, South Central 67). Ratings through Dec. 23. https://aaron
+ berry Grove 40\, South Central 67). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-12-south-central-at-mu
  lberry-grove
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-sou
@@ -324,12 +324,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-oblong-palestine-hutsonville-at-south-central@sicrystal
  ball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Oblong/Palestine/Hutsonville at South Central
-DESCRIPTION:Forecast: South Central 77% to win\, by about 10 (projected Sou
- th Central 60\, Oblong/Palestine/Hutsonville 50). Ratings through Dec. 23.
+DESCRIPTION:Forecast: South Central 76% to win\, by about 10 (projected Sou
+ th Central 60\, Oblong/Palestine/Hutsonville 50). Ratings through Dec. 22.
   https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-oblon
  g-palestine-hutsonville-at-south-central
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-obl
@@ -338,12 +338,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-south-central-at-north-clay@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:South Central at North Clay
 DESCRIPTION:Forecast: North Clay 86% to win\, by about 16 (projected North 
- Clay 64\, South Central 49). Ratings through Dec. 23. https://aaronnealluc
+ Clay 64\, South Central 48). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-19-south-central-at-north-clay
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-sou
  th-central-at-north-clay

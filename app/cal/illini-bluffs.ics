@@ -25,57 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-illini-bluffs-at-illini-west@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Illini West 65\, Illini Bluffs 39
-DESCRIPTION:Illini Bluffs at Illini West https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-11-23-illini-bluffs-at-illini-west
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-ill
- ini-bluffs-at-illini-west
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-west-prairie-at-illini-bluffs@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Illini Bluffs 55\, West Prairie 54
-DESCRIPTION:West Prairie at Illini Bluffs https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-11-24-west-prairie-at-illini-bluffs
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-wes
- t-prairie-at-illini-bluffs
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-bushnell-prairie-city-at-illini-bluffs@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Illini Bluffs 72\, Bushnell-Prairie City 40
-DESCRIPTION:Bushnell-Prairie City at Illini Bluffs https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2026-11-27-bushnell-prairie-city-at-illin
- i-bluffs
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bus
- hnell-prairie-city-at-illini-bluffs
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-north-fulton-at-illini-bluffs@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Illini Bluffs 49\, North Fulton 36
-DESCRIPTION:North Fulton at Illini Bluffs https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-08-north-fulton-at-illini-bluffs
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-nor
- th-fulton-at-illini-bluffs
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-decatur-unity-christian-at-illini-bluffs@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Decatur Unity Christian vs. Illini Bluffs

@@ -25,72 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-03-christian-liberty-at-north-shore@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Final: North Shore 55\, Christian Liberty 40
-DESCRIPTION:Christian Liberty at North Shore https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-12-03-christian-liberty-at-north-shore
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chr
- istian-liberty-at-north-shore
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-10-christian-liberty-at-river-valley-christian@sicrystalba
- ll
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Final: River Valley Christian 68\, Christian Liberty 36
-DESCRIPTION:Christian Liberty at River Valley Christian https://aaronneallu
- cas.github.io/sicrystalball/app/#game-2026-12-10-christian-liberty-at-rive
- r-valley-christian
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chr
- istian-liberty-at-river-valley-christian
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-11-christian-liberty-at-south-beloit@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: South Beloit 55\, Christian Liberty 16
-DESCRIPTION:Christian Liberty at South Beloit https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-11-christian-liberty-at-south-beloit
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chr
- istian-liberty-at-south-beloit
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-christian-liberty-at-christian-life@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Christian Life 65\, Christian Liberty 27
-DESCRIPTION:Christian Liberty at Christian Life https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-15-christian-liberty-at-christian-li
- fe
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chr
- istian-liberty-at-christian-life
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-christian-liberty-at-alden-hebron@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: Alden-Hebron 59\, Christian Liberty 49
-DESCRIPTION:Christian Liberty at Alden-Hebron https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-18-christian-liberty-at-alden-hebron
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-chr
- istian-liberty-at-alden-hebron
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-29-christian-liberty-at-arthur-okaw-christian@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Christian Liberty at Arthur Okaw Christian

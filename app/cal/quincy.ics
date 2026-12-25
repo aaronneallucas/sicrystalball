@@ -25,20 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-27-aurora-marmion-at-quincy@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Aurora Marmion 75\, Quincy 66
-DESCRIPTION:Aurora Marmion at Quincy https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-11-27-aurora-marmion-at-quincy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-aur
- ora-marmion-at-quincy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-11-28-belleville-east-at-quincy@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Quincy 65\, Belleville East 53
@@ -49,44 +37,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-bel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-11-28-chicago-lindblom-at-quincy@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Quincy 66\, Chicago Lindblom 53
-DESCRIPTION:Chicago Lindblom at Quincy https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-11-28-chicago-lindblom-at-quincy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
- cago-lindblom-at-quincy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-quincy-at-rock-island@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Rock Island 68\, Quincy 62
-DESCRIPTION:Quincy at Rock Island https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-04-quincy-at-rock-island
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-qui
- ncy-at-rock-island
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-geneseo-at-quincy@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Quincy 66\, Geneseo 39
-DESCRIPTION:Geneseo at Quincy https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-08-geneseo-at-quincy
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-gen
- eseo-at-quincy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-12-quincy-at-kingsport-tn-dobyns-bennett@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261212T170000
 DTEND;TZID=America/Chicago:20261212T180030
 SUMMARY:Final: Kingsport (TN.) Dobyns-Bennett 80\, Quincy 59
@@ -99,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-rockford-east-at-quincy@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Rockford East vs. Quincy

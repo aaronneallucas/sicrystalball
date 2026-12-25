@@ -25,32 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-01-kewanee-at-dixon@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Dixon 57\, Kewanee 45
-DESCRIPTION:Kewanee at Dixon https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-01-kewanee-at-dixon
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-kew
- anee-at-dixon
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-oregon-at-kewanee@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Kewanee 48\, Oregon 34
-DESCRIPTION:Oregon at Kewanee https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-07-oregon-at-kewanee
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-ore
- gon-at-kewanee
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-morrison-at-kewanee@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Morrison vs. Kewanee
@@ -63,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-kewanee-at-galena@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Kewanee vs. Galena

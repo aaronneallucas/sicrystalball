@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-edwardsville-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Edwardsville 59\, Effingham St. Anthony 47
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-effingham-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Effingham St. Anthony 80\, Effingham 46
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-chicago-leo-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Chicago Leo 69\, Effingham St. Anthony 53
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-mattoon-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Mattoon 60\, Effingham St. Anthony 48
@@ -76,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-salem-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Effingham St. Anthony 59\, Salem 44
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-north-clay-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Effingham St. Anthony 63\, North Clay 42
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-chbc-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Effingham St. Anthony 68\, CHBC 37
@@ -113,7 +113,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-st-elmo-brownstown-at-effingham-st-anthony@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Effingham St. Anthony 76\, St. Elmo/Brownstown 35
@@ -126,7 +126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-newton-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Effingham St. Anthony 64\, Newton 55
@@ -138,7 +138,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-dieterich-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Effingham St. Anthony 56\, Dieterich 41
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-richland-county-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Effingham St. Anthony 64\, Richland County 41
@@ -163,7 +163,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-effingham-st-anthony-at-lawrenceville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T163000
 DTEND;TZID=America/Chicago:20261228T173030
 SUMMARY:Effingham St. Anthony vs. Lawrenceville
@@ -177,12 +177,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-robinson-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Robinson at Effingham St. Anthony
-DESCRIPTION:Forecast: Effingham St. Anthony 88% to win\, by about 17 (proje
- cted Effingham St. Anthony 65\, Robinson 48). Ratings through Dec. 23. htt
+DESCRIPTION:Forecast: Effingham St. Anthony 89% to win\, by about 18 (proje
+ cted Effingham St. Anthony 66\, Robinson 48). Ratings through Dec. 22. htt
  ps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-robinson-
  at-effingham-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-rob
@@ -192,26 +192,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-bloomington-central-catholic-at-effingham-st-anthony@si
  crystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Bloomington Central Catholic at Effingham St. Anthony
-DESCRIPTION:Forecast: Effingham St. Anthony 73% to win\, by about 8 (projec
- ted Effingham St. Anthony 64\, Bloomington Central Catholic 55). Ratings t
- hrough Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2
- 027-01-08-bloomington-central-catholic-at-effingham-st-anthony
+DESCRIPTION:Forecast: Bloomington Central Catholic 55% to win\, by about 2 
+ (projected Effingham St. Anthony 58\, Bloomington Central Catholic 60). Ra
+ tings through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/
+ #game-2027-01-08-bloomington-central-catholic-at-effingham-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-blo
  omington-central-catholic-at-effingham-st-anthony
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-cumberland-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Cumberland at Effingham St. Anthony
-DESCRIPTION:Forecast: Effingham St. Anthony 90% to win\, by about 19 (proje
- cted Effingham St. Anthony 62\, Cumberland 43). Ratings through Dec. 23. h
+DESCRIPTION:Forecast: Effingham St. Anthony 91% to win\, by about 20 (proje
+ cted Effingham St. Anthony 62\, Cumberland 42). Ratings through Dec. 22. h
  ttps://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-cumberl
  and-at-effingham-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-09-cum
@@ -220,12 +220,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-neoga-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Neoga at Effingham St. Anthony
-DESCRIPTION:Forecast: Effingham St. Anthony 96% to win\, by about 27 (proje
- cted Effingham St. Anthony 68\, Neoga 41). Ratings through Dec. 23. https:
+DESCRIPTION:Forecast: Effingham St. Anthony 96% to win\, by about 28 (proje
+ cted Effingham St. Anthony 69\, Neoga 40). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-neoga-at-eff
  ingham-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-neo
@@ -234,13 +234,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-effingham-st-anthony-at-breese-mater-dei@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Effingham St. Anthony at Breese Mater Dei
-DESCRIPTION:Forecast: Effingham St. Anthony 61% to win\, by about 4 (projec
- ted Breese Mater Dei 53\, Effingham St. Anthony 57). Ratings through Dec. 
- 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-ef
+DESCRIPTION:Forecast: Effingham St. Anthony 73% to win\, by about 9 (projec
+ ted Breese Mater Dei 51\, Effingham St. Anthony 60). Ratings through Dec. 
+ 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-ef
  fingham-st-anthony-at-breese-mater-dei
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-eff
  ingham-st-anthony-at-breese-mater-dei
@@ -248,12 +248,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-effingham-st-anthony-at-shelbyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Effingham St. Anthony at Shelbyville
-DESCRIPTION:Forecast: Effingham St. Anthony 83% to win\, by about 14 (proje
- cted Shelbyville 50\, Effingham St. Anthony 63). Ratings through Dec. 23. 
+DESCRIPTION:Forecast: Effingham St. Anthony 85% to win\, by about 15 (proje
+ cted Shelbyville 50\, Effingham St. Anthony 65). Ratings through Dec. 22. 
  https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-effing
  ham-st-anthony-at-shelbyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-eff
@@ -263,13 +263,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-windsor-stewardson-strasburg-at-effingham-st-anthony@si
  crystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Windsor/Stewardson-Strasburg at Effingham St. Anthony
-DESCRIPTION:Forecast: Effingham St. Anthony 91% to win\, by about 20 (proje
- cted Effingham St. Anthony 67\, Windsor/Stewardson-Strasburg 47). Ratings 
- through Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-
+DESCRIPTION:Forecast: Effingham St. Anthony 92% to win\, by about 22 (proje
+ cted Effingham St. Anthony 68\, Windsor/Stewardson-Strasburg 46). Ratings 
+ through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#game-
  2027-01-22-windsor-stewardson-strasburg-at-effingham-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-win
  dsor-stewardson-strasburg-at-effingham-st-anthony
@@ -277,13 +277,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-casey-westfield-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Casey-Westfield at Effingham St. Anthony
-DESCRIPTION:Forecast: Effingham St. Anthony 80% to win\, by about 12 (proje
- cted Effingham St. Anthony 59\, Casey-Westfield 47). Ratings through Dec. 
- 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-ca
+DESCRIPTION:Forecast: Effingham St. Anthony 82% to win\, by about 13 (proje
+ cted Effingham St. Anthony 59\, Casey-Westfield 46). Ratings through Dec. 
+ 22. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-ca
  sey-westfield-at-effingham-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cas
  ey-westfield-at-effingham-st-anthony
@@ -291,12 +291,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-effingham-st-anthony-at-teutopolis@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Effingham St. Anthony at Teutopolis
 DESCRIPTION:Forecast: Teutopolis 56% to win\, by about 2 (projected Teutopo
- lis 56\, Effingham St. Anthony 54). Ratings through Dec. 23. https://aaron
+ lis 56\, Effingham St. Anthony 54). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-05-effingham-st-anthon
  y-at-teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-eff
@@ -305,7 +305,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-south-central-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:South Central at Effingham St. Anthony
@@ -319,12 +319,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-effingham-st-anthony-at-flora@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Effingham St. Anthony at Flora
-DESCRIPTION:Forecast: Effingham St. Anthony 91% to win\, by about 20 (proje
- cted Flora 45\, Effingham St. Anthony 65). Ratings through Dec. 23. https:
+DESCRIPTION:Forecast: Effingham St. Anthony 92% to win\, by about 21 (proje
+ cted Flora 45\, Effingham St. Anthony 66). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-effingham-st
  -anthony-at-flora
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-eff
@@ -333,7 +333,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-effingham-st-anthony-at-altamont@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Effingham St. Anthony at Altamont
@@ -347,12 +347,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-nashville-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Nashville at Effingham St. Anthony
-DESCRIPTION:Forecast: Nashville 68% to win\, by about 7 (projected Effingha
- m St. Anthony 53\, Nashville 59). Ratings through Dec. 23. https://aaronne
+DESCRIPTION:Forecast: Nashville 66% to win\, by about 6 (projected Effingha
+ m St. Anthony 53\, Nashville 59). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-19-nashville-at-effingha
  m-st-anthony
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-nas

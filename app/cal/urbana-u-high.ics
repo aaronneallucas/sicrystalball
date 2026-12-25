@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-urbana-u-high-at-warrensburg-latham@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Warrensburg-Latham 92\, Urbana U-High 28
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-urbana-u-high-at-windsor-stewardson-strasburg@sicrystal
  ball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Windsor/Stewardson-Strasburg 59\, Urbana U-High 28
@@ -53,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-urbana-u-high-at-heritage@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Heritage 48\, Urbana U-High 34
@@ -65,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-30-urbana-u-high-at-arcola@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Final: Arcola 47\, Urbana U-High 21
@@ -76,39 +76,13 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-30-urb
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-03-calvary-christian-academy-at-urbana-u-high@sicrystalbal
- l
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Final: Urbana U-High 60\, Calvary Christian Academy 45
-DESCRIPTION:Calvary Christian Academy at Urbana U-High https://aaronnealluc
- as.github.io/sicrystalball/app/#game-2026-12-03-calvary-christian-academy-
- at-urbana-u-high
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-cal
- vary-christian-academy-at-urbana-u-high
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-11-momence-at-urbana-u-high@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: Urbana U-High 29\, Momence 25
-DESCRIPTION:Momence at Urbana U-High https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-11-momence-at-urbana-u-high
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-mom
- ence-at-urbana-u-high
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-30-urbana-u-high-at-martinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Urbana U-High at Martinsville
-DESCRIPTION:Forecast: Martinsville 55% to win\, by about 2 (projected Marti
- nsville 50\, Urbana U-High 49). Ratings through Dec. 23. https://aaronneal
+DESCRIPTION:Forecast: Martinsville 64% to win\, by about 5 (projected Marti
+ nsville 53\, Urbana U-High 48). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-01-30-urbana-u-high-at-martin
  sville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-30-urb

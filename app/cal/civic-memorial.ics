@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-civic-memorial-at-centralia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Centralia 66\, Civic Memorial 37
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-highland-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Civic Memorial 47\, Highland 44
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-civic-memorial-at-granite-city@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Granite City 72\, Civic Memorial 61
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-civic-memorial-at-roxana@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Roxana 52\, Civic Memorial 31
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-civic-memorial-at-staunton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Staunton 75\, Civic Memorial 48
@@ -86,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-columbia-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Civic Memorial 62\, Columbia 58
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-civic-memorial-at-breese-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Breese Central 49\, Civic Memorial 34
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-piasa-southwestern-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Civic Memorial 52\, Piasa Southwestern 50
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-freeburg-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Civic Memorial 36\, Freeburg 35
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-civic-memorial-at-waterloo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Waterloo 58\, Civic Memorial 54
@@ -147,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-jerseyville-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Civic Memorial 56\, Jerseyville 42
@@ -159,12 +159,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-civic-memorial-at-okawville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T103000
 DTEND;TZID=America/Chicago:20261228T113030
 SUMMARY:Civic Memorial vs. Okawville
-DESCRIPTION:Forecast: Okawville 58% to win\, by about 3 (projected Okawvill
- e 55\, Civic Memorial 53). Ratings through Dec. 23. https://aaronneallucas
+DESCRIPTION:Forecast: Okawville 57% to win\, by about 3 (projected Okawvill
+ e 55\, Civic Memorial 53). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2026-12-28-civic-memorial-at-okawville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-civ
  ic-memorial-at-okawville
@@ -172,21 +172,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-breese-mater-dei-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Breese Mater Dei at Civic Memorial
-DESCRIPTION:Forecast: Breese Mater Dei 76% to win\, by about 10 (projected 
- Civic Memorial 48\, Breese Mater Dei 59). Ratings through Dec. 23. https:/
- /aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-breese-mater-
- dei-at-civic-memorial
+DESCRIPTION:Forecast: Breese Mater Dei 68% to win\, by about 6 (projected C
+ ivic Memorial 51\, Breese Mater Dei 57). Ratings through Dec. 22. https://
+ aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-breese-mater-d
+ ei-at-civic-memorial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-bre
  ese-mater-dei-at-civic-memorial
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-civic-memorial-at-centralia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Civic Memorial at Centralia
@@ -199,12 +199,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-columbia-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Columbia at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 59% to win\, by about 3 (projected Civ
- ic Memorial 57\, Columbia 54). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Civic Memorial 58% to win\, by about 3 (projected Civ
+ ic Memorial 56\, Columbia 54). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-12-columbia-at-civic-memori
  al
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-col
@@ -213,12 +213,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-13-civic-memorial-at-effingham@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Civic Memorial at Effingham
-DESCRIPTION:Forecast: Effingham 52% to win\, by about 1 (projected Effingha
- m 53\, Civic Memorial 53). Ratings through Dec. 23. https://aaronneallucas
+DESCRIPTION:Forecast: Effingham 53% to win\, by about 1 (projected Effingha
+ m 53\, Civic Memorial 52). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-01-13-civic-memorial-at-effingham
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-13-civ
  ic-memorial-at-effingham
@@ -226,12 +226,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-breese-central-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Breese Central at Civic Memorial
-DESCRIPTION:Forecast: Breese Central 89% to win\, by about 19 (projected Ci
- vic Memorial 42\, Breese Central 60). Ratings through Dec. 23. https://aar
+DESCRIPTION:Forecast: Breese Central 90% to win\, by about 19 (projected Ci
+ vic Memorial 42\, Breese Central 60). Ratings through Dec. 22. https://aar
  onneallucas.github.io/sicrystalball/app/#game-2027-01-15-breese-central-at
  -civic-memorial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-bre
@@ -240,12 +240,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-hillsboro-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Hillsboro at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 81% to win\, by about 12 (projected Ci
- vic Memorial 60\, Hillsboro 48). Ratings through Dec. 23. https://aaronnea
+DESCRIPTION:Forecast: Civic Memorial 82% to win\, by about 13 (projected Ci
+ vic Memorial 60\, Hillsboro 47). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-01-26-hillsboro-at-civic-mem
  orial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-hil
@@ -254,12 +254,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-civic-memorial-at-freeburg@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Civic Memorial at Freeburg
 DESCRIPTION:Forecast: Freeburg 63% to win\, by about 4 (projected Freeburg 
- 52\, Civic Memorial 48). Ratings through Dec. 23. https://aaronneallucas.g
+ 52\, Civic Memorial 48). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-01-29-civic-memorial-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-civ
  ic-memorial-at-freeburg
@@ -267,12 +267,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-01-litchfield-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Litchfield at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 82% to win\, by about 13 (projected Ci
- vic Memorial 59\, Litchfield 46). Ratings through Dec. 23. https://aaronne
+DESCRIPTION:Forecast: Civic Memorial 81% to win\, by about 13 (projected Ci
+ vic Memorial 59\, Litchfield 46). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-01-litchfield-at-civic-m
  emorial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-lit
@@ -281,7 +281,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-waterloo-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Waterloo at Civic Memorial
@@ -295,7 +295,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-civic-memorial-at-waterloo-gibault@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Civic Memorial at Waterloo Gibault
@@ -309,12 +309,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-civic-memorial-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Civic Memorial at Jerseyville
 DESCRIPTION:Forecast: Civic Memorial 82% to win\, by about 13 (projected Je
- rseyville 46\, Civic Memorial 59). Ratings through Dec. 23. https://aaronn
+ rseyville 45\, Civic Memorial 59). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-02-12-civic-memorial-at-je
  rseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-civ
@@ -323,7 +323,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-centralia-at-civic-memorial@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Centralia at Civic Memorial

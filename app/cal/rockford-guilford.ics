@@ -25,45 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-rockford-guilford-at-crowley-tx@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Crowley (TX.) 70\, Rockford Guilford 66
-DESCRIPTION:Rockford Guilford at Crowley (TX.) https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-11-23-rockford-guilford-at-crowley-tx
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-roc
- kford-guilford-at-crowley-tx
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-02-belvidere-at-rockford-guilford@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Final: Rockford Guilford 72\, Belvidere 22
-DESCRIPTION:Belvidere at Rockford Guilford https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-02-belvidere-at-rockford-guilford
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-02-bel
- videre-at-rockford-guilford
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-12-rockford-guilford-at-crystal-lake-south@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: Crystal Lake South 59\, Rockford Guilford 47
-DESCRIPTION:Rockford Guilford vs. Crystal Lake South https://aaronneallucas
- .github.io/sicrystalball/app/#game-2026-12-12-rockford-guilford-at-crystal
- -lake-south
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-roc
- kford-guilford-at-crystal-lake-south
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-rockford-guilford-at-mahomet-seymour@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Rockford Guilford vs. Mahomet-Seymour

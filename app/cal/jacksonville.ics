@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-27-marion-at-jacksonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Marion 67\, Jacksonville 52
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-chatham-glenwood-at-jacksonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Jacksonville 57\, Chatham Glenwood 35
@@ -49,32 +49,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-cha
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-05-jacksonville-at-lincoln@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Lincoln 54\, Jacksonville 42
-DESCRIPTION:Jacksonville at Lincoln https://aaronneallucas.github.io/sicrys
- talball/app/#game-2026-12-05-jacksonville-at-lincoln
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-jac
- ksonville-at-lincoln
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-jacksonville-at-springfield@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Springfield 76\, Jacksonville 58
-DESCRIPTION:Jacksonville at Springfield https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-08-jacksonville-at-springfield
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-jac
- ksonville-at-springfield
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-jacksonville-at-limestone@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Jacksonville vs. Limestone
@@ -86,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-jacksonville-at-riverton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Jacksonville vs. Riverton
@@ -99,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-mt-zion-at-jacksonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Mt. Zion vs. Jacksonville
@@ -112,12 +88,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-22-jacksonville-at-jerseyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Jacksonville at Jerseyville
-DESCRIPTION:Forecast: Jacksonville 79% to win\, by about 12 (projected Jers
- eyville 48\, Jacksonville 60). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Jacksonville 83% to win\, by about 14 (projected Jers
+ eyville 46\, Jacksonville 60). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-22-jacksonville-at-jerseyvi
  lle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-22-jac
@@ -126,12 +102,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-jerseyville-at-jacksonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Jerseyville at Jacksonville
-DESCRIPTION:Forecast: Jacksonville 83% to win\, by about 14 (projected Jack
- sonville 61\, Jerseyville 47). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Jacksonville 86% to win\, by about 16 (projected Jack
+ sonville 61\, Jerseyville 45). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-16-jerseyville-at-jacksonvi
  lle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-jer

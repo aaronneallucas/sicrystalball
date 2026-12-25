@@ -25,32 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-27-brimfield-at-peoria-heights@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Peoria Heights 64\, Brimfield 58
-DESCRIPTION:Brimfield at Peoria Heights https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-11-27-brimfield-at-peoria-heights
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bri
- mfield-at-peoria-heights
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-stark-county-at-brimfield@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Brimfield 62\, Stark County 45
-DESCRIPTION:Stark County at Brimfield https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-04-stark-county-at-brimfield
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-sta
- rk-county-at-brimfield
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-elmwood-at-brimfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Elmwood vs. Brimfield

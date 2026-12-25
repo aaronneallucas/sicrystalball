@@ -25,145 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-hinsdale-central-at-chicago-morgan-park@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Chicago Morgan Park 57\, Hinsdale Central 56
-DESCRIPTION:Hinsdale Central vs. Chicago Morgan Park https://aaronneallucas
- .github.io/sicrystalball/app/#game-2026-11-23-hinsdale-central-at-chicago-
- morgan-park
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-hin
- sdale-central-at-chicago-morgan-park
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-proviso-east-at-hinsdale-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Hinsdale Central 72\, Proviso East 62
-DESCRIPTION:Proviso East vs. Hinsdale Central https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-11-24-proviso-east-at-hinsdale-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-pro
- viso-east-at-hinsdale-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-hinsdale-central-at-downers-grove-south@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Downers Grove South 57\, Hinsdale Central 49
-DESCRIPTION:Hinsdale Central vs. Downers Grove South https://aaronneallucas
- .github.io/sicrystalball/app/#game-2026-11-28-hinsdale-central-at-downers-
- grove-south
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-hin
- sdale-central-at-downers-grove-south
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-hinsdale-central-at-york@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: York 57\, Hinsdale Central 53
-DESCRIPTION:Hinsdale Central at York https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-04-hinsdale-central-at-york
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-hin
- sdale-central-at-york
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-hinsdale-central-at-yorkville@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Yorkville 67\, Hinsdale Central 54
-DESCRIPTION:Hinsdale Central at Yorkville https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-12-05-hinsdale-central-at-yorkville
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-hin
- sdale-central-at-yorkville
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-naperville-north-at-hinsdale-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Hinsdale Central 70\, Naperville North 53
-DESCRIPTION:Naperville North at Hinsdale Central https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-12-08-naperville-north-at-hinsdale-cen
- tral
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-nap
- erville-north-at-hinsdale-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-11-addison-trail-at-hinsdale-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: Hinsdale Central 84\, Addison Trail 49
-DESCRIPTION:Addison Trail at Hinsdale Central https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-11-addison-trail-at-hinsdale-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-add
- ison-trail-at-hinsdale-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-hinsdale-central-at-oak-park-river-forest@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: Oak Park-River Forest 81\, Hinsdale Central 72
-DESCRIPTION:Hinsdale Central at Oak Park-River Forest https://aaronnealluca
- s.github.io/sicrystalball/app/#game-2026-12-18-hinsdale-central-at-oak-par
- k-river-forest
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-hin
- sdale-central-at-oak-park-river-forest
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-19-hinsdale-central-at-stagg@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Final: Stagg 63\, Hinsdale Central 38
-DESCRIPTION:Hinsdale Central vs. Stagg https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-19-hinsdale-central-at-stagg
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-hin
- sdale-central-at-stagg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-22-oswego-east-at-hinsdale-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Final: Oswego East 62\, Hinsdale Central 58
-DESCRIPTION:Oswego East at Hinsdale Central https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-12-22-oswego-east-at-hinsdale-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-osw
- ego-east-at-hinsdale-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-23-rockford-auburn-at-hinsdale-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Final: Rockford Auburn 65\, Hinsdale Central 59
-DESCRIPTION:Rockford Auburn at Hinsdale Central https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-12-23-rockford-auburn-at-hinsdale-centr
- al
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-23-roc
- kford-auburn-at-hinsdale-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-lincoln-way-central-at-hinsdale-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Lincoln-Way Central at Hinsdale Central
@@ -177,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-schaumburg-at-hinsdale-central@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Schaumburg at Hinsdale Central

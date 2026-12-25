@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-madison-at-roxana@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Roxana 58\, Madison 36
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-madison-at-alton-marquette@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Alton Marquette 72\, Madison 38
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-jerseyville-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Madison 60\, Jerseyville 54
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-madison-at-highland@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Highland 62\, Madison 58
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-madison-at-pawnee@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Pawnee 54\, Madison 53
@@ -85,20 +85,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-mad
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-08-normandy-mo-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Madison 66\, Normandy (MO.) 40
-DESCRIPTION:Normandy (MO.) at Madison https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-08-normandy-mo-at-madison
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-nor
- mandy-mo-at-madison
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-08-st-louis-mo-normandy-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Madison 66\, St. Louis (MO.) Normandy 40
@@ -110,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-st-louis-mo-soldan-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Madison 56\, St. Louis (MO.) Soldan 36
@@ -122,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-21-madison-at-freeburg@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Final: Freeburg 70\, Madison 36
@@ -134,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-madison-at-benton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261222T133000
 DTEND;TZID=America/Chicago:20261222T143030
 SUMMARY:Final: Benton 66\, Madison 59
@@ -146,12 +134,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-madison-at-carlyle@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Madison at Carlyle
-DESCRIPTION:Forecast: Carlyle 69% to win\, by about 7 (projected Carlyle 59
- \, Madison 52). Ratings through Dec. 23. https://aaronneallucas.github.io/
+DESCRIPTION:Forecast: Carlyle 71% to win\, by about 8 (projected Carlyle 59
+ \, Madison 51). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-01-05-madison-at-carlyle
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-mad
  ison-at-carlyle
@@ -159,12 +147,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-madison-at-belleville-althoff@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Madison at Belleville Althoff
-DESCRIPTION:Forecast: Belleville Althoff 94% to win\, by about 23 (projecte
- d Belleville Althoff 67\, Madison 44). Ratings through Dec. 23. https://aa
+DESCRIPTION:Forecast: Belleville Althoff 94% to win\, by about 24 (projecte
+ d Belleville Althoff 67\, Madison 43). Ratings through Dec. 22. https://aa
  ronneallucas.github.io/sicrystalball/app/#game-2027-01-08-madison-at-belle
  ville-althoff
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-mad
@@ -173,7 +161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-13-st-louis-mo-sumner-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:St. Louis (MO.) Sumner at Madison
@@ -187,7 +175,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-st-louis-mo-collegiate-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:St. Louis (MO.) Collegiate vs. Madison
@@ -199,12 +187,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-breese-mater-dei-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Breese Mater Dei at Madison
-DESCRIPTION:Forecast: Breese Mater Dei 90% to win\, by about 19 (projected 
- Madison 45\, Breese Mater Dei 64). Ratings through Dec. 23. https://aaronn
+DESCRIPTION:Forecast: Breese Mater Dei 87% to win\, by about 16 (projected 
+ Madison 47\, Breese Mater Dei 63). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-26-breese-mater-dei-at-
  madison
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-bre
@@ -213,12 +201,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-29-madison-at-lincolnwood-morrisonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Madison at Lincolnwood/Morrisonville
-DESCRIPTION:Forecast: Madison 84% to win\, by about 14 (projected Lincolnwo
- od/Morrisonville 44\, Madison 58). Ratings through Dec. 23. https://aaronn
+DESCRIPTION:Forecast: Madison 82% to win\, by about 13 (projected Lincolnwo
+ od/Morrisonville 43\, Madison 57). Ratings through Dec. 22. https://aaronn
  eallucas.github.io/sicrystalball/app/#game-2027-01-29-madison-at-lincolnwo
  od-morrisonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-mad
@@ -227,12 +215,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-madison-at-st-louis-mo-normandy@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Madison at St. Louis (MO.) Normandy
-DESCRIPTION:Forecast: Madison 87% to win\, by about 17 (projected St. Louis
-  (MO.) Normandy 47\, Madison 64). Ratings through Dec. 23. https://aaronne
+DESCRIPTION:Forecast: Madison 80% to win\, by about 12 (projected St. Louis
+  (MO.) Normandy 50\, Madison 62). Ratings through Dec. 22. https://aaronne
  allucas.github.io/sicrystalball/app/#game-2027-02-02-madison-at-st-louis-m
  o-normandy
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-mad
@@ -241,12 +229,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-04-madison-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Madison at Hardin Calhoun
-DESCRIPTION:Forecast: Hardin Calhoun 92% to win\, by about 22 (projected Ha
- rdin Calhoun 64\, Madison 43). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Hardin Calhoun 93% to win\, by about 23 (projected Ha
+ rdin Calhoun 65\, Madison 42). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-04-madison-at-hardin-calhoun
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-04-mad
  ison-at-hardin-calhoun
@@ -254,7 +242,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-lovejoy-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Lovejoy at Madison
@@ -267,7 +255,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-madison-at-herrin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Madison at Herrin
@@ -280,7 +268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-st-louis-mo-believe-academy-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:St. Louis (MO.) Believe Academy at Madison
@@ -292,12 +280,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-madison-at-roxana@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Madison at Roxana
-DESCRIPTION:Forecast: Roxana 87% to win\, by about 17 (projected Roxana 63\
- , Madison 47). Ratings through Dec. 23. https://aaronneallucas.github.io/s
+DESCRIPTION:Forecast: Roxana 88% to win\, by about 17 (projected Roxana 64\
+ , Madison 47). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-02-12-madison-at-roxana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-mad
  ison-at-roxana
@@ -305,20 +293,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-madison-at-mounds-meridian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Madison at Mounds Meridian
-DESCRIPTION:Forecast: Madison 75% to win\, by about 10 (projected Mounds Me
- ridian 51\, Madison 61). Ratings through Dec. 23. https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2027-02-13-madison-at-mounds-meridian
+DESCRIPTION:Forecast: Madison 74% to win\, by about 9 (projected Mounds Mer
+ idian 52\, Madison 61). Ratings through Dec. 22. https://aaronneallucas.gi
+ thub.io/sicrystalball/app/#game-2027-02-13-madison-at-mounds-meridian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-13-mad
  ison-at-mounds-meridian
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-cairo-at-madison@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Cairo at Madison
@@ -332,7 +320,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-edwardsville-metro-east-lutheran-at-madison@sicrystalba
  ll
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Edwardsville Metro-East Lutheran at Madison

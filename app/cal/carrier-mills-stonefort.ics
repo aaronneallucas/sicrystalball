@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-carrier-mills-stonefort-at-cobden@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Cobden 60\, Carrier Mills-Stonefort 32
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-24-carrier-mills-stonefort-at-dongola@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Dongola 54\, Carrier Mills-Stonefort 20
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-carrier-mills-stonefort-at-galatia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Galatia 57\, Carrier Mills-Stonefort 26
@@ -62,7 +62,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-carrier-mills-stonefort-at-shawnee@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Shawnee 61\, Carrier Mills-Stonefort 47
@@ -75,7 +75,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-carrier-mills-stonefort-at-carterville-agape-christian@
  sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Carterville Agape Christian 41\, Carrier Mills-Stonefort 32
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-carrier-mills-stonefort-at-dongola@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Dongola 76\, Carrier Mills-Stonefort 43
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-carrier-mills-stonefort-at-thompsonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Thompsonville 59\, Carrier Mills-Stonefort 20
@@ -113,7 +113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-carrier-mills-stonefort-at-hardin-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Hardin County 77\, Carrier Mills-Stonefort 26
@@ -127,7 +127,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-joppa-maple-grove-at-carrier-mills-stonefort@sicrystalb
  all
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Carrier Mills-Stonefort 71\, Joppa-Maple Grove 51
@@ -140,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-pope-county-at-carrier-mills-stonefort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Pope County 50\, Carrier Mills-Stonefort 23
@@ -153,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-carrier-mills-stonefort-at-carterville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Carrier Mills-Stonefort vs. Carterville
@@ -167,7 +167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-carrier-mills-stonefort-at-cobden@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Carrier Mills-Stonefort at Cobden
@@ -182,7 +182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-carrier-mills-stonefort-at-gallatin-county@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Carrier Mills-Stonefort at Gallatin County
@@ -196,7 +196,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-11-carrier-mills-stonefort-at-eldorado@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Carrier Mills-Stonefort at Eldorado
@@ -210,12 +210,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-crab-orchard-at-carrier-mills-stonefort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Crab Orchard at Carrier Mills-Stonefort
 DESCRIPTION:Forecast: Crab Orchard 99% to win\, by about 39 (projected Carr
- ier Mills-Stonefort 33\, Crab Orchard 72). Ratings through Dec. 23. https:
+ ier Mills-Stonefort 33\, Crab Orchard 72). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-crab-orchard
  -at-carrier-mills-stonefort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cra
@@ -225,13 +225,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-norris-city-omaha-enfield-at-carrier-mills-stonefort@si
  crystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Norris City-Omaha-Enfield at Carrier Mills-Stonefort
-DESCRIPTION:Forecast: Norris City-Omaha-Enfield >99% to win\, by about 57 (
- projected Carrier Mills-Stonefort 24\, Norris City-Omaha-Enfield 81). Rati
- ngs through Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#g
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield >99% to win\, by about 56 (
+ projected Carrier Mills-Stonefort 24\, Norris City-Omaha-Enfield 80). Rati
+ ngs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#g
  ame-2027-01-15-norris-city-omaha-enfield-at-carrier-mills-stonefort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nor
  ris-city-omaha-enfield-at-carrier-mills-stonefort
@@ -239,12 +239,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-carrier-mills-stonefort-at-pope-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Carrier Mills-Stonefort at Pope County
 DESCRIPTION:Forecast: Pope County 97% to win\, by about 31 (projected Pope 
- County 63\, Carrier Mills-Stonefort 32). Ratings through Dec. 23. https://
+ County 63\, Carrier Mills-Stonefort 32). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-carrier-mills-
  stonefort-at-pope-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-car
@@ -253,12 +253,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-01-shawnee-at-carrier-mills-stonefort@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Shawnee at Carrier Mills-Stonefort
 DESCRIPTION:Forecast: Shawnee 81% to win\, by about 12 (projected Carrier M
- ills-Stonefort 43\, Shawnee 56). Ratings through Dec. 23. https://aaronnea
+ ills-Stonefort 43\, Shawnee 56). Ratings through Dec. 22. https://aaronnea
  llucas.github.io/sicrystalball/app/#game-2027-02-01-shawnee-at-carrier-mil
  ls-stonefort
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-01-sha
@@ -268,7 +268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-gallatin-county-at-carrier-mills-stonefort@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Gallatin County at Carrier Mills-Stonefort
@@ -282,7 +282,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-04-carrier-mills-stonefort-at-thompsonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Carrier Mills-Stonefort at Thompsonville
@@ -296,12 +296,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-carrier-mills-stonefort-at-crab-orchard@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Carrier Mills-Stonefort at Crab Orchard
 DESCRIPTION:Forecast: Crab Orchard 99% to win\, by about 41 (projected Crab
-  Orchard 73\, Carrier Mills-Stonefort 32). Ratings through Dec. 23. https:
+  Orchard 73\, Carrier Mills-Stonefort 32). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-carrier-mill
  s-stonefort-at-crab-orchard
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-car
@@ -310,7 +310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-carrier-mills-stonefort-at-hardin-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Carrier Mills-Stonefort at Hardin County
@@ -325,13 +325,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-carrier-mills-stonefort-at-norris-city-omaha-enfield@si
  crystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Carrier Mills-Stonefort at Norris City-Omaha-Enfield
-DESCRIPTION:Forecast: Norris City-Omaha-Enfield >99% to win\, by about 59 (
- projected Norris City-Omaha-Enfield 82\, Carrier Mills-Stonefort 23). Rati
- ngs through Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#g
+DESCRIPTION:Forecast: Norris City-Omaha-Enfield >99% to win\, by about 58 (
+ projected Norris City-Omaha-Enfield 81\, Carrier Mills-Stonefort 23). Rati
+ ngs through Dec. 22. https://aaronneallucas.github.io/sicrystalball/app/#g
  ame-2027-02-16-carrier-mills-stonefort-at-norris-city-omaha-enfield
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-car
  rier-mills-stonefort-at-norris-city-omaha-enfield
@@ -339,7 +339,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-carrier-mills-stonefort-at-galatia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Carrier Mills-Stonefort at Galatia

@@ -25,45 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-barry-western-at-griggsville-perry@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Griggsville-Perry 64\, Barry Western 55
-DESCRIPTION:Barry Western at Griggsville-Perry https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-11-24-barry-western-at-griggsville-perry
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-bar
- ry-western-at-griggsville-perry
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-lovejoy-at-barry-western@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Barry Western 53\, Lovejoy 42
-DESCRIPTION:Lovejoy at Barry Western https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-11-27-lovejoy-at-barry-western
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-lov
- ejoy-at-barry-western
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-barry-western-at-winchester-west-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Winchester West Central 62\, Barry Western 22
-DESCRIPTION:Barry Western at Winchester West Central https://aaronneallucas
- .github.io/sicrystalball/app/#game-2026-12-01-barry-western-at-winchester-
- west-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-bar
- ry-western-at-winchester-west-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-08-barry-western-at-carrollton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Carrollton 50\, Barry Western 42
@@ -75,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-barry-western-at-hardin-calhoun@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Hardin Calhoun 62\, Barry Western 38
@@ -87,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-10-greenfield-northwestern-at-barry-western@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Final: Barry Western 61\, Greenfield/Northwestern 48
@@ -100,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-barry-western-at-north-greene@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Barry Western 43\, North Greene 33

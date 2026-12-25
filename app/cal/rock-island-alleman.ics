@@ -25,45 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-united-at-rock-island-alleman@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Rock Island Alleman 56\, United 53
-DESCRIPTION:United at Rock Island Alleman https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-11-24-united-at-rock-island-alleman
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-uni
- ted-at-rock-island-alleman
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-mercer-county-at-rock-island-alleman@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Rock Island Alleman 55\, Mercer County 51
-DESCRIPTION:Mercer County at Rock Island Alleman https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2026-11-27-mercer-county-at-rock-island-all
- eman
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-mer
- cer-county-at-rock-island-alleman
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-rock-island-alleman-at-galesburg@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Galesburg 64\, Rock Island Alleman 55
-DESCRIPTION:Rock Island Alleman at Galesburg https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-12-04-rock-island-alleman-at-galesburg
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-roc
- k-island-alleman-at-galesburg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-rock-island-alleman-at-sherrard@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Rock Island Alleman at Sherrard

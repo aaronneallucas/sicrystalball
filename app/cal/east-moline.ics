@@ -25,20 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-12-dekalb-at-east-moline@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: East Moline 48\, DeKalb 47
-DESCRIPTION:DeKalb at East Moline https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-12-dekalb-at-east-moline
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-dek
- alb-at-east-moline
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-chicago-intrinsic-downtown-at-east-moline@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Chicago Intrinsic-Downtown vs. East Moline

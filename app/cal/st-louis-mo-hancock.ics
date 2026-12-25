@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2027-01-16-st-louis-mo-hancock-at-valmeyer@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:St. Louis (MO.) Hancock at Valmeyer
 DESCRIPTION:Forecast: St. Louis (MO.) Hancock 85% to win\, by about 15 (pro
- jected Valmeyer 48\, St. Louis (MO.) Hancock 63). Ratings through Dec. 23.
+ jected Valmeyer 48\, St. Louis (MO.) Hancock 63). Ratings through Dec. 22.
   https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-st-lo
  uis-mo-hancock-at-valmeyer
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-16-st-
@@ -40,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-10-st-louis-mo-hancock-at-dupo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:St. Louis (MO.) Hancock at Dupo

@@ -25,68 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-hoopeston-area-at-lexington@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Lexington 58\, Hoopeston Area 53
-DESCRIPTION:Hoopeston Area at Lexington https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-11-23-hoopeston-area-at-lexington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-hoo
- peston-area-at-lexington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-tri-point-at-lexington@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Lexington 61\, Tri-Point 56
-DESCRIPTION:Tri-Point at Lexington https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-11-24-tri-point-at-lexington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-tri
- -point-at-lexington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-lexington-at-olympia@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Olympia 64\, Lexington 59
-DESCRIPTION:Lexington at Olympia https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-11-27-lexington-at-olympia
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-lex
- ington-at-olympia
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-roanoke-benson-at-lexington@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Lexington 56\, Roanoke-Benson 40
-DESCRIPTION:Roanoke-Benson at Lexington https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-05-roanoke-benson-at-lexington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-roa
- noke-benson-at-lexington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-streator-woodland-at-lexington@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Lexington 53\, Streator Woodland 48
-DESCRIPTION:Streator Woodland at Lexington https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-08-streator-woodland-at-lexington
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-str
- eator-woodland-at-lexington
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-princeton-at-lexington@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Princeton vs. Lexington

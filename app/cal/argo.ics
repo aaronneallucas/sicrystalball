@@ -25,116 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-argo-at-stagg@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Stagg 69\, Argo 42
-DESCRIPTION:Argo at Stagg https://aaronneallucas.github.io/sicrystalball/ap
- p/#game-2026-11-23-argo-at-stagg
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-arg
- o-at-stagg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-argo-at-minooka@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Minooka 56\, Argo 36
-DESCRIPTION:Argo vs. Minooka https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-11-24-argo-at-minooka
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-arg
- o-at-minooka
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-argo-at-andrew@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Andrew 65\, Argo 22
-DESCRIPTION:Argo at Andrew https://aaronneallucas.github.io/sicrystalball/a
- pp/#game-2026-12-01-argo-at-andrew
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-arg
- o-at-andrew
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-midlothian-bremen-at-argo@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Argo 52\, Midlothian Bremen 43
-DESCRIPTION:Midlothian Bremen at Argo https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-04-midlothian-bremen-at-argo
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-mid
- lothian-bremen-at-argo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-argo-at-chicago-christian@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Chicago Christian 65\, Argo 23
-DESCRIPTION:Argo at Chicago Christian https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-05-argo-at-chicago-christian
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-arg
- o-at-chicago-christian
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-argo-at-hillcrest@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Hillcrest 76\, Argo 22
-DESCRIPTION:Argo at Hillcrest https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-12-08-argo-at-hillcrest
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-arg
- o-at-hillcrest
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-09-argo-at-cicero-morton@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Final: Cicero Morton 58\, Argo 45
-DESCRIPTION:Argo at Cicero Morton https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-09-argo-at-cicero-morton
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-09-arg
- o-at-cicero-morton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-argo-at-tf-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: TF North 62\, Argo 51
-DESCRIPTION:Argo at TF North https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-15-argo-at-tf-north
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-arg
- o-at-tf-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-argo-at-chicago-jones@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: Chicago Jones 69\, Argo 36
-DESCRIPTION:Argo at Chicago Jones https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-18-argo-at-chicago-jones
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-arg
- o-at-chicago-jones
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-argo-at-huntley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Argo vs. Huntley
@@ -147,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-elk-grove-at-argo@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Elk Grove vs. Argo

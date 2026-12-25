@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-hillsboro-at-rochester@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Rochester 67\, Hillsboro 64
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-rochester-at-collinsville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Collinsville 61\, Rochester 55
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-tolono-unity-at-rochester@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Rochester 77\, Tolono Unity 53
@@ -61,32 +61,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-tol
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-05-normal-u-high-at-rochester@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Rochester 65\, Normal U-High 43
-DESCRIPTION:Normal U-High at Rochester https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-05-normal-u-high-at-rochester
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-nor
- mal-u-high-at-rochester
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-lincoln-at-rochester@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Rochester 41\, Lincoln 39
-DESCRIPTION:Lincoln at Rochester https://aaronneallucas.github.io/sicrystal
- ball/app/#game-2026-12-08-lincoln-at-rochester
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-lin
- coln-at-rochester
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-joliet-catholic-at-rochester@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Joliet Catholic vs. Rochester
@@ -100,13 +76,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-north-mac-at-rochester@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:North Mac at Rochester
-DESCRIPTION:Forecast: Rochester 83% to win\, by about 14 (projected Rochest
- er 64\, North Mac 50). Ratings through Dec. 23. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2027-01-15-north-mac-at-rochester
+DESCRIPTION:Forecast: Rochester 72% to win\, by about 8 (projected Rocheste
+ r 63\, North Mac 55). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-15-north-mac-at-rochester
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-nor
  th-mac-at-rochester
 TRANSP:TRANSPARENT

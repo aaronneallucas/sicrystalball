@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-lincolnwood-morrisonville-at-new-berlin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: New Berlin 59\, Lincolnwood/Morrisonville 29
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-piasa-southwestern-at-new-berlin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Piasa Southwestern 57\, New Berlin 38
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-west-hancock-at-new-berlin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: New Berlin 67\, West Hancock 55
@@ -62,32 +62,8 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-wes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-01-new-berlin-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Pontiac 69\, New Berlin 44
-DESCRIPTION:New Berlin at Pontiac https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-01-new-berlin-at-pontiac
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-new
- -berlin-at-pontiac
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-south-county-at-new-berlin@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: New Berlin 63\, South County 52
-DESCRIPTION:South County at New Berlin https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-04-south-county-at-new-berlin
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-sou
- th-county-at-new-berlin
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-08-carlinville-at-new-berlin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: New Berlin 55\, Carlinville 54
@@ -99,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-nokomis-at-new-berlin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: New Berlin 65\, Nokomis 63

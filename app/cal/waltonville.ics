@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-marissa-coulterville-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Waltonville 68\, Marissa/Coulterville 41
@@ -39,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-25-thompsonville-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Final: Waltonville 53\, Thompsonville 39
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-webber-township-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Waltonville 60\, Webber Township 35
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-waltonville-at-fairfield@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Fairfield 62\, Waltonville 42
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-lawrenceville-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261205T133000
 DTEND;TZID=America/Chicago:20261205T143030
 SUMMARY:Final: Waltonville 54\, Lawrenceville 44
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-09-sandoval-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Final: Waltonville 76\, Sandoval 35
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-norris-city-omaha-enfield-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Waltonville 52\, Norris City-Omaha-Enfield 41
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-waltonville-at-carbondale@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261212T200000
 DTEND;TZID=America/Chicago:20261212T210030
 SUMMARY:Final: Waltonville 49\, Carbondale 43
@@ -124,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-christopher-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Waltonville 67\, Christopher 25
@@ -136,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-woodlawn-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Waltonville 54\, Woodlawn 51
@@ -148,7 +148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-19-red-hill-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final: Waltonville 66\, Red Hill 34
@@ -160,12 +160,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-26-red-bud-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Red Bud vs. Waltonville
-DESCRIPTION:Forecast: Waltonville 93% to win\, by about 23 (projected Walto
- nville 62\, Red Bud 39). Ratings through Dec. 23. https://aaronneallucas.g
+DESCRIPTION:Forecast: Waltonville 93% to win\, by about 22 (projected Walto
+ nville 62\, Red Bud 39). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2026-12-26-red-bud-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-red
  -bud-at-waltonville
@@ -173,12 +173,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-crab-orchard-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Crab Orchard at Waltonville
 DESCRIPTION:Forecast: Waltonville 95% to win\, by about 26 (projected Walto
- nville 67\, Crab Orchard 41). Ratings through Dec. 23. https://aaronneallu
+ nville 67\, Crab Orchard 41). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-01-05-crab-orchard-at-waltonvil
  le
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-cra
@@ -187,7 +187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-waltonville-at-webber-township@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Waltonville at Webber Township
@@ -201,12 +201,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-okawville-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Okawville at Waltonville
-DESCRIPTION:Forecast: Waltonville 69% to win\, by about 7 (projected Walton
- ville 57\, Okawville 50). Ratings through Dec. 23. https://aaronneallucas.
+DESCRIPTION:Forecast: Waltonville 68% to win\, by about 7 (projected Walton
+ ville 57\, Okawville 50). Ratings through Dec. 22. https://aaronneallucas.
  github.io/sicrystalball/app/#game-2027-01-12-okawville-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-oka
  wville-at-waltonville
@@ -214,12 +214,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-waltonville-at-wayne-city@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Waltonville at Wayne City
-DESCRIPTION:Forecast: Waltonville 86% to win\, by about 16 (projected Wayne
-  City 45\, Waltonville 61). Ratings through Dec. 23. https://aaronnealluca
+DESCRIPTION:Forecast: Waltonville 87% to win\, by about 16 (projected Wayne
+  City 44\, Waltonville 60). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-15-waltonville-at-wayne-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wal
  tonville-at-wayne-city
@@ -227,12 +227,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-26-new-athens-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:New Athens at Waltonville
-DESCRIPTION:Forecast: Waltonville 82% to win\, by about 13 (projected Walto
- nville 58\, New Athens 45). Ratings through Dec. 23. https://aaronnealluca
+DESCRIPTION:Forecast: Waltonville 81% to win\, by about 13 (projected Walto
+ nville 57\, New Athens 44). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-26-new-athens-at-waltonville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-new
  -athens-at-waltonville
@@ -240,12 +240,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-waltonville-at-patoka-odin@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Waltonville at Patoka/Odin
 DESCRIPTION:Forecast: Waltonville 82% to win\, by about 13 (projected Patok
- a/Odin 45\, Waltonville 58). Ratings through Dec. 23. https://aaronnealluc
+ a/Odin 45\, Waltonville 58). Ratings through Dec. 22. https://aaronnealluc
  as.github.io/sicrystalball/app/#game-2027-02-02-waltonville-at-patoka-odin
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-wal
  tonville-at-patoka-odin
@@ -253,7 +253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-grayville-at-waltonville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Grayville at Waltonville
@@ -266,7 +266,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-waltonville-at-sesser-valier@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Waltonville at Sesser-Valier
@@ -280,7 +280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-waltonville-at-johnston-city@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Waltonville at Johnston City
@@ -294,7 +294,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-waltonville-at-cisne@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Waltonville at Cisne

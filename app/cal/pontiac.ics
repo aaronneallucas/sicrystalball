@@ -25,80 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-24-joliet-catholic-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Pontiac 67\, Joliet Catholic 43
-DESCRIPTION:Joliet Catholic vs. Pontiac https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-11-24-joliet-catholic-at-pontiac
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-jol
- iet-catholic-at-pontiac
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-lasalle-peru-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Pontiac 58\, LaSalle-Peru 45
-DESCRIPTION:LaSalle-Peru vs. Pontiac https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-11-27-lasalle-peru-at-pontiac
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-las
- alle-peru-at-pontiac
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-plano-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Pontiac 85\, Plano 69
-DESCRIPTION:Plano vs. Pontiac https://aaronneallucas.github.io/sicrystalbal
- l/app/#game-2026-11-27-plano-at-pontiac
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-pla
- no-at-pontiac
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-oak-forest-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Pontiac 74\, Oak Forest 70
-DESCRIPTION:Oak Forest vs. Pontiac https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-11-28-oak-forest-at-pontiac
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-oak
- -forest-at-pontiac
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-new-berlin-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Pontiac 69\, New Berlin 44
-DESCRIPTION:New Berlin at Pontiac https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-01-new-berlin-at-pontiac
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-new
- -berlin-at-pontiac
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-el-paso-gridley-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Pontiac 59\, El Paso-Gridley 40
-DESCRIPTION:El Paso-Gridley at Pontiac https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-04-el-paso-gridley-at-pontiac
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-el-
- paso-gridley-at-pontiac
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-west-aurora-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:West Aurora at Pontiac
@@ -111,25 +39,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-pontiac-at-st-joseph-ogden@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Pontiac at St. Joseph-Ogden
-DESCRIPTION:Forecast: Pontiac 58% to win\, by about 3 (projected St. Joseph
- -Ogden 58\, Pontiac 61). Ratings through Dec. 23. https://aaronneallucas.g
- ithub.io/sicrystalball/app/#game-2027-02-09-pontiac-at-st-joseph-ogden
+DESCRIPTION:Forecast: St. Joseph-Ogden 53% to win\, by about 1 (projected S
+ t. Joseph-Ogden 56\, Pontiac 55). Ratings through Dec. 22. https://aaronne
+ allucas.github.io/sicrystalball/app/#game-2027-02-09-pontiac-at-st-joseph-
+ ogden
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-pon
  tiac-at-st-joseph-ogden
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-tolono-unity-at-pontiac@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Tolono Unity at Pontiac
-DESCRIPTION:Forecast: Pontiac 90% to win\, by about 19 (projected Pontiac 6
- 6\, Tolono Unity 47). Ratings through Dec. 23. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Pontiac 85% to win\, by about 15 (projected Pontiac 6
+ 2\, Tolono Unity 47). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-12-tolono-unity-at-pontiac
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-tol
  ono-unity-at-pontiac

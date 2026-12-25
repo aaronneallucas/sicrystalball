@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-23-newton-at-vandalia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Final: Vandalia 66\, Newton 48
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-arthur-lovington-atwood-hammond-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Newton 51\, Arthur-Lovington-Atwood-Hammond 36
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-marshall-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Newton 59\, Marshall 22
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-newton-at-paris@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Paris 66\, Newton 63
@@ -75,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-newton-at-altamont@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Altamont 61\, Newton 48
@@ -87,7 +87,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-north-clay-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Newton 54\, North Clay 52
@@ -99,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-12-chrisman-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261212T150000
 DTEND;TZID=America/Chicago:20261212T160030
 SUMMARY:Final: Newton 61\, Chrisman 23
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-15-newton-at-effingham-st-anthony@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Final: Effingham St. Anthony 64\, Newton 55
@@ -123,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-robinson-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Robinson 59\, Newton 37
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-22-charleston-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final: Newton 53\, Charleston 43
@@ -147,12 +147,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-28-central-a-m-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T180000
 DTEND;TZID=America/Chicago:20261228T190030
 SUMMARY:Central A&M vs. Newton
 DESCRIPTION:Forecast: Central A&M 61% to win\, by about 4 (projected Newton
-  51\, Central A&M 55). Ratings through Dec. 23. https://aaronneallucas.git
+  51\, Central A&M 55). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2026-12-28-central-a-m-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cen
  tral-a-m-at-newton
@@ -160,12 +160,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-newton-at-vandalia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Newton at Vandalia
 DESCRIPTION:Forecast: Vandalia 79% to win\, by about 12 (projected Vandalia
-  61\, Newton 49). Ratings through Dec. 23. https://aaronneallucas.github.i
+  60\, Newton 49). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-05-newton-at-vandalia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-new
  ton-at-vandalia
@@ -173,25 +173,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-illini-west-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Illini West at Newton
-DESCRIPTION:Forecast: Illini West 93% to win\, by about 23 (projected Newto
- n 40\, Illini West 63). Ratings through Dec. 23. https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2027-01-08-illini-west-at-newton
+DESCRIPTION:Forecast: Newton 56% to win\, by about 2 (projected Newton 54\,
+  Illini West 52). Ratings through Dec. 22. https://aaronneallucas.github.i
+ o/sicrystalball/app/#game-2027-01-08-illini-west-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-ill
  ini-west-at-newton
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-effingham-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Effingham at Newton
 DESCRIPTION:Forecast: Effingham 59% to win\, by about 3 (projected Newton 5
- 2\, Effingham 55). Ratings through Dec. 23. https://aaronneallucas.github.
+ 1\, Effingham 54). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-01-12-effingham-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-eff
  ingham-at-newton
@@ -199,12 +199,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-newton-at-lawrenceville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Newton at Lawrenceville
-DESCRIPTION:Forecast: Newton 79% to win\, by about 11 (projected Lawrencevi
- lle 46\, Newton 58). Ratings through Dec. 23. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Newton 77% to win\, by about 11 (projected Lawrencevi
+ lle 46\, Newton 57). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-01-15-newton-at-lawrenceville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-new
  ton-at-lawrenceville
@@ -212,12 +212,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-newton-at-mt-carmel@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Newton at Mt. Carmel
-DESCRIPTION:Forecast: Mt. Carmel 77% to win\, by about 10 (projected Mt. Ca
- rmel 58\, Newton 47). Ratings through Dec. 23. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Mt. Carmel 77% to win\, by about 11 (projected Mt. Ca
+ rmel 58\, Newton 47). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-19-newton-at-mt-carmel
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-new
  ton-at-mt-carmel
@@ -225,12 +225,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-21-dieterich-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Dieterich at Newton
 DESCRIPTION:Forecast: Dieterich 81% to win\, by about 12 (projected Newton 
- 46\, Dieterich 58). Ratings through Dec. 23. https://aaronneallucas.github
+ 46\, Dieterich 58). Ratings through Dec. 22. https://aaronneallucas.github
  .io/sicrystalball/app/#game-2027-01-21-dieterich-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-21-die
  terich-at-newton
@@ -238,12 +238,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-newton-at-teutopolis@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Newton at Teutopolis
-DESCRIPTION:Forecast: Teutopolis 93% to win\, by about 22 (projected Teutop
- olis 65\, Newton 42). Ratings through Dec. 23. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Teutopolis 94% to win\, by about 23 (projected Teutop
+ olis 65\, Newton 42). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-02-newton-at-teutopolis
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-new
  ton-at-teutopolis
@@ -251,12 +251,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-marshall-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Marshall at Newton
 DESCRIPTION:Forecast: Newton 95% to win\, by about 26 (projected Newton 62\
- , Marshall 36). Ratings through Dec. 23. https://aaronneallucas.github.io/
+ , Marshall 37). Ratings through Dec. 22. https://aaronneallucas.github.io/
  sicrystalball/app/#game-2027-02-05-marshall-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-mar
  shall-at-newton
@@ -264,12 +264,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-06-cumberland-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Cumberland at Newton
-DESCRIPTION:Forecast: Cumberland 55% to win\, by about 2 (projected Newton 
- 50\, Cumberland 52). Ratings through Dec. 23. https://aaronneallucas.githu
+DESCRIPTION:Forecast: Cumberland 54% to win\, by about 1 (projected Newton 
+ 50\, Cumberland 51). Ratings through Dec. 22. https://aaronneallucas.githu
  b.io/sicrystalball/app/#game-2027-02-06-cumberland-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-06-cum
  berland-at-newton
@@ -277,12 +277,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-oblong-palestine-hutsonville-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Oblong/Palestine/Hutsonville at Newton
 DESCRIPTION:Forecast: Newton 94% to win\, by about 24 (projected Newton 66\
- , Oblong/Palestine/Hutsonville 42). Ratings through Dec. 23. https://aaron
+ , Oblong/Palestine/Hutsonville 42). Ratings through Dec. 22. https://aaron
  neallucas.github.io/sicrystalball/app/#game-2027-02-09-oblong-palestine-hu
  tsonville-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-obl
@@ -291,12 +291,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-newton-at-richland-county@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Newton at Richland County
-DESCRIPTION:Forecast: Newton 64% to win\, by about 5 (projected Richland Co
- unty 51\, Newton 56). Ratings through Dec. 23. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Newton 66% to win\, by about 6 (projected Richland Co
+ unty 50\, Newton 56). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-12-newton-at-richland-county
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-new
  ton-at-richland-county
@@ -304,12 +304,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-casey-westfield-at-newton@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Casey-Westfield at Newton
-DESCRIPTION:Forecast: Casey-Westfield 73% to win\, by about 8 (projected Ne
- wton 47\, Casey-Westfield 55). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Casey-Westfield 72% to win\, by about 8 (projected Ne
+ wton 47\, Casey-Westfield 55). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-16-casey-westfield-at-newton
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-cas
  ey-westfield-at-newton
@@ -317,12 +317,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-newton-at-flora@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Newton at Flora
-DESCRIPTION:Forecast: Flora 52% to win\, by about 1 (projected Flora 54\, N
- ewton 53). Ratings through Dec. 23. https://aaronneallucas.github.io/sicry
+DESCRIPTION:Forecast: Flora 52% to win\, by about 0 (projected Flora 54\, N
+ ewton 53). Ratings through Dec. 22. https://aaronneallucas.github.io/sicry
  stalball/app/#game-2027-02-19-newton-at-flora
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-new
  ton-at-flora

@@ -25,44 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-03-chicago-harlan-at-chicago-military@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Final: Chicago Military 49\, Chicago Harlan 21
-DESCRIPTION:Chicago Harlan at Chicago Military https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-12-03-chicago-harlan-at-chicago-military
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-03-chi
- cago-harlan-at-chicago-military
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-14-chicago-harlan-at-chicago-woodlawn@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Final: Chicago Woodlawn 56\, Chicago Harlan 38
-DESCRIPTION:Chicago Harlan at Chicago Woodlawn https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-12-14-chicago-harlan-at-chicago-woodlawn
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-chi
- cago-harlan-at-chicago-woodlawn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-17-chicago-harlan-at-chicago-bowen@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Final: Chicago Bowen 81\, Chicago Harlan 20
-DESCRIPTION:Chicago Harlan at Chicago Bowen https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-12-17-chicago-harlan-at-chicago-bowen
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
- cago-harlan-at-chicago-bowen
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-26-chicago-harlan-at-kankakee@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Chicago Harlan at Kankakee

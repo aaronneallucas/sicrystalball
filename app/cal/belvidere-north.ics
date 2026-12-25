@@ -25,69 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-elgin-larkin-at-belvidere-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Belvidere North 53\, Elgin Larkin 20
-DESCRIPTION:Elgin Larkin vs. Belvidere North https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-11-23-elgin-larkin-at-belvidere-north
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-elg
- in-larkin-at-belvidere-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-belvidere-north-at-chicago-westinghouse@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Chicago Westinghouse 62\, Belvidere North 53
-DESCRIPTION:Belvidere North vs. Chicago Westinghouse https://aaronneallucas
- .github.io/sicrystalball/app/#game-2026-11-27-belvidere-north-at-chicago-w
- estinghouse
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-bel
- videre-north-at-chicago-westinghouse
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-28-belvidere-north-at-chicago-clark@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Final: Chicago Clark 62\, Belvidere North 47
-DESCRIPTION:Belvidere North vs. Chicago Clark https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-11-28-belvidere-north-at-chicago-clark
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-bel
- videre-north-at-chicago-clark
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-07-belvidere-north-at-sycamore@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Final: Sycamore 74\, Belvidere North 38
-DESCRIPTION:Belvidere North at Sycamore https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-07-belvidere-north-at-sycamore
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-07-bel
- videre-north-at-sycamore
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-12-prairie-ridge-at-belvidere-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final: Belvidere North 75\, Prairie Ridge 54
-DESCRIPTION:Prairie Ridge vs. Belvidere North https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-12-prairie-ridge-at-belvidere-north
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-12-pra
- irie-ridge-at-belvidere-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-belvidere-north-at-galesburg@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Belvidere North vs. Galesburg

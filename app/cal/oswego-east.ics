@@ -25,152 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-oswego-east-at-neuqua-valley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Neuqua Valley 68\, Oswego East 37
-DESCRIPTION:Oswego East vs. Neuqua Valley https://aaronneallucas.github.io/
- sicrystalball/app/#game-2026-11-23-oswego-east-at-neuqua-valley
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-osw
- ego-east-at-neuqua-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-oswego-east-at-bradley-bourbonnais@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Bradley-Bourbonnais 59\, Oswego East 56
-DESCRIPTION:Oswego East vs. Bradley-Bourbonnais https://aaronneallucas.gith
- ub.io/sicrystalball/app/#game-2026-11-24-oswego-east-at-bradley-bourbonnais
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-osw
- ego-east-at-bradley-bourbonnais
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-27-butler-at-oswego-east@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Final: Oswego East 56\, Butler 47
-DESCRIPTION:Butler vs. Oswego East https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-11-27-butler-at-oswego-east
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-but
- ler-at-oswego-east
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-oswego-east-at-romeoville@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Romeoville 56\, Oswego East 35
-DESCRIPTION:Oswego East at Romeoville https://aaronneallucas.github.io/sicr
- ystalball/app/#game-2026-12-01-oswego-east-at-romeoville
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-osw
- ego-east-at-romeoville
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-oswego-east-at-oswego@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Oswego 75\, Oswego East 42
-DESCRIPTION:Oswego East at Oswego https://aaronneallucas.github.io/sicrysta
- lball/app/#game-2026-12-04-oswego-east-at-oswego
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-osw
- ego-east-at-oswego
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-05-oswego-east-at-normal-community@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final: Normal Community 60\, Oswego East 50
-DESCRIPTION:Oswego East vs. Normal Community https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-12-05-oswego-east-at-normal-community
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-05-osw
- ego-east-at-normal-community
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-08-oswego-east-at-yorkville@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Final: Yorkville 55\, Oswego East 49
-DESCRIPTION:Oswego East at Yorkville https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-08-oswego-east-at-yorkville
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-08-osw
- ego-east-at-yorkville
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-11-oswego-east-at-bolingbrook@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: Bolingbrook 76\, Oswego East 52
-DESCRIPTION:Oswego East at Bolingbrook https://aaronneallucas.github.io/sic
- rystalball/app/#game-2026-12-11-oswego-east-at-bolingbrook
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-osw
- ego-east-at-bolingbrook
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-14-oswego-east-at-downers-grove-south@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Final: Downers Grove South 70\, Oswego East 66
-DESCRIPTION:Oswego East at Downers Grove South https://aaronneallucas.githu
- b.io/sicrystalball/app/#game-2026-12-14-oswego-east-at-downers-grove-south
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-14-osw
- ego-east-at-downers-grove-south
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-18-minooka-at-oswego-east@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Final: Oswego East 79\, Minooka 58
-DESCRIPTION:Minooka at Oswego East https://aaronneallucas.github.io/sicryst
- alball/app/#game-2026-12-18-minooka-at-oswego-east
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-min
- ooka-at-oswego-east
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-21-oswego-east-at-rockford-auburn@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Final: Rockford Auburn 58\, Oswego East 49
-DESCRIPTION:Oswego East vs. Rockford Auburn https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-12-21-oswego-east-at-rockford-auburn
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-osw
- ego-east-at-rockford-auburn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-22-oswego-east-at-hinsdale-central@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Final: Oswego East 62\, Hinsdale Central 58
-DESCRIPTION:Oswego East at Hinsdale Central https://aaronneallucas.github.i
- o/sicrystalball/app/#game-2026-12-22-oswego-east-at-hinsdale-central
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-osw
- ego-east-at-hinsdale-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-st-charles-east-at-oswego-east@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:St. Charles East vs. Oswego East
@@ -184,7 +40,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-oswego-east-at-maine-south@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Oswego East vs. Maine South

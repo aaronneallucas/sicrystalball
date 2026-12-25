@@ -27,7 +27,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-28-st-louis-mo-riverview-gardens-at-breese-central@sicryst
  alball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Breese Central 79\, St. Louis (MO.) Riverview Gardens 33
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-01-st-louis-mo-riverview-gardens-at-okawville@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Final: Okawville 73\, St. Louis (MO.) Riverview Gardens 41
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-st-louis-mo-riverview-gardens-at-pinckneyville@sicrysta
  lball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Pinckneyville 84\, St. Louis (MO.) Riverview Gardens 41
@@ -69,7 +69,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-st-louis-mo-riverview-gardens-at-hillsboro@sicrystalbal
  l
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Hillsboro 45\, St. Louis (MO.) Riverview Gardens 42
@@ -82,7 +82,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-st-louis-mo-riverview-gardens-at-lovejoy@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: Lovejoy 50\, St. Louis (MO.) Riverview Gardens 45

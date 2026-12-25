@@ -25,129 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-11-23-chicago-lane-at-niles-north@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Final: Niles North 84\, Chicago Lane 57
-DESCRIPTION:Chicago Lane vs. Niles North https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-11-23-chicago-lane-at-niles-north
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-23-chi
- cago-lane-at-niles-north
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-11-24-chicago-lane-at-chicago-phillips@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Final: Chicago Phillips 69\, Chicago Lane 52
-DESCRIPTION:Chicago Lane vs. Chicago Phillips https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-11-24-chicago-lane-at-chicago-phillips
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-24-chi
- cago-lane-at-chicago-phillips
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-01-chicago-northside-at-chicago-lane@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final: Chicago Lane 72\, Chicago Northside 29
-DESCRIPTION:Chicago Northside at Chicago Lane https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-01-chicago-northside-at-chicago-lane
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-01-chi
- cago-northside-at-chicago-lane
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-04-chicago-lane-at-fenwick@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Final: Fenwick 48\, Chicago Lane 46
-DESCRIPTION:Chicago Lane vs. Fenwick https://aaronneallucas.github.io/sicry
- stalball/app/#game-2026-12-04-chicago-lane-at-fenwick
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-04-chi
- cago-lane-at-fenwick
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-10-chicago-lane-at-chicago-payton@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Final: Chicago Payton 61\, Chicago Lane 60 (OT)
-DESCRIPTION:Chicago Lane at Chicago Payton https://aaronneallucas.github.io
- /sicrystalball/app/#game-2026-12-10-chicago-lane-at-chicago-payton
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-10-chi
- cago-lane-at-chicago-payton
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-11-chicago-lane-at-riverside-brookfield@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Final: Riverside-Brookfield 81\, Chicago Lane 79 (OT)
-DESCRIPTION:Chicago Lane vs. Riverside-Brookfield https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-12-11-chicago-lane-at-riverside-brook
- field
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-chi
- cago-lane-at-riverside-brookfield
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-15-chicago-lake-view-at-chicago-lane@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Final: Chicago Lane 65\, Chicago Lake View 45
-DESCRIPTION:Chicago Lake View at Chicago Lane https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-15-chicago-lake-view-at-chicago-lane
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-15-chi
- cago-lake-view-at-chicago-lane
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-17-chicago-taft-at-chicago-lane@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Final: Chicago Lane 61\, Chicago Taft 36
-DESCRIPTION:Chicago Taft at Chicago Lane https://aaronneallucas.github.io/s
- icrystalball/app/#game-2026-12-17-chicago-taft-at-chicago-lane
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-17-chi
- cago-taft-at-chicago-lane
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-21-chicago-lane-at-plainfield-east@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Final: Plainfield East 65\, Chicago Lane 57
-DESCRIPTION:Chicago Lane vs. Plainfield East https://aaronneallucas.github.
- io/sicrystalball/app/#game-2026-12-21-chicago-lane-at-plainfield-east
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-chi
- cago-lane-at-plainfield-east
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-22-chicago-lane-at-waubonsie-valley@sicrystalball
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Final: Waubonsie Valley 58\, Chicago Lane 47
-DESCRIPTION:Chicago Lane vs. Waubonsie Valley https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-22-chicago-lane-at-waubonsie-valley
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-chi
- cago-lane-at-waubonsie-valley
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2026-12-28-chicago-lane-at-schaumburg@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Chicago Lane vs. Schaumburg
@@ -160,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-29-st-charles-east-at-chicago-lane@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:St. Charles East vs. Chicago Lane

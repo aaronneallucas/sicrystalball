@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:game-2026-11-24-okaw-valley-at-cumberland@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Final: Cumberland 63\, Okaw Valley 29
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-27-okaw-valley-at-marshall@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Final: Marshall 42\, Okaw Valley 39
@@ -51,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-11-28-okaw-valley-at-arthur-lovington-atwood-hammond@sicrysta
  lball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Final: Arthur-Lovington-Atwood-Hammond 51\, Okaw Valley 42
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-04-okaw-valley-at-shelbyville@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Final: Shelbyville 79\, Okaw Valley 50
@@ -76,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-05-okaw-valley-at-tuscola@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final: Tuscola 78\, Okaw Valley 24
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-08-okaw-valley-at-leroy@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Final: LeRoy 58\, Okaw Valley 30
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-11-okaw-valley-at-arthur-okaw-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Final: Arthur Okaw Christian 59\, Okaw Valley 41
@@ -113,7 +113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2026-12-18-central-a-m-at-okaw-valley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final: Central A&M 68\, Okaw Valley 35
@@ -125,12 +125,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-05-okaw-valley-at-fisher@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Okaw Valley at Fisher
-DESCRIPTION:Forecast: Fisher 69% to win\, by about 7 (projected Fisher 56\,
-  Okaw Valley 49). Ratings through Dec. 23. https://aaronneallucas.github.i
+DESCRIPTION:Forecast: Fisher 66% to win\, by about 6 (projected Fisher 55\,
+  Okaw Valley 49). Ratings through Dec. 22. https://aaronneallucas.github.i
  o/sicrystalball/app/#game-2027-01-05-okaw-valley-at-fisher
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-05-oka
  w-valley-at-fisher
@@ -138,12 +138,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-06-okaw-valley-at-st-elmo-brownstown@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Okaw Valley at St. Elmo/Brownstown
 DESCRIPTION:Forecast: St. Elmo/Brownstown 93% to win\, by about 22 (project
- ed St. Elmo/Brownstown 66\, Okaw Valley 44). Ratings through Dec. 23. http
+ ed St. Elmo/Brownstown 66\, Okaw Valley 44). Ratings through Dec. 22. http
  s://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-okaw-valle
  y-at-st-elmo-brownstown
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-06-oka
@@ -152,20 +152,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-08-heritage-at-okaw-valley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Heritage at Okaw Valley
-DESCRIPTION:Forecast: Heritage 76% to win\, by about 10 (projected Okaw Val
- ley 45\, Heritage 55). Ratings through Dec. 23. https://aaronneallucas.git
- hub.io/sicrystalball/app/#game-2027-01-08-heritage-at-okaw-valley
+DESCRIPTION:Forecast: Heritage 73% to win\, by about 8 (projected Okaw Vall
+ ey 45\, Heritage 54). Ratings through Dec. 22. https://aaronneallucas.gith
+ ub.io/sicrystalball/app/#game-2027-01-08-heritage-at-okaw-valley
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-her
  itage-at-okaw-valley
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-09-okaw-valley-at-vandalia@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Okaw Valley at Vandalia
@@ -178,13 +178,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-12-okaw-valley-at-decatur-unity-christian@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Okaw Valley at Decatur Unity Christian
-DESCRIPTION:Forecast: Decatur Unity Christian 71% to win\, by about 8 (proj
- ected Decatur Unity Christian 57\, Okaw Valley 49). Ratings through Dec. 2
- 3. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-oka
+DESCRIPTION:Forecast: Decatur Unity Christian 73% to win\, by about 9 (proj
+ ected Decatur Unity Christian 57\, Okaw Valley 48). Ratings through Dec. 2
+ 2. https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-oka
  w-valley-at-decatur-unity-christian
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-oka
  w-valley-at-decatur-unity-christian
@@ -192,12 +192,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-15-villa-grove-at-okaw-valley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Villa Grove at Okaw Valley
-DESCRIPTION:Forecast: Villa Grove 52% to win\, by about 1 (projected Okaw V
- alley 53\, Villa Grove 54). Ratings through Dec. 23. https://aaronnealluca
+DESCRIPTION:Forecast: Villa Grove 55% to win\, by about 2 (projected Okaw V
+ alley 52\, Villa Grove 54). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-15-villa-grove-at-okaw-valley
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-vil
  la-grove-at-okaw-valley
@@ -205,12 +205,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-01-19-okaw-valley-at-cerro-gordo-bement@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Okaw Valley at Cerro Gordo/Bement
-DESCRIPTION:Forecast: Cerro Gordo/Bement 94% to win\, by about 25 (projecte
- d Cerro Gordo/Bement 61\, Okaw Valley 36). Ratings through Dec. 23. https:
+DESCRIPTION:Forecast: Cerro Gordo/Bement 94% to win\, by about 24 (projecte
+ d Cerro Gordo/Bement 61\, Okaw Valley 37). Ratings through Dec. 22. https:
  //aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-okaw-valley-
  at-cerro-gordo-bement
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-19-oka
@@ -219,26 +219,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-02-farmer-city-blue-ridge-at-okaw-valley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Farmer City Blue Ridge at Okaw Valley
-DESCRIPTION:Forecast: Okaw Valley 70% to win\, by about 7 (projected Okaw V
- alley 55\, Farmer City Blue Ridge 48). Ratings through Dec. 23. https://aa
- ronneallucas.github.io/sicrystalball/app/#game-2027-02-02-farmer-city-blue
- -ridge-at-okaw-valley
+DESCRIPTION:Forecast: Okaw Valley 84% to win\, by about 14 (projected Okaw 
+ Valley 60\, Farmer City Blue Ridge 45). Ratings through Dec. 22. https://a
+ aronneallucas.github.io/sicrystalball/app/#game-2027-02-02-farmer-city-blu
+ e-ridge-at-okaw-valley
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-far
  mer-city-blue-ridge-at-okaw-valley
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-05-okaw-valley-at-sullivan@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Okaw Valley at Sullivan
-DESCRIPTION:Forecast: Sullivan 98% to win\, by about 34 (projected Sullivan
-  70\, Okaw Valley 35). Ratings through Dec. 23. https://aaronneallucas.git
+DESCRIPTION:Forecast: Sullivan 98% to win\, by about 33 (projected Sullivan
+  69\, Okaw Valley 36). Ratings through Dec. 22. https://aaronneallucas.git
  hub.io/sicrystalball/app/#game-2027-02-05-okaw-valley-at-sullivan
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-oka
  w-valley-at-sullivan
@@ -246,12 +246,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-09-tri-county-at-okaw-valley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Tri-County at Okaw Valley
-DESCRIPTION:Forecast: Tri-County 95% to win\, by about 26 (projected Okaw V
- alley 43\, Tri-County 69). Ratings through Dec. 23. https://aaronneallucas
+DESCRIPTION:Forecast: Tri-County 94% to win\, by about 24 (projected Okaw V
+ alley 45\, Tri-County 69). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-09-tri-county-at-okaw-valley
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-tri
  -county-at-okaw-valley
@@ -259,12 +259,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-12-okaw-valley-at-argenta-oreana@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Okaw Valley at Argenta-Oreana
-DESCRIPTION:Forecast: Okaw Valley 62% to win\, by about 4 (projected Argent
- a-Oreana 48\, Okaw Valley 52). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Okaw Valley 71% to win\, by about 8 (projected Argent
+ a-Oreana 46\, Okaw Valley 54). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-12-okaw-valley-at-argenta-o
  reana
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-oka
@@ -273,7 +273,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-13-okaw-valley-at-cumberland@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Okaw Valley at Cumberland
@@ -286,12 +286,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-16-arcola-at-okaw-valley@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Arcola at Okaw Valley
-DESCRIPTION:Forecast: Arcola 95% to win\, by about 26 (projected Okaw Valle
- y 37\, Arcola 63). Ratings through Dec. 23. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Arcola 94% to win\, by about 24 (projected Okaw Valle
+ y 39\, Arcola 63). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2027-02-16-arcola-at-okaw-valley
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-arc
  ola-at-okaw-valley
@@ -299,12 +299,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:game-2027-02-19-okaw-valley-at-neoga@sicrystalball
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Okaw Valley at Neoga
-DESCRIPTION:Forecast: Neoga 93% to win\, by about 23 (projected Neoga 64\, 
- Okaw Valley 41). Ratings through Dec. 23. https://aaronneallucas.github.io
+DESCRIPTION:Forecast: Neoga 93% to win\, by about 22 (projected Neoga 63\, 
+ Okaw Valley 41). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-19-okaw-valley-at-neoga
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-oka
  w-valley-at-neoga
