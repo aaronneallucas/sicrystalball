@@ -640,7 +640,11 @@ const DOW = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 const dt = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
 const fmt = s => { const d = dt(s); return `${DOW[d.getDay()]}, ${MON[d.getMonth()]} ${d.getDate()}`; };
 const short = s => { const d = dt(s); return `${MON[d.getMonth()]} ${d.getDate()}`; };
-const pct = p => p >= 0.995 ? ">99%" : p <= 0.005 ? "<1%" : Math.round(p*100) + "%";
+// Chances follow the "Show chances as" setting: percent (80%) or whole-number odds (8 in 10, then out of 100 near the ends).
+const pctRaw = p => p >= 0.995 ? ">99%" : p <= 0.005 ? "<1%" : Math.round(p*100) + "%";
+const inY = p => { if (p >= 0.995) return ">99 in 100"; if (p < 0.005) return "<1 in 100"; const k = Math.round(p * 10); return k >= 1 && k <= 9 ? `${k} in 10` : `${Math.min(99, Math.max(1, Math.round(p * 100)))} in 100`; };
+const oddsOn = () => { try { return JSON.parse(localStorage.getItem("cb:chance")) === "ten"; } catch (e) { return false; } };
+const pct = p => oddsOn() ? inY(p) : pctRaw(p);
 const winP = gap => 1 / (1 + 10 ** (-gap / 400));
 const byDate = (a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0;
 
@@ -1391,7 +1395,7 @@ function renderScores() {
       if (act < l) lo++; else if (act > h) hi++; else mid++;
     }
     const n = ev.length, box = (k, exp, lbl, sub) => { const sh = n ? k / n : 0, sdv = Math.sqrt(exp * (1 - exp) / Math.max(n, 1)), far = n && Math.abs(sh - exp) > 1.96 * sdv;
-      return `<div tabindex="0" data-tip="${esc(tipText(lbl, `*${k} of ${n} games (${pct(sh)})`, `Expected ${Math.round(exp * 100)}%; normal wobble for ${n} games: ${pct(Math.max(0, exp - 1.96 * sdv))} to ${pct(Math.min(1, exp + 1.96 * sdv))}.`, far ? "Outside normal wobble." : "Within normal wobble."))}"><b class="${far ? "off" : ""}">${pct(sh)}</b><div class="lbl">${lbl}</div><small>${k} of ${n} games · expected ${Math.round(exp * 100)}%</small><small>${sub}</small></div>`; };
+      return `<div tabindex="0" data-tip="${esc(tipText(lbl, `*${k} of ${n} games (${pctRaw(sh)})`, `Expected ${Math.round(exp * 100)}%; normal wobble for ${n} games: ${pctRaw(Math.max(0, exp - 1.96 * sdv))} to ${pctRaw(Math.min(1, exp + 1.96 * sdv))}.`, far ? "Outside normal wobble." : "Within normal wobble."))}"><b class="${far ? "off" : ""}">${pctRaw(sh)}</b><div class="lbl">${lbl}</div><small>${k} of ${n} games · expected ${Math.round(exp * 100)}%</small><small>${sub}</small></div>`; };
     $("r50s").innerHTML = box(lo, 0.25, "Below the 50% range", "Favorite did worse than expected (or lost)") + box(mid, 0.5, "In the 50% range", "Margin landed in the middle band") + box(hi, 0.25, "Above the 50% range", "Favorite won by more than expected");
     $("r50Note").textContent = `Where each final margin landed against its middle-50% range, from the favorite's side. If the ranges are right, about 25% land below, 50% inside and 25% above. A red number is further off than chance alone would usually explain.${!cur && btSeason() === CUR ? " For this season's backtest the ranges are built from these same games, so it matches by design; the Current tab and past seasons are the real test." : ""}`;
   }
@@ -1569,7 +1573,7 @@ function drawCalib() {
   for (const c of CAL) {
     const r = 8.5; // one size for every dot; the number beside it gives the games
     const lo = Math.max(0.4, c.said - 1.96 * c.sd), hi = Math.min(1, c.said + 1.96 * c.sd), inside = c.won >= c.said - 1.96 * c.sd && c.won <= c.said + 1.96 * c.sd;
-    const gap = Math.round((c.won - c.said) * 100), wob = `Normal wobble for ${c.n} games: ${pct(c.said - 1.96 * c.sd)} to ${pct(Math.min(1, c.said + 1.96 * c.sd))}.`;
+    const gap = Math.round((c.won - c.said) * 100), wob = `Normal wobble for ${c.n} games: ${pctRaw(c.said - 1.96 * c.sd)} to ${pctRaw(Math.min(1, c.said + 1.96 * c.sd))}.`;
     const verdict = inside ? (Math.abs(gap) <= 3 ? "about right" : `${Math.abs(gap)} points ${gap > 0 ? "better" : "worse"} than promised, but within normal wobble`) : gap > 0 ? `favorites did ${gap} points better than promised, more than chance usually explains (model too cautious)` : `favorites did ${-gap} points worse than promised, more than chance usually explains (model too confident)`;
     g += `<rect x="${X(c.said) - 7}" y="${Y(hi)}" width="14" height="${Y(lo) - Y(hi)}" rx="3" fill="var(--mute)" fill-opacity=".18"/><line x1="${X(c.said) - 7}" x2="${X(c.said) + 7}" y1="${Y(c.said)}" y2="${Y(c.said)}" stroke="var(--mute)" stroke-opacity=".6"/>`;
     g += `<circle cx="${X(c.said)}" cy="${Y(c.won)}" r="${r}" fill="var(--band)" fill-opacity=".85" tabindex="0" data-tip="${esc(tipText(`Games where the favorite had ${Math.round(c.lo * 100)}–${Math.min(100, Math.round(c.hi * 100))}%${c.hi - c.lo < 0.09 ? " (a busy range, split in half)" : ""}`, `${c.n} games. The model said ${pct(c.said)} on average; favorites won ${pct(c.won)} (${c.n - c.up} won, ${c.up} ${c.up === 1 ? "upset" : "upsets"}).`, `${wob} Verdict: ${verdict}.`))}"${inside ? "" : ` stroke="var(--bad)" stroke-width="2"`}/>`;
@@ -1828,7 +1832,7 @@ async function setupDownloads() {
 // ---------- simulations ----------
 const titleName = t => t.div ? `${confName(t.conf)} ${t.conf === "SIRR" ? `${t.div} Division` : t.div}` : confName(t.conf);
 // a chance shown in a box: an outcome that is truly decided (games already played, or a title clinched) is a checkmark; the simulations mark anything merely very likely as 0.9999
-const p1t = x => x >= 0.995 && x < 1 ? ">99%" : x > 0 && x < 0.005 ? "<1%" : `${Math.round(x * 100)}%`;
+const p1t = x => x >= 1 ? (oddsOn() ? "10 in 10" : "100%") : x <= 0 ? (oddsOn() ? "0 in 10" : "0%") : pct(x);
 const p1 = x => x === 0 ? "" : x === 1 ? `<span class="lock" title="Locked in: already decided" aria-label="Locked in">✓</span>` : p1t(x);
 const shade = x => `background:color-mix(in srgb, var(--band) ${Math.round(Math.min(1, x) * 85)}%, transparent);color:${x > 0.75 ? "#fff" : "var(--ink)"};font-weight:${x > 0.3 ? 700 : 400}`;
 const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
@@ -1953,7 +1957,7 @@ function renderSimTest() {
   const bar = (name, v, me) => `<div class="r${me ? " me" : ""}"><span>${name}</span><div class="t"><i style="width:${Math.min(100, v / 0.13 * 100)}%"></i></div><span>${v.toFixed(3)}</span></div>`;
   const cuts = [...new Set(tt.races.map(r => `${r.season}|${r.cut}`))];
   const box = (k, n, exp, lbl, sub) => { const sh = k / n, sdv = Math.sqrt(exp * (1 - exp) / n), far = Math.abs(sh - exp) > 1.96 * sdv;
-    return `<div><b class="${far ? "off" : ""}">${pct(sh)}</b><div class="lbl">${lbl}</div><small>${k} of ${n} · expected ${Math.round(exp * 100)}%</small><small>${sub}</small></div>`; };
+    return `<div><b class="${far ? "off" : ""}">${pctRaw(sh)}</b><div class="lbl">${lbl}</div><small>${k} of ${n} · expected ${Math.round(exp * 100)}%</small><small>${sub}</small></div>`; };
   const logN = (D.sims?.log_runs || []).length;
   el.innerHTML = `<p class="lede" style="margin-top:6px">A Brier score on one title race says little, so the simulations are tested the way they'd be used: stop the clock partway through a past season, rebuild the ratings from only the games played by then, play out the rest ${T.n.toLocaleString()} times, and check the odds against what really happened. The rest of the schedule is the games that were actually played, and leagues use this season's membership.</p>
     <div class="rec" style="margin-top:12px">
@@ -2660,7 +2664,7 @@ function gameOfNight(dayList) {
   const k = f => [f.date, ...[f.home, f.away].sort()].join("|");
   const top = dayList.map(f => ({f, w: sw[k(f)]})).filter(x => x.w && x.w.s >= 0.02).sort((a, b) => b.w.s - a.w.s)[0];
   if (top) {
-    const {f, w} = top, pc = x => x >= 0.995 ? ">99%" : x < 0.005 ? "<1%" : Math.round(x * 100) + "%";
+    const {f, w} = top, pc = pct;
     return {f, why: `Biggest title stakes of the day. ${esc(w.team)}'s chances in the ${esc(w.race === "SIRR Ohio" || w.race === "SIRR Mississippi" ? "River-to-River " + w.race.slice(5) : w.race)} race: <b>${pc(w.if_w)}</b> with a win, <b>${pc(w.if_l)}</b> with a loss.`};
   }
   const rs = dayList.filter(f => f.rated);
@@ -2773,7 +2777,7 @@ const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")
 const isWin = (g, t) => (g.home === t) === (g.hs > g.as);
 const gamesOf = (t, to = "9999") => D.games.filter(g => (g.home === t || g.away === t) && g.date <= to);
 const recTo = (t, to) => { let w = 0, l = 0; for (const g of gamesOf(t, to)) isWin(g, t) ? w++ : l++; return [w, l]; };
-const pcT = x => x >= 0.995 ? ">99%" : x < 0.005 ? "<1%" : Math.round(x * 100) + "%";
+const pcT = x => pct(x);
 const gLink = (g, txt) => `<a href="#${gid(g.date, g.away, g.home)}">${txt}</a>`;
 const scoreTxt = (g, t) => { const o = g.home === t ? g.away : g.home, w = isWin(g, t), a = g.home === t ? g.hs : g.as, b = g.home === t ? g.as : g.hs; return {o, w, s: `${w ? "W" : "L"} ${a}–${b}${g.ot ? " (OT)" : ""}`}; };
 // editions: rankings through each Sunday of the season (the latest edition also counts games through Sunday only)
@@ -2906,7 +2910,7 @@ document.addEventListener("click", e => {
 // One "card model" per thing worth sharing (a game, a team, a tournament or title race, the rankings). It is drawn
 // two ways: as a 1200x675 picture for social media, and as a live HTML box for other sites (?embed=...).
 const SITE = "https://aaronneallucas.github.io/sicrystalball/app/";
-const pctS = x => x === 1 ? "✓" : x === 0 ? "–" : x >= 0.995 ? ">99%" : x < 0.005 ? "<1%" : Math.round(x * 100) + "%";
+const pctS = x => x === 1 ? "✓" : x === 0 ? "–" : pct(x);
 function gameModel(id) {
   const e = GAMES.get(id); if (!e) return null;
   const pre = e.vs.filter(v => v.data_through < e.date && v.rated), f = pre[pre.length - 1] || e.vs[e.vs.length - 1];
@@ -3059,8 +3063,8 @@ const viewName = () => (VIEWS.find(x => x[0] === viewNow()) || VIEWS[0])[1];
 function setView(v) { store.set("cb:view", v); document.documentElement.dataset.view = v; for (const x of document.querySelectorAll(".viewx")) x.remove(); addViewExtras(); }
 document.documentElement.dataset.view = viewNow();
 // chances, written as "8 in 10" when the reader prefers that
-const inTen = p => { const k = Math.round(p * 10); return k <= 0 ? "less than 1 in 10" : k >= 10 ? "nearly 10 in 10" : `about ${k} in 10`; };
-const chanceTxt = p => chanceStyle() === "ten" ? inTen(p) : pctS(p);
+const inTen = p => `about ${inY(p)}`;
+const chanceTxt = p => pct(p);
 function renderSettings() {
   const favs = [...FAVS].sort();
   $("setBody").innerHTML = `
@@ -3070,8 +3074,8 @@ function renderSettings() {
     <h3>Appearance</h3>
     <div class="seg setseg" role="group" aria-label="Appearance">${[["auto", "Match device"], ["light", "Light"], ["dark", "Dark"]].map(([k, n]) => `<button type="button" data-theme-set2="${k}" aria-pressed="${themeNow() === k}">${n}</button>`).join("")}</div>
     <h3>Show chances as</h3>
-    <div class="seg setseg" role="group" aria-label="Show chances as">${[["pct", "Percent (80%)"], ["ten", "Out of 10 (8 in 10)"]].map(([k, n]) => `<button type="button" data-chance-set="${k}" aria-pressed="${chanceStyle() === k}">${n}</button>`).join("")}</div>
-    <p class="note" style="margin:6px 0 0">Used in the explanations that Student view adds.</p>
+    <div class="seg setseg" role="group" aria-label="Show chances as">${[["pct", "Percent (80%)"], ["ten", "Odds (8 in 10)"]].map(([k, n]) => `<button type="button" data-chance-set="${k}" aria-pressed="${chanceStyle() === k}">${n}</button>`).join("")}</div>
+    <p class="note" style="margin:6px 0 0">Odds use whole numbers: out of 10, or out of 100 near the ends (like 97 in 100, or &gt;99 in 100). Backtest accuracy figures stay in percent.</p>
     <h3>Starred teams</h3>
     ${favs.length ? `<ul class="setfavs">${favs.map(t => `<li><a href="#${tslug(t)}">${esc(t)}</a><button type="button" data-unfav="${esc(t)}" aria-label="Unstar ${esc(t)}">Remove</button></li>`).join("")}</ul>` : `<p class="note" style="margin:0">None yet. Tap ☆ on a team to put its games first on Next games.</p>`}
     <h3>Saved on this device</h3><p class="note" style="margin:0 0 8px">Your view, appearance, chance style and stars are kept in this browser only. Nothing is sent anywhere.</p>
@@ -3081,7 +3085,7 @@ document.addEventListener("click", e => {
   const v = e.target.closest("[data-view-set]"), th = e.target.closest("[data-theme-set2]"), ch = e.target.closest("[data-chance-set]"), uf = e.target.closest("[data-unfav]"), go = e.target.closest("[data-go-settings]");
   if (v) { setView(v.dataset.viewSet); renderSettings(); }
   else if (th) { setTheme(th.dataset.themeSet2); paintThemeBtn(); renderSettings(); }
-  else if (ch) { store.set("cb:chance", ch.dataset.chanceSet); renderSettings(); }
+  else if (ch) { store.set("cb:chance", ch.dataset.chanceSet); try { sessionStorage.setItem("cb:reopen", "settings"); } catch (x) {} location.reload(); }
   else if (uf) { toggleFav(uf.dataset.unfav); renderSettings(); renderGames(); }
   else if (e.target.id === "setReset") { if (!confirm("Reset your view, appearance, chance style and starred teams?")) return; for (const k of ["cb:view", "cb:theme", "cb:chance", "cb:favs"]) { try { localStorage.removeItem(k); } catch (x) {} } FAVS = new Set(); setTheme("auto"); paintThemeBtn(); setView("fan"); renderSettings(); renderGames(); }
   else if (go) { e.preventDefault(); location.hash = "about"; setTimeout(() => document.querySelector('[data-ab="settings"]')?.click(), 50); }
@@ -3113,7 +3117,7 @@ function studentGame(id) {
   const e = GAMES.get(id); if (!e) return ""; const f = gameForecast(e); if (!f) return "";
   const fav = f.ph >= 0.5 ? e.home : e.away, dog = fav === e.home ? e.away : e.home, pf = Math.max(f.ph, 1 - f.ph), m = Math.abs(f.mg);
   const odds = Math.max(2, Math.round(1 / (1 - pf)));
-  let out = `<p><b>${esc(fav)}</b> is the ${term("favorite", "favorite")}, with a ${term("probability", chanceTxt(pf) + " chance")} to win. If these two teams played this game 10 times, ${esc(fav)} would win ${inTen(pf)}${pf < 0.6 ? ", so it's close to a coin flip" : ""}.</p>
+  let out = `<p><b>${esc(fav)}</b> is the ${term("favorite", "favorite")}, with a ${term("probability", chanceTxt(pf) + " chance")} to win. If these two teams played this game over and over, ${esc(fav)} would win ${inTen(pf)} of them${pf < 0.6 ? ", so it's close to a coin flip" : ""}.</p>
     <p>The ${term("margin", "predicted margin")} is ${esc(fav)} by about ${Math.max(1, Math.round(m))}. It comes from the gap between the two teams' ${term("rating", "ratings")}: every 20 rating points is about 1 point on the scoreboard${e.site === "home" ? `, plus about 1 point of ${term("home", "home-court edge")} for ${esc(e.home)}` : ""}.</p>`;
   if (e.result) {
     const g = e.result, hs = g.home === e.home ? g.hs : g.as, as = g.home === e.home ? g.as : g.hs, won = hs > as ? e.home : e.away;
@@ -3249,9 +3253,10 @@ function upsetNote(id) {
   const r = e.result, done = !!r, hs = r ? (r.home === e.home ? r.hs : r.as) : 0, as = r ? (r.home === e.home ? r.as : r.hs) : 0, upset = done && (hs > as ? e.home : e.away) === dog;
   let body;
   if (pd >= 0.45) body = `This one ${done ? "was" : "is"} close to a coin flip: ${esc(dog)}'s chance ${done ? "was" : "is"} ${pctS(pd)}, about the same as ${LIKE[0][1]}.`;
-  else if (pd < 0.0015) body = `${esc(dog)}'s chance was under 1 in 650, less likely than ${LIKE[LIKE.length - 1][1]} (1 in 1,000).`;
+  else if (pd < 0.0015) body = `${esc(dog)}'s chance was under 1 in 650, less likely than ${LIKE[LIKE.length - 1][1]} (${oddsOn() ? "1 in 1,000" : "0.1%"}).`;
   else { const [q, txt] = likeFor(pd), qp = q >= 0.1 ? Math.round(q * 100) + "%" : q >= 0.01 ? (q * 100).toFixed(1).replace(/\.0$/, "") + "%" : (q * 100).toFixed(2) + "%";
-    body = `${upset ? "That upset" : "An upset"} ${done ? (upset ? "was" : "would have been") : "would be"} about as likely as <b>${txt}</b> (${qp}). ${esc(dog)}'s chance ${done ? "was" : "is"} ${pctS(pd)}, about 1 in ${oneIn(pd)}.`; }
+    const frac = ({[15 / 36]: "15 in 36", [3 / 8]: "3 in 8", [2 / 7]: "2 in 7"})[q] || `1 in ${Math.round(1 / q).toLocaleString()}`;
+    body = `${upset ? "That upset" : "An upset"} ${done ? (upset ? "was" : "would have been") : "would be"} about as likely as <b>${txt}</b> (${oddsOn() ? frac : qp}). ${esc(dog)}'s chance ${done ? "was" : "is"} ${pctS(pd)}${oddsOn() ? "" : `, about 1 in ${oneIn(pd)}`}.`; }
   return `<p class="upnote"><span aria-hidden="true">🎲</span> ${body}</p>`;
 }
 function addUpsetNote() {
@@ -3454,7 +3459,7 @@ function renderAbout() {
 
 const start0 = start;
 const EMBED = new URLSearchParams(location.search).get("embed");
-start = async function () { await start0(); if (EMBED) { renderEmbed(EMBED); return; } setupFilterButtons(); cardTables(); mChrome(); paintThemeBtn(); addShareBar(); addUpsetNote(); addViewExtras(); };
+start = async function () { await start0(); if (EMBED) { renderEmbed(EMBED); return; } setupFilterButtons(); cardTables(); mChrome(); paintThemeBtn(); addShareBar(); addUpsetNote(); addViewExtras(); try { if (sessionStorage.getItem("cb:reopen") === "settings") { sessionStorage.removeItem("cb:reopen"); setTimeout(() => document.querySelector('[data-ab="settings"]')?.click(), 50); } } catch (x) {} };
 addEventListener("hashchange", () => setTimeout(() => { addShareBar(); addUpsetNote(); addViewExtras(); }, 0));
 
 start();
