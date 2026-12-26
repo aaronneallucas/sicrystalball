@@ -60,19 +60,4 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-cha
  tham-glenwood-at-marion
 TRANSP:TRANSPARENT
 END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-28-chatham-glenwood-at-wheaton-warrenville-south@sicrystal
- ball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Chatham Glenwood vs. Wheaton-Warrenville South
-DESCRIPTION:Forecast: Wheaton-Warrenville South 88% to win\, by about 17 (p
- rojected Wheaton-Warrenville South 62\, Chatham Glenwood 44). Ratings thro
- ugh Dec. 23. https://aaronneallucas.github.io/sicrystalball/app/#game-2026
- -12-28-chatham-glenwood-at-wheaton-warrenville-south
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cha
- tham-glenwood-at-wheaton-warrenville-south
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

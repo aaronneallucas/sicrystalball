@@ -87,20 +87,6 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-11-dec
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-26-decatur-unity-christian-at-illini-bluffs@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Decatur Unity Christian vs. Illini Bluffs
-DESCRIPTION:Forecast: Illini Bluffs 96% to win\, by about 28 (projected Ill
- ini Bluffs 68\, Decatur Unity Christian 40). Ratings through Dec. 23. http
- s://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-decatur-un
- ity-christian-at-illini-bluffs
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-dec
- atur-unity-christian-at-illini-bluffs
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-12-okaw-valley-at-decatur-unity-christian@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112

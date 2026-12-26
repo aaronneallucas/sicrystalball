@@ -135,20 +135,6 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-19-cor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-26-hammond-central-in-at-east-st-louis@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Hammond Central (IN.) vs. East St. Louis
-DESCRIPTION:Forecast: East St. Louis 79% to win\, by about 12 (projected Ea
- st St. Louis 67\, Hammond Central (IN.) 55). Ratings through Dec. 23. http
- s://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-hammond-ce
- ntral-in-at-east-st-louis
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ham
- mond-central-in-at-east-st-louis
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-08-granite-city-at-east-st-louis@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108

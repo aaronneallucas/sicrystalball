@@ -149,18 +149,6 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-18-gra
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-28-pattonville-mo-at-granite-city@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Pattonville (MO.) vs. Granite City
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-28-pattonville-mo-at-granite-city
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-pat
- tonville-mo-at-granite-city
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-08-granite-city-at-east-st-louis@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
@@ -300,8 +288,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Alton at Granite City
-DESCRIPTION:Forecast: Granite City 81% to win\, by about 12 (projected Gran
- ite City 69\, Alton 56). Ratings through Dec. 23. https://aaronneallucas.g
+DESCRIPTION:Forecast: Granite City 80% to win\, by about 12 (projected Gran
+ ite City 68\, Alton 57). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-19-alton-at-granite-city
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-alt
  on-at-granite-city

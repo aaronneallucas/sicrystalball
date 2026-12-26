@@ -182,25 +182,13 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-col
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-28-university-city-mo-at-centralia@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:University City (MO.) at Centralia
-DESCRIPTION:No forecast yet. https://aaronneallucas.github.io/sicrystalball
- /app/#game-2026-12-28-university-city-mo-at-centralia
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-uni
- versity-city-mo-at-centralia
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-08-civic-memorial-at-centralia@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Civic Memorial at Centralia
 DESCRIPTION:Forecast: Centralia 97% to win\, by about 31 (projected Central
- ia 68\, Civic Memorial 37). Ratings through Dec. 23. https://aaronnealluca
+ ia 68\, Civic Memorial 36). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-01-08-civic-memorial-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-civ
  ic-memorial-at-centralia
@@ -213,7 +201,7 @@ DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Centralia at Freeburg
 DESCRIPTION:Forecast: Centralia 95% to win\, by about 26 (projected Freebur
- g 38\, Centralia 63). Ratings through Dec. 23. https://aaronneallucas.gith
+ g 38\, Centralia 63). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-12-centralia-at-freeburg
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-cen
  tralia-at-freeburg
@@ -226,7 +214,7 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Waterloo at Centralia
 DESCRIPTION:Forecast: Centralia 99% to win\, by about 37 (projected Central
- ia 73\, Waterloo 36). Ratings through Dec. 23. https://aaronneallucas.gith
+ ia 73\, Waterloo 36). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-15-waterloo-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wat
  erloo-at-centralia
@@ -264,8 +252,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Centralia at Jerseyville
-DESCRIPTION:Forecast: Centralia 99% to win\, by about 43 (projected Jerseyv
- ille 31\, Centralia 74). Ratings through Dec. 23. https://aaronneallucas.g
+DESCRIPTION:Forecast: Centralia 99% to win\, by about 44 (projected Jerseyv
+ ille 31\, Centralia 74). Ratings through Dec. 22. https://aaronneallucas.g
  ithub.io/sicrystalball/app/#game-2027-02-02-centralia-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-cen
  tralia-at-jerseyville
@@ -277,8 +265,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Breese Central at Centralia
-DESCRIPTION:Forecast: Centralia 79% to win\, by about 12 (projected Central
- ia 58\, Breese Central 46). Ratings through Dec. 23. https://aaronnealluca
+DESCRIPTION:Forecast: Centralia 79% to win\, by about 11 (projected Central
+ ia 57\, Breese Central 46). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-05-breese-central-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-bre
  ese-central-at-centralia
@@ -304,7 +292,7 @@ DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Columbia at Centralia
 DESCRIPTION:Forecast: Centralia 98% to win\, by about 33 (projected Central
- ia 73\, Columbia 39). Ratings through Dec. 23. https://aaronneallucas.gith
+ ia 72\, Columbia 39). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-02-12-columbia-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-col
  umbia-at-centralia
@@ -331,7 +319,7 @@ DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Centralia at Civic Memorial
 DESCRIPTION:Forecast: Centralia 97% to win\, by about 29 (projected Civic M
- emorial 38\, Centralia 67). Ratings through Dec. 23. https://aaronnealluca
+ emorial 37\, Centralia 67). Ratings through Dec. 22. https://aaronnealluca
  s.github.io/sicrystalball/app/#game-2027-02-19-centralia-at-civic-memorial
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-cen
  tralia-at-civic-memorial

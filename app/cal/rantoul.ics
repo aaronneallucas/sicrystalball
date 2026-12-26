@@ -61,20 +61,6 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-ran
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-26-rantoul-at-deer-creek-mackinaw@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Rantoul vs. Deer Creek-Mackinaw
-DESCRIPTION:Forecast: Deer Creek-Mackinaw 53% to win\, by about 1 (projecte
- d Deer Creek-Mackinaw 59\, Rantoul 59). Ratings through Dec. 23. https://a
- aronneallucas.github.io/sicrystalball/app/#game-2026-12-26-rantoul-at-deer
- -creek-mackinaw
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-ran
- toul-at-deer-creek-mackinaw
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-19-tolono-unity-at-rantoul@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119

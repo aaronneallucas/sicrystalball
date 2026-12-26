@@ -177,6 +177,14 @@ if __name__ == "__main__":
         new.append({**stamp, "data_through": through, "date": s["date"], "home": s["home"], "away": s["away"],
                     "conf": s["conf"], "neutral": bool(s.get("neutral")), "rated": s["home"] in R and s["away"] in R, **f})
     log = log + new
+    # Versions built from data we no longer use (results after `through`, e.g. the archived Sun-Times days) and
+    # forecasts for future games that are no longer on any schedule (e.g. archived hsbball.com games) are voided:
+    # kept in the log for the record, but off the site.
+    live = {(s["date"], s["home"], s["away"]) for s in upcoming}
+    for f in log:
+        if f.get("void"): continue
+        if f["data_through"] > through: f["void"] = "data archived"
+        elif f["date"] > through and (f["date"], f["home"], f["away"]) not in live: f["void"] = "game no longer scheduled"
     json.dump(log, open(logp, "w"), indent=1)
     data["forecasts"] = [v for v in log if not v.get("void")]  # games that were never played stay in the log, off the site
     data["hind"] = walk(data)

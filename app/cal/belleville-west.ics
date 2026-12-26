@@ -160,27 +160,13 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-bel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-28-champaign-central-at-belleville-west@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Champaign Central vs. Belleville West
-DESCRIPTION:Forecast: Belleville West 79% to win\, by about 12 (projected B
- elleville West 65\, Champaign Central 53). Ratings through Dec. 23. https:
- //aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-champaign-ce
- ntral-at-belleville-west
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-cha
- mpaign-central-at-belleville-west
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-08-alton-at-belleville-west@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Alton at Belleville West
-DESCRIPTION:Forecast: Belleville West 89% to win\, by about 18 (projected B
- elleville West 72\, Alton 54). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Belleville West 89% to win\, by about 19 (projected B
+ elleville West 72\, Alton 54). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-01-08-alton-at-belleville-west
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-alt
  on-at-belleville-west

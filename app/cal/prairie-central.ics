@@ -25,20 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:game-2026-12-26-delavan-at-prairie-central@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Delavan vs. Prairie Central
-DESCRIPTION:Forecast: Prairie Central 64% to win\, by about 5 (projected Pr
- airie Central 57\, Delavan 52). Ratings through Dec. 23. https://aaronneal
- lucas.github.io/sicrystalball/app/#game-2026-12-26-delavan-at-prairie-cent
- ral
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-del
- avan-at-prairie-central
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-19-st-joseph-ogden-at-prairie-central@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270119

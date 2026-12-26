@@ -145,19 +145,6 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-22-wat
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-28-waterloo-at-evanston@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Waterloo vs. Evanston
-DESCRIPTION:Forecast: Evanston 98% to win\, by about 33 (projected Evanston
-  75\, Waterloo 42). Ratings through Dec. 23. https://aaronneallucas.github
- .io/sicrystalball/app/#game-2026-12-28-waterloo-at-evanston
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-wat
- erloo-at-evanston
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-05-waterloo-at-carbondale@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270105
@@ -200,8 +187,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Waterloo at Jerseyville
-DESCRIPTION:Forecast: Waterloo 69% to win\, by about 7 (projected Jerseyvil
- le 51\, Waterloo 58). Ratings through Dec. 23. https://aaronneallucas.gith
+DESCRIPTION:Forecast: Waterloo 71% to win\, by about 8 (projected Jerseyvil
+ le 51\, Waterloo 58). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-12-waterloo-at-jerseyville
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-12-wat
  erloo-at-jerseyville
@@ -214,7 +201,7 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Waterloo at Centralia
 DESCRIPTION:Forecast: Centralia 99% to win\, by about 37 (projected Central
- ia 73\, Waterloo 36). Ratings through Dec. 23. https://aaronneallucas.gith
+ ia 73\, Waterloo 36). Ratings through Dec. 22. https://aaronneallucas.gith
  ub.io/sicrystalball/app/#game-2027-01-15-waterloo-at-centralia
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-15-wat
  erloo-at-centralia
@@ -226,8 +213,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Waterloo at Triad
-DESCRIPTION:Forecast: Triad 79% to win\, by about 12 (projected Triad 60\, 
- Waterloo 48). Ratings through Dec. 23. https://aaronneallucas.github.io/si
+DESCRIPTION:Forecast: Triad 78% to win\, by about 11 (projected Triad 59\, 
+ Waterloo 48). Ratings through Dec. 22. https://aaronneallucas.github.io/si
  crystalball/app/#game-2027-01-26-waterloo-at-triad
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-26-wat
  erloo-at-triad
@@ -252,8 +239,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Waterloo at Civic Memorial
-DESCRIPTION:Forecast: Civic Memorial 69% to win\, by about 7 (projected Civ
- ic Memorial 58\, Waterloo 51). Ratings through Dec. 23. https://aaronneall
+DESCRIPTION:Forecast: Civic Memorial 68% to win\, by about 7 (projected Civ
+ ic Memorial 57\, Waterloo 51). Ratings through Dec. 22. https://aaronneall
  ucas.github.io/sicrystalball/app/#game-2027-02-02-waterloo-at-civic-memori
  al
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-wat
@@ -292,8 +279,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Waterloo at Breese Central
-DESCRIPTION:Forecast: Breese Central 96% to win\, by about 27 (projected Br
- eese Central 67\, Waterloo 41). Ratings through Dec. 23. https://aaronneal
+DESCRIPTION:Forecast: Breese Central 95% to win\, by about 26 (projected Br
+ eese Central 67\, Waterloo 40). Ratings through Dec. 22. https://aaronneal
  lucas.github.io/sicrystalball/app/#game-2027-02-12-waterloo-at-breese-cent
  ral
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-12-wat
@@ -319,8 +306,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Waterloo Gibault at Waterloo
-DESCRIPTION:Forecast: Waterloo 65% to win\, by about 5 (projected Waterloo 
- 55\, Waterloo Gibault 49). Ratings through Dec. 23. https://aaronneallucas
+DESCRIPTION:Forecast: Waterloo 67% to win\, by about 6 (projected Waterloo 
+ 55\, Waterloo Gibault 49). Ratings through Dec. 22. https://aaronneallucas
  .github.io/sicrystalball/app/#game-2027-02-19-waterloo-gibault-at-waterloo
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-19-wat
  erloo-gibault-at-waterloo

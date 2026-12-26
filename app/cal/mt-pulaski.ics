@@ -62,20 +62,6 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-27-aub
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-26-mt-pulaski-at-petersburg-porta@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Mt. Pulaski vs. Petersburg PORTA
-DESCRIPTION:Forecast: Petersburg PORTA 92% to win\, by about 22 (projected 
- Petersburg PORTA 61\, Mt. Pulaski 40). Ratings through Dec. 23. https://aa
- ronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mt-pulaski-at-pe
- tersburg-porta
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-26-mt-
- pulaski-at-petersburg-porta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-01-26-central-a-m-at-mt-pulaski@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270126

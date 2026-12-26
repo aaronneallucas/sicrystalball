@@ -162,8 +162,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;TZID=America/Chicago:20261228T160000
 DTEND;TZID=America/Chicago:20261228T170030
 SUMMARY:Steeleville vs. Sparta
-DESCRIPTION:Forecast: Sparta 99% to win\, by about 45 (projected Sparta 80\
- , Steeleville 35). Ratings through Dec. 23. https://aaronneallucas.github.
+DESCRIPTION:Forecast: Sparta 99% to win\, by about 45 (projected Sparta 79\
+ , Steeleville 35). Ratings through Dec. 22. https://aaronneallucas.github.
  io/sicrystalball/app/#game-2026-12-28-steeleville-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-ste
  eleville-at-sparta
@@ -189,7 +189,7 @@ DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Red Bud at Sparta
 DESCRIPTION:Forecast: Sparta 99% to win\, by about 38 (projected Sparta 75\
- , Red Bud 38). Ratings through Dec. 23. https://aaronneallucas.github.io/s
+ , Red Bud 38). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-08-red-bud-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-08-red
  -bud-at-sparta
@@ -203,7 +203,7 @@ DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Sparta at Edwardsville Metro-East Lutheran
 DESCRIPTION:Forecast: Sparta >99% to win\, by about 52 (projected Edwardsvi
- lle Metro-East Lutheran 34\, Sparta 86). Ratings through Dec. 23. https://
+ lle Metro-East Lutheran 34\, Sparta 86). Ratings through Dec. 22. https://
  aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-sparta-at-edwa
  rdsville-metro-east-lutheran
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-11-spa
@@ -243,7 +243,7 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Carlyle at Sparta
 DESCRIPTION:Forecast: Sparta 96% to win\, by about 27 (projected Sparta 72\
- , Carlyle 46). Ratings through Dec. 23. https://aaronneallucas.github.io/s
+ , Carlyle 46). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-01-29-carlyle-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-01-29-car
  lyle-at-sparta
@@ -268,8 +268,8 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Sparta at East Alton-Wood River
-DESCRIPTION:Forecast: Sparta >99% to win\, by about 51 (projected East Alto
- n-Wood River 31\, Sparta 81). Ratings through Dec. 23. https://aaronneallu
+DESCRIPTION:Forecast: Sparta >99% to win\, by about 50 (projected East Alto
+ n-Wood River 31\, Sparta 81). Ratings through Dec. 22. https://aaronneallu
  cas.github.io/sicrystalball/app/#game-2027-02-02-sparta-at-east-alton-wood
  -river
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-02-spa
@@ -283,7 +283,7 @@ DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Okawville at Sparta
 DESCRIPTION:Forecast: Sparta 92% to win\, by about 21 (projected Sparta 70\
- , Okawville 49). Ratings through Dec. 23. https://aaronneallucas.github.io
+ , Okawville 49). Ratings through Dec. 22. https://aaronneallucas.github.io
  /sicrystalball/app/#game-2027-02-05-okawville-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-05-oka
  wville-at-sparta
@@ -308,9 +308,9 @@ DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Steeleville at Sparta
-DESCRIPTION:Forecast: Sparta 100% to win\, by about 46 (projected Sparta 80
- \, Steeleville 34). Ratings through Dec. 23. https://aaronneallucas.github
- .io/sicrystalball/app/#game-2027-02-09-steeleville-at-sparta
+DESCRIPTION:Forecast: Sparta 99% to win\, by about 46 (projected Sparta 80\
+ , Steeleville 34). Ratings through Dec. 22. https://aaronneallucas.github.
+ io/sicrystalball/app/#game-2027-02-09-steeleville-at-sparta
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-09-ste
  eleville-at-sparta
 TRANSP:TRANSPARENT
@@ -335,7 +335,7 @@ DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Sparta at Red Bud
 DESCRIPTION:Forecast: Sparta 98% to win\, by about 36 (projected Red Bud 39
- \, Sparta 74). Ratings through Dec. 23. https://aaronneallucas.github.io/s
+ \, Sparta 74). Ratings through Dec. 22. https://aaronneallucas.github.io/s
  icrystalball/app/#game-2027-02-16-sparta-at-red-bud
 URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2027-02-16-spa
  rta-at-red-bud

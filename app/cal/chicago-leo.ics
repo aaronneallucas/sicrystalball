@@ -73,17 +73,4 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-chi
  cago-leo-at-effingham-st-anthony
 TRANSP:TRANSPARENT
 END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-28-morton-at-chicago-leo@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Morton vs. Chicago Leo
-DESCRIPTION:Forecast: Chicago Leo 95% to win\, by about 25 (projected Chica
- go Leo 66\, Morton 40). Ratings through Dec. 23. https://aaronneallucas.gi
- thub.io/sicrystalball/app/#game-2026-12-28-morton-at-chicago-leo
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-mor
- ton-at-chicago-leo
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

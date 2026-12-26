@@ -72,17 +72,4 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-11-28-dan
  ville-at-champaign-centennial
 TRANSP:TRANSPARENT
 END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-28-danville-at-benet@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Danville vs. Benet
-DESCRIPTION:Forecast: Benet 93% to win\, by about 23 (projected Benet 71\, 
- Danville 48). Ratings through Dec. 23. https://aaronneallucas.github.io/si
- crystalball/app/#game-2026-12-28-danville-at-benet
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-dan
- ville-at-benet
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

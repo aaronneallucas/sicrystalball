@@ -61,47 +61,6 @@ URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-21-nor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:game-2026-12-28-chicago-comer-at-taylorville@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Chicago Comer at Taylorville
-DESCRIPTION:Forecast: Taylorville 89% to win\, by about 18 (projected Taylo
- rville 65\, Chicago Comer 47). Ratings through Dec. 23. https://aaronneall
- ucas.github.io/sicrystalball/app/#game-2026-12-28-chicago-comer-at-taylorv
- ille
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-28-chi
- cago-comer-at-taylorville
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-29-sterling-at-taylorville@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Sterling at Taylorville
-DESCRIPTION:Forecast: Taylorville 92% to win\, by about 21 (projected Taylo
- rville 69\, Sterling 48). Ratings through Dec. 23. https://aaronneallucas.
- github.io/sicrystalball/app/#game-2026-12-29-sterling-at-taylorville
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-ste
- rling-at-taylorville
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:game-2026-12-29-glenbard-south-at-taylorville@sicrystalball
-DTSTAMP:20261222T120000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Glenbard South at Taylorville
-DESCRIPTION:Forecast: Taylorville 79% to win\, by about 12 (projected Taylo
- rville 61\, Glenbard South 50). Ratings through Dec. 23. https://aaronneal
- lucas.github.io/sicrystalball/app/#game-2026-12-29-glenbard-south-at-taylo
- rville
-URL:https://aaronneallucas.github.io/sicrystalball/app/#game-2026-12-29-gle
- nbard-south-at-taylorville
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:game-2027-02-06-pana-at-taylorville@sicrystalball
 DTSTAMP:20261222T120000Z
 DTSTART;VALUE=DATE:20270206
